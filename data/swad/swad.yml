@@ -1,0 +1,10 @@
+name: "SWAD"
+description: "SWAD (Secreto Web para el Aprendizaje de Documentos) is an open-source learning management system developed at the University of Granada, Spain. It provides course management, communication, and assessment tools for university teaching. Released under the GNU General Public License (GPL), it supports self-hosted deployment."
+source_url: "https://swad.ugr.es/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/swad.ugr.es.ico"
+markdown: "## Overview\n\nSWAD (Secreto Web para el Aprendizaje de Documentos) is an open-source learning management system developed at the University of Granada in Spain for university-level teaching and learning.\n\n## Features\n\n- Open-source under the GNU General Public License (GPL)\n- Course and subject management\n- Document and file sharing\n- Communication tools (forums, announcements)\n- Assessment and grade management\n- Student tracking\n- Self-hosted deployment\n- Spanish and multilingual support\n\n## Pricing\n\nFree and open-source under the GPL license. Self-hosted with no licensing fees.\n\n## Repository\n\nSource code available from the University of Granada.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/swad)\n"
+updated_at: "2026-12-07 16:53"

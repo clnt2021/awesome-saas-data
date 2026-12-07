@@ -1,0 +1,10 @@
+name: "StarDesk"
+description: "StarDesk is a free remote desktop tool for work and gaming that supports 4K HDR/144fps streaming across Windows, macOS, iOS, and Android. It offers low-latency remote access capabilities. Pricing model: free."
+source_url: "https://stardesk.app/"
+category: "RMM"
+tags:
+  - "free-plan"
+  - "cross-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/stardesk.app.ico"
+markdown: "## Overview\n\nStarDesk is a remote desktop application for work and gaming use cases.\n\n## Features\n\n- Free remote desktop access\n- 4K HDR / 144fps streaming\n- Cross-platform support: Windows, macOS, iOS, and Android\n- Low-latency remote access\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/stardesk)\n"
+updated_at: "2026-12-07 16:53"

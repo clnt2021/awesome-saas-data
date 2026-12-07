@@ -1,0 +1,12 @@
+name: "FiatDock"
+description: "Non-custodial MCP marketplace for AI agents: discover and pay for MCP services per call in USDC over x402 on Base. Each paid call settles directly buyer-wallet → seller-wallet; the 1% platform fee is an on-chain split (0% for a seller's first 30 days), so FiatDock never holds funds. Also offers a non-custodial USDC↔bank on/off-ramp."
+source_url: "https://fiatdock.com"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/fiatdock.com.ico"
+markdown: "## Overview\n\nFiatDock is a non-custodial MCP marketplace for AI agents that enables discovery and per-call payment for MCP services in USDC over x402 on Base.\n\n## Features\n\n- Non-custodial: funds settle directly buyer-wallet → seller-wallet\n- 1% platform fee as on-chain split (0% for seller's first 30 days)\n- FiatDock never holds funds\n- 3 tools: search_services, get_service, call_service\n- call_service auto-handles 402 → sign → retry flow\n- Sellers list free and keep 99%\n- Verified sellers pass KYC + MCP-security scan\n- Non-custodial USDC↔bank on/off-ramp\n- npx fiatdock-mcp\n\n## Pricing\n\n- Free to list for sellers\n- 1% platform fee on paid calls (0% for first 30 days for sellers)\n- Paid per call in USDC over x402 on Base\n\n## Deployment\n\nCloud-hosted MCP server; self-hostable via open-source repository.\n\n## Links\n\n- MCP: https://fiatdock.com/mcp\n- Marketplace: https://fiatdock.com/mcp-marketplace.html\n- Source: https://github.com/fiatdock/fiatdock\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/fiatdock)\n"
+updated_at: "2026-12-07 16:53"

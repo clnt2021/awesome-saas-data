@@ -1,0 +1,11 @@
+name: "ChatGPT"
+description: "ChatGPT is OpenAI's conversational AI platform featuring ChatGPT Work, an agentic mode where users give a goal and it works until done using files and connected apps. It supports projects, scheduled tasks, plugins, and shared workspace agents on Business and Enterprise plans. Pricing uses credit-based and subscription models: Free and Go ($8/month) have limited access; Plus is $20/month; Pro starts at $100/month; Business is $20/user/month billed annually; Enterprise is custom. Deployment is cloud-based."
+source_url: "https://chatgpt.com/"
+category: "AI Agent Builders"
+tags:
+  - "ai-powered"
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/chatgpt.com.ico"
+markdown: "## Overview\n\nChatGPT is OpenAI's AI assistant platform with agentic capabilities through ChatGPT Work. Users describe a goal and ChatGPT works until the job is done, reading files, using connected apps, and producing documents, spreadsheets, decks, and interactive sites.\n\n## Features\n\n- ChatGPT Work: agentic mode where the model pursues a goal across multiple steps and tool calls\n- Plan mode: approve the agent's approach before execution starts\n- Projects: group instructions and files for recurring agent workflows\n- Scheduled tasks: run agents on a repeating schedule (daily briefings, weekly reports)\n- Shared workspace agents (Business and Enterprise): deploy agents in Slack or trigger via API\n- Role-based admin controls and approval prompts on write actions\n- Desktop app with local file access and computer control\n\n## Pricing\n\n- Free: limited access to ChatGPT Work\n- Go: $8/month, limited access\n- Plus: $20/month for regular use\n- Pro: starting at $100/month for heavy users\n- Business: $20/user/month billed annually, includes workspace agents\n- Enterprise: custom pricing\n\n## Deployment\n\nCloud-based (OpenAI's servers); desktop app available for local file access.\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/chatgpt)\n"
+updated_at: "2026-12-07 16:53"

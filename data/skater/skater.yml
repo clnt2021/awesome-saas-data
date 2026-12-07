@@ -1,0 +1,11 @@
+name: "Skater"
+description: "A Python library for model interpretability, created by Oracle."
+source_url: "https://github.com/oracle/Skater"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "python"
+  - "interpretability"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSkater is a Python library for model interpretability. Part of the Interpretability/Explicability subsection.\n\n## Features\n\n- Model interpretability\n- Oracle integration\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Creator\n\nOracle\n\n## Repository\n\nhttps://github.com/oracle/Skater\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/skater)\n"
+updated_at: "2026-12-07 16:53"

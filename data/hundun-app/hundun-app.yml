@@ -1,0 +1,12 @@
+name: "hundun.app"
+description: "A pay-per-call AI document summarization API for AI agents. It supports long-context input up to 200K characters with auto-language detection (Chinese/English tested). Priced at $0.05 USDC per call on Base. No API keys or signups required."
+source_url: "https://hundun.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/hundun.app.ico"
+markdown: "## Overview\n\nhundun.app is a pay-per-call AI document summarization API for AI agents, supporting long-context input up to 200K characters.\n\n## Pricing\n\n- $0.05 USDC per call on Base\n\n## Features\n\n- Long-context (up to 200K chars)\n- Auto-language detection (Chinese/English tested)\n- No API keys, no signups\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n\n## Documentation\n\nhttps://hundun.app/docs\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/hundun-app)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "PolyDoc"
+description: "REST API for HTML to PDF and screenshot generation. Including templates, PDF/A and PDF/UA output, privacy-focused, and more features. The free plan includes 150 conversions/month."
+source_url: "https://polydoc.io/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "pdf"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/polydoc.io.ico"
+markdown: "## Overview\n\nPolyDoc is a REST API for HTML to PDF and screenshot generation.\n\n## Features\n\n- HTML to PDF API\n- Screenshot generation\n- Templates\n- PDF/A and PDF/UA output\n- Privacy-focused\n- Free plan: 150 conversions/month\n\n## Pricing\n\nFree plan includes 150 conversions/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/polydoc)\n"
+updated_at: "2026-12-07 16:53"

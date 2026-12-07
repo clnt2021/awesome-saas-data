@@ -1,0 +1,11 @@
+name: "VictoriaMetrics"
+description: "VictoriaMetrics is an open-source and commercial time-series database and monitoring solution that supports OpenTelemetry via OTLP. It provides metrics, logs, and traces with high efficiency and low resource usage. Open source under Apache License 2.0, self-hosted."
+source_url: "https://victoriametrics.com/"
+category: "Log Management"
+tags:
+  - "open-source"
+  - "commercial"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/victoriametrics.com.ico"
+markdown: "# VictoriaMetrics\n\n## Overview\nVictoriaMetrics is a fast, cost-effective time-series database and monitoring solution that supports OpenTelemetry via OTLP. It handles metrics, logs, and traces with high ingestion efficiency and low resource requirements.\n\n## Features\n- OpenTelemetry data ingestion via OTLP\n- Time-series database for metrics\n- Logs and traces support\n- High ingestion efficiency\n- Low RAM and storage usage\n- PromQL compatible\n\n## Pricing\nOpen source under Apache License 2.0; commercial editions and support available.\n\n## Deployment\nSelf-hosted or cloud-managed.\n\n## Repository\nhttps://github.com/VictoriaMetrics/VictoriaMetrics\n\n## Documentation\nhttps://docs.victoriametrics.com/\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/victoriametrics)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/victoriametrics)\n"
+updated_at: "2026-12-07 16:53"

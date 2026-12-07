@@ -1,0 +1,10 @@
+name: "shim-cli"
+description: "Local hooks for Claude Code, Codex, Copilot CLI and VS Code that detect secrets and personal data in agent traffic, mask them in Claude Code tool results before the model reads them, and keep a count-only session record."
+source_url: "https://github.com/GetSHIM/shim-cli"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nshim-cli provides local hooks for coding agents to detect and mask secrets and personal data.\n\n## Features\n\n- Local hooks for Claude Code, Codex, Copilot CLI, VS Code\n- Detects secrets and personal data in agent traffic\n- Masks data in Claude Code tool results before model reads them\n- Count-only session record\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nNot specified\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/shim-cli)\n"
+updated_at: "2026-12-07 16:53"

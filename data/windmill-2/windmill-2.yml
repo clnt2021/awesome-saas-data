@@ -1,0 +1,12 @@
+name: "Windmill"
+description: "Open-source platform for running scripts, workflows, and internal apps. It turns Python, TypeScript, and Go scripts into reusable tools and UIs, with self-hosted and cloud options."
+source_url: "https://windmill.dev/"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/windmill.dev.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://windmill.dev/>\n- Repository: <https://github.com/windmill-labs/windmill>\n\nLicense: Apache 2.0.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/windmill)\n- [Awesome Webhooks](https://webhooks.ever.works/item/windmill)\n"
+updated_at: "2026-12-07 16:53"

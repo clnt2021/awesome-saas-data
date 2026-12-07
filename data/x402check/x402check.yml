@@ -1,0 +1,9 @@
+name: "x402check"
+description: "Pre-pay recon for x402 endpoints: reads the /.well-known/x402 manifest (network, asset, price, routes) and then checks the payment recipient on-chain to see whether the wallet is actually active and funded or a dead drop. Read-only, no keys, public block explorers only, pure Python stdlib."
+source_url: "https://github.com/SapienLearn/x402check"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nx402check is a pre-payment reconnaissance tool for x402 endpoints. It reads the /.well-known/x402 manifest (network, asset, price, routes) and checks the payment recipient on-chain to verify whether the wallet is active and funded or a dead drop.\n\n## Features\n\n- Reads /.well-known/x402 manifest (network, asset, price, routes)\n- On-chain wallet verification for payment recipients\n- Read-only, no keys required\n- Uses public block explorers only\n- Pure Python standard library\n\n## Pricing\n\nOpen source, free to use.\n\n## Deployment\n\nLocal CLI tool\n\n## Links\n\n- [GitHub](https://github.com/SapienLearn/x402check)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402check)\n"
+updated_at: "2026-12-07 16:53"

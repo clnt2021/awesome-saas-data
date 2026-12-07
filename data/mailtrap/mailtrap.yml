@@ -1,0 +1,11 @@
+name: "Mailtrap"
+description: "Email testing and delivery platform for staging and production. Offers a fake SMTP server for testing and email infrastructure for sending. Includes spam analysis and deliverability monitoring."
+source_url: "https://mailtrap.io/"
+category: "Transactional Email"
+tags:
+  - "api"
+  - "freemium"
+  - "testing"
+icon_url: "https://icons.duckduckgo.com/ip3/mailtrap.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://mailtrap.io/>\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/mailtrap)\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/mailtrap-io)\n"
+updated_at: "2026-12-07 16:53"

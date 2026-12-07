@@ -1,0 +1,10 @@
+name: "Agent Forensics"
+description: "Agent cost observability for Claude Code. Analyzes JSONL session logs to show per-model cost breakdown, cache efficiency, waste patterns (model misallocation, debug loops, sub-agent sprawl), and estimated savings. Free CLI: npx agent-forensics analyze. x402 API: $5 basic / $15 full tier on Base."
+source_url: "https://www.npmjs.com/package/agent-forensics"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "## Overview\n\nAgent Forensics is an agent cost observability tool for Claude Code that analyzes JSONL session logs.\n\n## Features\n\n- Per-model cost breakdown\n- Cache efficiency analysis\n- Waste pattern detection (model misallocation, debug loops, sub-agent sprawl)\n- Estimated savings calculations\n- Free CLI: `npx agent-forensics analyze`\n- x402 API: $5 basic / $15 full tier on Base\n\n## Pricing\n\nFree CLI; x402 API at $5 basic / $15 full tier on Base.\n\n## Deployment\n\nCloud-hosted API at api.agentsconsultants.com\n\n## Links\n\n- [npm](https://www.npmjs.com/package/agent-forensics)\n- [Live API](https://api.agentsconsultants.com)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agent-forensics)\n"
+updated_at: "2026-12-07 16:53"

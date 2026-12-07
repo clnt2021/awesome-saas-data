@@ -1,0 +1,9 @@
+name: "Trunk Flaky Tests"
+description: "ML-based flaky test detection and quarantine."
+source_url: "https://trunk.io/flaky-tests"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/trunk.io.ico"
+markdown: "# Trunk Flaky Tests\n\n## Overview\n\nTrunk Flaky Tests is an ML-based flaky test detection and quarantine platform.\n\n## Features\n\n- Flaky test detection\n- ML-based detection\n- Test quarantine\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/trunk-flaky-tests)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "TradingAgents x402"
+description: "Multi-agent LLM ticker consensus. Five specialist analysts (fundamentals / sentiment / news / technical) plus bullish-vs-bearish researcher debate, trader synthesis, risk-management review, and portfolio-manager final decision. Returns structured BUY/HOLD/SELL with confidence and full per-agent reports. $1.00 USDC per call on Base mainnet."
+source_url: "https://tradingagents-x402.fly.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/tradingagents-x402.fly.dev.ico"
+markdown: "## Overview\n\nTradingAgents x402 is a multi-agent LLM ticker consensus system that coordinates five specialist analysts plus debate and synthesis stages to produce BUY/HOLD/SELL recommendations.\n\n## Features\n\n- Five specialist analysts: fundamentals, sentiment, news, technical\n- Bullish-vs-bearish researcher debate\n- Trader synthesis\n- Risk-management review\n- Portfolio-manager final decision\n- Structured BUY/HOLD/SELL output with confidence\n- Full per-agent reports\n- Powered by TauricResearch/TradingAgents (arXiv:2412.20138)\n\n## Pricing\n\n$1.00 USDC per call on Base mainnet.\n\n## Deployment\n\nCloud-hosted API. Source: https://github.com/bshelby88/tradingagents-x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/tradingagents-x402)\n"
+updated_at: "2026-12-07 16:53"

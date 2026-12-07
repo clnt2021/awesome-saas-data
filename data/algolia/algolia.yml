@@ -1,0 +1,11 @@
+name: "Algolia"
+description: "Algolia is a hosted search solution with typo-tolerance, relevance, and UI libraries to easily create search experiences. The free \"Build\" plan includes 1M documents and 10K searches/month. Also offers developer documentation search for free. It is a freemium, cloud-hosted search platform."
+source_url: "https://www.algolia.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.algolia.com.ico"
+markdown: "## Overview\n\nAlgolia is a hosted search solution.\n\n## Features\n\n- Typo-tolerance and relevance\n- UI libraries\n- Free \"Build\" plan: 1M documents, 10K searches/month\n- Developer documentation search free\n\n## Pricing\n\nFreemium. Free Build plan includes 1M documents and 10K searches/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/algolia)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/algolia)\n"
+updated_at: "2026-12-07 16:53"

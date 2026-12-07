@@ -1,0 +1,11 @@
+name: "Nona"
+description: "Nona is an open-source remote configuration and feature flag service exposing a single REST API with support for multiple environments and official JavaScript and .NET client libraries. It is self-hostable via Docker and is licensed under Apache-2.0, positioned as an alternative to Firebase Remote Config."
+source_url: "https://github.com/nona-oss/nona"
+category: "Feature Flags"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nNona is an open-source remote configuration and feature flag service that exposes a single REST API. It supports multiple environments and provides official client libraries for JavaScript and .NET. The project is self-hostable using Docker and is distributed under the Apache-2.0 license.\n\n## Features\n\n- Single REST API for remote configuration and feature flags\n- Multiple environment support\n- Official JavaScript client SDK\n- Official .NET client SDK\n- Self-hosted deployment via Docker\n- Apache-2.0 licensed open source\n\n## Pricing\n\nFree and open source under the Apache-2.0 license; self-hosted, so there are no managed SaaS fees.\n\n## Deployment\n\nSelf-hosted (Docker).\n\n## Integrations\n\n- REST API\n- JavaScript SDK\n- .NET SDK\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/nona)\n"
+updated_at: "2026-12-07 16:53"

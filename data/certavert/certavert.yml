@@ -1,0 +1,9 @@
+name: "CertAvert"
+description: "SSL/TLS certificate monitoring service that checks expiry, chain problems, revocation, and host mismatch on any port. Offers expiry notifications via email, Slack, or Discord with a free tier covering 15 domains."
+source_url: "https://certavert.com/"
+category: "Uptime Monitoring"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/certavert.com.ico"
+markdown: "## Overview\n\nCertAvert monitors SSL/TLS certificates on any port, checking expiry, chain problems, revocation, and host mismatch.\n\n## Features\n\n- Monitor SSL/TLS certificates on any port\n- Check certificate expiry\n- Check chain problems\n- Check revocation status\n- Check host mismatch\n- Expiry notifications via email, Slack, or Discord\n\n## Pricing\n\nFree tier: Monitor 15 domains free with expiry notifications via email, Slack or Discord. No credit card required for signup.\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/certavert)\n"
+updated_at: "2026-12-07 16:53"

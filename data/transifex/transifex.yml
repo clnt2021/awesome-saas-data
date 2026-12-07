@@ -1,0 +1,10 @@
+name: "Transifex"
+description: "Transifex is a translation management platform. It is free for Open Source. It is a freemium, cloud-hosted translation management platform."
+source_url: "https://transifex.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/transifex.com.ico"
+markdown: "## Overview\n\nTransifex is a translation management platform.\n\n## Features\n\n- Free for Open Source\n\n## Pricing\n\nFreemium. Free for Open Source projects.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/transifex)\n- [Awesome Localization](https://localization.ever.works/item/transifex)\n"
+updated_at: "2026-12-07 16:53"

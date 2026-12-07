@@ -1,0 +1,9 @@
+name: "Office 365"
+description: "Former name of Microsoft 365; Microsoft's cloud-based productivity suite providing web and desktop versions of Office applications with real-time collaboration and cloud storage via OneDrive. Suitable for teams already invested in the Microsoft ecosystem requiring access to Word, Excel, PowerPoint, and Teams. Note: This entry has been rebranded to Microsoft 365; see the Microsoft 365 item for current information."
+source_url: "https://www.microsoft.com/en-us/microsoft-365"
+category: "Remote Team Tools"
+tags:
+  - "collaboration"
+icon_url: "https://icons.duckduckgo.com/ip3/www.microsoft.com.ico"
+markdown: "## Overview\n\nOffice 365 (now Microsoft 365) is one of the most popular productivity suites, providing a wide range of applications including Outlook, OneDrive, OneNote, Word, Excel, Microsoft Teams, PowerPoint, and SharePoint. Each application offers features that benefit team collaboration and boost personal productivity, with seamless synchronization across all devices when using the full suite.\n\n## Applications Included\n\n- **Outlook**: Email and calendar management\n- **OneDrive**: Cloud file storage and sharing\n- **OneNote**: Digital note-taking\n- **Word**: Document creation and editing\n- **Excel**: Spreadsheet creation and data analysis\n- **Microsoft Teams**: Team communication and collaboration\n- **PowerPoint**: Presentation creation\n- **SharePoint**: Intranet and document management\n\n## Features\n\n- Real-time synchronization across all devices\n- Offline access to all included applications\n- Multiple integrated tools for comprehensive productivity coverage\n- Real-time co-authoring and collaboration\n\n## Pros\n\n- Real-time synchronization\n- Offline access to all of the apps\n- Multiple tools bundled in one subscription\n\n## Cons\n\n- Quite expensive to get full access to every application in the suite\n\n## Pricing\n\nStarting from $59.99/year.\n"
+updated_at: "2026-12-07 16:53"

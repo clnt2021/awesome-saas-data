@@ -1,0 +1,11 @@
+name: "Node-RED"
+description: "Flow-based programming tool for connecting devices, APIs, and online services. License: Apache-2.0. Hosting: self-hosted."
+source_url: "https://github.com/node-red/node-red"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nNode-RED is a flow-based programming tool for connecting devices, APIs, and online services.\n\n## Features\n\n- Flow-based programming\n- Device connectivity\n- API integration\n- Online service connections\n- Visual flow editor\n\n## Deployment\n\n- Self-hosted\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/node-red)\n"
+updated_at: "2026-12-07 16:53"

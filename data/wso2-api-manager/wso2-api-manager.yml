@@ -1,0 +1,13 @@
+name: "WSO2 API Manager"
+description: "WSO2 API Manager is an open-source API management platform for designing, publishing, and securing APIs. It includes a gateway, publisher, developer portal, and analytics, with self-hosted and cloud deployment options."
+source_url: "https://wso2.com/api-manager"
+category: "API Gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "freemium"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/wso2.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://wso2.com/api-manager>\n- Repository: <https://github.com/wso2/product-apim>\n\nLicense: Apache 2.0.\n\n## Listed in\n\n- [Awesome API Gateways](https://api-gateways.ever.works/item/wso2-api-manager)\n"
+updated_at: "2026-12-07 16:53"

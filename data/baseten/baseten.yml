@@ -1,0 +1,11 @@
+name: "Baseten"
+description: "Model-serving platform with low-latency inference, async workers, and the open-source Truss packaging framework for deploying machine learning models."
+source_url: "https://www.baseten.co/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "api"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.baseten.co.ico"
+markdown: "## Overview\n\nBaseten is a model-serving platform for deploying machine learning models with low-latency inference and async workers.\n\n## Features\n\n- Low-latency model inference\n- Async workers for background processing\n- Truss: open-source model packaging framework\n- GPU-accelerated inference endpoints\n\n## Pricing\n\nPaid. Pricing varies by usage and model deployment configuration.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/baseten)\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/baseten)\n"
+updated_at: "2026-12-07 16:53"

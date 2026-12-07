@@ -1,0 +1,10 @@
+name: "Diffprivlib"
+description: "An IBM Python library for differential privacy, providing tools and algorithms for building privacy-preserving machine learning models."
+source_url: "https://github.com/IBM/differential-privacy-library"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDiffprivlib is an IBM Python library for differential privacy.\n\n## Features\n\n- Differential privacy algorithms\n- Privacy-preserving machine learning\n- Privacy tools\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/diffprivlib-ibm)\n"
+updated_at: "2026-12-07 16:53"

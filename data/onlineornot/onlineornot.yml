@@ -1,0 +1,11 @@
+name: "OnlineOrNot"
+description: "OnlineOrNot provides uptime monitoring for websites and APIs, monitoring for cron jobs and scheduled tasks. Also provides status pages. The first five checks with a 3-minute interval are free. The free tier sends alerts via Slack, Discord, and Email. It is a freemium, cloud-hosted uptime monitoring service."
+source_url: "https://onlineornot.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/onlineornot.com.ico"
+markdown: "## Overview\n\nOnlineOrNot provides uptime monitoring for websites and APIs.\n\n## Features\n\n- Uptime monitoring for websites and APIs\n- Cron job and scheduled task monitoring\n- Status pages\n- First five checks with 3-minute interval free\n- Alerts via Slack, Discord, Email\n\n## Pricing\n\nFreemium. First five checks free with 3-minute interval.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/onlineornot)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/onlineornot)\n"
+updated_at: "2026-12-07 16:53"

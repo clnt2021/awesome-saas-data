@@ -1,0 +1,11 @@
+name: "D2L Brightspace"
+description: "LMS for K-12, higher education, and enterprise. Offers accessibility features and data analytics."
+source_url: "https://www.d2l.com/"
+category: "LMS"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.d2l.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.d2l.com/>\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/d2l-brightspace)\n"
+updated_at: "2026-12-07 16:53"

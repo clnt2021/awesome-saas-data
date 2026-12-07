@@ -1,0 +1,11 @@
+name: "MeckerCapital Signal API"
+description: "Statistical arbitrage (pairs trading) signals for crypto perpetual futures via 10 x402-paid endpoints. Z-scores, regime detection, position sizing, and ranked opportunities across 50+ cointegrated pairs on Hyperliquid and Extended."
+source_url: "https://api.meckercapital.com"
+category: "Agentic Payments"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/api.meckercapital.com.ico"
+markdown: "## Overview\n\nMeckerCapital Signal API provides statistical arbitrage (pairs trading) signals for crypto perpetual futures via x402-paid endpoints.\n\n## Features\n\n- 10 x402-paid endpoints\n- Z-scores\n- Regime detection\n- Position sizing\n- Ranked opportunities\n- 50+ cointegrated pairs\n- Hyperliquid and Extended platforms\n\n## Pricing\n\n$0.05–$1.00 USDC per call on Base via CDP Facilitator.\n\n## Integrations\n\n- Website: https://www.meckercapital.com/signal-api\n- Available as MCP server\n- x402 payment protocol on Base (eip155:8453)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/meckercapital-signal-api)\n"
+updated_at: "2026-12-07 16:53"

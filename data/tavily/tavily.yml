@@ -1,0 +1,12 @@
+name: "Tavily"
+description: "Tavily is an AI research API that automates web search and information gathering for LLM agents. It delivers curated research results and supports deep research workflows. Offers a free plan and paid tiers."
+source_url: "https://tavily.com/"
+category: "AI Search APIs"
+tags:
+  - "api"
+  - "ai-powered"
+  - "freemium"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/tavily.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://tavily.com/>\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/tavily)\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/tavily-ai)\n"
+updated_at: "2026-12-07 16:53"

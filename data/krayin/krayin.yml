@@ -1,0 +1,12 @@
+name: "Krayin"
+description: "Krayin is a CRM solution for SMEs and Enterprises for complete customer lifecycle management. It is written in PHP and licensed under MIT. The project has over 24,000 stars on GitHub and offers self-hosted deployment."
+source_url: "https://www.krayin.com"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/www.krayin.com.ico"
+markdown: "## Overview\n\nKrayin is a CRM solution for SMEs and Enterprises for complete customer lifecycle management. It is written in PHP and licensed under MIT.\n\n## Features\n\n- Complete customer lifecycle management\n- Suitable for SMEs and Enterprises\n- Self-hosted deployment\n- Written in PHP\n\n## Technical Details\n\n- Language: PHP\n- License: MIT\n- Repository: https://github.com/krayin/krayin\n\n## Pricing\n\nFree and open-source under the MIT license. Self-hosted deployment.\n"
+updated_at: "2026-12-07 16:53"

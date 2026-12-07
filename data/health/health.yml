@@ -1,0 +1,11 @@
+name: "health"
+description: "Self-hosted uptime monitoring for apps and cron jobs. Config as code. Single docker image with PostgreSQL dependency. Written in Elixir."
+source_url: "https://codeberg.org/ppatrzyk/health"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "uptime-monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/codeberg.org.ico"
+markdown: "## Overview\n\nhealth is a self-hosted uptime monitoring tool for apps and cron jobs.\n\n## Features\n\n- Config as code\n- Single Docker image\n- PostgreSQL dependency\n- Written in Elixir\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://codeberg.org/ppatrzyk/health\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/health-ppatrzyk)\n"
+updated_at: "2026-12-07 16:53"

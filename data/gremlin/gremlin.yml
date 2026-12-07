@@ -1,0 +1,11 @@
+name: "Gremlin"
+description: "Enterprise chaos engineering platform with API failure simulation, network latency injection, resource exhaustion testing, and scheduled chaos experiments. Paid SaaS platform."
+source_url: "https://www.gremlin.com/"
+category: "AI Testing Tools"
+tags:
+  - "paid"
+  - "saas"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.gremlin.com.ico"
+markdown: "## Overview\n\nGremlin is an enterprise chaos engineering platform for testing system resilience through controlled failure injection.\n\n## Features\n\n- API failure simulation\n- Network latency injection\n- Resource exhaustion testing\n- Scheduled chaos experiments\n- Fault injection across infrastructure\n\n## Pricing\n\nPaid SaaS platform. Contact vendor for pricing details.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/gremlin)\n"
+updated_at: "2026-12-07 16:53"

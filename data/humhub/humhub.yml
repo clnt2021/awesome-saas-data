@@ -1,0 +1,11 @@
+name: "HumHub"
+description: "Flexible kit for private social networks that allows organizations to build their own social intranet or community platform. It is an open-source, self-hosted platform written in PHP, licensed under AGPL-3.0."
+source_url: "https://www.humhub.org"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/www.humhub.org.ico"
+markdown: "## Overview\n\nHumHub is a flexible kit for private social networks, enabling organizations to build social intranets and community platforms.\n\n## Features\n\n- Private social network builder\n- Social intranet platform\n- Community platform\n- Self-hosted deployment\n- PHP-based backend\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted from source.\n\n## Repository\n\nhttps://github.com/humhub/humhub\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/humhub)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "BioSites"
+description: "A closed-source link-in-bio service that lets users create a simple bio link page for social media profiles. It is offered as a cloud-based SaaS."
+source_url: "https://biosites.com/"
+category: "Link in Bio"
+tags:
+  - "freemium"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/biosites.com.ico"
+markdown: "## Overview\n\nBioSites is a closed-source link-in-bio SaaS for creating bio link pages. It operates as a cloud-hosted service.\n\n## Pricing Model\n\nFreemium with paid options.\n\n## Deployment\n\nCloud-hosted SaaS.\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/biosites)\n"
+updated_at: "2026-12-07 16:53"

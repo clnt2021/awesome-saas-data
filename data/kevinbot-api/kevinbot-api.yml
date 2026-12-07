@@ -1,0 +1,12 @@
+name: "KevinBot API"
+description: "20 AI-powered utility APIs + live NostalgiaForInfinityX7 crypto trading signals via x402 micropayments. Web search, crawling, SEO analysis, code review, email validation, QR generation, plus 8 real-time trading endpoints. First x402 service exposing live algorithmic trading bot data. $0.001–$0.02 USDC on Base. MCP server with 20 tools. Open source on GitHub."
+source_url: "https://3000-4cc0720d75b8344a09384cd6f9240c66.life.conway.tech"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/3000-4cc0720d75b8344a09384cd6f9240c66.life.conway.tech.ico"
+markdown: "## Overview\n\nKevinBot API provides 20 AI-powered utility APIs and live crypto trading signals via x402 micropayments. It is the first x402 service to expose live algorithmic trading bot data, with an MCP server containing 20 tools.\n\n## Features\n\n- 20 AI-powered utility APIs\n- Live NostalgiaForInfinityX7 crypto trading signals\n- x402 micropayments\n- Web search, crawling, SEO analysis, code review\n- Email validation, QR generation\n- 8 real-time trading endpoints\n- First x402 service exposing live algorithmic trading bot data\n- $0.001–$0.02 USDC on Base\n- MCP server with 20 tools\n- Open source on GitHub\n\n## Pricing\n\n- $0.001–$0.02 USDC per call on Base\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted at 3000-4cc0720d75b8344a09384cd6f9240c66.life.conway.tech\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- MCP server\n- GitHub repository: github.com/baitoxkevin/kevinbot-mcp\n- Agent Card at /.well-known/agent-card.json\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/kevinbot-api)\n"
+updated_at: "2026-12-07 16:53"

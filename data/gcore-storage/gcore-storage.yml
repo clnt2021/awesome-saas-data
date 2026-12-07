@@ -1,0 +1,11 @@
+name: "Gcore Storage"
+description: "Gcore Storage is an S3-compatible cloud object storage service offered by Gcore. It provides scalable object storage with S3 API compatibility for cloud applications and content delivery. The service is a paid cloud storage offering within Gcore's global infrastructure portfolio."
+source_url: "https://gcore.com/storage/object-storage"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/gcore.com.ico"
+markdown: "## Overview\n\nGcore Storage is an S3-compatible cloud object storage service offered by Gcore for cloud applications and content delivery.\n\n## Features\n\n- S3 API compatibility\n- Scalable object storage\n- Cloud deployment model\n- Global infrastructure integration\n\n## Pricing\n\nPaid cloud service. Specific pricing details available on the official website.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/gcore-storage)\n"
+updated_at: "2026-12-07 16:53"

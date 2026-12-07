@@ -1,0 +1,11 @@
+name: "SberCloud OBS"
+description: "SberCloud OBS offers S3-compatible object storage with regional endpoints under hc.sbercloud.ru."
+source_url: "https://cloud.sberbank.ru"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.sberbank.ru.ico"
+markdown: "## Overview\n\nSberCloud OBS provides S3-compatible object storage accessible through regional endpoints.\n\n## Endpoint Format\n\nobs.<region>.hc.sbercloud.ru\n\n## Addressing Style\n\nVirtual-hosted (bucket in subdomain).\n\n## Pricing Model\n\nPaid service.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/sbercloud-obs)\n"
+updated_at: "2026-12-07 16:53"

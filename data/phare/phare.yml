@@ -1,0 +1,11 @@
+name: "Phare"
+description: "Phare provides uptime monitoring free for up to 100,000 events for unlimited projects and unlimited status pages. It is a freemium, cloud-hosted uptime monitoring service."
+source_url: "https://phare.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/phare.io.ico"
+markdown: "## Overview\n\nPhare provides uptime monitoring.\n\n## Features\n\n- Free for up to 100,000 events\n- Unlimited projects\n- Unlimited status pages\n\n## Pricing\n\nFreemium. Free tier allows up to 100,000 events.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/phare)\n"
+updated_at: "2026-12-07 16:53"

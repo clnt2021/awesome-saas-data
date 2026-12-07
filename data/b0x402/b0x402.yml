@@ -1,0 +1,11 @@
+name: "b0x402"
+description: "AI-powered crypto intelligence API: meme coin signals, DeFi sentiment, market equilibrium analysis, and wallet profiling on Base. Pay per call in USDC via x402. ($0.01-0.10 USDC/call)"
+source_url: "https://x402-cf-worker.mulberry-boar.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-cf-worker.mulberry-boar.workers.dev.ico"
+markdown: "## Overview\n\nb0x402 is an AI-powered crypto intelligence API that provides meme coin signals, DeFi sentiment analysis, market equilibrium analysis, and wallet profiling on the Base network.\n\n## Features\n\n- Meme coin signals\n- DeFi sentiment analysis\n- Market equilibrium analysis\n- Wallet profiling\n- x402 USDC payment on Base\n- Pay-per-call pricing model\n\n## Pricing\n\n- $0.01–0.10 USDC per call\n\n## Deployment\n\nCloud-hosted (Cloudflare Workers)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/b0x402)\n"
+updated_at: "2026-12-07 16:53"

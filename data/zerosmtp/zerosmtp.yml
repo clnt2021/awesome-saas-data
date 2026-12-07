@@ -1,0 +1,10 @@
+name: "ZeroSMTP"
+description: "ZeroSMTP is a free SMTP relay on the msgwing.com domain, up to 200 emails per day, with no paid tier. It sends from a shared @msgwing.com address only (no custom domain). Ready-to-run code examples in 15 languages plus Windows Server/Linux/network printer setup guides."
+source_url: "https://zerosmtp.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/zerosmtp.com.ico"
+markdown: "## Overview\n\nZeroSMTP is a free SMTP relay service.\n\n## Key Features\n\n- Free SMTP relay on msgwing.com domain\n- Up to 200 emails per day\n- No paid tier\n- Sends from shared @msgwing.com address only (no custom domain)\n- Code examples in 15 languages\n- Setup guides for Windows Server, Linux, network printers\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/zerosmtp)\n"
+updated_at: "2026-12-07 16:53"

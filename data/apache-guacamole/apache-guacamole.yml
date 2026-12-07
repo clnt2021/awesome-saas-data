@@ -1,0 +1,10 @@
+name: "Apache Guacamole"
+description: "Clientless remote desktop gateway supporting standard protocols like VNC and RDP. Open-source project written in Java and C, released under the Apache-2.0 license, enabling browser-based remote access without client software."
+source_url: "https://guacamole.apache.org/"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/guacamole.apache.org.ico"
+markdown: "## Overview\n\nApache Guacamole is a clientless remote desktop gateway that supports standard protocols like VNC and RDP, allowing users to access remote desktops through a web browser without installing client software.\n\n## Features\n\n- Clientless remote desktop gateway\n- Supports VNC and RDP protocols\n- Browser-based access\n- No client software required\n- Written in Java and C\n\n## Pricing\n\nFree and open-source under the Apache-2.0 license.\n\n## Deployment\n\nSelf-hosted.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/apache-guacamole)\n"
+updated_at: "2026-12-07 16:53"

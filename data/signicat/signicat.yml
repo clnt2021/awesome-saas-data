@@ -1,0 +1,10 @@
+name: "Signicat"
+description: "Signicat is a Nordic identity and e-signature provider specializing in eIDAS-compliant qualified electronic signatures. It offers identity verification and signing services for banks and public sector. Paid enterprise services."
+source_url: "https://www.signicat.com/"
+category: "E-Signature"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.signicat.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.signicat.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/signicat)\n- [Awesome Identity Verification](https://identity-verification.ever.works/item/signicat)\n"
+updated_at: "2026-12-07 16:53"

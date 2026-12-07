@@ -1,0 +1,10 @@
+name: "SmartNoise"
+description: "A Python library from OpenDP for differential privacy and synthetic data generation, providing tools for privacy-preserving data analysis."
+source_url: "https://github.com/opendp/smartnoise-core"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSmartNoise is a Python library from OpenDP for differential privacy and synthetic data generation.\n\n## Features\n\n- Differential privacy\n- Synthetic data generation\n- Privacy-preserving data analysis\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/smartnoise-opendp)\n"
+updated_at: "2026-12-07 16:53"

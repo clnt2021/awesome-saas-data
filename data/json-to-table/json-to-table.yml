@@ -1,0 +1,10 @@
+name: "JSON to Table"
+description: "Convert JSON into an interactive table for quick viewing, editing, and sharing online."
+source_url: "https://json-to-table.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/json-to-table.com.ico"
+markdown: "## Overview\n\nJSON to Table converts JSON into an interactive table.\n\n## Features\n\n- Convert JSON to interactive table\n- Quick viewing, editing, and sharing\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/json-to-table)\n"
+updated_at: "2026-12-07 16:53"

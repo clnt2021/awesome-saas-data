@@ -1,0 +1,10 @@
+name: "Smederee"
+description: "A frugal platform dedicated to helping people build great software together leveraging the power of the Darcs version control system. Provides repository hosting and collaboration tools. Licensed under AGPL-3.0."
+source_url: "https://smederee.com/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/smederee.com.ico"
+markdown: "## Overview\n\nSmederee is a frugal platform dedicated to helping people build great software together leveraging the power of the Darcs version control system.\n\n## Features\n\n- Darcs version control integration\n- Repository hosting\n- Team collaboration\n- Project management\n\n## License\n\nAGPL-3.0\n\n## Deployment\n\nSelf-hosted, Scala\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/smederee)\n"
+updated_at: "2026-12-07 16:53"

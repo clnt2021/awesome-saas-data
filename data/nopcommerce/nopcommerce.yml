@@ -1,0 +1,10 @@
+name: "nopCommerce"
+description: "nopCommerce is an open-source e-commerce platform built on ASP.NET Core and Microsoft SQL Server. It offers a self-hosted solution with B2B and B2C features, including multi-store and mobile support. The source code is freely available."
+source_url: "https://www.nopcommerce.com/"
+category: "E-commerce Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nopcommerce.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.nopcommerce.com/>\n- Repository: <https://github.com/nopSolutions/nopCommerce>\n\nLicense: GNU GPL v3.\n\n## Listed in\n\n- [Awesome E-commerce Platforms](https://ecommerce-platforms.ever.works/item/nopcommerce)\n"
+updated_at: "2026-12-07 16:53"

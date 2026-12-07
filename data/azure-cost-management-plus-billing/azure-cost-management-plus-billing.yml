@@ -1,0 +1,10 @@
+name: "Azure Cost Management + Billing"
+description: "Microsoft Azure service for monitoring, allocating, and optimizing cloud spending. Includes budgets, cost alerts, and chargeback capabilities. Free for Azure customers."
+source_url: "https://azure.microsoft.com/en-us/services/cost-management"
+category: "FinOps"
+tags:
+  - "free"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/azure.microsoft.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://azure.microsoft.com/en-us/services/cost-management>\n\n## Listed in\n\n- [Awesome FinOps](https://finops.ever.works/item/azure-cost-management-billing)\n"
+updated_at: "2026-12-07 16:53"

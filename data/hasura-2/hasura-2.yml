@@ -1,0 +1,13 @@
+name: "Hasura"
+description: "GraphQL engine that connects to databases and instantly generates GraphQL APIs with realtime subscriptions and authorization. Supports PostgreSQL, SQL Server, BigQuery, and other data sources."
+source_url: "https://hasura.io/"
+category: "Backend-as-a-Service"
+tags:
+  - "managed"
+  - "free-plan"
+  - "api"
+  - "enterprise"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/hasura.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://hasura.io/>\n\n## Listed in\n\n- [Awesome Backend-as-a-Service](https://baas.ever.works/item/hasura)\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/hasura)\n"
+updated_at: "2026-12-07 16:53"

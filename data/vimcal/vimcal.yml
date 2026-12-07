@@ -1,0 +1,10 @@
+name: "Vimcal"
+description: "Fast calendar application designed for remote workers who live in their calendars, emphasizing speed, cross-platform support, accessibility, and customizability."
+source_url: "https://vimcal.com/"
+category: "Appointment Scheduling"
+tags:
+  - "cross-platform"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/vimcal.com.ico"
+markdown: "## Overview\n\nVimcal is a calendar application built for speed, targeted at remote workers and heavy calendar users.\n\n## Key Features\n\n- Fast performance\n- Cross-platform support\n- Accessibility\n- Customizability\n- Beautiful design\n\n## Pricing Model\n\nPricing not specified on source page.\n\n## Deployment\n\nCross-platform desktop and mobile application.\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/vimcal)\n"
+updated_at: "2026-12-07 16:53"

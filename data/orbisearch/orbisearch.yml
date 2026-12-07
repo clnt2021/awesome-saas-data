@@ -1,0 +1,9 @@
+name: "Orbisearch"
+description: "Orbisearch is a free bulk email validator offering 100 validations per day with no signup required."
+source_url: "https://orbisearch.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/orbisearch.com.ico"
+markdown: "## Overview\n\nOrbisearch validates email addresses in bulk.\n\n## Key Features\n\n- Free bulk email validator\n- 100 validations per day\n- No signup required\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/orbisearch)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Re:amaze"
+description: "Re:amaze is a shared inbox and help desk built for e-commerce brands, integrating email, chat, social, SMS, and push notifications with automation, FAQ, and chatbots. It offers per-user pricing with a free trial."
+source_url: "https://www.reamaze.com/"
+category: "Help Desk"
+tags:
+  - "paid"
+  - "api"
+  - "e-commerce"
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/www.reamaze.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.reamaze.com/>\n\n## Listed in\n\n- [Awesome Help Desk](https://help-desk.ever.works/item/re-amaze)\n"
+updated_at: "2026-12-07 16:53"

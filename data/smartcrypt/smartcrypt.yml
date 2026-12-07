@@ -1,0 +1,10 @@
+name: "Smartcrypt"
+description: "Smartcrypt by PKWARE is an end-to-end key management and data security platform offering encryption, file sharing, incident response, threat detection, email security, mobile security, and network security capabilities. It is tailored for startups, SMBs, mid-market, and enterprises. Pricing is not publicly listed; contact the vendor for details."
+source_url: "https://www.pkware.com"
+category: "Secrets Management"
+tags:
+  - "enterprise"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pkware.com.ico"
+markdown: "## Overview\n\nSmartcrypt is PKWARE's end-to-end key management software providing security on a single platform.\n\n## Features\n\n- Incident Response\n- File Sharing\n- Cloud Security\n- Threat Detection\n- Email Security\n- Data Encryption\n- Mobile Security\n- Network Security\n- Master Key Management\n- Access Controls\n\n## Deployment\n\nSuitable for StartUps, SMBs, Mid-Market, and Enterprises.\n\n## Pricing\n\nPricing is not publicly listed. Contact PKWARE for a quote.\n\n## Listed in\n\n- [Awesome Secrets Management](https://secrets-management.ever.works/item/smartcrypt)\n"
+updated_at: "2026-12-07 16:53"

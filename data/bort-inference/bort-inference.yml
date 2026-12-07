@@ -1,0 +1,9 @@
+name: "BORT Inference"
+description: "OpenAI-compatible LLM chat completions for AI agents on BNB Chain. deepseek-v4-flash at 0.02 $U per call via POST /v1/chat/completions, settled with EIP-3009 transferWithAuthorization (x402, scheme exact/eip3009 on eip155:56). The facilitator sponsors gas so the buyer needs only $U."
+source_url: "https://api.bortagent.xyz"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/api.bortagent.xyz.ico"
+markdown: "## Overview\n\nBORT Inference provides OpenAI-compatible LLM chat completions for AI agents on BNB Chain.\n\n## Features\n\n- OpenAI-compatible LLM chat completions\n- deepseek-v4-flash model\n- POST /v1/chat/completions\n- Settled with EIP-3009 transferWithAuthorization\n- x402 scheme exact/eip3009 on eip155:56\n- Facilitator sponsors gas — buyer needs only $U\n- No account, no API key\n\n## Pricing\n\n- 0.02 $U per call\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/bort-inference)\n"
+updated_at: "2026-12-07 16:53"

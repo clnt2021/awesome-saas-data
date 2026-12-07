@@ -1,0 +1,10 @@
+name: "SMSGate"
+description: "SMSGate is an SMS Gateway for Android that enables sending and receiving SMS messages through your devices using cloud routing. It is a completely free cloud service (with recommended notification for usage above 10,000 messages/day to maintain quality for all users)."
+source_url: "https://smsgate.app"
+category: "AI Testing Tools"
+tags:
+  - "free"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/smsgate.app.ico"
+markdown: "## Overview\n\nSMSGate is an SMS Gateway for Android enabling sending and receiving SMS through cloud routing.\n\n## Features\n\n- SMS Gateway for Android\n- Cloud routing\n- Completely free cloud service\n\n## Pricing\n\nCompletely free (recommended notification for usage above 10,000 messages/day).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/smsgate)\n"
+updated_at: "2026-12-07 16:53"

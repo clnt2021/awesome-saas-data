@@ -1,0 +1,10 @@
+name: "Antideo"
+description: "Antideo provides an email verification, IP, and phone number validation API with 10 free API requests per hour in the free tier. No credit card is required."
+source_url: "https://antideo.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/antideo.com.ico"
+markdown: "## Overview\n\nAntideo offers email verification and validation APIs.\n\n## Key Features\n\n- 10 free API requests per hour for email verification, IP, and phone number validation\n- No credit card required\n- REST API\n\n## Pricing\n\nFree tier available (10 requests/hour). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/antideo)\n"
+updated_at: "2026-12-07 16:53"

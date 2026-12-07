@@ -1,0 +1,12 @@
+name: "Icinga 2"
+description: "Icinga 2 is an open-source and commercial monitoring platform that natively supports OpenTelemetry via OTLP. It provides infrastructure and network monitoring with notification capabilities. Open source under GPL, self-hosted."
+source_url: "https://icinga.com/"
+category: "Log Management"
+tags:
+  - "open-source"
+  - "commercial"
+  - "self-hosted"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/icinga.com.ico"
+markdown: "# Icinga 2\n\n## Overview\nIcinga 2 is an open-source monitoring and alerting platform that natively supports OpenTelemetry via OTLP. It monitors infrastructure, networks, and applications with a flexible notification system.\n\n## Features\n- Native OpenTelemetry support via OTLP\n- Infrastructure and network monitoring\n- Service and host checks\n- Notification and escalation\n- Distributed monitoring\n- Web interface and API\n\n## Pricing\nOpen source under GPLv2; commercial support and add-ons available.\n\n## Deployment\nSelf-hosted.\n\n## Repository\nhttps://github.com/Icinga/icinga2\n\n## Documentation\nhttps://icinga.com/docs/\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/icinga-2)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/icinga)\n"
+updated_at: "2026-12-07 16:53"

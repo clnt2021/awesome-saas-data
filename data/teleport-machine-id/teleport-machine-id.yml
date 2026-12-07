@@ -1,0 +1,10 @@
+name: "Teleport Machine ID"
+description: "Teleport Machine ID eliminates static credentials instead of storing them securely. Each CI/CD job or workload receives a short-lived X.509 certificate or JWT-SVID (SPIFFE-compatible) at runtime that expires automatically when the job completes. Native integrations cover GitHub Actions, GitLab CI, CircleCI, Jenkins, Azure DevOps, and Spacelift. For cloud authentication, workloads use short-lived JWTs to authenticate to AWS, GCP, and Azure without static credentials."
+source_url: "https://goteleport.com/machine-id/"
+category: "Secrets Management"
+tags:
+  - "open-source"
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/goteleport.com.ico"
+markdown: "## Overview\n\nTeleport Machine ID is purpose-built for teams adopting zero-standing-credentials patterns. Rather than storing secrets securely, it eliminates static credentials by issuing short-lived identities at runtime.\n\n## Key Features\n\n- **Short-lived X.509 certificates or JWT-SVID (SPIFFE-compatible)** issued at runtime\n- **Automatic expiration**: Credentials expire when the job completes\n- **No credential rotation needed**: Credentials never rotate or leak\n- **Native CI/CD integrations**: GitHub Actions, GitLab CI, CircleCI, Jenkins, Azure DevOps, Spacelift\n- **Cloud authentication**: Short-lived JWTs to authenticate to AWS, GCP, and Azure without static credentials\n- **SPIFFE/X.509 identities**: Enable mutual TLS across services and trust domains\n- **AI agent support**: Agents receive scoped, ephemeral identities rather than broad API keys\n\n## Pricing Model\n\nApache 2.0 / Commercial (open source core with commercial offerings).\n\n## Deployment\n\nSelf-hosted and cloud options available.\n\n## Integrations\n\n- GitHub Actions\n- GitLab CI\n- CircleCI\n- Jenkins\n- Azure DevOps\n- Spacelift\n- AWS, GCP, Azure (via short-lived JWTs)\n\n## Listed in\n\n- [Awesome Secrets Management](https://secrets-management.ever.works/item/teleport-machine-id)\n"
+updated_at: "2026-12-07 16:53"

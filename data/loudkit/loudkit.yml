@@ -1,0 +1,11 @@
+name: "loudkit"
+description: "loudkit is on-device TTS with native SDKs, offering 28 voices in 10 languages and voice cloning from about 10 seconds of audio. It includes a local server with an OpenAI-compatible speech endpoint and supports PyTorch, ONNX Runtime, and CoreML backends. Apache-2.0 licensed, derived from Chatterbox."
+source_url: "https://github.com/loudreader/loudkit"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nloudkit provides on-device TTS with native SDKs, 28 voices in 10 languages, voice cloning from ~10s of audio, and a local server with an OpenAI-compatible speech endpoint.\n\n## License\n\nApache-2.0\n\n## Deployment\n\nSelf-hosted, on-device, local server\n\n## Repository\n\nhttps://github.com/loudreader/loudkit\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/loudkit)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "StyleTTS 2"
+description: "StyleTTS 2 is a human-level text-to-speech model that uses style diffusion, adversarial training, and large SLMs without phoneme duration models. It matches human speech naturalness via continuous style vectors."
+source_url: "https://github.com/yl4579/StyleTTS2"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nStyleTTS 2 is an open-source TTS model using style diffusion and adversarial training to achieve human-level speech naturalness without phoneme duration models.\n\n## License\n\nOpen source\n\n## Deployment\n\nSelf-hosted, local\n\n## Repository\n\nhttps://github.com/yl4579/StyleTTS2\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/styletts-2)\n"
+updated_at: "2026-12-07 16:53"

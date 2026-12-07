@@ -1,0 +1,8 @@
+name: "Proofpane"
+description: "Runtime governance gateway for AI coding agents and MCP clients, enforcing policy gates and DLP redaction in the execution path with a hash-chained, offline-verifiable audit. Closed-source (proprietary daemon); public reference architecture under CC BY 4.0."
+source_url: "https://proofpane.com"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/proofpane.com.ico"
+markdown: "## Overview\n\nProofpane is a runtime governance gateway for AI coding agents and MCP clients.\n\n## Features\n\n- Policy gates enforcement\n- DLP redaction in execution path\n- Hash-chained, offline-verifiable audit\n- Public reference architecture (CC BY 4.0)\n\n## Deployment\n\nHosted (cloud)\n\n## License\n\nClosed-source (proprietary daemon); reference architecture CC BY 4.0\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/proofpane)\n"
+updated_at: "2026-12-07 16:53"

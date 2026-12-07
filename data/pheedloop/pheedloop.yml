@@ -1,0 +1,10 @@
+name: "PheedLoop"
+description: "Event management platform with an integrated Learning Management System (LMS) for offering courses and certifications, CE Credit Tracking, multi-language support for 14+ languages, live chat, gamification, and customizable virtual environments. Includes seat and floor planning features. Custom pricing with no free plan available."
+source_url: "https://www.pheedloop.com/"
+category: "Event Management"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pheedloop.com.ico"
+markdown: "## Overview\n\nPheedLoop is an event management platform distinguished by its integrated Learning Management System (LMS) for courses and certifications. It supports community and learning management for events, with strong multi-language capabilities and dynamic virtual environment options.\n\n## Features\n\n- Integrated LMS for offering courses and certifications\n- CE Credit Tracking with credit assignment to sessions and customized certificates\n- Full-text support for more than 14 languages\n- Live chat, gamification, and customizable virtual environments\n- Seat and floor planning features for live events\n- Dynamic virtual options for online events\n- Zapier integration for automating repetitive tasks\n\n## Pricing\n\nCustom pricing (no free plan available).\n\n## Deployment\n\nCloud-based (Web, iOS, Android)\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/pheedloop)\n"
+updated_at: "2026-12-07 16:53"

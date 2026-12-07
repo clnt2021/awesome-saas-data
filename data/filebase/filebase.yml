@@ -1,0 +1,10 @@
+name: "Filebase"
+description: "S3-compatible object storage service powered by blockchain technology. Offers 5 GB of free storage for an unlimited duration, providing S3 API compatibility for developers and applications."
+source_url: "https://filebase.com"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/filebase.com.ico"
+markdown: "## Overview\n\nFilebase provides S3-compatible object storage powered by blockchain infrastructure. It offers S3 API compatibility, making it suitable for developers and applications that require object storage with blockchain-based storage backend.\n\n## Key Features\n\n- S3-compatible API\n- Blockchain-powered storage\n- Unlimited duration free tier\n\n## Pricing\n\nFree plan includes 5 GB of storage for an unlimited duration.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/filebase)\n- [Awesome RMM](https://rmm.ever.works/item/filebase)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,8 @@
+name: "AI Act Skills"
+description: "Skills for EU AI Act compliance, supporting Gemini, Claude, and OpenAI models. Part of the EU AI Act Compliance subsection."
+source_url: "https://github.com/abk1969/ai-act-skills"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAI Act Skills provides skills for EU AI Act compliance with support for Gemini, Claude, and OpenAI models. Part of the EU AI Act Compliance subsection.\n\n## Languages\n\nSkills, Python, JSON\n\n## Creator\n\nGemini, Claude, OpenAI\n\n## Repository\n\nhttps://github.com/abk1969/ai-act-skills\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ai-act-skills)\n"
+updated_at: "2026-12-07 16:53"

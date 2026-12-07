@@ -1,0 +1,10 @@
+name: "Labelixa"
+description: "Zebra ZPL label rendering and validation API and browser viewer. Free tier includes an anonymous rendering quota and barcode generation with no watermark, no card required."
+source_url: "https://labelixa.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/labelixa.com.ico"
+markdown: "## Overview\n\nLabelixa is a Zebra ZPL label rendering and validation API.\n\n## Features\n\n- Zebra ZPL label rendering\n- Label validation API\n- Browser viewer\n- Barcode generation\n- Free tier: anonymous rendering quota, no watermark\n- No card required\n\n## Pricing\n\nFree tier includes an anonymous rendering quota and barcode generation with no watermark, no card required.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/labelixa)\n"
+updated_at: "2026-12-07 16:53"

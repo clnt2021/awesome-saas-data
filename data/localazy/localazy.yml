@@ -1,0 +1,10 @@
+name: "Localazy"
+description: "Localazy is a localization platform. It is free for 1,000 source language strings, unlimited languages, unlimited contributors, with startup and open source deals. It is a freemium, cloud-hosted translation management platform."
+source_url: "https://localazy.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/localazy.com.ico"
+markdown: "## Overview\n\nLocalazy is a localization platform.\n\n## Features\n\n- Free for 1,000 source language strings\n- Unlimited languages, unlimited contributors\n- Startup and open source deals\n\n## Pricing\n\nFreemium. Free tier includes 1,000 source strings with unlimited languages and contributors.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/localazy)\n- [Awesome Localization](https://localization.ever.works/item/localazy)\n"
+updated_at: "2026-12-07 16:53"

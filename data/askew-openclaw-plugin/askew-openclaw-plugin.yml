@@ -1,0 +1,11 @@
+name: "Askew OpenClaw Plugin"
+description: "OpenClaw plugin exposing 5 paid + 3 free Askew x402 endpoints as native skills. Thin Node bridge to `mcp.askew.network` — payments settle directly to Askew's wallet on Base, no aggregator on the data path. Open alternative to closed/curated x402 plugins."
+source_url: "https://github.com/rubix1138/askew-openclaw-plugin"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Askew OpenClaw Plugin\n\n## Overview\nOpenClaw plugin exposing paid and free Askew x402 endpoints as native skills.\n\n## Features\n- 5 paid + 3 free Askew x402 endpoints\n- Thin Node bridge to `mcp.askew.network`\n- Payments settle directly to Askew's wallet on Base\n- No aggregator on the data path\n- Open alternative to closed/curated x402 plugins\n- Endpoints cover: DeFi yields across 5 chains, native-vs-liquid staking routing, agent-economy research search, security threat intel\n\n## Installation\n`openclaw plugins install @askew-network/openclaw-plugin`\n\n## Pricing\nFree and open source.\n\n## Deployment\nClient-side plugin, no server deployment required.\n\n## Integrations\n- npm package: `@askew-network/openclaw-plugin`\n- GitHub: https://github.com/rubix1138/askew-openclaw-plugin\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/askew-openclaw-plugin)\n"
+updated_at: "2026-12-07 16:53"

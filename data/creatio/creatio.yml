@@ -1,0 +1,11 @@
+name: "Creatio"
+description: "Creatio is a no-code platform for CRM and business process automation, offering sales, marketing, and service management capabilities. It provides lead management, sales forecasting, opportunity management, and contact management tools for mid-market and enterprise businesses. Pricing starts from $40 per user per month with no free plan but a free trial available."
+source_url: "https://www.creatio.com"
+category: "CRM"
+tags:
+  - "freemium"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.creatio.com.ico"
+markdown: "## Overview\n\nCreatio is a no-code platform for customer relationship management and business process automation. It supports sales, marketing, and service management workflows.\n\n## Key Features\n\n- Lead Management\n- Sales Forecasting\n- Opportunity Management\n- Contact Management\n- No-code process automation\n- Pipeline management\n- Email integration\n\n## Pricing\n\nStarts from $40 per user per month. No free plan available. Free trial available.\n\n## Deployment\n\nCloud-based deployment.\n\n## Integrations\n\nNative integrations with email platforms and business applications. API-based integrations available.\n"
+updated_at: "2026-12-07 16:53"

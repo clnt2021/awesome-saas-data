@@ -1,0 +1,9 @@
+name: "incident-bot"
+description: "incident-bot is a bot for managing incidents in Slack, created by EchoBoomer. It provides Slack-native incident management capabilities for teams coordinating incident response within chat. The project is open source and hosted on GitHub."
+source_url: "https://github.com/echoboomer/incident-bot"
+category: "Incident Management"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nincident-bot is a bot for managing incidents in Slack, created by EchoBoomer.\n\n## Key Features\n\n- Slack-native incident management\n- Bot-driven incident coordination within Slack channels\n- Open-source project hosted on GitHub\n\n## Pricing\n\nFree and open-source. Source code available at https://github.com/echoboomer/incident-bot\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/incident-bot)\n"
+updated_at: "2026-12-07 16:53"

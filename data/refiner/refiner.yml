@@ -1,0 +1,10 @@
+name: "Refiner"
+description: "Refiner is a consumer feedback tool designed to help businesses gather, analyze, and act on customer insights. It focuses on real-time feedback through micro surveys, in-app surveys, and customizable widgets, with advanced targeting and segmentation capabilities."
+source_url: "https://refiner.io/"
+category: "Customer Feedback"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/refiner.io.ico"
+markdown: "## Overview\n\nRefiner is a consumer feedback tool designed to help businesses gather, analyze, and act upon insights from their customers. It offers a streamlined process for creating and distributing surveys, with a focus on real-time feedback that enables businesses to track customer sentiments and trends as they evolve.\n\n## Features\n\n- Micro surveys\n- Real-time feedback\n- Net Promoter Score (NPS)\n- In-app surveys\n- Customizable widgets\n- Multi-language support\n- Feedback collection channels\n- Question types\n- Feedback tagging\n- Segmentation\n- Real-time analytics\n- Text analysis\n- Automated workflows\n- Data privacy\n- Custom reports\n- Collaborative sharing\n- Trend analysis\n- Customizable thank you pages\n\n## Pricing\n\n- Essentials (For 5000 Monthly Active Users): $79/month\n- Growth (For 5000 Monthly Active Users): $199/month\n- Enterprise: On Request\n\n## Deployment\n\nCloud-based SaaS platform.\n\n## Listed in\n\n- [Awesome Customer Feedback](https://customer-feedback.ever.works/item/refiner)\n- [Awesome Survey Tools](https://survey-tools.ever.works/item/refiner)\n"
+updated_at: "2026-12-07 16:53"

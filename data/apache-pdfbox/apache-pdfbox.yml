@@ -1,0 +1,9 @@
+name: "Apache PDFBox"
+description: "Apache PDFBox is an open-source Java library for working with PDF documents. It allows creation, extraction, and manipulation of PDF content and is used for server-side processing. The project is licensed under Apache 2.0."
+source_url: "https://pdfbox.apache.org/"
+category: "PDF Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/pdfbox.apache.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pdfbox.apache.org/>\n- Repository: <https://github.com/apache/pdfbox>\n\nLicense: Apache-2.0.\n\n## Listed in\n\n- [Awesome PDF Tools](https://pdf-tools.ever.works/item/apache-pdfbox)\n"
+updated_at: "2026-12-07 16:53"

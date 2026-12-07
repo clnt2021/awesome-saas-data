@@ -1,0 +1,9 @@
+name: "Zoho Bookings"
+description: "Online appointment scheduling software that simplifies scheduling with customizable booking pages, team availability management, calendar sync, and payment options including deposits and partial payments to reduce cancellations."
+source_url: "https://www.zoho.com/bookings/"
+category: "Appointment Scheduling"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zoho.com.ico"
+markdown: "## Overview\n\nZoho Bookings is an online appointment scheduling software that simplifies scheduling for sales teams, recruiters, support teams, and service businesses. It provides customizable booking pages, team availability management, and integrates with calendar systems to prevent scheduling conflicts.\n\n## Key Features\n\n- Availability management\n- Real-time notifications\n- Calendar sync\n- Customizable booking pages\n- Language translation and time zone conversion\n- Intake forms\n- Free and paid meeting options\n- Deposit and partial payment support\n- Team availability pooling\n- Buffer times between appointments\n\n## Pricing\n\n- Free plan available\n- Basic: $15/month\n- Standard: $40/month\n- Professional: $60/month\n\nFree trial available.\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/zoho-bookings)\n"
+updated_at: "2026-12-07 16:53"

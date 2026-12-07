@@ -1,0 +1,10 @@
+name: "Revver"
+description: "Revver is a document management system with a user-friendly interface and built-in eSignatures. It features robust version control for remote team collaboration and streamlined file organization and workflow management. Pricing is custom."
+source_url: "https://www.revver.com/"
+category: "Document Management"
+tags:
+  - "collaboration"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.revver.com.ico"
+markdown: "## Overview\n\nRevver is a document management solution that streamlines file organization and workflow management. It stands out for its enhanced collaboration features and robust version control system for remote teams.\n\n## Features\n\n- User-friendly interface\n- Built-in eSignatures\n- Robust version control system\n- File organization and workflow management\n- Remote team collaboration capabilities\n\n## Pricing\n\nCustom pricing (contact vendor for quote)\n\n## Deployment\n\nCloud-based platform.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/revver)\n"
+updated_at: "2026-12-07 16:53"

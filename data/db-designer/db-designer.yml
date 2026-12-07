@@ -1,0 +1,10 @@
+name: "DB Designer"
+description: "Cloud-based Database schema design and modeling tool with a free starter plan of 2 Database models and ten tables per model."
+source_url: "https://dbdesigner.net/"
+category: "AI Testing Tools"
+tags:
+  - "database"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/dbdesigner.net.ico"
+markdown: "## Overview\n\nDB Designer is a cloud-based database schema design and modeling tool.\n\n## Features\n\n- Cloud-based database schema design\n- Modeling tool\n- Free starter plan: 2 database models and ten tables per model\n\n## Pricing\n\nFree starter plan of 2 database models and ten tables per model.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/db-designer)\n"
+updated_at: "2026-12-07 16:53"

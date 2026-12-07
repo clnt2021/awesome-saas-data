@@ -1,0 +1,11 @@
+name: "Novita AI"
+description: "GPU cloud and serverless inference platform with 200+ ready-to-use models and on-demand GPU instances for AI training and inference workloads."
+source_url: "https://novita.ai/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/novita.ai.ico"
+markdown: "## Overview\n\nNovita AI is a GPU cloud and serverless inference platform offering ready-to-use models and on-demand GPU instances.\n\n## Features\n\n- 200+ ready-to-use AI models\n- On-demand GPU instances\n- Serverless inference\n- AI training and inference workloads\n\n## Pricing\n\nPaid. Pricing varies by model and GPU instance type.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/novita-ai)\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/novita)\n"
+updated_at: "2026-12-07 16:53"

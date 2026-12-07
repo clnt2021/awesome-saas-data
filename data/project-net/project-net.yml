@@ -1,0 +1,9 @@
+name: "Project.net"
+description: "Project.net is an open-source project management application for time tracking, project cost tracking, and team collaboration. It is a web-based application for managing projects and tracking account time."
+source_url: "https://www.project.net/"
+category: "Project Management"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.project.net.ico"
+markdown: "## Overview\n\nProject.net is an open-source web-based project management application for time tracking and cost management.\n\n## Features\n\n- Time tracking\n- Project cost tracking\n- Team collaboration\n- Project management\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nNot specified in the source.\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/projectnet)\n"
+updated_at: "2026-12-07 16:53"

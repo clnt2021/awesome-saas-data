@@ -1,0 +1,10 @@
+name: "Hyperbolic x402 Chat API"
+description: "LLM Pay-per-Request Chat API that integrates x402 payments. Enables pay-per-request access to LLM chat services with USDC settlement."
+source_url: "https://github.com/HyperbolicLabs/hyperbolic-x402"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHyperbolic x402 Chat API is an LLM Pay-per-Request Chat API that integrates x402 payments. It enables pay-per-request access to LLM chat services with USDC settlement.\n\n## Key Features\n\n- LLM Pay-per-Request Chat API\n- x402 payment integration\n- USDC settlement\n- Pay-per-request pricing model\n\n## Deployment\n\nSelf-hostable from GitHub repository.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/hyperbolic-x402-chat-api)\n"
+updated_at: "2026-12-07 16:53"

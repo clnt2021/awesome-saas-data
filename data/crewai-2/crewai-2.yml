@@ -1,0 +1,9 @@
+name: "CrewAI"
+description: "Multi-agent orchestration with role-based agents, task delegation, and configurable guardrails."
+source_url: "https://github.com/crewAIInc/crewAI"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCrewAI is a multi-agent orchestration framework that provides role-based agents, task delegation, and configurable guardrails for building collaborative agent systems.\n\n## Features\n\n- Multi-agent orchestration\n- Role-based agents\n- Task delegation\n- Configurable guardrails\n\n## Pricing\n\nOpen source. Repository: https://github.com/crewAIInc/crewAI\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/crewai)\n"
+updated_at: "2026-12-07 16:53"

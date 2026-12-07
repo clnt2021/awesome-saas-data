@@ -1,0 +1,10 @@
+name: "Artalk"
+description: "Comment system built in Golang, providing a lightweight and highly customizable solution for adding comments to your website. It is an open-source, self-hosted commenting platform licensed under MIT."
+source_url: "https://artalk.js.org"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/artalk.js.org.ico"
+markdown: "## Overview\n\nArtalk is a comment system built in Golang that provides a lightweight and highly customizable solution for adding comments to your website.\n\n## Features\n\n- Lightweight commenting system\n- Highly customizable\n- Self-hosted deployment\n- Go-based backend\n- Docker support\n\n## Pricing\n\nFree and open-source under the MIT license.\n\n## Deployment\n\nSelf-hosted via Docker or from source.\n\n## Repository\n\nhttps://github.com/ArtalkJs/Artalk\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/artalk)\n"
+updated_at: "2026-12-07 16:53"

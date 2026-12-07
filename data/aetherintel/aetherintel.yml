@@ -1,0 +1,12 @@
+name: "AetherIntel"
+description: "9-family x402 service on Base mainnet offering ERC-8004 agent reputation/Sybil audit (10 chains), generic EVM wallet due-diligence, OFAC sanctions screening, adversarial code verification, statistical anomaly detection, self-exploitation behavioral diagnostic, and multi-endpoint dependency health check. Charges $0.005–$0.75 per call in real USDC with no API key required."
+source_url: "https://github.com/markoskarllos-netizen/aetherintel-marketplace"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAetherIntel is a 9-family x402 service on Base mainnet providing agent reputation, wallet due-diligence, sanctions screening, code verification, anomaly detection, behavioral diagnostics, and dependency health checks.\n\n## Features\n\n- ERC-8004 agent reputation/Sybil audit across 10 chains\n- Generic EVM wallet due-diligence\n- OFAC sanctions screening\n- Adversarial code verification\n- Statistical anomaly detection\n- Self-exploitation behavioral diagnostic\n- Multi-endpoint dependency health check\n- $0.005–$0.75 per call in real USDC\n- No API key required\n- Live demo endpoint (temporary, rotates)\n\n## Pricing\n\n$0.005–$0.75 per call in real USDC.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/aetherintel)\n"
+updated_at: "2026-12-07 16:53"

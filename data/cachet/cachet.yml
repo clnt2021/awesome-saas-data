@@ -1,0 +1,12 @@
+name: "Cachet"
+description: "Cachet is an open-source status page system for communicating system downtime and incidents to end users. It supports custom domains, metrics, and subscriptions, and can be self-hosted. Cachet is released under the MIT License."
+source_url: "https://cachethq.io/"
+category: "Incident Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "status-pages"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/cachethq.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://cachethq.io/>\n- Repository: <https://github.com/cachethq/Cachet>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/cachet)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/cachet)\n"
+updated_at: "2026-12-07 16:53"

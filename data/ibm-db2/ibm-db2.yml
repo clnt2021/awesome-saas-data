@@ -1,0 +1,11 @@
+name: "IBM Db2"
+description: "IBM Db2 is a managed relational database service offered by IBM Cloud with a free tier that includes 100MB of data storage. It is part of IBM Cloud's free tier offerings for developers."
+source_url: "https://www.ibm.com/cloud/db2"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ibm.com.ico"
+markdown: "## Overview\n\nIBM Db2 is a managed relational database service provided by IBM Cloud. It offers a free tier with 100MB of data storage as part of IBM Cloud's free tier offerings.\n\n## Features\n\n- Managed relational database service\n- 100MB data storage on free tier\n- Part of IBM Cloud\n\n## Pricing\n\nFreemium model. Free tier includes 100MB of data storage. Paid tiers available beyond free tier limits.\n\n## Deployment\n\nCloud (IBM Cloud)\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/ibm-db2)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Wispr Flow"
+description: "Voice typing app that works in any input field across every app on desktop and mobile. Removes hesitations and filler words from dictated text, supports custom vocabulary, and includes Snippets feature for voice-controlled text expansion for teams."
+source_url: "https://wisprflow.ai/"
+category: "AI Meeting Assistants"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/wisprflow.ai.ico"
+markdown: "## Overview\n\nWispr Flow is a voice typing application that turns spoken words into text in any input field across all apps. It processes audio to remove hesitations (ahs, ums) and supports custom vocabulary for industry jargon.\n\n## Features\n\n- Works in any input field across every app\n- Removes hesitations and filler words from dictated text\n- Custom vocabulary for industry jargon\n- Correction with \"actually, I meant…\"\n- Snippets feature for voice-controlled text expansion\n- Selectable output style based on app (casual for WhatsApp, formal for Slack)\n- Available on Windows, macOS, iOS, Android\n\n## Pricing\n\n- Free plan: 2,000 dictated words per week\n- Flow Pro: $12/user/month (billed annually) for unlimited dictation across all devices\n\n## Listed in\n\n- [Awesome AI Meeting Assistants](https://meeting-assistants.ever.works/item/wispr-flow)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "IDnow"
+description: "European identity verification provider offering video identification, automated document checks, and AI-based biometric verification. Compliant with eIDAS and GDPR for regulated industries. Pricing is paid with enterprise plans."
+source_url: "https://www.idnow.de/"
+category: "Identity Verification"
+tags:
+  - "api"
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.idnow.de.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.idnow.de/>\n\n## Listed in\n\n- [Awesome Identity Verification](https://identity-verification.ever.works/item/idnow)\n"
+updated_at: "2026-12-07 16:53"

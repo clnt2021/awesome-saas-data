@@ -1,0 +1,9 @@
+name: "Performance Co-Pilot"
+description: "Performance Co-Pilot (PCP) is an open-source system performance monitoring framework written in C, Perl, Python, and POSIX. It uses flat file data storage, supports plugins, triggers, a web viewing frontend, distributed monitoring, and inventory, and is released under GPL and LGPL licenses."
+source_url: "https://pcp.io"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/pcp.io.ico"
+markdown: "## Overview\n\nPerformance Co-Pilot (PCP) is an open-source framework for system-level performance monitoring and analysis. It collects performance metrics from systems and archives them for analysis.\n\n## Features\n\n- Plugin-based architecture\n- Triggers and alerts\n- Web-based viewing frontend\n- Distributed monitoring and inventory\n- Access control and IPv6 support\n- Flat file data storage\n- Optional agent support\n\n## License\n\nReleased under the GPL and LGPL licenses.\n\n## Repository\n\nhttps://github.com/performancecopilot/pcp\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/performance-co-pilot)\n"
+updated_at: "2026-12-07 16:53"

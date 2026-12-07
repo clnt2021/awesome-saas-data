@@ -1,0 +1,10 @@
+name: "Google Search Console"
+description: "Free Google service for tracking website performance in Google Search, with basic AI insights included."
+source_url: "https://search.google.com/search-console/about"
+category: "GEO Tools"
+tags:
+  - "free"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/search.google.com.ico"
+markdown: "## Overview\n\nGoogle Search Console is a free service from Google that helps website owners monitor, maintain, and troubleshoot their site's presence in Google Search results.\n\n## Features\n\n- Search performance tracking\n- Impressions and clicks data\n- Average position reporting\n- Index coverage reports\n- Mobile usability insights\n- Basic AI insights\n- Sitemap submission\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/google-search-console)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Homebase"
+description: "Homebase is an all-in-one team management tool for hourly workplaces, offering scheduling, time clocks, payroll, and HR features. It has a free plan for basic scheduling and time tracking at one location."
+source_url: "https://joinhomebase.com/"
+category: "Employee Scheduling"
+tags:
+  - "cloud"
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/joinhomebase.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://joinhomebase.com/>\n\n## Listed in\n\n- [Awesome Employee Scheduling](https://shift-scheduling.ever.works/item/homebase)\n"
+updated_at: "2026-12-07 16:53"

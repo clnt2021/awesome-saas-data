@@ -1,0 +1,12 @@
+name: "PingCRM"
+description: "Networking CRM that syncs Gmail, Telegram, X and LinkedIn, scores relationships and drafts follow-ups. Open-source personal CRM for professional networking, self-hostable via GitHub."
+source_url: "https://github.com/sneg55/pingcrm"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPingCRM is an open-source networking CRM that syncs with Gmail, Telegram, X (Twitter), and LinkedIn. It scores relationships and drafts follow-ups to help users manage professional networking.\n\n## Features\n\n- Gmail sync\n- Telegram sync\n- X (Twitter) sync\n- LinkedIn sync\n- Relationship scoring\n- Follow-up drafting\n- Self-hostable\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted via GitHub repository: https://github.com/sneg55/pingcrm\n\n## Repository\n\nhttps://github.com/sneg55/pingcrm\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Zoho Catalyst"
+description: "Zoho Catalyst is a PaaS/full-stack cloud platform with a generous free tier, enabling developers to build, deploy, and manage serverless cloud applications and functions. It is offered by Zoho as part of its suite of cloud services and includes a free forever plan with usage limits."
+source_url: "https://www.zoho.com/catalyst/"
+category: "Internal Tools"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zoho.com.ico"
+markdown: "## Overview\n\nZoho Catalyst is a platform-as-a-service (PaaS) and full-stack cloud platform that lets developers build, deploy, and manage serverless applications and cloud functions. It is part of Zoho's cloud services suite and offers a free tier.\n\n## Pricing\n\nFree tier available with usage limits. Part of Zoho's suite of services, some of which have free plans.\n\n## Deployment\n\nCloud (SaaS/PaaS)\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/zoho-catalyst)\n"
+updated_at: "2026-12-07 16:53"

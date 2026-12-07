@@ -1,0 +1,10 @@
+name: "tau-bench"
+description: "Benchmark for evaluating tool-using language agents through dynamic conversations with simulated users and domain-specific APIs. Open-source project hosted on GitHub under sierra-research."
+source_url: "https://github.com/sierra-research/tau-bench"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "benchmark"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ntau-bench is an open-source benchmark for evaluating tool-using language agents through dynamic conversations with simulated users and domain-specific APIs.\n\n## Features\n\n- Evaluates tool-using language agents\n- Dynamic conversations with simulated users\n- Domain-specific API interactions\n- Designed for agent tool-use evaluation\n\n## License\n\nOpen-source (GitHub repository)\n\n## Repository\n\nhttps://github.com/sierra-research/tau-bench\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/tau-bench)\n"
+updated_at: "2026-12-07 16:53"

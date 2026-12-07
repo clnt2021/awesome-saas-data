@@ -1,0 +1,10 @@
+name: "Npoint"
+description: "Npoint is a JSON store with collaborative schema editing, enabling teams to store and manage JSON documents together through an API. It provides an API-driven document store suitable for small applications and prototypes, with a free tier available."
+source_url: "https://npoint.io"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/npoint.io.ico"
+markdown: "## Overview\n\nNpoint is a JSON store with collaborative schema editing, letting teams store and manage JSON documents together through an API.\n\n## Features\n\n- JSON document storage\n- Collaborative schema editing\n- API-driven data access\n- Suitable for small apps and prototypes\n\n## Pricing\n\nFree tier available.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/npoint)\n"
+updated_at: "2026-12-07 16:53"

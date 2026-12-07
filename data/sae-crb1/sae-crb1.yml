@@ -1,0 +1,8 @@
+name: "SAE CRB1"
+description: "SAE International standard for Managing the Development of Artificial Intelligence Software, published."
+source_url: "https://www.sae.org/standards/crb1-managing-development-artificial-intelligence-software"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.sae.org.ico"
+markdown: "## Overview\n\nSAE CRB1 is a published standard for Managing the Development of Artificial Intelligence Software, developed by SAE International.\n\n## Status\n\nPublished\n\n## Scope\n\nManaging the Development of Artificial Intelligence Software.\n\n## Availability\n\nAvailable through the SAE International standards portal.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/sae-crb1)\n"
+updated_at: "2026-12-07 16:53"

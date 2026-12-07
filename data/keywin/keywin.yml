@@ -1,0 +1,10 @@
+name: "KeyWin"
+description: "KeyWin is an enterprise-level key management software offering automatic access controls, whitelisting/blacklisting, master key management, overdue tracking, encryption, and audit trail capabilities. It is suitable for startups, SMBs, mid-market, and enterprises. Pricing is not publicly listed; contact the vendor for details."
+source_url: "https://www.keywin.com"
+category: "Secrets Management"
+tags:
+  - "enterprise"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.keywin.com.ico"
+markdown: "## Overview\n\nKeyWin is key management software for a complete enterprise security solution.\n\n## Features\n\n- Reporting\n- Mobile Access\n- Key Duplication Prevention\n- Key Reservation\n- Audit Trail\n- Access Control\n- Key Tracking\n- Customizable Permissions\n- Automatic Access Controls\n- Whitelisting/Blacklisting\n- Master Key Management\n- Overdue Tracking\n- Encryption\n\n## Deployment\n\nSuitable for StartUps, SMBs, Mid-Market, and Enterprises.\n\n## Pricing\n\nPricing is not publicly listed. Contact the vendor for details.\n\n## Listed in\n\n- [Awesome Secrets Management](https://secrets-management.ever.works/item/keywin)\n"
+updated_at: "2026-12-07 16:53"

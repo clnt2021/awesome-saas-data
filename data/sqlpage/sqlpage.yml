@@ -1,0 +1,10 @@
+name: "SQLPage"
+description: "SQL-only dynamic website builder. Allows building dynamic websites using only SQL queries, without needing JavaScript or backend code."
+source_url: "https://sqlpage.dev/"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/sqlpage.dev.ico"
+markdown: "## Overview\n\nSQLPage is an open-source tool for building dynamic websites using only SQL. It eliminates the need for JavaScript or traditional backend code by executing SQL queries directly to generate web pages.\n\n## Deployment\n\nSingle executable with Docker support.\n\n## License\n\nMIT. Source code available on GitHub.\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/sqlpage)\n"
+updated_at: "2026-12-07 16:53"

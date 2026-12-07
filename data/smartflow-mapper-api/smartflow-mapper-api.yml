@@ -1,0 +1,10 @@
+name: "SmartFlow Mapper API"
+description: "JSON REST API exposing 22,251+ catalogued x402 endpoints with uptime, payment-success, and facilitator metadata. Free tier (100 req/day) + paid bulk export."
+source_url: "https://api.smartflowproai.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/api.smartflowproai.com.ico"
+markdown: "## Overview\n\nSmartFlow Mapper API is a JSON REST API exposing over 22,251 catalogued x402 endpoints with uptime, payment-success, and facilitator metadata.\n\n## Features\n\n- 22,251+ catalogued x402 endpoints\n- Uptime metadata\n- Payment-success metadata\n- Facilitator metadata\n- Free tier: 100 req/day\n- Paid bulk export\n\n## Pricing\n\nFree tier (100 req/day) + paid bulk export.\n\n## Deployment\n\nCloud-hosted at api.smartflowproai.com\n\n## Links\n\n- [Live stats](https://api.smartflowproai.com/v1/stats)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/smartflow-mapper-api)\n"
+updated_at: "2026-12-07 16:53"

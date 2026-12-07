@@ -1,0 +1,9 @@
+name: "Nutshell"
+description: "CRM for managing a sales team with territory-based management, intuitive reporting, and unlimited contacts. Features lead auto-assignment by territory, forecasts, customizable notifications, drip email campaigns, and AI-powered summarization. Pricing from $19/user/month for unlimited contacts."
+source_url: "https://nutshell.com/"
+category: "CRM"
+tags:
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/nutshell.com.ico"
+markdown: "# Nutshell\n\n## Overview\nNutshell is a CRM platform focused on sales team management. It offers three core management tools: territory-based management, deep reporting with forecasts, and customizable notifications to help managers maximize team efficiency.\n\n## Key Features\n- **Territory-based management**: automatically assign leads based on postal code, state, and country selectors\n- **Deep reporting**: stock reports for main pipeline metrics, reporting by territory, team member, or source\n- **Forecasts**: see how present performance may influence future results\n- **Customizable notifications**: turn on/off notifications for nearly anything; app-only or email delivery\n- **Unlimited contacts**: no contact limits\n- **Social media profile links**: grabs social media profile links of contacts\n- **Drip email campaigns**: naturally raise interest in products and services\n- **Website visitor tracking**: connect to website to follow prospects as they browse\n- **AI summarization**: summarizes people, companies, and leads timelines into paragraph overviews\n- **Zoom call transcription**: calls transcribed, saved, and summarized\n- **Voice-to-text notetaker**: save time from typing\n\n## Pricing\nFrom $19/user/month for unlimited contacts.\n\n## Deployment\nCloud (SaaS), with mobile apps for iOS and Android.\n\n## Integrations\n- Zapier integration\n"
+updated_at: "2026-12-07 16:53"

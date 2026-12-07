@@ -1,0 +1,10 @@
+name: "MASON"
+description: "Open-source multi-agent simulation toolkit with testing capabilities for agent-based modeling and simulation, developed at George Mason University. Licensed under Apache 2.0."
+source_url: "https://cs.gmu.edu/~eclab/projects/mason/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/cs.gmu.edu.ico"
+markdown: "## Overview\n\nMASON is an open-source multi-agent simulation toolkit with testing capabilities for agent-based modeling.\n\n## Features\n\n- Multi-agent simulation toolkit\n- Testing capabilities for agent systems\n- Fast discrete-event simulation\n- Visualization tools\n- Geographic information systems integration\n\n## Pricing\n\nFree and open-source under the Apache 2.0 license.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/mason)\n"
+updated_at: "2026-12-07 16:53"

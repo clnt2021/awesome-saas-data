@@ -1,0 +1,10 @@
+name: "Zyte"
+description: "Web scraping with x402 payments. Provides scraping infrastructure for AI agents with x402 micropayment settlement."
+source_url: "https://www.zyte.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zyte.com.ico"
+markdown: "## Overview\n\nZyte is a web scraping platform that supports x402 payments, enabling AI agents to pay for web scraping services via micropayments.\n\n## Features\n\n- Web scraping with x402 payments\n- Scraping infrastructure for AI agents\n- x402 micropayment settlement\n\n## Pricing\n\n- Pay-per-use via x402\n\n## Deployment\n\nCloud-hosted at zyte.com\n\n## Integrations\n\n- x402 payment protocol\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/zyte)\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/zyte)\n"
+updated_at: "2026-12-07 16:53"

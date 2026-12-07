@@ -1,0 +1,10 @@
+name: "Simple Observability"
+description: "Simple Observability is powerful server monitoring in a unified platform for metrics and logs, with no setup complexity. Free for one server. It is a freemium, cloud-hosted server monitoring platform."
+source_url: "https://simpleobservability.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/simpleobservability.com.ico"
+markdown: "## Overview\n\nSimple Observability is server monitoring for metrics and logs.\n\n## Features\n\n- Unified metrics and logs platform\n- No setup complexity\n- Free for one server\n\n## Pricing\n\nFreemium. Free for one server.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/simple-observability)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/simple-observability)\n"
+updated_at: "2026-12-07 16:53"

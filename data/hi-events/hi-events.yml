@@ -1,0 +1,10 @@
+name: "Hi.Events"
+description: "Hi.Events is a comprehensive open-source platform for event management and online ticket sales, offering features like QR code check-in, custom ticket types, and embeddable widgets. Licensed under AGPL-3.0 with 4,205 stars on GitHub, it provides self-hostable event ticketing without per-ticket platform fees."
+source_url: "https://hi.events/"
+category: "Appointment Scheduling"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/hi.events.ico"
+markdown: "## Overview\n\nHi.Events is an open-source event management and online ticket sales platform. It enables users to sell tickets for events, conferences, and exhibitions with self-hosted deployment options.\n\n## Features\n\n- QR code check-in\n- Custom ticket types\n- Embeddable widgets\n- Event ticketing and sales\n- Self-hostable deployment\n- AGPL-3.0 licensed\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license. Self-hosted, with no per-ticket platform fees.\n\n## Deployment\n\nSelf-hosted\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/hievents)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "AI Act Engineering"
+description: "AI Act Engineering is an open-source curated reference list for engineering practices ensuring AI systems comply with AI Act regulations."
+source_url: "https://github.com/visenger/aiact-engineering"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAI Act Engineering is an open-source curated reference list of engineering practices to help ensure AI systems comply with EU AI Act regulations.\n\n## Features\n\n- Engineering practices reference\n- AI Act compliance guidance\n- Curated resource list\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/visenger/aiact-engineering\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ai-act-engineering)\n"
+updated_at: "2026-12-07 16:53"

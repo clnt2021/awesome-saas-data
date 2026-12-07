@@ -1,0 +1,12 @@
+name: "Oracle Advertising and Customer Experience (CX)"
+description: "Oracle Advertising and Customer Experience (CX) is a proprietary enterprise CRM suite by Oracle Corporation, first released in 2011. It is implemented in Java, PL/SQL, C/C++, and Python, uses Oracle Database, and offers cloud computing deployment."
+source_url: "https://www.oracle.com/applications/cx"
+category: "CRM"
+tags:
+  - "proprietary"
+  - "enterprise"
+  - "saas"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.oracle.com.ico"
+markdown: "## Overview\n\nOracle Advertising and Customer Experience (CX) is an enterprise customer experience and CRM suite first released in 2011. It provides integrated marketing, sales, commerce, and service capabilities for large organizations.\n\n## Features\n\n- Marketing automation and campaign management\n- Sales force automation\n- Customer service and contact center\n- Commerce and order management\n- Customer data management\n- Advertising and audience targeting\n- Analytics and reporting\n- Multi-language support (26 languages)\n- Web-based interface\n- Office integration\n- Email attachment to business objects\n- Global search\n- LDAP support\n\n## Pricing\n\nProprietary or SaaS licensing model. Enterprise pricing available from Oracle sales.\n\n## Deployment\n\nCloud-based (SaaS) deployment.\n\n## Integrations\n\n- Oracle Database\n- Oracle Cloud Infrastructure\n- Various enterprise systems via API\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

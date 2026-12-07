@@ -1,0 +1,9 @@
+name: "Neo4j"
+description: "Neo4j is a graph database using sparse matrix representation and linear algebra to deliver ultra-low latency Cypher queries, native multi-tenancy, and built-in GraphRAG support for AI applications. Pricing: open source (SSPL-1.0), with managed cloud (Neo4j Aura)."
+source_url: "https://neo4j.com"
+category: "Managed Databases"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/neo4j.com.ico"
+markdown: "## Overview\n\nNeo4j is a native graph database platform built for storing and querying connected data using the Cypher query language.\n\n## Features\n\n- Graph database with sparse matrix representation and linear algebra\n- Ultra-low latency Cypher queries\n- Native multi-tenancy\n- Built-in GraphRAG support for AI applications\n- ACID-compliant transactions\n\n## Pricing\n\nOpen source under the SSPL-1.0 license. Managed cloud options available via Neo4j Aura.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/neo4j)\n"
+updated_at: "2026-12-07 16:53"

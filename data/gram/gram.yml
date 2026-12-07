@@ -1,0 +1,10 @@
+name: "Gram"
+description: "Open source stack behind Speakeasy's AI control plane, which manages company-wide access to MCP servers, skills, and assistants with fine-grained permissions, threat detection, and observability. Open source under AGPL-3.0, implemented in Go."
+source_url: "https://github.com/speakeasy-api/gram"
+category: "LLM Gateways"
+tags:
+  - "open-source"
+  - "agpl-3-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGram is an open source stack behind Speakeasy's AI control plane, which manages company-wide access to MCP servers, skills, and assistants with fine-grained permissions, threat detection, and observability.\n\n## Features\n\n- Manages company-wide access to MCP servers, skills, and assistants\n- Fine-grained permissions\n- Threat detection\n- Observability\n- AI control plane\n\n## License\n\nAGPL-3.0\n\n## Implementation Language\n\nGo\n\n## Repository\n\nhttps://github.com/speakeasy-api/gram\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/gram)\n"
+updated_at: "2026-12-07 16:53"

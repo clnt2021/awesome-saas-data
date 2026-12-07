@@ -1,0 +1,10 @@
+name: "NVIDIA Retail Agentic Commerce"
+description: "Reference architecture from NVIDIA AI Blueprints for agentic commerce, supporting ACP and UCP protocols. Implemented in Python and maintained officially by NVIDIA."
+source_url: "https://github.com/NVIDIA-AI-Blueprints/Retail-Agentic-Commerce"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nNVIDIA Retail Agentic Commerce is a reference architecture from NVIDIA AI Blueprints for building agentic commerce applications. Supports ACP and UCP protocols.\n\n## Features\n\n- Reference architecture for retail agentic commerce\n- Supports ACP and UCP protocols\n- Python implementation\n- Official NVIDIA project\n\n## Specification\n\n- Type: Reference architecture\n- Protocols: ACP, UCP\n- Language: Python\n- Maintainer: NVIDIA (official)\n\n## Pricing\n\nOpen source. NVIDIA AI platform pricing may apply for underlying infrastructure.\n\n## Deployment\n\nSelf-hosted or cloud.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/nvidia-retail-agentic-commerce)\n"
+updated_at: "2026-12-07 16:53"

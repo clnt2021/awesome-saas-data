@@ -1,0 +1,13 @@
+name: "GitGuardian"
+description: "GitGuardian is a SaaS platform for detecting secrets and sensitive data in code repositories and CI/CD pipelines. It uses AI-powered detection and offers real-time alerts, remediation workflows, and compliance reporting. Free for individual developers, paid for teams."
+source_url: "https://www.gitguardian.com/"
+category: "Secrets Management"
+tags:
+  - "freemium"
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.gitguardian.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.gitguardian.com/>\n\n## Listed in\n\n- [Awesome Secrets Management](https://secrets-management.ever.works/item/gitguardian)\n"
+updated_at: "2026-12-07 16:53"

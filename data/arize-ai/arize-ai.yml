@@ -1,0 +1,12 @@
+name: "Arize AI"
+description: "Arize AI is an AI observability and LLM evaluation platform for monitoring models in production. It supports tracing, retrieval evaluation, and performance analytics. Pricing is enterprise paid."
+source_url: "https://arize.com/"
+category: "AI Governance"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "observability"
+icon_url: "https://icons.duckduckgo.com/ip3/arize.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://arize.com/>\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/arize-ai)\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/arize-ai)\n"
+updated_at: "2026-12-07 16:53"

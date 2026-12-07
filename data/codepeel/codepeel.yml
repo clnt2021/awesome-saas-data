@@ -1,0 +1,10 @@
+name: "CodePeel"
+description: "Automated code reviews for GitHub pull requests that catch bugs and open fix PRs. Free forever for unlimited public and private repositories (30 reviews/month)."
+source_url: "https://codepeel.io/"
+category: "AI Testing Tools"
+tags:
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/codepeel.io.ico"
+markdown: "## Overview\n\nCodePeel is an automated code review tool for GitHub pull requests. It catches bugs and opens fix PRs automatically.\n\n## Features\n\n- Automated code reviews for GitHub pull requests\n- Catches bugs automatically\n- Opens fix PRs\n- 30 reviews/month on free plan\n- Unlimited public and private repositories\n\n## Pricing\n\nFree forever for unlimited public and private repositories (30 reviews/month).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/codepeel)\n"
+updated_at: "2026-12-07 16:53"

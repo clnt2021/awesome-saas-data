@@ -1,0 +1,10 @@
+name: "SendStreak"
+description: "SendStreak is an email framework as a service that adds templates, automations, history, etc. to your own SMTP server (e.g., AWS, Maileroo, Gmail). It is free up to 100 emails per day with no time limit."
+source_url: "https://sendstreak.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/sendstreak.com.ico"
+markdown: "## Overview\n\nSendStreak is an email framework as a service that enhances your own SMTP server.\n\n## Key Features\n\n- Adds templates, automations, and history to your SMTP server\n- Works with AWS, Maileroo, Gmail, and other SMTP servers\n- Free up to 100 emails per day\n- No time limit\n\n## Pricing\n\nFree tier (100 emails/day). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/sendstreak)\n"
+updated_at: "2026-12-07 16:53"

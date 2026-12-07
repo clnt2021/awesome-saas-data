@@ -1,0 +1,10 @@
+name: "Leadfeeder"
+description: "Leadfeeder identifies companies visiting a website by tracking IP addresses and integrating with Google Analytics. It turns anonymous website traffic into actionable leads for sales teams. A freemium model and paid plans are available."
+source_url: "https://www.leadfeeder.com/"
+category: "Lead Generation"
+tags:
+  - "freemium"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.leadfeeder.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.leadfeeder.com/>\n\n## Listed in\n\n- [Awesome Lead Generation](https://lead-generation.ever.works/item/leadfeeder)\n"
+updated_at: "2026-12-07 16:53"

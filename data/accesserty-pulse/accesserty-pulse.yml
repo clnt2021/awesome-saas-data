@@ -1,0 +1,11 @@
+name: "Accesserty Pulse"
+description: "Accesserty Pulse monitors interaction signals and detectable accessibility risks on live websites. Free plans for everyone and 14-day Pro trial. It is a freemium, cloud-hosted accessibility monitoring service."
+source_url: "https://accesserty.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/accesserty.com.ico"
+markdown: "## Overview\n\nAccesserty Pulse monitors interaction signals and detectable accessibility risks on live websites.\n\n## Features\n\n- Accessibility risk monitoring on live websites\n- Free plans for everyone\n- 14-day Pro trial\n\n## Pricing\n\nFreemium. Free plans available with 14-day Pro trial.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/accesserty-pulse)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/accesserty-pulse)\n"
+updated_at: "2026-12-07 16:53"

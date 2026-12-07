@@ -1,0 +1,11 @@
+name: "TestGorilla"
+description: "TestGorilla is a pre-employment assessment platform for skills-based hiring. It offers cognitive, personality, and technical tests to screen candidates. Freemium and paid plans."
+source_url: "https://www.testgorilla.com/"
+category: "Applicant Tracking"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.testgorilla.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.testgorilla.com/>\n\n## Listed in\n\n- [Awesome Applicant Tracking](https://applicant-tracking.ever.works/item/testgorilla)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "slack-groups"
+description: "slack-groups is a Slack app for grouping users and channels, created by Pipedrive. It helps organize Slack workspace members and channels into groups, which can support incident coordination and communication. The project is open source and hosted on GitHub."
+source_url: "https://github.com/pipedrive/slack-groups"
+category: "Incident Management"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nslack-groups is a Slack app for grouping users and channels, created by Pipedrive.\n\n## Key Features\n\n- Slack app for grouping users and channels\n- Organize workspace members and channels into groups\n- Supports incident coordination and communication\n- Open-source project hosted on GitHub\n\n## Pricing\n\nFree and open-source. Source code available at https://github.com/pipedrive/slack-groups\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/slack-groups)\n"
+updated_at: "2026-12-07 16:53"

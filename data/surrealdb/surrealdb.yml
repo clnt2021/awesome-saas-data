@@ -1,0 +1,12 @@
+name: "SurrealDB"
+description: "Multi-model database with graph, document, and relational features plus built-in authentication and realtime queries. Can run embedded or as server with SDKs for multiple languages."
+source_url: "https://surrealdb.com/"
+category: "Backend-as-a-Service"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/surrealdb.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://surrealdb.com/>\n- Repository: <https://github.com/surrealdb/surrealdb>\n\nLicense: BSD-3-Clause.\n\n## Listed in\n\n- [Awesome Backend-as-a-Service](https://baas.ever.works/item/surrealdb)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Fivenines"
+description: "Fivenines provides Linux server monitoring with real-time dashboards and alerting - free forever for up to 5 monitored servers at 60-seconds interval. No credit card required. It is a free, cloud-hosted server monitoring service."
+source_url: "https://fivenines.io"
+category: "AI Testing Tools"
+tags:
+  - "free"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/fivenines.io.ico"
+markdown: "## Overview\n\nFivenines provides Linux server monitoring with real-time dashboards and alerting.\n\n## Features\n\n- Linux server monitoring\n- Real-time dashboards and alerting\n- Free forever for up to 5 monitored servers at 60-seconds interval\n- No credit card required\n\n## Pricing\n\nFree forever for up to 5 monitored servers.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/fivenines)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/fivenines)\n"
+updated_at: "2026-12-07 16:53"

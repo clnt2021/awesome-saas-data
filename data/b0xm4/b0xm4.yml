@@ -1,0 +1,11 @@
+name: "b0xM4"
+description: "Meridian-powered Solana DLMM screener. Real-time TVL, volume, organic score, smart wallet tracking, token safety, and fee/TVL yield ranking. 5 endpoints, $0.0001–0.0005 USDC/call. Payout on Solana."
+source_url: "https://b0xm4-solana-pulse.mulberry-boar.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+  - "solana"
+icon_url: "https://icons.duckduckgo.com/ip3/b0xm4-solana-pulse.mulberry-boar.workers.dev.ico"
+markdown: "## Overview\n\nb0xM4 is a Meridian-powered Solana DLMM (Dynamic Liquidity Market Maker) screener that provides real-time DeFi analytics including TVL, volume, organic scores, smart wallet tracking, token safety, and yield rankings.\n\n## Features\n\n- Real-time TVL tracking\n- Volume analytics\n- Organic score\n- Smart wallet tracking\n- Token safety analysis\n- Fee/TVL yield ranking\n- 5 API endpoints\n- Solana DLMM focus\n- Meridian-powered\n\n## Pricing\n\n- $0.0001–0.0005 USDC per call\n\n## Deployment\n\nCloud-hosted (Cloudflare Workers); payout on Solana\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/b0xm4)\n"
+updated_at: "2026-12-07 16:53"

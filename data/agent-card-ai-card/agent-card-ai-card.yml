@@ -1,0 +1,8 @@
+name: "Agent Card / AI Card"
+description: "Specification for machine-readable agent capability and policy metadata, enabling discovery and trust decisions."
+source_url: "https://a2a-protocol.org/latest/specification/#8-agent-discovery-the-agent-card"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/a2a-protocol.org.ico"
+markdown: "## Overview\n\nAgent Card / AI Card is a specification for machine-readable agent capability and policy metadata, enabling discovery and trust decisions between agents.\n\n## Features\n\n- Machine-readable agent capability metadata\n- Policy metadata for agents\n- Discovery and trust decisions\n- Part of the A2A protocol specification\n\n## Pricing\n\nOpen specification. Part of the A2A Protocol.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/agent-card-ai-card)\n"
+updated_at: "2026-12-07 16:53"

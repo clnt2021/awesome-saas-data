@@ -1,0 +1,11 @@
+name: "RustDesk"
+description: "Open-source remote desktop application for remote access and support. Self-hostable relay server option available. Licensed under GPLv3."
+source_url: "https://rustdesk.com/"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cross-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/rustdesk.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://rustdesk.com/>\n- Repository: <https://github.com/rustdesk/rustdesk>\n\nLicense: GPLv3.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/rustdesk)\n"
+updated_at: "2026-12-07 16:53"

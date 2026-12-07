@@ -1,0 +1,10 @@
+name: "@moltrust/x402"
+description: "Trust score middleware for x402 endpoints. One line: `app.use(requireScore({ minScore: 60 }))`. Extracts paying wallet from X-Payment header, looks up MolTrust trust score, blocks agents below threshold with 403 + registration link. Zero dependencies."
+source_url: "https://github.com/MoltyCel/moltrust-x402"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# @moltrust/x402\n\n## Overview\nTrust score middleware for x402 endpoints.\n\n## Features\n- One line: `app.use(requireScore({ minScore: 60 }))`\n- Extracts paying wallet from X-Payment header\n- Looks up MolTrust trust score\n- Blocks agents below threshold with 403 + registration link\n- Zero dependencies\n\n## Pricing\nFree and open source.\n\n## Deployment\nServer-side middleware.\n\n## Integrations\n- npm package: `@moltrust/x402`\n- GitHub: https://github.com/MoltyCel/moltrust-x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/moltrustx402)\n"
+updated_at: "2026-12-07 16:53"

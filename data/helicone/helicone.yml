@@ -1,0 +1,9 @@
+name: "Helicone"
+description: "Open-source LLM observability with request logging, cost tracking, caching, and rate limiting."
+source_url: "https://github.com/Helicone/helicone"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHelicone is an open-source LLM observability platform that provides request logging, cost tracking, caching, and rate limiting.\n\n## Features\n\n- Open-source LLM observability\n- Request logging\n- Cost tracking\n- Caching\n- Rate limiting\n\n## Pricing\n\nOpen source. Repository: https://github.com/Helicone/helicone\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/helicone)\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/helicone)\n"
+updated_at: "2026-12-07 16:53"

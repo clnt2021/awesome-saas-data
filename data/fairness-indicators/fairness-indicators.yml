@@ -1,0 +1,10 @@
+name: "Fairness Indicators"
+description: "A Python library for fairness evaluation of machine learning models, created by Google."
+source_url: "https://github.com/tensorflow/fairness-indicators"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFairness Indicators is a Python library for fairness evaluation of machine learning models. Part of the Fairness subsection.\n\n## Features\n\n- Fairness evaluation\n- TensorFlow integration\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Creator\n\nGoogle\n\n## Repository\n\nhttps://github.com/tensorflow/fairness-indicators\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/fairness-indicators)\n"
+updated_at: "2026-12-07 16:53"

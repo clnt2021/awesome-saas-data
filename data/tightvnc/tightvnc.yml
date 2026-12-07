@@ -1,0 +1,11 @@
+name: "TightVNC"
+description: "TightVNC is a free and open source remote desktop software based on VNC technology. It allows users to view and control remote computers over a network, with support for Windows, Linux, and other platforms. The software includes both server and client components."
+source_url: "https://www.tightvnc.com/"
+category: "RMM"
+tags:
+  - "open-source"
+  - "free"
+  - "cross-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tightvnc.com.ico"
+markdown: "## Overview\n\nTightVNC is a free, open source remote desktop application using VNC (Virtual Network Computing) technology for viewing and controlling remote computers.\n\n## Features\n\n- Remote desktop viewing and control\n- Cross-platform server and client (Windows, Linux)\n- File transfer\n- Built-in compression for low-bandwidth connections\n- HTTP access via Java applet\n- Password authentication\n\n## Pricing\n\nFree and open source software released under the GNU General Public License (GPL).\n\n## Repository\n\nhttps://github.com/TightVNC/tightvnc\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/tightvnc)\n"
+updated_at: "2026-12-07 16:53"

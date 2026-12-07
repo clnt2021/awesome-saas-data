@@ -1,0 +1,10 @@
+name: "ZeroTier"
+description: "FOSS managed virtual Ethernet as a service. Provides unlimited end-to-end encrypted networks with up to 25 clients on the free plan. Includes clients for desktop, mobile, and NAS, plus a web interface for configuring custom routing rules and approving new client nodes."
+source_url: "https://zerotier.com"
+category: "RMM"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/zerotier.com.ico"
+markdown: "## Overview\n\nZeroTier is a free and open-source managed virtual Ethernet service that creates end-to-end encrypted networks between devices.\n\n## Features\n\n- FOSS managed virtual Ethernet as a service\n- Unlimited end-to-end encrypted networks\n- Free plan: up to 25 clients\n- Clients for desktop, mobile, and NAS\n- Web interface for custom routing rules\n- Client node approval on private networks\n\n## Pricing\n\nFree plan includes unlimited networks with up to 25 clients. Paid plans available for larger deployments.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/zerotier)\n"
+updated_at: "2026-12-07 16:53"

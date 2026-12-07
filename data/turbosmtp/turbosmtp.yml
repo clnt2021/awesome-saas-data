@@ -1,0 +1,10 @@
+name: "turboSMTP"
+description: "turboSMTP is an SMTP relay service, free for 200 emails per day or 6,000 emails per month, free forever with no time limit or expiry. It includes web API, SPF/DKIM authentication, suppression management, 1 sending domain, 2 API keys, 2FA, ticket and chat support, and is GDPR compliant."
+source_url: "https://www.turbosmtp.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/www.turbosmtp.com.ico"
+markdown: "## Overview\n\nturboSMTP is an SMTP relay service.\n\n## Key Features\n\n- Free: 200 emails per day or 6,000 emails per month\n- Free forever, no time limit or expiry\n- Web API\n- SPF/DKIM authentication\n- Suppression management\n- 1 sending domain, 2 API keys\n- 2FA, ticket and chat support\n- GDPR compliant\n\n## Pricing\n\nFree tier (200 emails/day or 6,000/month). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/turbosmtp)\n"
+updated_at: "2026-12-07 16:53"

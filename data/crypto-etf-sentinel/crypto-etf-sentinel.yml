@@ -1,0 +1,11 @@
+name: "Crypto ETF Sentinel"
+description: "A US spot crypto ETF regulatory intelligence oracle. It curates 3,100+ SEC filings across 105 issuers and 34 cryptocurrencies, with approval-pipeline tracking, XBRL financials, POS AM operational data (sponsor fees, custodian, AP rosters), and fee-war monitoring. 22 routes priced $0.05–$1.00 USDC on Base mainnet via CDP facilitator."
+source_url: "https://cryptoetfsentinel.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/cryptoetfsentinel.com.ico"
+markdown: "## Overview\n\nCrypto ETF Sentinel is a US spot crypto ETF regulatory intelligence oracle that curates SEC filings and tracks approval pipelines across issuers and cryptocurrencies.\n\n## Pricing\n\n- 22 routes priced $0.05–$1.00 USDC on Base mainnet via CDP facilitator\n\n## Features\n\n- 3,100+ SEC filings across 105 issuers and 34 cryptocurrencies\n- Approval-pipeline tracking\n- XBRL financials\n- POS AM operational data (sponsor fees, custodian, AP rosters)\n- Fee-war monitoring\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n- Coinbase CDP facilitator\n\n## Documentation\n\nhttps://api.cryptoetfsentinel.com/docs\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/crypto-etf-sentinel)\n"
+updated_at: "2026-12-07 16:53"

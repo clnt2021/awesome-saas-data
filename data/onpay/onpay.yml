@@ -1,0 +1,10 @@
+name: "OnPay"
+description: "OnPay is an online payroll service for small businesses in the United States. It includes payroll tax filing, employee self-service, and integrations with accounting software. Pricing is a flat monthly base fee plus a per-employee fee."
+source_url: "https://www.onpay.com/"
+category: "Payroll"
+tags:
+  - "paid"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/www.onpay.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.onpay.com/>\n\n## Listed in\n\n- [Awesome Payroll](https://payroll.ever.works/item/onpay)\n"
+updated_at: "2026-12-07 16:53"

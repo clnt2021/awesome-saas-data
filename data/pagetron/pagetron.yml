@@ -1,0 +1,11 @@
+name: "Pagetron"
+description: "Status page generator based on Prometheus, designed to be deployed to Kubernetes clusters."
+source_url: "https://github.com/agrrh/pagetron"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPagetron is a status page generator based on Prometheus.\n\n## Features\n\n- Prometheus-based status page generation\n- Designed for Kubernetes cluster deployment\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/agrrh/pagetron\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/pagetron)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "StatusRay"
+description: "Status Pages (Public & Private) with built-in Website Monitoring."
+source_url: "https://statusray.com"
+category: "Uptime Monitoring"
+tags:
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/statusray.com.ico"
+markdown: "## Overview\n\nStatusRay provides public and private status pages with built-in website monitoring.\n\n## Features\n\n- Public and private status pages\n- Website monitoring\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://statusray.com\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/statusray)\n"
+updated_at: "2026-12-07 16:53"

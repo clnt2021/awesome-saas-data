@@ -1,0 +1,9 @@
+name: "eurc402"
+description: "EURC-priced, EU-sovereign compliance data for autonomous agents. EU VAT validation (VIES, all 27 member states) and pan-EU company data across 7 official registers, normalized to one JSON schema with per-record provenance + open-data licence. Priced and settled in EURC (primary) or USDC on Base via the CDP facilitator."
+source_url: "https://eurc402.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/eurc402.com.ico"
+markdown: "## Overview\n\neurc402 provides EURC-priced, EU-sovereign compliance data for autonomous agents.\n\n## Features\n\n- EU VAT validation (VIES, all 27 member states)\n- Pan-EU company data across 7 official registers\n- Normalized to one JSON schema with per-record provenance + open-data licence\n- Country auto-detected from the id\n- Priced and settled in EURC (primary) or USDC on Base via the CDP facilitator\n- No API keys, no signup\n\n## Pricing\n\n- €0.01–0.02 per call\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/eurc402)\n"
+updated_at: "2026-12-07 16:53"

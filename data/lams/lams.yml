@@ -1,0 +1,10 @@
+name: "LAMS"
+description: "LAMS (Learning Activity Management System) is an open-source learning design and activity sequencing tool for education. It enables teachers to create, manage, and deliver collaborative online learning activities. Released under the GNU General Public License (GPL), it supports self-hosted deployment."
+source_url: "https://www.lamsfoundation.org/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.lamsfoundation.org.ico"
+markdown: "## Overview\n\nLAMS (Learning Activity Management System) is an open-source learning design tool that enables educators to create, manage, and deliver sequences of collaborative online learning activities.\n\n## Features\n\n- Open-source under the GNU General Public License (GPL)\n- Visual learning design interface\n- Activity sequencing and branching\n- Collaborative learning tools\n- Content repository\n- Learner tracking and monitoring\n- Self-hosted deployment\n- Integration with other LMS platforms via LTI\n- Multilingual support\n\n## Pricing\n\nFree and open-source under the GPL license. Self-hosted with no licensing fees.\n\n## Repository\n\nSource code available from the LAMS Foundation.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/lams)\n"
+updated_at: "2026-12-07 16:53"

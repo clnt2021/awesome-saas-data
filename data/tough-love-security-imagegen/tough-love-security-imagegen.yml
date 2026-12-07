@@ -1,0 +1,10 @@
+name: "TOUGH LOVE SECURITY ImageGen"
+description: "Pay-per-image AI generation powered by Cloudflare Workers AI (Stable Diffusion XL Lightning + Flux-1-Schnell). Three tiers: $0.50 single, $1.99 12-pack, $7.99 100-bundle. Stripe Checkout for humans, x402 for agents at $0.04/image."
+source_url: "https://toughlovesec.win/imagegen"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+icon_url: "https://icons.duckduckgo.com/ip3/toughlovesec.win.ico"
+markdown: "## Overview\n\nTOUGH LOVE SECURITY ImageGen provides pay-per-image AI generation powered by Cloudflare Workers AI.\n\n## Models\n\n- Stable Diffusion XL Lightning\n- Flux-1-Schnell\n\n## Pricing\n\n- $0.50 single image\n- $1.99 12-pack\n- $7.99 100-bundle\n- Stripe Checkout for humans\n- x402 for agents at $0.04/image\n\n## Deployment\n\nCloud-based via Cloudflare Workers AI.\n\n## Features\n\nNo accounts, no expiring credits.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/tough-love-security-imagegen)\n"
+updated_at: "2026-12-07 16:53"

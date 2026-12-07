@@ -1,0 +1,9 @@
+name: "lil'bots"
+description: "A platform to write and run scripts online utilizing free built-in APIs like OpenAI, Anthropic, Firecrawl and others. It is great for building AI agents and internal tooling, and supports sharing with a team. The free tier includes full access to APIs, an AI coding assistant, and 10,000 execution credits per month."
+source_url: "https://lilbots.dev/"
+category: "Internal Tools"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/lilbots.dev.ico"
+markdown: "## Overview\n\nlil'bots lets users write and run scripts online using free built-in APIs such as OpenAI, Anthropic, and Firecrawl. It is aimed at building AI agents and internal tooling, with team sharing capabilities.\n\n## Features\n\n- Write and run scripts online\n- Free built-in APIs including OpenAI, Anthropic, Firecrawl\n- AI coding assistant\n- Team sharing\n- Suitable for AI agents and internal tooling\n\n## Pricing\n\nFree tier includes full access to APIs, AI coding assistant, and 10,000 execution credits per month.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/lilbots)\n"
+updated_at: "2026-12-07 16:53"

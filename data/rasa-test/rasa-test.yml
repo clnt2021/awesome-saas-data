@@ -1,0 +1,10 @@
+name: "Rasa Test"
+description: "Open-source testing framework for Rasa conversational AI with story testing for dialogue flows, NLU evaluation pipelines, and end-to-end conversation testing. Licensed under Apache 2.0."
+source_url: "https://rasa.com/docs/rasa/testing-your-assistant"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/rasa.com.ico"
+markdown: "## Overview\n\nRasa Test is an open-source testing framework for Rasa conversational AI assistants.\n\n## Features\n\n- Story testing for dialogue flows\n- NLU evaluation pipelines\n- End-to-end conversation testing\n- Interactive learning\n- Model comparison\n\n## Pricing\n\nFree and open-source under the Apache 2.0 license.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/rasa-test)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "x402 Trust Oracle"
+description: "Pre-trade trust check for autonomous trading agents before paying market data, oracle, price signal, funding data, or execution-input endpoints. Endpoint https://api.x402oracle.com/v1/trade-check, route /v1/trade-check. Price: $0.002 / 2000 atomic USDC on Base mainnet eip155:8453."
+source_url: "https://x402oracle.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+icon_url: "https://icons.duckduckgo.com/ip3/x402oracle.com.ico"
+markdown: "## Overview\n\nx402 Trust Oracle provides pre-trade trust check for autonomous trading agents before paying market data, oracle, price signal, funding data, or execution-input endpoints.\n\n## Endpoint\n\nhttps://api.x402oracle.com/v1/trade-check, route /v1/trade-check\n\n## Deployment\n\nCloud-based on Base mainnet eip155:8453 via x402 USDC.\n\n## Pricing\n\n$0.002 / 2000 atomic USDC. Asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913. PayTo: 0x2DF1AEc598a104Fc15E80C0B60e50C497559A980.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-trust-oracle)\n"
+updated_at: "2026-12-07 16:53"

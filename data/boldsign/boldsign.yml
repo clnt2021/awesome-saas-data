@@ -1,0 +1,11 @@
+name: "BoldSign"
+description: "BoldSign is an e-signature API and SaaS platform for developers and businesses. It provides document embedding, signing workflows, and SDKs for multiple programming languages. Freemium and paid tiers."
+source_url: "https://www.boldsign.com/"
+category: "E-Signature"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.boldsign.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.boldsign.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/boldsign)\n"
+updated_at: "2026-12-07 16:53"

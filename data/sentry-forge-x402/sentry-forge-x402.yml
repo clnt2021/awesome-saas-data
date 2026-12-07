@@ -1,0 +1,11 @@
+name: "Sentry Forge x402"
+description: "Consumer-debt dispute pack generator. One paid call returns an 8-file pack: collector dispute letter, original-creditor dispute, CFPB complaints (collector + creditor), credit-bureau disputes, court-records search guide, action checklist, and evidence inventory. Validated against real FDCPA/FCRA cases. $0.50 USDC per call on Base mainnet."
+source_url: "https://sentry-forge-x402.fly.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/sentry-forge-x402.fly.dev.ico"
+markdown: "## Overview\n\nSentry Forge x402 generates consumer-debt dispute packs via a single x402-paid call on Base mainnet.\n\n## Features\n\n- 8-file dispute pack per call\n- Collector dispute letter\n- Original-creditor dispute letter\n- CFPB complaints (collector + creditor)\n- Credit-bureau disputes\n- Court-records search guide\n- Action checklist\n- Evidence inventory\n- Validated against real FDCPA/FCRA cases\n\n## Pricing\n\n$0.50 USDC per call on Base mainnet.\n\n## Deployment\n\nCloud-hosted API. Source: https://github.com/bshelby88/sentry-forge-x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/sentry-forge-x402)\n"
+updated_at: "2026-12-07 16:53"

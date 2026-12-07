@@ -1,0 +1,10 @@
+name: "Carbon"
+description: "Carbon is an open-source manufacturing ERP, MES and QMS platform offering quoting, MRP, inventory, shop floor management, quality control, and lot/serial traceability on a single Postgres schema with a REST API and MCP server. It can be self-hosted or used via Carbon Cloud."
+source_url: "https://carbonerp.com/"
+category: "ERP"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/carbonerp.com.ico"
+markdown: "## Overview\n\nCarbon is an open-source manufacturing ERP, MES and QMS platform. It provides quoting, MRP, inventory, shop floor management, quality control, and lot/serial traceability on one Postgres schema, with a REST API and MCP server.\n\n## Features\n\n- Open-source manufacturing ERP\n- MES (Manufacturing Execution System)\n- QMS (Quality Management System)\n- Quoting and MRP\n- Inventory management\n- Shop floor management\n- Quality and lot/serial traceability\n- REST API and MCP server\n- Single Postgres schema\n- Self-host or use Carbon Cloud\n\n## Pricing\n\nOpen-source; self-hosted option available. Carbon Cloud is a hosted service (pricing on website).\n\n## Repository\n\nhttps://github.com/carbon-erp/carbon\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/carbon)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Geolocated.io"
+description: "IP Geolocation API with multi-continent servers, offering a free plan with 2,000 requests per day."
+source_url: "https://geolocated.io/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/geolocated.io.ico"
+markdown: "## Overview\n\nGeolocated.io is an IP Geolocation API with multi-continent servers.\n\n## Features\n\n- IP geolocation API\n- Multi-continent servers\n- Free plan: 2,000 requests per day\n\n## Pricing\n\nFree plan with 2,000 requests per day.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/geolocatedio)\n"
+updated_at: "2026-12-07 16:53"

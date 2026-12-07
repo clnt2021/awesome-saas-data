@@ -1,0 +1,10 @@
+name: "LOFO Importance"
+description: "A Python library for Leave-One-Feature-Out feature importance calculation, providing a robust method for feature selection in machine learning models."
+source_url: "https://github.com/aerdem4/lofo-importance"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLOFO Importance is a Python library for Leave-One-Feature-Out feature importance calculation.\n\n## Features\n\n- Leave-One-Feature-Out importance\n- Feature selection\n- Robust feature evaluation\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/lofo-importance-python)\n"
+updated_at: "2026-12-07 16:53"

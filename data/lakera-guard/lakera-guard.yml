@@ -1,0 +1,9 @@
+name: "Lakera Guard"
+description: "Real-time API for detecting prompt injections, data leakage, toxic content, and other LLM security threats."
+source_url: "https://www.lakera.ai/"
+category: "AI Governance"
+tags:
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.lakera.ai.ico"
+markdown: "## Overview\n\nLakera Guard is a real-time API for LLM security threat detection.\n\n## Features\n\n- Detects prompt injections\n- Detects data leakage\n- Detects toxic content\n- Real-time API\n- LLM security threats\n\n## Deployment\n\nHosted (cloud)\n\n## Pricing\n\nPaid (API-based)\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/lakera-guard)\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/lakera-guard)\n"
+updated_at: "2026-12-07 16:53"

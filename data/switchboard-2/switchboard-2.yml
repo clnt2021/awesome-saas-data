@@ -1,0 +1,8 @@
+name: "Switchboard"
+description: "Asynchronous collaboration tool designed to facilitate creative and interactive team collaboration in shared virtual workspaces. Offers interactive rooms that save work between sessions, blending synchronous and asynchronous workflows for distributed teams."
+source_url: "https://www.switchboard.co"
+category: "Remote Team Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.switchboard.co.ico"
+markdown: "## Overview\n\nSwitchboard is an asynchronous collaboration tool designed to facilitate creative and interactive team collaboration in shared virtual workspaces. It offers interactive virtual rooms that mimic real-world team spaces, blending synchronous and asynchronous work to adapt to different team dynamics and workflows.\n\n## Standout Features\n\n- Interactive workspaces for team collaboration\n- Persistent rooms that save work between sessions\n- Built-in tools for creative collaboration\n- Support for multiple file types and applications within rooms\n- Ability to organize work by project, team, or topic\n- Asynchronous-friendly design with persistent context\n\n## Integrations\n\nGoogle Drive, Dropbox, Figma, Miro, Slack, Trello, Jira, Zoom, Asana\n\n## Pricing\n\n| Plan | Price | Details |\n|------|-------|---------|\n| Custom | From $12/user/month | Billed annually |\n\nTrial not publicly available; pricing available via sales team.\n"
+updated_at: "2026-12-07 16:53"

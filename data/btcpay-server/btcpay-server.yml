@@ -1,0 +1,10 @@
+name: "BTCPay Server"
+description: "BTCPay Server is a free, open-source, self-hosted Bitcoin payment processor that lets merchants accept Bitcoin payments directly with no fees, middlemen, or KYC. Written in C#, it supports point-of-sale integration, invoicing, and Lightning Network payments for retail and restaurant use. Pricing model: free and open source (MIT License)."
+source_url: "https://btcpay.org/"
+category: "POS Systems"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/btcpay.org.ico"
+markdown: "## Overview\n\nBTCPay Server is a free, open-source, self-hosted cryptocurrency payment processor. It is self-hosted, meaning users run their own instance and retain full control of funds and data without relying on third-party processors.\n\n## Features\n\n- Self-hosted Bitcoin payment processing with no transaction fees\n- No middlemen, no KYC requirements\n- Point-of-sale (POS) interface for retail and restaurant checkout\n- Invoice generation and payment requests\n- Lightning Network support for fast, low-cost Bitcoin payments\n- Multiple store support with separate wallets and settings\n- API and webhooks for integration with e-commerce platforms\n- Native desktop and mobile apps (BTCPay Desktop, BTCPay Mobile)\n- Two-factor authentication and role-based access control\n\n## Pricing\n\nFree and open source under the MIT License. Self-hosting costs depend on the user's own infrastructure.\n\n## Deployment\n\nSelf-hosted.\n\n## Repository\n\nhttps://github.com/btcpayserver/btcpayserver\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/btcpay-server)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "TinyPNG"
+description: "API to compress and resize PNG and JPEG images. Offers 500 compressions for free each month."
+source_url: "https://tinypng.com"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/tinypng.com.ico"
+markdown: "## Overview\n\nTinyPNG provides an API to compress and resize PNG and JPEG images.\n\n## Features\n\n- PNG and JPEG compression\n- Image resizing\n- API access\n\n## Pricing\n\nFree tier includes 500 compressions per month.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/tinypng)\n"
+updated_at: "2026-12-07 16:53"

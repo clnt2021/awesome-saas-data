@@ -1,0 +1,9 @@
+name: "Google Sheets"
+description: "Spreadsheet application that can be used to track contacts, leads, and deals. Free forever with no contact limits, though requires manual setup and configuration to function as a CRM. CRM templates are available to get started quickly."
+source_url: "https://sheets.google.com"
+category: "CRM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/sheets.google.com.ico"
+markdown: "## Overview\n\nGoogle Sheets is a free online spreadsheet application that can be adapted as a lightweight CRM for tracking contacts, leads, and sales pipelines. It requires manual setup and configuration but offers flexibility for custom CRM structures.\n\n## Features\n\n- Free forever with no contact or record limits\n- Real-time collaboration with multiple users\n- Customizable columns and data validation\n- Filtering, sorting, and conditional formatting\n- CRM templates available for lead and contact tracking\n- Integration with Google Workspace ecosystem\n- Zapier integration for connecting to other CRMs and tools\n\n## Pricing\n\n- Free for personal use with a Google account\n- Google Workspace paid plans start at $6/user/month for business features\n\n## Deployment\n\nCloud-hosted SaaS with web, Android, and iOS applications.\n"
+updated_at: "2026-12-07 16:53"

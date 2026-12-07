@@ -1,0 +1,10 @@
+name: "TestChimp"
+description: "QA platform with an MCP server and CLI (@testchimp/cli) that lets coding agents read and update test scenarios, coverage and API operation data, with plans and Playwright tests kept in your Git repo."
+source_url: "https://testchimp.io/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/testchimp.io.ico"
+markdown: "# TestChimp\n\n## Overview\n\nTestChimp is a QA platform with an MCP server and CLI (@testchimp/cli) that lets coding agents read and update test scenarios, coverage and API operation data, with plans and Playwright tests kept in your Git repo.\n\n## Features\n\n- MCP server and CLI for QA\n- Test scenario management\n- Coverage tracking\n- API operation data\n- Playwright tests in Git repo\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/testchimp)\n"
+updated_at: "2026-12-07 16:53"

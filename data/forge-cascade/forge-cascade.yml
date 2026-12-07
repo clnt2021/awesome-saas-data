@@ -1,0 +1,11 @@
+name: "Forge Cascade"
+description: "Experimental institutional memory and knowledge graph platform exposing x402 discovery metadata, payment OpenAPI docs, MCP, and A2A surfaces for Base USDC agent-commerce workflows."
+source_url: "https://forgecascade.org/"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/forgecascade.org.ico"
+markdown: "## Overview\n\nForge Cascade is an experimental institutional memory and knowledge graph platform exposing x402 discovery metadata, payment OpenAPI docs, MCP, and A2A surfaces for Base USDC agent-commerce workflows.\n\n## Features\n\n- x402 discovery metadata\n- Payment OpenAPI docs\n- MCP (Model Context Protocol) support\n- A2A (Agent-to-Agent) surfaces\n- Base USDC agent-commerce workflows\n\n## Pricing\n\nNot specified - experimental platform.\n\n## Integrations\n\n- x402 discovery: `https://forgecascade.org/.well-known/x402`\n- Payment OpenAPI: `https://forgecascade.org/openapi.payments.json`\n- Agent card: `https://forgecascade.org/.well-known/agent-card.json`\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/forge-cascade)\n"
+updated_at: "2026-12-07 16:53"

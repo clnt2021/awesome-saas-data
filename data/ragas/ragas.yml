@@ -1,0 +1,9 @@
+name: "Ragas"
+description: "Evaluation framework for RAG pipelines using LLM judges."
+source_url: "https://github.com/vibrantlabsai/ragas"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Ragas\n\n## Overview\n\nRagas is an evaluation framework for RAG pipelines using LLM judges.\n\n## Features\n\n- RAG pipeline evaluation\n- LLM judge-based evaluation\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/ragas)\n"
+updated_at: "2026-12-07 16:53"

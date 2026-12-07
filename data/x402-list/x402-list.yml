@@ -1,0 +1,10 @@
+name: "x402 List"
+description: "Agent-first directory of x402 API services with live uptime monitoring and machine-readable discovery for AI agents. Provides JSON API, OpenAPI 3.1, llms.txt. Per-service endpoints, pricing, response time, and uptime charts."
+source_url: "https://x402-list.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-list.com.ico"
+markdown: "## Overview\n\nx402 List is an agent-first directory of x402 API services with live uptime monitoring and machine-readable discovery for AI agents.\n\n## Features\n\n- Live uptime monitoring\n- Machine-readable discovery for AI agents\n- JSON API\n- OpenAPI 3.1\n- llms.txt\n- Per-service endpoints, pricing, response time, and uptime charts\n\n## Pricing\n\nFree directory service.\n\n## Deployment\n\nCloud-hosted at x402-list.com\n\n## Links\n\n- [API](https://x402-list.com/api/v1/services)\n- [OpenAPI](https://x402-list.com/api/v1/openapi.json)\n- [llms.txt](https://x402-list.com/llms.txt)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-list)\n"
+updated_at: "2026-12-07 16:53"

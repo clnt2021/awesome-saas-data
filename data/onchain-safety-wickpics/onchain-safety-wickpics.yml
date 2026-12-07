@@ -1,0 +1,12 @@
+name: "Onchain Safety (wickpics)"
+description: "A multi-chain token-safety service for AI agents offering rug/honeypot verdicts (0–100 score with evidence), fresh-pool rug radar, size-aware exit-safety, wallet drainer-approval and reputation scans, and an AI-incident/vendor-risk lookup covering 3,300+ documented incidents. Supports PulseChain and Monad. Priced at $0.05–$1.00 USDC per call on Base with self-hosted settlement; no signup required."
+source_url: "https://onchain.wick.pics/agents"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/onchain.wick.pics.ico"
+markdown: "## Overview\n\nOnchain Safety (wickpics) provides multi-chain token safety analysis for autonomous AI agents, including rug and honeypot detection, fresh-pool radar, exit-safety assessment, and vendor-risk lookup.\n\n## Pricing\n\n- $0.05–$1.00 USDC per call on Base\n\n## Features\n\n- Rug/honeypot verdicts (0–100 score + evidence)\n- Fresh-pool rug radar\n- Size-aware exit-safety\n- Wallet drainer-approval and reputation scans\n- AI-incident/vendor-risk lookup (3,300+ documented incidents)\n- Covers PulseChain and Monad\n- Self-hosted settlement\n- No signup required\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n- Self-hosted settlement option\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/onchain-safety-wickpics)\n"
+updated_at: "2026-12-07 16:53"

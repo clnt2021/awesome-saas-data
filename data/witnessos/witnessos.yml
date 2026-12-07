@@ -1,0 +1,10 @@
+name: "WitnessOS"
+description: "Runtime governance layer producing evidence-grade receipts for every agent action, with policy evaluation before execution and a tamper-evident audit chain."
+source_url: "https://github.com/narko4u/witnessos"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWitnessOS is a runtime governance layer for agent actions.\n\n## Features\n\n- Evidence-grade receipts for every agent action\n- Policy evaluation before execution\n- Tamper-evident audit chain\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nNot specified\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/witnessos)\n"
+updated_at: "2026-12-07 16:53"

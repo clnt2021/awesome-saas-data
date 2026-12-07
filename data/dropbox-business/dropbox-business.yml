@@ -1,0 +1,9 @@
+name: "Dropbox Business"
+description: "Dropbox Business is a cloud storage and file sharing platform with document management features including versioning, eSignature, and audit logs. It offers secure file storage and sharing with link expiration and integrates with popular office suites. Business plans start at $16.58/month for a single user or $15/user/mo for 3+ users."
+source_url: "https://www.dropbox.com/business"
+category: "Document Management"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.dropbox.com.ico"
+markdown: "## Overview\n\nDropbox Business is a cloud storage service that also serves as a lightweight document management solution. It offers versioning for collaboration, eSignature, and audit logs as document management features.\n\n## Features\n\n- User-friendly interface\n- Seamless integration with popular office suites\n- Secure file storage and sharing\n- Link expiration\n- Versioning for collaboration\n- eSignature\n- Audit logs\n- Zapier integration for workflow automation\n\n## Pricing\n\n- Free plan available for personal use\n- Business plans start at $16.58/month (annual billing) for a single user\n- $15/user/mo for 3+ users\n\n## Deployment\n\nCloud-based platform.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/dropbox-business)\n"
+updated_at: "2026-12-07 16:53"

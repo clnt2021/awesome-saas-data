@@ -1,0 +1,11 @@
+name: "@countersign/x402"
+description: "Spend governance for agents that pay over x402: parse the 402 challenge, check it against a spend policy pre-flight (per-tx/daily caps, allowlists, decoy-resistant asset pinning), pay only on allow — backed by a sub-second kill switch and a signed hash-chained audit ledger. Also exposed as an MCP tool (`countersign_guard_x402`)."
+source_url: "https://github.com/countersign-network/packages"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# @countersign/x402\n\n## Overview\nSpend governance for agents that pay over x402.\n\n## Features\n- Parse the 402 challenge\n- Check against spend policy pre-flight\n- Per-tx/daily caps\n- Allowlists\n- Decoy-resistant asset pinning\n- Pay only on allow\n- Sub-second kill switch\n- Signed hash-chained audit ledger\n- MCP tool: `countersign_guard_x402`\n\n## Pricing\nFree and open source.\n\n## Deployment\nClient-side SDK, no server deployment required.\n\n## Integrations\n- npm package: `@countersign/x402`\n- GitHub: https://github.com/countersign-network/packages\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/countersignx402)\n"
+updated_at: "2026-12-07 16:53"

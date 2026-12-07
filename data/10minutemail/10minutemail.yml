@@ -1,0 +1,10 @@
+name: "10minutemail"
+description: "10minutemail is a free, temporary email service for testing purposes, providing disposable email addresses that expire after 10 minutes."
+source_url: "https://10minutemail.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "testing"
+icon_url: "https://icons.duckduckgo.com/ip3/10minutemail.com.ico"
+markdown: "## Overview\n\n10minutemail provides free, temporary email addresses for testing signup flows and other development scenarios.\n\n## Key Features\n\n- Free temporary email addresses\n- Addresses expire after 10 minutes\n- No registration required\n- Ideal for testing email functionality without creating real accounts\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/ten-minutemail)\n"
+updated_at: "2026-12-07 16:53"

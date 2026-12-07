@@ -1,0 +1,10 @@
+name: "HaloPSA"
+description: "All-in-one PSA software for managed service providers."
+source_url: "https://www.usehalo.com/managed-services"
+category: "RMM"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.usehalo.com.ico"
+markdown: "## Overview\n\nHaloPSA is all-in-one PSA software for managed service providers.\n\n## Features\n\n- PSA (Professional Services Automation)\n- Help desk\n- Ticketing\n- Asset management\n- Contract management\n- Billing\n- API integrations\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/halopsa)\n"
+updated_at: "2026-12-07 16:53"

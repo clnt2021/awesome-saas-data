@@ -1,0 +1,11 @@
+name: "GarageHQ"
+description: "Geo-distributed, S3-compatible storage service that can fulfill many needs. Self-hosted, open-source project licensed under AGPL-3.0, built with Docker and Rust."
+source_url: "https://garagehq.de/"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/garagehq.de.ico"
+markdown: "## Overview\n\nGarageHQ is a geo-distributed, S3-compatible storage service designed to fulfill many storage needs. It provides an S3-compatible interface for storing and retrieving objects across distributed nodes.\n\n## Deployment\n\nSelf-hosted via Docker. Built with Rust.\n\n## License\n\nAGPL-3.0 License. Source code available on GitHub.\n\n## Features\n\n- Geo-distributed storage\n- S3-compatible API\n- Docker deployment\n- Rust-based implementation\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/garagehq)\n"
+updated_at: "2026-12-07 16:53"

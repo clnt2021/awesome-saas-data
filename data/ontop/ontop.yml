@@ -1,0 +1,10 @@
+name: "Ontop"
+description: "Ontop is a contractor payment and global payroll platform for companies hiring international freelancers and employees. It offers local currency payouts, tax compliance, and contractor onboarding. Pricing is per contractor or employee per month."
+source_url: "https://www.ontop.com/"
+category: "Payroll"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ontop.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.ontop.com/>\n\n## Listed in\n\n- [Awesome Payroll](https://payroll.ever.works/item/ontop)\n"
+updated_at: "2026-12-07 16:53"

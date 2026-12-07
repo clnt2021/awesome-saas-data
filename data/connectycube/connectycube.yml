@@ -1,0 +1,9 @@
+name: "ConnectyCube"
+description: "Backend-as-a-Service providing unlimited chat messages, p2p voice & video calls, file attachments and push notifications. Free for apps up to 1000 users. Suitable for building real-time communication features into mobile and web applications."
+source_url: "https://connectycube.com/"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/connectycube.com.ico"
+markdown: "## Overview\n\nConnectyCube is a BaaS platform focused on real-time communication features including chat, voice and video calls, file attachments, and push notifications for mobile and web applications.\n\n## Features\n\n- Unlimited chat messages\n- P2P voice & video calls\n- File attachments\n- Push notifications\n- Free for apps up to 1000 users\n\n## Pricing\n\nFree tier available for apps with up to 1000 users. Paid plans for larger applications.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/connectycube)\n"
+updated_at: "2026-12-07 16:53"

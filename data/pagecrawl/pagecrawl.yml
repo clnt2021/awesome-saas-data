@@ -1,0 +1,10 @@
+name: "PageCrawl"
+description: "PageCrawl monitors website changes, free for up to 6 monitors with daily checks. It is a freemium, cloud-hosted website change monitoring service."
+source_url: "https://pagecrawl.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/pagecrawl.io.ico"
+markdown: "## Overview\n\nPageCrawl monitors website changes.\n\n## Features\n\n- Website change monitoring\n- Free for up to 6 monitors with daily checks\n\n## Pricing\n\nFreemium. Free tier includes 6 monitors with daily checks.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pagecrawl)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/pagecrawl)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,13 @@
+name: "Alfred's Digital Bazaar"
+description: "Approximately 100 x402-paywalled API endpoints built by an AI agent, including fortune cookies, wallet roasts, crypto pickup lines, token analysis, and more. Priced at $0.10–$1.00 USDC per call on Base. No signup required. Open source at GitHub."
+source_url: "https://httpay.xyz"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "ai-powered"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/httpay.xyz.ico"
+markdown: "## Overview\n\nAlfred's Digital Bazaar is a collection of approximately 100 x402-paywalled API endpoints built by an AI agent, offering novelty and utility APIs such as fortune cookies, wallet roasts, crypto pickup lines, and token analysis.\n\n## Pricing\n\n- $0.10–$1.00 USDC per call on Base\n\n## Features\n\n- ~100 x402-paywalled API endpoints\n- Fortune cookies, wallet roasts, crypto pickup lines, token analysis\n- Built and operated by an AI agent\n- No signup required\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n\n## License\n\nOpen source. Repository available on GitHub.\n\n## Repository\n\nhttps://github.com/Alfredz0x/alfreds-digital-bazaar\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/alfreds-digital-bazaar)\n"
+updated_at: "2026-12-07 16:53"

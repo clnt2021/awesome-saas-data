@@ -1,0 +1,11 @@
+name: "OneUptime"
+description: "OneUptime is a complete open-source observability platform that includes incident management, on-call rotations, log analysis, performance tracking, and more. It provides an all-in-one open-source alternative for incident response and monitoring. The project is hosted on GitHub."
+source_url: "https://github.com/OneUptime/oneuptime"
+category: "Incident Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "observability"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOneUptime is a complete open-source observability platform that includes incident management, on-call rotations, log analysis, performance tracking, and more.\n\n## Key Features\n\n- Incident management\n- On-call rotations and scheduling\n- Log analysis\n- Performance tracking\n- All-in-one open-source observability platform\n- Self-hostable\n\n## Pricing\n\nFree and open-source. Source code and repository available at https://github.com/OneUptime/oneuptime\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/oneuptime)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "AgenticTotem Web Extractor"
+description: "Web content extraction API that sends URLs plus a JSON Schema and returns clean, structured data. Powered by AI, paid per use with no keys or accounts required."
+source_url: "https://agentictotem.com/docs/web-extractor"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/agentictotem.com.ico"
+markdown: "## Overview\n\nAgenticTotem Web Extractor sends URLs plus a JSON Schema and returns clean, structured data back. It is powered by AI and paid per use — no keys, no accounts required.\n\n## Features\n\n- Send URLs + JSON Schema\n- Returns clean, structured data\n- AI-powered extraction\n- Paid per use\n- No keys, no accounts\n- x402 payment integration\n\n## Integration\n\nMCP server at https://agentictotem.com/mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentictotem-web-extractor)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,8 @@
+name: "TeamGantt"
+description: "Project management tool focused on clean, visual Gantt charts for teams that plan and manage work primarily through timelines with intuitive drag-and-drop scheduling."
+source_url: "https://teamgantt.com"
+category: "Remote Team Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/teamgantt.com.ico"
+markdown: "## Overview\n\nTeamGantt is a project management tool designed for teams that plan and manage work primarily through timelines. Its core strength lies in clean, visual Gantt charts that make it easy to map tasks, dependencies, milestones, and deadlines.\n\n## Features\n\n- Visual Gantt charts with drag-and-drop timeline controls\n- Automatic dependency updates when timelines shift\n- Task dependencies and milestone tracking\n- Basic task collaboration: comments, file attachments, and assignees\n- Workload views to see who is over- or under-allocated\n- Schedule balancing for small teams\n- Intuitive, accessible project planning\n\n## Platform Support\n\n- Web-based\n- iOS\n- Android\n\n## Ideal For\n\nTeams that rely heavily on Gantt charts for project planning and timeline visibility, valuing clarity and simplicity in scheduling over deep workflows, automation, or financial management.\n\n## Pricing\n\nContact vendor for pricing details.\n"
+updated_at: "2026-12-07 16:53"

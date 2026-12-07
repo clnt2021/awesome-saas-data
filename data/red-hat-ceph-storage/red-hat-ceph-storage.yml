@@ -1,0 +1,11 @@
+name: "Red Hat Ceph Storage"
+description: "Red Hat Ceph Storage is a scalable, open-source software-defined storage platform designed for high-performance data storage. It offers robust data protection, seamless integration, and cost-efficiency for managing vast amounts of data across diverse environments."
+source_url: "https://www.redhat.com/en/technologies/storage/ceph"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.redhat.com.ico"
+markdown: "## Overview\n\nRed Hat Ceph Storage is an enterprise-grade, open-source storage platform based on Ceph. It delivers scalable, high-performance storage with integrated object, block, and file capabilities.\n\n## Key Features\n\n- Seamless integration\n- Robust data protection\n- Cost-efficiency\n- Multi-environment support\n- Scalable architecture\n\n## License\n\nOpen source (Ceph is released under the GNU LGPL v2.1 license).\n\n## Deployment\n\nRed Hat Ceph Storage can be deployed on-premises, in private clouds, and in hybrid environments.\n\n## Pricing\n\nPricing is subscription-based through Red Hat; contact Red Hat for details.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/red-hat-ceph-storage)\n"
+updated_at: "2026-12-07 16:53"

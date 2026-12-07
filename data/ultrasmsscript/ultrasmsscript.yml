@@ -1,0 +1,11 @@
+name: "UltraSMSScript"
+description: "UltraSMSScript is web-based group text and SMS marketing campaign software that can be self-hosted on your own server with a one-time license fee, or used via monthly hosted plans. It is gateway-agnostic, allowing you to connect your own SMS provider (e.g., Twilio) with your own API keys and pay wholesale per message. Key features include longcodes, keyword management, API integration, MMS support, personalized messages, reporting and analytics, SMS templates, and message history."
+source_url: "https://www.ultrasmsscript.com"
+category: "SMS APIs"
+tags:
+  - "self-hosted"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ultrasmsscript.com.ico"
+markdown: "## Overview\n\nUltraSMSScript is web-based group text and SMS marketing campaign software. It can be installed on your own server with a one-time license fee, or hosted by the vendor with monthly plans. The platform is gateway-agnostic and fully white-labelled, letting users connect their own SMS gateway (such as Twilio) under their own domain and pay wholesale per-message rates instead of reseller markups.\n\n## Features\n\n- Longcodes\n- Keyword Management\n- API Integration\n- MMS Support\n- Personalized Messages\n- Reporting and Analytics\n- SMS Templates\n- Message History\n- Self-hosted installation option\n- Gateway-agnostic connectivity\n- White-label branding\n\n## Deployment\n\n- Self-hosted: Install on your own server (one-time license fee)\n- Cloud-hosted: Vendor-managed monthly hosted plans\n\n## Pricing\n\n- Level 4: $1,997 one-time fee (self-hosted)\n- ULTRA: $4,997 one-time fee (self-hosted)\n- Level 1 Hosted: $47 per month\n- Level 2 Hosted: $67 per month\n\n## Target Audience\n\nStartups, SMBs, mid-market, and enterprises.\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/ultrasmsscript)\n"
+updated_at: "2026-12-07 16:53"

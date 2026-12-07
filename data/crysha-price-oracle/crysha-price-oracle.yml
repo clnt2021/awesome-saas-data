@@ -1,0 +1,10 @@
+name: "Crysha Price Oracle"
+description: "Aggregated crypto prices (multi-source BTC/others), $0.001/call on Base USDC. Manifest at /.well-known/x402."
+source_url: "https://api.crysha.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/api.crysha.com.ico"
+markdown: "## Overview\n\nCrysha Price Oracle provides aggregated cryptocurrency prices from multiple sources, including BTC and other assets, priced at $0.001 per call on Base USDC.\n\n## Features\n\n- Aggregated crypto prices\n- Multi-source BTC and other asset prices\n- $0.001 per call on Base USDC\n- Manifest at /.well-known/x402\n\n## Pricing\n\n- $0.001 per call on Base USDC\n\n## Deployment\n\nCloud-hosted at api.crysha.com\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- .well-known/x402 discovery\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/crysha-price-oracle)\n"
+updated_at: "2026-12-07 16:53"

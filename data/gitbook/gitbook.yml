@@ -1,0 +1,11 @@
+name: "GitBook"
+description: "Documentation and knowledge base platform for creating technical content optimized for AI consumption. Supports llms.txt and structured knowledge exports. Freemium with paid plans."
+source_url: "https://www.gitbook.com/"
+category: "GEO Tools"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.gitbook.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.gitbook.com/>\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/gitbook)\n"
+updated_at: "2026-12-07 16:53"

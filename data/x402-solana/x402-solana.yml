@@ -1,0 +1,10 @@
+name: "x402-solana"
+description: "10 pay-per-call API tools for AI agents, settled in USDC on Solana mainnet via the Coinbase CDP facilitator (gasless for the buyer). Crypto & Solana pre-trade safety (SPL/EVM rug & honeypot checks, GO/NO-GO verdicts, token dossiers), market data (Polymarket odds), official KYB/AML (GLEIF LEI, EU sanctions screening), and x402 discoverability audits. $0.01–$1.00 USDC per call."
+source_url: "https://x402-solana-cva8.onrender.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "solana"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-solana-cva8.onrender.com.ico"
+markdown: "## Overview\n\nx402-solana provides 10 pay-per-call API tools for AI agents settled in USDC on Solana mainnet.\n\n## Features\n\n- 10 pay-per-call API tools\n- Settled in USDC on Solana mainnet via Coinbase CDP facilitator (gasless for the buyer)\n- Crypto & Solana pre-trade safety (SPL/EVM rug & honeypot checks, GO/NO-GO verdicts, token dossiers)\n- Market data (Polymarket odds)\n- Official KYB/AML (GLEIF LEI, EU sanctions screening)\n- x402 discoverability audits\n- v2 with Bazaar discovery extension\n\n## Pricing\n\n- $0.01–$1.00 USDC per call\n- No API keys\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-solana)\n"
+updated_at: "2026-12-07 16:53"

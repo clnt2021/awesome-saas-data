@@ -1,0 +1,10 @@
+name: "Stessa"
+description: "Free financial dashboard for real estate investors. It tracks income, expenses, and property performance. It is free to use."
+source_url: "https://www.stessa.com/"
+category: "Property Management"
+tags:
+  - "free-plan"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/www.stessa.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.stessa.com/>\n\n## Listed in\n\n- [Awesome Property Management](https://property-management.ever.works/item/stessa)\n"
+updated_at: "2026-12-07 16:53"

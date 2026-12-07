@@ -1,0 +1,10 @@
+name: "Flespi"
+description: "Telematics IoT hub that aggregates and normalizes data from GPS devices and sensors. Provides API access and plugin ecosystem for fleet platforms. Paid subscription."
+source_url: "https://flespi.io/"
+category: "Fleet Management"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/flespi.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://flespi.io/>\n\n## Listed in\n\n- [Awesome Fleet Management](https://fleet-management.ever.works/item/flespi)\n"
+updated_at: "2026-12-07 16:53"

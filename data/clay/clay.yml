@@ -1,0 +1,12 @@
+name: "Clay"
+description: "Prospecting and data enrichment platform that aggregates information from multiple sources to build lead lists and personalize outreach. Used by growth and sales teams for account research. Offers a free plan and paid tiers."
+source_url: "https://clay.com/"
+category: "AI Sales Tools"
+tags:
+  - "freemium"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/clay.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://clay.com/>\n\n## Listed in\n\n- [Awesome AI Sales Tools](https://ai-sales-tools.ever.works/item/clay)\n- [Awesome Lead Generation](https://lead-generation.ever.works/item/clay)\n"
+updated_at: "2026-12-07 16:53"

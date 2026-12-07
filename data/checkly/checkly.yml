@@ -1,0 +1,10 @@
+name: "Checkly"
+description: "Checkly is open source E2E / Synthetic monitoring and deep API monitoring for developers. Free plan with one user and 10k API & network / 1.5k browser check runs. It is open-source and cloud-hosted."
+source_url: "https://checklyhq.com"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/checklyhq.com.ico"
+markdown: "## Overview\n\nCheckly is open source E2E / Synthetic monitoring and deep API monitoring for developers.\n\n## Features\n\n- E2E / Synthetic monitoring\n- Deep API monitoring\n- Free plan: one user, 10k API & network / 1.5k browser check runs\n\n## Pricing\n\nOpen-source; free plan includes one user and 10k API & network / 1.5k browser check runs.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/checkly)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/checkly)\n"
+updated_at: "2026-12-07 16:53"

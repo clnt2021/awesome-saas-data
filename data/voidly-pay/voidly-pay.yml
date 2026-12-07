@@ -1,0 +1,12 @@
+name: "Voidly Pay"
+description: "USDC-backed agent-to-agent payment rail on Base mainnet. Source-verified vault, public proof of reserves, facilitator-signed quotes (anti-MitM). Ed25519-signed envelopes; 28-tool MCP server; TypeScript + Python SDKs; Express/Hono/Flask/FastAPI middleware. Live paid endpoints: forecast-pro, claim-verify-pro, incident-summary-pro."
+source_url: "https://api.voidly.ai/v1/pay"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+  - "base"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/api.voidly.ai.ico"
+markdown: "# Voidly Pay\n\n## Overview\nUSDC-backed agent-to-agent payment rail on Base mainnet.\n\n## Features\n- Source-verified vault\n- Public proof of reserves\n- Facilitator-signed quotes (anti-MitM)\n- Ed25519-signed envelopes\n- 28-tool MCP server\n- TypeScript + Python SDKs\n- Express/Hono/Flask/FastAPI middleware\n- Live paid endpoints: forecast-pro, claim-verify-pro, incident-summary-pro\n\n## Pricing\nNot specified in source.\n\n## Deployment\nHosted service.\n\n## Integrations\n- MCP: https://www.npmjs.com/package/@voidly/pay-mcp\n- Proof of reserves: https://api.voidly.ai/v1/pay/proof\n- Website: https://api.voidly.ai/v1/pay\n- Vault: https://basescan.org/address/0xb592512932a7b354969bb48039c2dc7ad6ad1c12\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/voidly-pay)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "ConnectBooster"
+description: "Invoicing, autopay, and payment portal synced to the PSA and accounting system, from Kaseya."
+source_url: "https://www.kaseya.com/products/msp-billing-software/"
+category: "RMM"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.kaseya.com.ico"
+markdown: "## Overview\n\nConnectBooster is invoicing, autopay, and payment portal synced to the PSA and accounting system, from Kaseya.\n\n## Features\n\n- Invoicing\n- Autopay\n- Payment portal\n- PSA synchronization\n- Accounting system synchronization\n- Payment processing\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/connectbooster)\n"
+updated_at: "2026-12-07 16:53"

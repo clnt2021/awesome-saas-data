@@ -1,0 +1,11 @@
+name: "dTelecom STT"
+description: "Real-time speech-to-text API with dual-engine architecture (Parakeet-TDT + Whisper), supporting 99+ languages with hallucination filtering. Priced at $0.005/min. Built on dTelecom DePIN. Python and TypeScript SDKs available. Open source on GitHub."
+source_url: "https://x402stt.dtelecom.org"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/x402stt.dtelecom.org.ico"
+markdown: "## Overview\n\ndTelecom STT is a real-time speech-to-text API built on dTelecom DePIN infrastructure. It uses a dual-engine architecture combining Parakeet-TDT and Whisper models, supporting 99+ languages with hallucination filtering.\n\n## Features\n\n- Real-time speech-to-text API\n- Dual-engine architecture: Parakeet-TDT + Whisper\n- 99+ languages supported\n- Hallucination filtering\n- $0.005/min pricing\n- Built on dTelecom DePIN\n- Python SDK available\n- TypeScript SDK available\n- Open source on GitHub\n\n## Pricing\n\n- $0.005 per minute\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted at x402stt.dtelecom.org\n\n## Integrations\n\n- x402 payment protocol\n- Python SDK\n- TypeScript SDK\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/dtelecom-stt)\n"
+updated_at: "2026-12-07 16:53"

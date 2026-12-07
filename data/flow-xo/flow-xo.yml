@@ -1,0 +1,9 @@
+name: "Flow XO"
+description: "Flow XO is a chatbot and workflow automation platform that supports WhatsApp integration. It enables businesses to build automated conversational flows and connect WhatsApp with other business applications. Paid plans with a free trial available."
+source_url: "https://flowxo.com/"
+category: "WhatsApp Business"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/flowxo.com.ico"
+markdown: "## Overview\n\nFlow XO is a chatbot and workflow automation platform that supports WhatsApp integration for building automated conversational experiences.\n\n## Features\n\n- Chatbot builder for WhatsApp and other channels\n- Workflow automation\n- Multi-channel messaging (WhatsApp, web, Messenger, SMS)\n- Integration with business applications\n- Automated responses and conversations\n- Lead capture and qualification\n\n## Pricing\n\nPaid plans with a free trial available.\n\n## Deployment\n\nCloud-hosted (SaaS).\n\n## Integrations\n\nWhatsApp, web chat, Messenger, SMS, and various business tools via native integrations.\n\n## Listed in\n\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/flowxo)\n"
+updated_at: "2026-12-07 16:53"

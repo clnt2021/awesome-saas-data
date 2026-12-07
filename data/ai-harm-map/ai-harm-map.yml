@@ -1,0 +1,9 @@
+name: "AI Harm Map"
+description: "The AI Harm Map by Ethical AI Alliance is a resource that maps and tracks AI-related harms across different domains and populations."
+source_url: "https://ethicalaialliance.org/ai-harm-map"
+category: "AI Governance"
+tags:
+  - "database"
+icon_url: "https://icons.duckduckgo.com/ip3/ethicalaialliance.org.ico"
+markdown: "## Overview\n\nThe AI Harm Map by Ethical AI Alliance is a resource that maps and tracks AI-related harms across different domains and populations.\n\n## Features\n\n- AI harm mapping\n- Cross-domain harm tracking\n- Population-level impact analysis\n\n## Pricing\n\nFree access.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ai-harm-map)\n"
+updated_at: "2026-12-07 16:53"

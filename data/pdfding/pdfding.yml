@@ -1,0 +1,11 @@
+name: "PdfDing"
+description: "PDF manager, viewer and editor offering a seamless user experience on multiple devices. Designed to be minimal, fast, and easy to set up using Docker. Licensed under AGPL-3.0."
+source_url: "https://github.com/dingdangdangcom/PdfDing"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "pdf"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPdfDing is a PDF manager, viewer and editor offering a seamless user experience on multiple devices. It is designed to be minimal, fast, and easy to set up using Docker.\n\n## Features\n\n- PDF management\n- PDF viewing\n- PDF editing\n- Multi-device support\n- Minimal and fast\n\n## Deployment\n\nSelf-hosted via Docker\n\n## License\n\nAGPL-3.0\n\n## Repository\n\nhttps://github.com/dingdangdangcom/PdfDing\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/pdfding)\n"
+updated_at: "2026-12-07 16:53"

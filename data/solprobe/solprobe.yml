@@ -1,0 +1,13 @@
+name: "SolProbe"
+description: "Solana token risk scanner for AI agents with four pay-per-request endpoints settling USDC on Base or Solana mainnet at the same price (gas sponsored by the CDP facilitator). Provides rug check/A-F safety grade, market signal, full due-diligence with wash-trading and bundled-launch detection, and a bring-your-own-wallet Jupiter swap executor. x402 v2 with Bazaar discovery extension, no keys or signup."
+source_url: "https://api.solprobe.xyz"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+  - "solana"
+icon_url: "https://icons.duckduckgo.com/ip3/api.solprobe.xyz.ico"
+markdown: "## Overview\n\nSolProbe is a Solana token risk scanner for AI agents with four pay-per-request endpoints settling USDC on Base or Solana mainnet.\n\n## Features\n\n- Rug check / A–F safety grade ($0.02)\n- Market signal ($0.20)\n- Full due-diligence with wash-trading and bundled-launch detection ($0.50)\n- Bring-your-own-wallet Jupiter swap executor ($0.15)\n- Gas sponsored by the CDP facilitator — no SOL or ETH needed\n- x402 v2 with Bazaar discovery extension\n- No keys or signup\n- Same price on Base or Solana mainnet\n\n## Pricing\n\n- Rug check / A–F safety grade: $0.02\n- Market signal: $0.20\n- Full due-diligence: $0.50\n- Jupiter swap executor: $0.15\n\n## Deployment\n\nCloud-hosted, settlement via Base or Solana mainnet via x402 payment rail.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/solprobe)\n"
+updated_at: "2026-12-07 16:53"

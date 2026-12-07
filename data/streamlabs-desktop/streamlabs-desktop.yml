@@ -1,0 +1,10 @@
+name: "Streamlabs Desktop"
+description: "Streamlabs Desktop is a free streaming and recording application based on OBS Studio. It includes themes, alerts, and integration with streaming platforms. It is targeted at gamers and content creators."
+source_url: "https://streamlabs.com/"
+category: "Screen Recorders"
+tags:
+  - "free-plan"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/streamlabs.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://streamlabs.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Screen Recorders](https://screen-recorders.ever.works/item/streamlabs-desktop)\n"
+updated_at: "2026-12-07 16:53"

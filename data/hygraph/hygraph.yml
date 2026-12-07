@@ -1,0 +1,12 @@
+name: "Hygraph"
+description: "GraphQL-native headless CMS for federated content architectures for frontend and backend teams. Offers a SaaS platform with content staging, localization, and digital asset management. Free plan for developers with paid team plans."
+source_url: "https://hygraph.com/"
+category: "Headless CMS"
+tags:
+  - "saas"
+  - "api"
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/hygraph.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://hygraph.com/>\n\n## Listed in\n\n- [Awesome Headless CMS](https://headless-cms.ever.works/item/hygraph)\n"
+updated_at: "2026-12-07 16:53"

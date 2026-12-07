@@ -1,0 +1,10 @@
+name: "Modelscan"
+description: "A Python tool from Protect AI for scanning ML models for security vulnerabilities, providing capabilities for detecting malicious code in model files."
+source_url: "https://github.com/protectai/modelscan"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nModelscan is a Python tool from Protect AI for scanning ML models for security vulnerabilities.\n\n## Features\n\n- ML model scanning\n- Security vulnerability detection\n- Malicious code detection\n- Model file analysis\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/modelscan-protectai)\n"
+updated_at: "2026-12-07 16:53"

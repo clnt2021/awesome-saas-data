@@ -1,0 +1,10 @@
+name: "RTH (Requirements and Testing Hub)"
+description: "RTH specializes in requirements traceability and Application Lifecycle Management (ALM) integration, providing comprehensive requirements management, test case creation with direct requirements linking, impact analysis for requirement changes, and collaborative review and approval workflows. Free, fully open source."
+source_url: "https://rth.alrm.org/"
+category: "Test Management"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/rth.alrm.org.ico"
+markdown: "## Overview\n\nRTH (Requirements and Testing Hub) specializes in requirements traceability and Application Lifecycle Management (ALM) integration. This focus makes it ideal for teams needing strong connections between requirements, tests, and development artifacts.\n\n## Features\n\n- Comprehensive requirements management and traceability\n- Test case creation with direct requirements linking\n- ALM tool integration for unified project visibility\n- Impact analysis for requirement changes\n- Collaborative review and approval workflows\n- Comprehensive audit trails and compliance reporting\n- Custom field definitions for specific organizational needs\n- Integration with popular development and project management tools\n\n## Use Case\n\nRTH works best for organizations with complex requirements management needs and regulatory compliance requirements. It excels in environments where traceability between requirements, tests, and deliverables is critical for audit and compliance purposes.\n\n## Deployment\n\nWeb-based\n\n## Pricing\n\nFree, fully open source.\n\n## License\n\nOpen source\n\n## Listed in\n\n- [Awesome Test Management](https://test-management.ever.works/item/rth-requirements-and-testing-hub)\n"
+updated_at: "2026-12-07 16:53"

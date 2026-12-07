@@ -1,0 +1,11 @@
+name: "Apptio Cloudability"
+description: "Multi-cloud cost management and FinOps platform for cost allocation, chargeback/showback, budgeting, and optimization across AWS, Azure, and Google Cloud. Helps finance and engineering teams unify cloud spend reporting and reduce waste. Enterprise paid solution acquired by IBM."
+source_url: "https://www.apptio.com/products/cloudability"
+category: "FinOps"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.apptio.com.ico"
+markdown: "## Pricing\n\nPaid. Enterprise-focused with custom pricing.\n\n## Links\n\n- Website: <https://www.apptio.com/products/cloudability>\n\n## Listed in\n\n- [Awesome FinOps](https://finops.ever.works/item/apptio-cloudability)\n"
+updated_at: "2026-12-07 16:53"

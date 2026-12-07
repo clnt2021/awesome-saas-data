@@ -1,0 +1,10 @@
+name: "Zube"
+description: "Project management with free plan for 4 projects and 4 users. GitHub integration is available."
+source_url: "https://zube.io"
+category: "RMM"
+tags:
+  - "project-management"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/zube.io.ico"
+markdown: "## Overview\n\nZube is a project management tool with GitHub integration.\n\n## Features\n\n- Project management\n- Free plan for 4 projects and 4 users\n- GitHub integration\n\n## Pricing\n\nFree plan for 4 projects and 4 users. Paid plans available.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/zube)\n"
+updated_at: "2026-12-07 16:53"

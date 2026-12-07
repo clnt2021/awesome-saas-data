@@ -1,0 +1,9 @@
+name: "Wikifactory"
+description: "Product designing service with Projects, VCS & Issues. The free plan offers unlimited projects & collaborators and 3GB storage."
+source_url: "https://wikifactory.com"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/wikifactory.com.ico"
+markdown: "## Overview\n\nWikifactory is a product design platform with projects, version control, and issue tracking.\n\n## Features\n\n- Product designing\n- Projects, VCS & Issues\n- Free plan: unlimited projects & collaborators, 3GB storage\n\n## Pricing\n\nFree plan available. Paid plans for more storage and features.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/wikifactory)\n"
+updated_at: "2026-12-07 16:53"

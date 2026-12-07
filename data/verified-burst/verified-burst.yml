@@ -1,0 +1,10 @@
+name: "Verified Burst"
+description: "Pay-per-correct-answer inference for agents: escalate to fast silicon (Cerebras), sample best-of-N, run a verifier, and settle over x402 — charged only if the answer passes. No API key to start (first 3 bursts run on the host key, just a funded Base wallet), then BYOK (your tokens, your rate limit). Self-hosted facilitator, USDC on Base mainnet."
+source_url: "https://burst.solcleus.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/burst.solcleus.com.ico"
+markdown: "## Overview\n\nVerified Burst is a pay-per-correct-answer inference service for AI agents using x402 payments.\n\n## Features\n\n- Pay-per-correct-answer inference for agents\n- Escalate to fast silicon (Cerebras)\n- Sample best-of-N\n- Run a verifier\n- Settle over x402 — charged only if the answer passes\n- No API key to start\n- First 3 bursts run on the host key (just a funded Base wallet)\n- Then BYOK (your tokens, your rate limit)\n- Self-hosted facilitator\n- USDC on Base mainnet\n- MCP one-liner: pip install verified-burst\n\n## Pricing\n\nCharged only if the answer passes; paid via x402 on Base mainnet.\n\n## Deployment\n\nWeb service at burst.solcleus.com\n\n## x402scan\n\nhttps://www.x402scan.com/server/d09b513d-cefa-46de-a1c8-34189026c408\n\n## PyPI Package\n\nhttps://pypi.org/project/verified-burst/\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/verified-burst)\n"
+updated_at: "2026-12-07 16:53"

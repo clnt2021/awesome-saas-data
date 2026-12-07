@@ -1,0 +1,10 @@
+name: "Neuronpedia"
+description: "A shared platform and effort for mechanistic interpretability research, enabling exploration and study of neural network internals and representations."
+source_url: "https://www.neuronpedia.org"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "interpretability"
+icon_url: "https://icons.duckduckgo.com/ip3/www.neuronpedia.org.ico"
+markdown: "## Overview\n\nNeuronpedia is a shared platform for mechanistic interpretability research, providing tools to explore and study the internal workings of neural networks.\n\n## Key Features\n\n- Mechanistic interpretability research platform\n- Neural network internals exploration\n- Shared effort for AI transparency research\n\n## Pricing\n\nOpen-source project under MIT license.\n\n## Source\n\nReferenced in Awesome Responsible AI README under Explainability/Interpretability section.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/neuronpedia)\n"
+updated_at: "2026-12-07 16:53"

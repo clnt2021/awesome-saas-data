@@ -1,0 +1,12 @@
+name: "DPX Settlement Protocol"
+description: "DPX Settlement Protocol is a 23-tool MCP server for institutional cross-border settlement on Base mainnet. It features a 9-layer Stability Oracle (climate, macro, FX, ESG, supply chain, earth systems), 23 x402 intelligence endpoints ($0.15–$0.75 USDC), ESG scoring, compliance screening, and USDC settlement. MiCA-aligned and GENIUS Act compatible."
+source_url: "https://mcp.untitledfinancial.com"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/mcp.untitledfinancial.com.ico"
+markdown: "## Overview\n\nDPX Settlement Protocol is an MCP server for institutional cross-border settlement on Base mainnet.\n\n## Features\n\n- 23 MCP tools\n- Institutional cross-border settlement on Base mainnet\n- 9-layer Stability Oracle (climate, macro, FX, ESG, supply chain, earth systems)\n- 23 x402 intelligence endpoints ($0.15–$0.75 USDC)\n- ESG scoring\n- Compliance screening\n- USDC settlement\n- MiCA-aligned, GENIUS Act compatible\n- Usage: `npx @untitledfinancial/dpx-mcp`\n\n## Pricing\n\n$0.15–$0.75 USDC per x402 intelligence endpoint.\n\n## Deployment\n\nnpm package (MCP server); docs at docs.untitledfinancial.com.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/dpx-settlement-protocol)\n"
+updated_at: "2026-12-07 16:53"

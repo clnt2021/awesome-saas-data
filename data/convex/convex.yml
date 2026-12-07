@@ -1,0 +1,13 @@
+name: "Convex"
+description: "Backend platform with reactive database, serverless functions, and realtime updates. Uses TypeScript for backend logic and automatically syncs state to clients without manual API endpoints."
+source_url: "https://convex.dev/"
+category: "Backend-as-a-Service"
+tags:
+  - "managed"
+  - "free-plan"
+  - "api"
+  - "typescript"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/convex.dev.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://convex.dev/>\n\n## Listed in\n\n- [Awesome Backend-as-a-Service](https://baas.ever.works/item/convex)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/convex)\n"
+updated_at: "2026-12-07 16:53"

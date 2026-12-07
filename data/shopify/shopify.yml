@@ -1,0 +1,10 @@
+name: "Shopify"
+description: "Shopify is a hosted e-commerce platform for online stores and retail point-of-sale. It includes website builder, payment processing, and shipping tools. Pricing is subscription-based with tiered plans."
+source_url: "https://www.shopify.com/"
+category: "E-commerce Platforms"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.shopify.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.shopify.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-commerce Platforms](https://ecommerce-platforms.ever.works/item/shopify)\n- [Awesome Website Builders](https://website-builders.ever.works/item/shopify)\n"
+updated_at: "2026-12-07 16:53"

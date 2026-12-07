@@ -1,0 +1,11 @@
+name: "x402-api"
+description: "Pay-per-call DeFi & crypto data API. 8 endpoints: price feeds, whale tracking, gas tracker, DEX quotes, token scanner, yield scanner, funding rates, wallet profiler. USDC micropayments on Base. ERC-8004 Agent #18763."
+source_url: "https://x402-api.fly.dev"
+category: "Agentic Payments"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-api.fly.dev.ico"
+markdown: "## Overview\n\nx402-api is a pay-per-call DeFi & crypto data API with USDC micropayments on Base.\n\n## Features\n\n- 8 endpoints: price feeds, whale tracking, gas tracker, DEX quotes, token scanner, yield scanner, funding rates, wallet profiler\n- USDC micropayments on Base\n- ERC-8004 Agent #18763\n\n## Pricing\n\nPay-per-call USDC micropayments on Base mainnet.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-api)\n"
+updated_at: "2026-12-07 16:53"

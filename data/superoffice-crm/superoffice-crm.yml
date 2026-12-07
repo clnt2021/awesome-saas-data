@@ -1,0 +1,11 @@
+name: "SuperOffice CRM"
+description: "SuperOffice CRM is a proprietary customer relationship management platform first released in 1990. It is implemented in C++, C#, and ASP.NET, uses SQL Server database, and runs on Windows."
+source_url: "https://www.superoffice.com"
+category: "CRM"
+tags:
+  - "proprietary"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.superoffice.com.ico"
+markdown: "## Overview\n\nSuperOffice CRM is a customer relationship management platform first released in 1990. It provides sales, marketing, and customer service functionality for businesses in Europe and globally.\n\n## Features\n\n- Contact and company management\n- Sales pipeline and opportunity management\n- Marketing campaigns\n- Customer service and support\n- Web-based interface\n- Multi-language support (cn, de, dk, en, es, fi, fr, it, jp, nl, no, ru, se, zh)\n- Office integration\n- Email attachment to business objects\n- Global search\n- Time tracking\n\n## Pricing\n\nProprietary licensing model. Pricing available from SuperOffice sales.\n\n## Deployment\n\nOn-premise deployment on Windows or cloud/SaaS options.\n\n## Integrations\n\n- Microsoft Office\n- Email systems\n- LDAP directory services\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

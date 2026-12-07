@@ -1,0 +1,11 @@
+name: "Apache Answer"
+description: "Apache Answer is an open-source community Q&A platform and forum software developed by the Apache Software Foundation. It is released under the Apache-2.0 license."
+source_url: "https://answer.apache.org/"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/answer.apache.org.ico"
+markdown: "## Overview\n\nApache Answer is an open-source community Q&A platform and forum software developed under the Apache Software Foundation.\n\n## Technical Details\n\n- License: Apache-2.0\n- Creator: Apache Software Foundation\n\n## Deployment\n\nSelf-hosted.\n\n## Pricing\n\nFree and open-source under the Apache-2.0 license.\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/apache-answer)\n"
+updated_at: "2026-12-07 16:53"

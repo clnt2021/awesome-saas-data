@@ -1,0 +1,11 @@
+name: "Uptrace"
+description: "Uptrace is an open-source and commercial distributed tracing and APM platform that natively supports OpenTelemetry via OTLP. It provides traces, metrics, and logs with ClickHouse storage. Open source under MIT License, self-hosted."
+source_url: "https://uptrace.dev/"
+category: "Log Management"
+tags:
+  - "open-source"
+  - "commercial"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/uptrace.dev.ico"
+markdown: "# Uptrace\n\n## Overview\nUptrace is an open-source distributed tracing and APM platform that natively supports OpenTelemetry via OTLP. It provides traces, metrics, and logs with ClickHouse-based storage for high-performance observability.\n\n## Features\n- Native OpenTelemetry support via OTLP\n- Distributed tracing\n- Application performance monitoring\n- Log management\n- ClickHouse storage backend\n- Open-source under MIT License\n\n## Pricing\nFree and open-source under MIT License; commercial cloud available.\n\n## Deployment\nSelf-hosted or cloud.\n\n## Repository\nhttps://github.com/uptrace/uptrace\n\n## Documentation\nhttps://uptrace.dev/docs\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/uptrace)\n"
+updated_at: "2026-12-07 16:53"

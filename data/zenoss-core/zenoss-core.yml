@@ -1,0 +1,12 @@
+name: "Zenoss Core"
+description: "Zenoss Core is an open-source IT infrastructure monitoring platform written in Python and Java. It uses ZODB, MariaDB, and Apache HBase for data storage, offers auto-discovery, SNMP, syslog, plugins, trending, trend prediction, triggers, a full-control web app, distributed monitoring, and inventory under a free Core GPL / commercial Enterprise license model."
+source_url: "https://www.zenoss.com"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "commercial"
+  - "self-hosted"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zenoss.com.ico"
+markdown: "## Overview\n\nZenoss Core is an open-source IT monitoring platform that provides infrastructure monitoring, event management, and performance analysis. It is written in Python and Java.\n\n## Features\n\n- Auto-discovery of hosts and network devices\n- Agentless monitoring\n- SNMP, Syslog, and plugin support\n- Trending and trend prediction\n- Threshold triggers and alerts\n- Full-control web application\n- Distributed monitoring and inventory\n- Access control and IPv6 support\n- Network maps\n- ZODB, MariaDB, Apache HBase data storage\n\n## Pricing\n\nFree Core edition (GPL); commercial Enterprise edition available.\n\n## License\n\nFree Core GPL, Commercial Enterprise.\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/zenoss-core)\n"
+updated_at: "2026-12-07 16:53"

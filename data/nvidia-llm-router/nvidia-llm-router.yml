@@ -1,0 +1,9 @@
+name: "NVIDIA LLM Router"
+description: "NVIDIA's model routing solution for LLM workloads, part of NVIDIA NIM and enterprise AI software stack. Provides intelligent routing across NVIDIA NIM microservices and external models with performance and cost optimization."
+source_url: "https://www.nvidia.com/en-us/ai-data-foundation/models/"
+category: "LLM Gateways"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nvidia.com.ico"
+markdown: "## Overview\n\nNVIDIA LLM Router is part of NVIDIA's enterprise AI software stack, providing intelligent routing for LLM workloads across NVIDIA NIM microservices and external models. It optimizes for performance, cost, and reliability.\n\n## Features\n\n- Intelligent LLM model routing\n- Integration with NVIDIA NIM microservices\n- Performance optimization\n- Cost optimization\n- Enterprise-grade reliability\n- Multi-model support\n\n## Pricing\n\nPart of NVIDIA AI Enterprise software suite; paid enterprise licensing.\n\n## Deployment\n\nCloud-hosted and self-hosted (enterprise)\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/nvidia-llm-router)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "mxRaven"
+description: "mxRaven is programmable inbound email infrastructure with webhook, forward, and auto-reply routing, plus a durable pull-based event stream for consuming mail without a public endpoint. The free tier includes 1,000 outbound and 1,000 inbound tasks per month, 1 workspace, and 1 domain."
+source_url: "https://mxraven.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/mxraven.com.ico"
+markdown: "## Overview\n\nmxRaven is programmable inbound email infrastructure.\n\n## Key Features\n\n- Webhook, forward, and auto-reply routing\n- Durable pull-based event stream\n- Free tier: 1,000 outbound and 1,000 inbound tasks per month\n- 1 workspace, 1 domain\n\n## Pricing\n\nFree tier available. Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/mxraven)\n"
+updated_at: "2026-12-07 16:53"

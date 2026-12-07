@@ -1,0 +1,11 @@
+name: "SAP CRM"
+description: "SAP CRM is a proprietary enterprise customer relationship management platform by SAP SE, first released in 2000. It is implemented in ABAP, uses SAP HANA, MS SQL, and Oracle databases, and runs on Windows, Linux, and Unix."
+source_url: "https://www.sap.com/products/customer-relationship-management.html"
+category: "CRM"
+tags:
+  - "proprietary"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sap.com.ico"
+markdown: "## Overview\n\nSAP CRM is an enterprise customer relationship management platform by SAP SE, first released in 2000. It provides sales, marketing, service, and customer interaction management capabilities for large organizations.\n\n## Features\n\n- Sales force automation\n- Marketing management\n- Customer service and support\n- Interaction center\n- Web channel management\n- Analytics and reporting\n- Multi-language support\n- Web-based interface\n- Office integration\n- Email attachment to business objects\n- Global search\n- Time tracking\n- LDAP support\n\n## Pricing\n\nProprietary licensing model. Enterprise pricing available from SAP sales.\n\n## Deployment\n\nOn-premise deployment on Windows, Linux, and Unix.\n\n## Integrations\n\n- SAP HANA\n- SAP ERP\n- SAP Business Suite\n- LDAP directory services\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

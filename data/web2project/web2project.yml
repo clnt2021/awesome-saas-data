@@ -1,0 +1,11 @@
+name: "web2Project"
+description: "web2Project is an open-source project management application for tracking projects, tasks, and resources. It is a web-based PHP application designed for team collaboration and project oversight."
+source_url: "https://www.web2project.net/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/www.web2project.net.ico"
+markdown: "## Overview\n\nweb2Project is an open-source web-based project management application written in PHP.\n\n## Features\n\n- Project tracking\n- Task management\n- Resource management\n- Team collaboration\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/web2project/web2project\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/web2project)\n"
+updated_at: "2026-12-07 16:53"

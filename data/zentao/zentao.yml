@@ -1,0 +1,10 @@
+name: "ZenTao"
+description: "An Agile (Scrum) project management system/tool. Provides product, project, test, and document management with Scrum methodology support for software development teams. Licensed under AGPL-3.0."
+source_url: "https://www.zentao.net/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zentao.net.ico"
+markdown: "## Overview\n\nZenTao is an Agile (Scrum) project management system/tool designed for software development teams.\n\n## Features\n\n- Scrum project management\n- Product management\n- Project management\n- Test management\n- Document management\n- Bug tracking\n- Release management\n\n## License\n\nAGPL-3.0\n\n## Deployment\n\nSelf-hosted, PHP\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/zentao)\n"
+updated_at: "2026-12-07 16:53"

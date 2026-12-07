@@ -1,0 +1,10 @@
+name: "Iceshrimp.NET"
+description: "Federated microblogging server that communicates over ActivityPub. It is an open-source, self-hosted platform written in .NET/C#, licensed under EUPL-1.2."
+source_url: "https://iceshrimp.dev"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/iceshrimp.dev.ico"
+markdown: "## Overview\n\nIceshrimp.NET is a federated microblogging server that communicates over ActivityPub.\n\n## Features\n\n- Federated microblogging\n- ActivityPub protocol\n- Self-hosted deployment\n- .NET/C# backend\n- Docker support\n\n## Pricing\n\nFree and open-source under the EUPL-1.2 license.\n\n## Deployment\n\nSelf-hosted via Docker or from source.\n\n## Repository\n\nhttps://github.com/IceshrimpDev/Iceshrimp.NET\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/iceshrimpnet)\n"
+updated_at: "2026-12-07 16:53"

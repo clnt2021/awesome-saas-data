@@ -1,0 +1,10 @@
+name: "AI Model Ratings"
+description: "AI Model Ratings is a ratings platform that evaluates AI models. It provides assessments of AI model capabilities and characteristics."
+source_url: "https://aimodelratings.com"
+category: "AI Governance"
+tags:
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/aimodelratings.com.ico"
+markdown: "## Overview\n\nAI Model Ratings is listed under the Ratings section of the Awesome Responsible AI directory. It evaluates and rates AI models.\n\n## Features\n\n- AI model evaluation and ratings\n- Assessment of AI model capabilities\n\n## Pricing\n\nFree access as a public ratings resource.\n\n## Deployment\n\nWeb-based resource, accessed via browser.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ai-model-ratings)\n"
+updated_at: "2026-12-07 16:53"

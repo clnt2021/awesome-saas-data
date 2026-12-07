@@ -1,0 +1,12 @@
+name: "cipher-mcp-registry"
+description: "x402-gated search for the Official Model Context Protocol Registry. Returns top 10 servers matching a keyword (name, description, version, repo, remote endpoints). $0.005 USDC/Base per call."
+source_url: "https://cipher-mcp-registry.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/cipher-mcp-registry.vercel.app.ico"
+markdown: "## Overview\n\ncipher-mcp-registry is an x402-gated search interface for the Official Model Context Protocol (MCP) Registry.\n\n## Features\n\n- Keyword search across MCP servers\n- Returns top 10 matching servers\n- Includes name, description, version, repo, and remote endpoints\n- x402-gated access\n\n## Pricing\n\n$0.005 USDC/Base per call.\n\n## Deployment\n\nCloud-hosted on Vercel.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/cipher-mcp-registry)\n"
+updated_at: "2026-12-07 16:53"

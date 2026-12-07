@@ -1,0 +1,9 @@
+name: "Acctivate"
+description: "Acctivate is an inventory management software solution offering comprehensive inventory management, QuickBooks integration, scalability, and order management capabilities for growing businesses."
+source_url: "https://www.acctivate.com/"
+category: "ERP"
+tags:
+  - "smb"
+icon_url: "https://icons.duckduckgo.com/ip3/www.acctivate.com.ico"
+markdown: "## Overview\n\nAcctivate is an inventory management software solution for small and midsize businesses.\n\n## Key Features\n\n- Comprehensive Inventory Management\n- QuickBooks Integration\n- Scalability\n- Order Management\n\n## Deployment\n\nOn-premise and cloud options available.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/acctivate)\n"
+updated_at: "2026-12-07 16:53"

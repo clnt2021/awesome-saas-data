@@ -1,0 +1,200 @@
+- id: a-b-testing
+  name: "A/B Testing"
+- id: accounting-software
+  name: "Accounting Software"
+- id: affiliate-marketing
+  name: "Affiliate Marketing"
+- id: agent-sandboxes
+  name: "Agent Sandboxes"
+- id: agentic-payments
+  name: "Agentic Payments"
+- id: ai-agent-builders
+  name: "AI Agent Builders"
+- id: ai-customer-support
+  name: "AI Customer Support"
+- id: ai-design-tools
+  name: "AI Design Tools"
+- id: ai-governance
+  name: "AI Governance"
+- id: ai-meeting-assistants
+  name: "AI Meeting Assistants"
+- id: ai-sales-tools
+  name: "AI Sales Tools"
+- id: ai-search-apis
+  name: "AI Search APIs"
+- id: ai-testing-tools
+  name: "AI Testing Tools"
+- id: ai-voice-agents
+  name: "AI Voice Agents"
+- id: ai-writing-tools
+  name: "AI Writing Tools"
+- id: api-gateways
+  name: "API Gateways"
+- id: applicant-tracking
+  name: "Applicant Tracking"
+- id: appointment-scheduling
+  name: "Appointment Scheduling"
+- id: backend-as-a-service
+  name: "Backend-as-a-Service"
+- id: carbon-accounting
+  name: "Carbon Accounting"
+- id: changelog-tools
+  name: "Changelog Tools"
+- id: community-platforms
+  name: "Community Platforms"
+- id: compliance-automation
+  name: "Compliance Automation"
+- id: construction-software
+  name: "Construction Software"
+- id: contact-center
+  name: "Contact Center"
+- id: creator-tools
+  name: "Creator Tools"
+- id: crm
+  name: "CRM"
+- id: customer-data-platforms
+  name: "Customer Data Platforms"
+- id: customer-feedback
+  name: "Customer Feedback"
+- id: document-management
+  name: "Document Management"
+- id: e-commerce-platforms
+  name: "E-commerce Platforms"
+- id: e-signature
+  name: "E-Signature"
+- id: email-marketing
+  name: "Email Marketing"
+- id: employee-scheduling
+  name: "Employee Scheduling"
+- id: engineering-metrics
+  name: "Engineering Metrics"
+- id: erp
+  name: "ERP"
+- id: error-tracking
+  name: "Error Tracking"
+- id: event-management
+  name: "Event Management"
+- id: expense-management
+  name: "Expense Management"
+- id: feature-flags
+  name: "Feature Flags"
+- id: field-service
+  name: "Field Service"
+- id: finops
+  name: "FinOps"
+- id: fleet-management
+  name: "Fleet Management"
+- id: form-builders
+  name: "Form Builders"
+- id: geo-tools
+  name: "GEO Tools"
+- id: gpu-clouds
+  name: "GPU Clouds"
+- id: headless-cms
+  name: "Headless CMS"
+- id: help-desk
+  name: "Help Desk"
+- id: hotel-software
+  name: "Hotel Software"
+- id: hr-software
+  name: "HR Software"
+- id: identity-verification
+  name: "Identity Verification"
+- id: incident-management
+  name: "Incident Management"
+- id: internal-tools
+  name: "Internal Tools"
+- id: inventory-management
+  name: "Inventory Management"
+- id: invoicing
+  name: "Invoicing"
+- id: itsm
+  name: "ITSM"
+- id: lead-generation
+  name: "Lead Generation"
+- id: legal-tech
+  name: "Legal Tech"
+- id: link-in-bio
+  name: "Link in Bio"
+- id: live-chat
+  name: "Live Chat"
+- id: llm-gateways
+  name: "LLM Gateways"
+- id: lms
+  name: "LMS"
+- id: localization
+  name: "Localization"
+- id: log-management
+  name: "Log Management"
+- id: managed-databases
+  name: "Managed Databases"
+- id: merchant-of-record
+  name: "Merchant of Record"
+- id: nonprofit-software
+  name: "Nonprofit Software"
+- id: notification-infrastructure
+  name: "Notification Infrastructure"
+- id: object-storage
+  name: "Object Storage"
+- id: paas
+  name: "PaaS"
+- id: payroll
+  name: "Payroll"
+- id: pdf-tools
+  name: "PDF Tools"
+- id: personal-finance
+  name: "Personal Finance"
+- id: podcasting
+  name: "Podcasting"
+- id: pos-systems
+  name: "POS Systems"
+- id: presentation-tools
+  name: "Presentation Tools"
+- id: product-tours
+  name: "Product Tours"
+- id: project-management
+  name: "Project Management"
+- id: property-management
+  name: "Property Management"
+- id: remote-team-tools
+  name: "Remote Team Tools"
+- id: restaurant-software
+  name: "Restaurant Software"
+- id: review-management
+  name: "Review Management"
+- id: rmm
+  name: "RMM"
+- id: sales-engagement
+  name: "Sales Engagement"
+- id: screen-recorders
+  name: "Screen Recorders"
+- id: secrets-management
+  name: "Secrets Management"
+- id: session-replay
+  name: "Session Replay"
+- id: sms-apis
+  name: "SMS APIs"
+- id: social-media-tools
+  name: "Social Media Tools"
+- id: survey-tools
+  name: "Survey Tools"
+- id: test-management
+  name: "Test Management"
+- id: text-to-speech
+  name: "Text-to-Speech"
+- id: to-do-apps
+  name: "To-Do Apps"
+- id: transactional-email
+  name: "Transactional Email"
+- id: uptime-monitoring
+  name: "Uptime Monitoring"
+- id: voip
+  name: "VoIP"
+- id: vps-hosting
+  name: "VPS Hosting"
+- id: webhooks
+  name: "Webhooks"
+- id: website-builders
+  name: "Website Builders"
+- id: whatsapp-business
+  name: "WhatsApp Business"

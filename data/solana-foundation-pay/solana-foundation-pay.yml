@@ -1,0 +1,11 @@
+name: "Solana Foundation Pay"
+description: "Local payment layer for handling x402 payment challenges with wallet-authorized stablecoin signing. Includes x402/MPP CLI and MCP for Solana-based payments."
+source_url: "https://github.com/solana-foundation/pay"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "solana"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSolana Foundation Pay is a local payment layer for handling x402 payment challenges with wallet-authorized stablecoin signing. It includes x402/MPP CLI and MCP tools.\n\n## Key Features\n\n- Local payment layer for x402 payment challenges\n- Wallet-authorized stablecoin signing\n- x402/MPP CLI tools\n- MCP (Model Context Protocol) integration\n- Solana network support\n\n## Deployment\n\nSelf-hostable from GitHub repository.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/solana-foundation-pay)\n"
+updated_at: "2026-12-07 16:53"

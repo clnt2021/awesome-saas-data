@@ -1,0 +1,11 @@
+name: "Deepnets"
+description: "Solana token intelligence: safety analysis, deep wallet-funding-network mapping, holder breakdowns, social/Twitter research, trending feed, streamflow/staking lockup data. 13+ pay-per-request endpoints on Solana mainnet."
+source_url: "https://api.deepnets.ai"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "solana"
+  - "micropayments"
+icon_url: "https://icons.duckduckgo.com/ip3/api.deepnets.ai.ico"
+markdown: "## Overview\n\nDeepnets provides Solana token intelligence via x402 USDC micropayments on Solana mainnet.\n\n## Endpoints\n\n- /api/token-safety/{mint}\n- /api/token-details/{mint} (full holder + network breakdown)\n- /api/holder-analysis/{mint}\n- /api/social_research/{mint}\n- /api/wallet-details/{address}\n- /api/network-details/{networkAddress}\n- /api/trending\n- /api/watchlist\n- /api/flagged-tokens\n\n## Deployment\n\nCloud-based on Solana mainnet via x402.\n\n## Pricing\n\n$0.01 basic / $0.15 holder analysis USDC on Solana. Gas sponsored by the facilitator — no SOL needed.\n\n## Resources\n\n- OpenAPI: https://api.deepnets.ai/openapi.json\n- Docs: https://api.deepnets.ai/docs\n- Marketing: https://deepnets.ai/agents\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/deepnets)\n"
+updated_at: "2026-12-07 16:53"

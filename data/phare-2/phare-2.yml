@@ -1,0 +1,11 @@
+name: "Phare"
+description: "Uptime monitoring, alerts, incidents, analytics, and status pages."
+source_url: "https://phare.io/products/uptime/status-pages"
+category: "Uptime Monitoring"
+tags:
+  - "uptime-monitoring"
+  - "analytics"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/phare.io.ico"
+markdown: "## Overview\n\nPhare provides uptime monitoring, alerts, incidents, analytics, and status pages.\n\n## Features\n\n- Uptime monitoring\n- Alerts\n- Incidents\n- Analytics\n- Status pages\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://phare.io/products/uptime/status-pages\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/phare)\n"
+updated_at: "2026-12-07 16:53"

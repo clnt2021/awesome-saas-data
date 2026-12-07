@@ -1,0 +1,11 @@
+name: "SonarQube Cloud"
+description: "Automated source code analysis for Java, JavaScript, C/C++, C#, VB.NET, PHP, Objective-C, Swift, Python, Groovy and more languages, free for Open Source. Provides code quality and security analysis."
+source_url: "https://www.sonarsource.com/products/sonarqube/cloud/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "security"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sonarsource.com.ico"
+markdown: "## Overview\n\nSonarQube Cloud is an automated source code analysis tool supporting multiple programming languages including Java, JavaScript, C/C++, C#, VB.NET, PHP, Objective-C, Swift, Python, Groovy, and more.\n\n## Features\n\n- Automated source code analysis\n- Multiple language support\n- Code quality and security analysis\n- Free for Open Source\n- CI/CD integration\n\n## Pricing\n\nFree for Open Source projects.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/sonarqube-cloud)\n"
+updated_at: "2026-12-07 16:53"

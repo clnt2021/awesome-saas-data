@@ -1,0 +1,11 @@
+name: "Crest x402 Data"
+description: "x402 agent profiling plus crypto market data. Profiles any x402 buyer or EVM wallet (whale score, behavior cluster, x402 spend graph, risk), plus prices, gas, DeFi, derivatives, NFTs, and DEX pairs. Priced at $0.002-$0.90 USDC on Base via Coinbase CDP facilitator, no API keys required."
+source_url: "https://data.crestsystems.ai"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/data.crestsystems.ai.ico"
+markdown: "## Overview\n\nCrest x402 Data provides x402 agent profiling plus crypto market data services.\n\n## Features\n\n- Profile any x402 buyer or EVM wallet\n- Whale score\n- Behavior cluster\n- x402 spend graph\n- Risk assessment\n- Crypto prices\n- Gas data\n- DeFi data\n- Derivatives data\n- NFT data\n- DEX pairs\n- No API keys required\n\n## Pricing\n\n$0.002-$0.90 USDC on Base via Coinbase CDP facilitator.\n\n## Deployment\n\nCloud-hosted.\n\n## Integrations\n\n- x402 payment protocol\n- Base network (USDC)\n- Coinbase Developer Platform (CDP) facilitator\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/crest-x402-data)\n"
+updated_at: "2026-12-07 16:53"

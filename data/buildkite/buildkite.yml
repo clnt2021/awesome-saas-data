@@ -1,0 +1,10 @@
+name: "Buildkite"
+description: "CI Pipelines free for 3 users and 5k job minutes/month. Test Analytics free developer tier includes 100k test executions/month, with more free inclusions for open-source projects."
+source_url: "https://buildkite.com/"
+category: "AI Testing Tools"
+tags:
+  - "free-plan"
+  - "testing"
+icon_url: "https://icons.duckduckgo.com/ip3/buildkite.com.ico"
+markdown: "## Overview\n\nBuildkite is a CI platform that provides pipelines and test analytics for software development teams.\n\n## Features\n\n- CI Pipelines\n- Free for 3 users and 5k job minutes/month\n- Test Analytics\n- Developer tier: 100k test executions/month\n- Additional free inclusions for open-source projects\n- Test execution tracking\n\n## Pricing\n\nFree tier: 3 users, 5k job minutes/month. Test Analytics free tier includes 100k test executions/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/buildkite)\n- [Awesome Object Storage](https://object-storage.ever.works/item/buildkite)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Pinata 402-server"
+description: "Code repository for Pinata's x402 payment integration on IPFS. Enables pay-to-pin functionality on IPFS with x402 payments."
+source_url: "https://github.com/PinataCloud/402-server"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPinata 402-server is a code repository for Pinata's x402 payment integration on IPFS. It enables pay-to-pin functionality on IPFS with x402 payments.\n\n## Key Features\n\n- x402 payment integration for IPFS\n- Pay-to-pin functionality\n- Code repository for developers\n- Pinata cloud storage integration\n\n## Deployment\n\nSelf-hostable from GitHub repository.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/pinata-402-server)\n"
+updated_at: "2026-12-07 16:53"

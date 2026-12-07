@@ -1,0 +1,12 @@
+name: "EspoCRM"
+description: "EspoCRM is a CRM with a frontend designed as a single-page application and a REST API. It is written in PHP and licensed under AGPL-3.0. The project has over 3,600 stars on GitHub and offers self-hosted deployment."
+source_url: "https://www.espocrm.com"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+  - "agpl-3-0"
+icon_url: "https://icons.duckduckgo.com/ip3/www.espocrm.com.ico"
+markdown: "## Overview\n\nEspoCRM is a CRM with a frontend designed as a single-page application and a REST API. It is written in PHP and licensed under AGPL-3.0.\n\n## Features\n\n- Single-page application frontend\n- REST API for integration\n- Self-hosted deployment\n- Written in PHP\n\n## Technical Details\n\n- Language: PHP\n- License: AGPL-3.0\n- Repository: https://github.com/espocrm/espocrm\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license. Self-hosted deployment.\n"
+updated_at: "2026-12-07 16:53"

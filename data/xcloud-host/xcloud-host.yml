@@ -1,0 +1,10 @@
+name: "xcloud.host"
+description: "xcloud.host is a server management and deployment platform with a user-friendly interface. A free tier is available for one server. It is a freemium, cloud-hosted server management and deployment service."
+source_url: "https://xcloud.host"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/xcloud.host.ico"
+markdown: "## Overview\n\nxcloud.host is a server management and deployment platform with a user-friendly interface.\n\n## Features\n\n- Server management and deployment\n- User-friendly interface\n- Free tier available for one server\n\n## Pricing\n\nFreemium. Free tier for one server.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/xcloudhost)\n- [Awesome RMM](https://rmm.ever.works/item/xcloud)\n"
+updated_at: "2026-12-07 16:53"

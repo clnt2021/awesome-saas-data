@@ -1,0 +1,9 @@
+name: "point.poker"
+description: "Online Planning Poker (consensus-based estimation tool). Free for unlimited users, teams, sessions, rounds, and votes. No registration required."
+source_url: "https://point.poker"
+category: "RMM"
+tags:
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/point.poker.ico"
+markdown: "## Overview\n\npoint.poker is an online Planning Poker tool for consensus-based estimation.\n\n## Features\n\n- Online Planning Poker\n- Consensus-based estimation\n- Free for unlimited users, teams, sessions, rounds, votes\n- No registration required\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/pointpoker)\n"
+updated_at: "2026-12-07 16:53"

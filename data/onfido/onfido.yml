@@ -1,0 +1,11 @@
+name: "Onfido"
+description: "Identity verification platform combining document verification, biometric authentication, and fraud detection. Used by financial services and digital businesses for remote customer onboarding. Offers API and SDK integration with usage-based pricing."
+source_url: "https://onfido.com/"
+category: "Identity Verification"
+tags:
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/onfido.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://onfido.com/>\n\n## Listed in\n\n- [Awesome Identity Verification](https://identity-verification.ever.works/item/onfido)\n"
+updated_at: "2026-12-07 16:53"

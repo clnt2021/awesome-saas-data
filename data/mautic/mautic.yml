@@ -1,0 +1,10 @@
+name: "Mautic"
+description: "Open-source marketing automation platform with referral and campaign management capabilities. It supports self-hosted deployment and community plugins for affiliate tracking. Open Source (GPL)."
+source_url: "https://www.mautic.org/"
+category: "Affiliate Marketing"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mautic.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.mautic.org/>\n- Repository: <https://github.com/mautic/mautic>\n\nLicense: GPL.\n\n## Listed in\n\n- [Awesome Affiliate Marketing](https://affiliate-marketing.ever.works/item/mautic)\n- [Awesome Email Marketing](https://email-marketing.ever.works/item/mautic)\n- [Awesome Lead Generation](https://lead-generation.ever.works/item/mautic)\n- [Awesome Sales Engagement](https://sales-engagement.ever.works/item/mautic)\n"
+updated_at: "2026-12-07 16:53"

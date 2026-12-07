@@ -1,0 +1,10 @@
+name: "SysAid"
+description: "SysAid is an IT service management and help desk solution with ticketing, asset management, remote control, and automation, available as cloud or on-premise. It serves mid-market to enterprise with per-technician pricing."
+source_url: "https://www.sysaid.com/"
+category: "Help Desk"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sysaid.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.sysaid.com/>\n\n## Listed in\n\n- [Awesome Help Desk](https://help-desk.ever.works/item/sysaid)\n- [Awesome ITSM](https://itsm.ever.works/item/sysaid)\n"
+updated_at: "2026-12-07 16:53"

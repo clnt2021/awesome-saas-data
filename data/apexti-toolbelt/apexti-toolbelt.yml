@@ -1,0 +1,10 @@
+name: "Apexti Toolbelt"
+description: "1,500+ Web3 APIs via x402 MCP servers. Provides Web3 data and infrastructure access for AI agents through x402 payment rails."
+source_url: "https://apexti.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/apexti.com.ico"
+markdown: "## Overview\n\nApexti Toolbelt provides access to 1,500+ Web3 APIs through x402 MCP servers, enabling AI agents to access blockchain and Web3 data via micropayments.\n\n## Features\n\n- 1,500+ Web3 APIs\n- Access via x402 MCP servers\n- Web3 data and infrastructure for AI agents\n- x402 payment settlement\n\n## Pricing\n\n- Pay-per-call via x402 USDC\n\n## Deployment\n\nCloud-hosted\n\n## Integrations\n\n- x402 payment protocol\n- MCP servers\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/apexti-toolbelt)\n"
+updated_at: "2026-12-07 16:53"

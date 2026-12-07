@@ -1,0 +1,12 @@
+name: "ToolOracle"
+description: "ToolOracle is an x402 entitlement gateway with 10 intelligence products and 90+ MCP tools including RankOracle (SEO), ShopOracle (e-commerce), MemeOracle (memecoin), SmartMoneyOracle (whale flows), YieldOracle (DeFi), FlightOracle, HotelOracle, NewsOracle, JobOracle, and MacroOracle. Unit-based pricing at $0.01/unit (2–15 units per call). Policy-checked, tier-gated, no account needed. USDC on Base."
+source_url: "https://tooloracle.io"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/tooloracle.io.ico"
+markdown: "## Overview\n\nToolOracle is an x402 entitlement gateway providing access to 10 intelligence products via 90+ MCP tools.\n\n## Features\n\n- x402 entitlement gateway\n- 10 intelligence products: RankOracle (SEO), ShopOracle (e-commerce), MemeOracle (memecoin), SmartMoneyOracle (whale flows), YieldOracle (DeFi), FlightOracle, HotelOracle, NewsOracle, JobOracle, MacroOracle\n- 90+ MCP tools\n- Unit-based pricing: $0.01/unit (2–15 units per call)\n- Policy-checked, tier-gated\n- No account needed\n- USDC on Base\n- Wallet: 0x4a4B1F45a00892542ac62562D1F2C62F579E4945\n- Discovery: https://tooloracle.io/x402/\n\n## Pricing\n\n$0.01 per unit, 2–15 units per call.\n\n## Deployment\n\nRemote MCP gateway at tooloracle.io.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/tooloracle)\n"
+updated_at: "2026-12-07 16:53"

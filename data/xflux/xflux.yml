@@ -1,0 +1,10 @@
+name: "XFlux"
+description: "X/Twitter read REST API (profiles, search, timelines) plus account monitors. Free tier: 1,000 API calls/month, 1 monitor, instant API key. HTTP webhooks on paid plans from $19/mo."
+source_url: "https://xflux.app/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/xflux.app.ico"
+markdown: "## Overview\n\nXFlux is an X/Twitter read REST API.\n\n## Features\n\n- X/Twitter read REST API (profiles, search, timelines)\n- Account monitors\n- Free tier: 1,000 API calls/month, 1 monitor\n- Instant API key\n- HTTP webhooks on paid plans\n\n## Pricing\n\nFree tier: 1,000 API calls/month, 1 monitor, instant API key.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/xflux)\n"
+updated_at: "2026-12-07 16:53"

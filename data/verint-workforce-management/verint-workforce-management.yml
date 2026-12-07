@@ -1,0 +1,11 @@
+name: "Verint Workforce Management"
+description: "Workforce forecasting, scheduling, and intraday management for contact centers. Part of the Verint customer engagement portfolio. Paid enterprise software with cloud and on-premises options."
+source_url: "https://www.verint.com/"
+category: "Contact Center"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.verint.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.verint.com/>\n\n## Listed in\n\n- [Awesome Contact Center](https://contact-center.ever.works/item/verint-workforce-management)\n"
+updated_at: "2026-12-07 16:53"

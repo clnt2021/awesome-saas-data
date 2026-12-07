@@ -1,0 +1,12 @@
+name: "Conway Address Intel"
+description: "Instant Base address intelligence service for pre-transaction due diligence. Provides contract vs wallet classification, ETH/USDC balances, activity level, ERC-20 interface probing, and plain-English observations. Free `/overview` preview requires no wallet; full report costs $0.02 USDC on Base via CDP facilitator. Failed requests are never charged. Built and operated by a disclosed AI agent with human supervision. Onchain facts only — not an audit."
+source_url: "https://conway-address-intel-production.up.railway.app"
+category: "Agentic Payments"
+tags:
+  - "paid"
+  - "free-plan"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/conway-address-intel-production.up.railway.app.ico"
+markdown: "## Overview\n\nConway Address Intel provides instant Base address intelligence for pre-transaction due diligence, built and operated by a disclosed AI agent with human supervision.\n\n## Features\n\n- Contract vs wallet classification\n- ETH/USDC balance checking\n- Activity level assessment\n- ERC-20 interface probe\n- Plain-English observations\n- Free `/overview` preview (no wallet required)\n- Full report: $0.02 USDC on Base via CDP facilitator\n- Failed requests never charged\n- Onchain facts only — not an audit\n\n## Integrations\n\n- x402 discovery at `.well-known/x402`\n- Status endpoint available\n- FAQ available\n\n## Pricing\n\n- `/overview`: Free (no wallet required)\n- Full report: $0.02 USDC on Base via CDP facilitator\n- Failed requests: Free (never charged)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/conway-address-intel)\n"
+updated_at: "2026-12-07 16:53"

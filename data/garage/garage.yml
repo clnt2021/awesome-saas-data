@@ -1,0 +1,10 @@
+name: "Garage"
+description: "Lightweight distributed object storage written in Rust, S3-compatible, with focus on geographically-distributed self-hosted CDN scenarios. Developed by the Deuxfleurs collective under AGPL 3.0 license. Uses pure key-value distributed architecture where every node knows about every object, with geo-distribution as a first-class feature. Minimum 512 MB RAM, single binary deployment."
+source_url: "https://garagehq.deuxfleurs.fr/"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/garagehq.deuxfleurs.fr.ico"
+markdown: "## Overview\n\nGarage is a distributed object storage system written in Rust, developed by the Deuxfleurs collective for self-hosted CDN scenarios. It is S3-compatible and uses an AGPL 3.0 license.\n\n## Architecture\n\nPure key-value distributed architecture where every node knows about every object. Geo-distribution is first-class - replication across distant nodes is the default mode rather than an optional feature.\n\n## Features\n\n- S3-compatible API\n- Native geo-distribution across multiple geographic locations\n- Single binary deployment with simple configuration\n- Minimal resource footprint (512 MB RAM minimum)\n- Rust safety guarantees (memory safety, fewer crash classes)\n- Key-value distributed storage\n\n## Weaknesses\n\n- Smaller community than SeaweedFS or Ceph\n- AGPL license can complicate commercial deployment\n- Less mature than alternatives (5 years versus 12+ for SeaweedFS)\n- Fewer features (no advanced tiering, limited monitoring integration)\n\n## Quick Start\n\nDownload from garagehq.deuxfleurs.fr, generate config, start daemon, initialize cluster, create access key and bucket. S3 endpoint at http://localhost:3900.\n\n## License\n\nAGPL 3.0\n\n## Deployment\n\nSelf-hosted\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/garage)\n"
+updated_at: "2026-12-07 16:53"

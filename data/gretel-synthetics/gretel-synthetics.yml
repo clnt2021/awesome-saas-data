@@ -1,0 +1,10 @@
+name: "Gretel Synthetics"
+description: "A Python library from Gretel AI for generating synthetic data, providing tools for creating privacy-preserving synthetic datasets."
+source_url: "https://github.com/gretelai/gretel-synthetics"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGretel Synthetics is a Python library from Gretel AI for generating synthetic data.\n\n## Features\n\n- Synthetic data generation\n- Privacy-preserving datasets\n- Synthetic dataset creation\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/gretel-synthetics)\n"
+updated_at: "2026-12-07 16:53"

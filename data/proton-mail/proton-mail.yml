@@ -1,0 +1,9 @@
+name: "Proton Mail"
+description: "Proton Mail is a free secure email account service provider with built-in end-to-end encryption. It offers 1GB of storage free."
+source_url: "https://proton.me/mail"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/proton.me.ico"
+markdown: "## Overview\n\nProton Mail provides secure, encrypted email accounts.\n\n## Key Features\n\n- End-to-end encryption\n- Free: 1GB storage\n- Secure email account service\n\n## Pricing\n\nFree tier (1GB storage). Paid plans for more storage and features.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/proton-mail)\n"
+updated_at: "2026-12-07 16:53"

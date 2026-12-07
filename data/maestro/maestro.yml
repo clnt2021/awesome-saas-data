@@ -1,0 +1,8 @@
+name: "Maestro"
+description: "YAML-based mobile UI automation that reads accessibility tree, no XPath needed."
+source_url: "https://github.com/mobile-dev-inc/maestro"
+category: "AI Testing Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Maestro\n\n## Overview\n\nMaestro is a YAML-based mobile UI automation tool that reads the accessibility tree, with no XPath needed.\n\n## Features\n\n- YAML-based mobile UI automation\n- Accessibility tree reading\n- No XPath required\n\n## Pricing\n\nOpen core (free tier with paid features).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/maestro)\n"
+updated_at: "2026-12-07 16:53"

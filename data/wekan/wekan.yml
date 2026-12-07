@@ -1,0 +1,12 @@
+name: "Wekan"
+description: "An open-source Kanban board application for team task management. It supports cards, checklists, labels, and real-time updates. It can be self-hosted using Docker or Cloudron."
+source_url: "https://wekan.github.io/"
+category: "To-Do Apps"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free"
+  - "docker"
+icon_url: "https://icons.duckduckgo.com/ip3/wekan.github.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://wekan.github.io/>\n- Repository: <https://github.com/wekan/wekan>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/wekan)\n"
+updated_at: "2026-12-07 16:53"

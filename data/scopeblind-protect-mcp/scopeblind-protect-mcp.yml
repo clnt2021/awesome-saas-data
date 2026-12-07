@@ -1,0 +1,11 @@
+name: "ScopeBlind protect-mcp"
+description: "Security gateway for MCP servers with Cedar policy enforcement (AWS Cedar via WASM), Ed25519-signed decision receipts, issuer-blind spending authority (VOPRF), and multi-agent swarm tracking. Merged into AGT."
+source_url: "https://github.com/ScopeBlind/scopeblind-gateway"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nScopeBlind protect-mcp is a security gateway for MCP servers.\n\n## Features\n\n- Cedar policy enforcement (AWS Cedar via WASM)\n- Ed25519-signed decision receipts\n- Issuer-blind spending authority (VOPRF)\n- Multi-agent swarm tracking\n- Merged into AGT (Microsoft Agent Governance Toolkit)\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nApache-2.0 (inferred from AGT integration)\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/scopeblind-protect-mcp)\n"
+updated_at: "2026-12-07 16:53"

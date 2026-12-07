@@ -1,0 +1,10 @@
+name: "Hanabi Learning Environment"
+description: "Cooperative multi-agent card game environment developed by DeepMind for testing multi-agent coordination and communication."
+source_url: "https://github.com/deepmind/hanabi-learning-environment"
+category: "AI Testing Tools"
+tags:
+  - "benchmark"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHanabi Learning Environment is a cooperative multi-agent card game environment developed by DeepMind for testing multi-agent coordination and communication.\n\n## Features\n\n- Cooperative multi-agent card game\n- Multi-agent coordination testing\n- Open source on GitHub\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/hanabi-learning-environment)\n"
+updated_at: "2026-12-07 16:53"

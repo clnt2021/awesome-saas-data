@@ -1,0 +1,10 @@
+name: "AppVeyor"
+description: "CD service for Windows, free for Open Source. Provides continuous delivery for Windows applications with CI/CD pipeline automation."
+source_url: "https://www.appveyor.com/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.appveyor.com.ico"
+markdown: "## Overview\n\nAppVeyor is a continuous delivery service for Windows applications, providing CI/CD pipeline automation.\n\n## Features\n\n- Continuous delivery for Windows\n- CI/CD pipeline automation\n- Free for Open Source\n- Windows build environment\n- Automated testing and deployment\n\n## Pricing\n\nFree for Open Source projects.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/appveyor)\n- [Awesome Object Storage](https://object-storage.ever.works/item/appveyorcom)\n"
+updated_at: "2026-12-07 16:53"

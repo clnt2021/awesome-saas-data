@@ -1,0 +1,9 @@
+name: "e2e"
+description: "End-to-end testing framework for web and mobile apps that combines natural-language agent steps with locator assertions and replays verified actions without model calls."
+source_url: "https://github.com/tester-army/e2e"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# e2e\n\n## Overview\n\ne2e is an end-to-end testing framework for web and mobile apps that combines natural-language agent steps with locator assertions and replays verified actions without model calls.\n\n## Features\n\n- End-to-end testing for web and mobile apps\n- Natural-language agent steps\n- Locator assertions\n- Verified action replay\n- No model calls required\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/e2e-framework)\n"
+updated_at: "2026-12-07 16:53"

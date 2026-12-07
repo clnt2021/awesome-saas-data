@@ -1,0 +1,10 @@
+name: "Halo"
+description: "Powerful and easy-to-use website building tool with documentation in Chinese. Open-source low-code platform for building websites."
+source_url: "https://halo.run/"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/halo.run.ico"
+markdown: "## Overview\n\nHalo is an open-source website building tool designed for ease of use. Documentation is primarily in Chinese.\n\n## Deployment\n\nSelf-hosted with Docker support.\n\n## License\n\nGPL-3.0. Source code available on GitHub.\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/halo)\n"
+updated_at: "2026-12-07 16:53"

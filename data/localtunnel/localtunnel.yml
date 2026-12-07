@@ -1,0 +1,10 @@
+name: "localtunnel"
+description: "Expose locally running servers over a tunnel to a public URL. Offers a free hosted version and is open source."
+source_url: "https://localtunnel.github.io/www/"
+category: "RMM"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/localtunnel.github.io.ico"
+markdown: "## Overview\n\nlocaltunnel is an open-source tool that exposes locally running servers over a tunnel to a public URL, with a free hosted version available.\n\n## Features\n\n- Expose localhost servers over public tunnel\n- Free hosted version\n- Open source\n- Simple command-line interface\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/localtunnel)\n"
+updated_at: "2026-12-07 16:53"

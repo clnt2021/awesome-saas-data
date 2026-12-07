@@ -1,0 +1,11 @@
+name: "DeFi Signals API"
+description: "A cross-venue perpetual funding rates API from OKX, Kraken Futures, and dYdX with a ready-made arbitrage spread signal, outlier-cleaned DeFi yields, and BTC/ETH/SOL market snapshots with Fear & Greed index. 3 endpoints priced at $0.002–$0.01 USDC per call on Base."
+source_url: "https://defi-signals.org"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/defi-signals.org.ico"
+markdown: "## Overview\n\nDeFi Signals API provides cross-venue perpetual funding rates and DeFi market data for AI agents.\n\n## Pricing\n\n- $0.002–$0.01 USDC per call on Base\n\n## Features\n\n- Cross-venue perpetual funding rates (OKX, Kraken Futures, dYdX)\n- Arbitrage spread signal\n- Outlier-cleaned DeFi yields\n- BTC/ETH/SOL market snapshots\n- Fear & Greed index\n- 3 endpoints\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n\n## Documentation\n\nhttps://defi-signals.org/openapi.json\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/defi-signals-api)\n"
+updated_at: "2026-12-07 16:53"

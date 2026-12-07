@@ -1,0 +1,11 @@
+name: "Doqlo"
+description: "Bulk fill and mail merge PDF forms from CSV using the web app or Public API. The free plan includes 100 output PDFs/month."
+source_url: "https://doqlo.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "pdf"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/doqlo.com.ico"
+markdown: "## Overview\n\nDoqlo bulk fills and mail merges PDF forms from CSV.\n\n## Features\n\n- Bulk fill PDF forms\n- Mail merge PDF forms from CSV\n- Web app or Public API\n- Free plan: 100 output PDFs per month\n\n## Pricing\n\nFree plan includes 100 output PDFs per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/doqlo)\n"
+updated_at: "2026-12-07 16:53"

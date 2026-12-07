@@ -1,0 +1,10 @@
+name: "fasttreeshap"
+description: "A Python library for fast TreeSHAP computation, created by LinkedIn, part of the Interpretability/Explicability subsection."
+source_url: "https://github.com/linkedin/fasttreeshap"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nfasttreeshap is a Python library for fast TreeSHAP computation. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Creator\n\nLinkedIn\n\n## Repository\n\nhttps://github.com/linkedin/fasttreeshap\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/fasttreeshap)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "folk"
+description: "Folk is an all-in-one CRM platform that helps teams manage customer relationships end-to-end, from prospecting and engagement to deal closing. It offers AI-powered features, call recording, pipeline management, and connects with 30+ integrations to create a shared organizational memory."
+source_url: "https://www.folk.app"
+category: "CRM"
+tags:
+  - "ai-powered"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.folk.app.ico"
+markdown: "## Overview\n\nFolk is a CRM platform designed to help teams manage customer relationships end-to-end. The platform covers prospecting, lead engagement, phone conversations, pipeline management, and deal closing.\n\n## Features\n\n- **Prospect**: Find, enrich, and qualify contacts worth pursuing\n- **Engage**: Interact with leads across channels and keep conversations personal at scale\n- **Call**: Record phone conversations with your own number; prep, call, record, and review conversations directly in folk\n- **Close**: Surface what to prioritize and next actions for the team to close more deals\n- **Shared memory**: Design the ideal data model and feed it with context from 30+ integrations\n- **AI agents**: Connect folk in your AI stack to let agents do groundwork\n- **AI insights**: Explore data, uncover trends, and find answers with AI\n\n## Pricing\n\nPricing details are available on the official website.\n\n## Deployment\n\nCloud-based (SaaS).\n"
+updated_at: "2026-12-07 16:53"

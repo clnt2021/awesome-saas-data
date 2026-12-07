@@ -1,0 +1,10 @@
+name: "Ntail"
+description: "Ntail is a serverless Apache Kafka streaming service. The free plan includes 200 KiB/s in, 400 KiB/s out, 1-day retention and up to 10 topics. No card required and no time limit. It is a freemium, cloud-hosted Kafka streaming service."
+source_url: "https://ntail.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/ntail.io.ico"
+markdown: "## Overview\n\nNtail is a serverless Apache Kafka streaming service.\n\n## Features\n\n- Serverless Apache Kafka streaming\n- Free plan: 200 KiB/s in, 400 KiB/s out, 1-day retention, up to 10 topics\n- No card required, no time limit\n\n## Pricing\n\nFreemium. Free plan includes 200 KiB/s in, 400 KiB/s out, 1-day retention, up to 10 topics.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/ntail)\n"
+updated_at: "2026-12-07 16:53"

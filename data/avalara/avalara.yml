@@ -1,0 +1,10 @@
+name: "Avalara"
+description: "Tax compliance software for sales tax, VAT, and indirect tax calculation. Integrates with ecommerce, ERP, and accounting systems. Not a merchant of record; subscription and usage-based enterprise pricing."
+source_url: "https://www.avalara.com/"
+category: "Merchant of Record"
+tags:
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.avalara.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.avalara.com/>\n\n## Listed in\n\n- [Awesome Merchant of Record](https://merchant-of-record.ever.works/item/avalara)\n"
+updated_at: "2026-12-07 16:53"

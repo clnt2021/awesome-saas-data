@@ -1,0 +1,11 @@
+name: "Assertible"
+description: "Assertible is automated API testing and monitoring. It offers free plans for teams and individuals. It is a freemium, cloud-hosted API testing and monitoring platform."
+source_url: "https://assertible.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "monitoring"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/assertible.com.ico"
+markdown: "## Overview\n\nAssertible is automated API testing and monitoring.\n\n## Features\n\n- Automated API testing\n- Monitoring\n- Free plans for teams and individuals\n\n## Pricing\n\nFreemium. Free plans available for teams and individuals.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/assertible)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/assertible)\n"
+updated_at: "2026-12-07 16:53"

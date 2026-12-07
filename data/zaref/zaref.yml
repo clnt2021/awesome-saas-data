@@ -1,0 +1,9 @@
+name: "zaref"
+description: "South African reference data for AI agents: fuel prices, interest rates, tax tables, FX rates, bond yields, deeds fees, toll fees, municipal tariffs, wages and grants. 33 verified series with per-series history, 29 calculators, 2 live feeds (government tenders and crypto ZAR prices), 5 task-shaped POST answers (payroll, income tax, VAT, minimum-wage compliance, working days), a multi-series batch call and change-alert webhooks. 104 paid operations at $0.005-$0.10 USDC on Base via the Coinbase CDP facilitator."
+source_url: "https://zaref.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/zaref.dev.ico"
+markdown: "## Overview\n\nzaref provides South African reference data for AI agents.\n\n## Features\n\n- Fuel prices, interest rates, tax tables, FX rates, bond yields, deeds fees, toll fees, municipal tariffs, wages and grants\n- 33 verified series with per-series history\n- 29 calculators\n- 2 live feeds (government tenders and crypto ZAR prices)\n- 5 task-shaped POST answers (payroll, income tax, VAT, minimum-wage compliance, working days)\n- Multi-series batch call and change-alert webhooks\n- Every value carries official source URL, effective date, and staleness flag\n- Nulls returned with a note rather than a guess\n- Invalid input rejected with free 400\n\n## Pricing\n\n- 104 paid operations at $0.005–$0.10 USDC on Base via Coinbase CDP facilitator\n- /catalog and /v1/public-holidays free\n- No accounts, no API keys\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/zaref)\n"
+updated_at: "2026-12-07 16:53"

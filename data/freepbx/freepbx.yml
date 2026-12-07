@@ -1,0 +1,11 @@
+name: "FreePBX"
+description: "Open-source web-based graphical user interface for managing Asterisk-based PBX systems. Includes call routing, voicemail, and module repository for extensions."
+source_url: "https://www.freepbx.org/"
+category: "VoIP"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.freepbx.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.freepbx.org/>\n- Repository: <https://github.com/FreePBX/framework>\n\nLicense: GPL-2.0.\n\n## Listed in\n\n- [Awesome VoIP](https://voip.ever.works/item/freepbx)\n"
+updated_at: "2026-12-07 16:53"

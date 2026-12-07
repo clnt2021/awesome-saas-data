@@ -1,0 +1,11 @@
+name: "Akamai Object Storage"
+description: "Akamai Object Storage is an S3-compatible cloud object storage service offered as part of Akamai's connected cloud platform. It provides scalable object storage with built-in S3 API compatibility for storing and retrieving data. The service is positioned as a paid cloud storage offering integrated with Akamai's edge network infrastructure."
+source_url: "https://www.akamai.com/products/object-storage"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.akamai.com.ico"
+markdown: "## Overview\n\nAkamai Object Storage is an S3-compatible cloud object storage service offered by Akamai as part of its connected cloud platform.\n\n## Features\n\n- S3 API compatibility\n- Scalable object storage\n- Integrated with Akamai's edge network\n- Cloud deployment model\n\n## Pricing\n\nPaid cloud service. Specific pricing details available on the official website.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/akamai-object-storage)\n"
+updated_at: "2026-12-07 16:53"

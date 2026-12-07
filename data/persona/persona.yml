@@ -1,0 +1,11 @@
+name: "Persona"
+description: "Identity verification platform offering document verification, biometric checks, and database lookups for businesses building KYC workflows. Provides no-code workflow builder and API access. Pricing is usage-based with a free tier available."
+source_url: "https://withpersona.com/"
+category: "Identity Verification"
+tags:
+  - "api"
+  - "freemium"
+  - "no-code"
+icon_url: "https://icons.duckduckgo.com/ip3/withpersona.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://withpersona.com/>\n\n## Listed in\n\n- [Awesome Identity Verification](https://identity-verification.ever.works/item/persona)\n"
+updated_at: "2026-12-07 16:53"

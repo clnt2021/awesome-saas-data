@@ -1,0 +1,10 @@
+name: "VibeKit.bot"
+description: "Describe an app in chat and a persistent AI agent builds it, hosts it at its own domain, and keeps improving it with every message. Works from the iOS app or web; bring-your-own-key or free tier."
+source_url: "https://vibekit.bot"
+category: "Internal Tools"
+tags:
+  - "ai-powered"
+  - "no-code"
+icon_url: "https://icons.duckduckgo.com/ip3/vibekit.bot.ico"
+markdown: "## Overview\n\nVibeKit.bot is an AI app builder where you describe an app in chat and a persistent AI agent builds, hosts, and improves it.\n\n## Features\n\n- Describe an app in chat\n- Persistent AI agent builds and hosts the app\n- App hosted at its own domain\n- Continuously improves with every message\n- Works from iOS app or web\n- Bring-your-own-key or free tier\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/vibekitbot)\n"
+updated_at: "2026-12-07 16:53"

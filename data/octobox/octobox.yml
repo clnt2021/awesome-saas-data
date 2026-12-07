@@ -1,0 +1,10 @@
+name: "Octobox"
+description: "A tool to take control of GitHub Notifications. Helps users organize, archive, and manage GitHub notification threads through a dedicated web interface. Licensed under AGPL-3.0."
+source_url: "https://octobox.io/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/octobox.io.ico"
+markdown: "## Overview\n\nOctobox is a tool that helps users take control of their GitHub Notifications by providing a dedicated interface to organize, archive, and manage notification threads.\n\n## Features\n\n- GitHub notification management\n- Thread organization\n- Archive and marking\n- Web interface\n- Keyboard navigation\n\n## License\n\nAGPL-3.0\n\n## Deployment\n\nSelf-hosted, Ruby, Docker\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/octobox)\n"
+updated_at: "2026-12-07 16:53"

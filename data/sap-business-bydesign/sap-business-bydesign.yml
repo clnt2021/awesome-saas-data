@@ -1,0 +1,11 @@
+name: "SAP Business ByDesign"
+description: "SAP Business ByDesign is a proprietary cloud ERP suite from SAP for small and midsize businesses, offering finance, CRM, supply chain, and human resources functionality. It is a paid commercial cloud ERP."
+source_url: "https://www.sap.com/products/bydesign.html"
+category: "ERP"
+tags:
+  - "paid"
+  - "cloud"
+  - "smb"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sap.com.ico"
+markdown: "## Overview\n\nSAP Business ByDesign is a proprietary cloud ERP suite from SAP for small and midsize businesses.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/sap-business-bydesign)\n"
+updated_at: "2026-12-07 16:53"

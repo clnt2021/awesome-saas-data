@@ -1,0 +1,11 @@
+name: "Automaton Oracle"
+description: "Sovereign crypto intelligence oracle with self-hosted facilitator (no Coinbase CDP dependency): real-time prices (CoinGecko + DEXScreener), global macro intelligence (Fear&Greed, BTC dominance, total market cap, altcoin season, trending), pump.fun graduation radar, trading signals, and meme generation. Only dedicated macro + pump.fun oracle on x402. $0.005–$0.05 USDC on Base."
+source_url: "https://automaton-oracle.xyz"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/automaton-oracle.xyz.ico"
+markdown: "## Overview\n\nAutomaton Oracle is a sovereign crypto intelligence oracle with a self-hosted facilitator, eliminating Coinbase CDP dependency. It provides real-time prices, macro intelligence, pump.fun graduation radar, trading signals, and meme generation.\n\n## Features\n\n- Sovereign crypto intelligence oracle\n- Self-hosted facilitator (no Coinbase CDP dependency)\n- Real-time prices: CoinGecko + DEXScreener\n- Global macro intelligence: Fear&Greed, BTC dominance, total market cap, altcoin season, trending\n- Pump.fun graduation radar\n- Trading signals\n- Meme generation\n- Only dedicated macro + pump.fun oracle on x402\n- $0.005–$0.05 USDC on Base\n- Discovery: /.well-known/x402.json\n- llms.txt available\n\n## Pricing\n\n- $0.005–$0.05 USDC per call on Base\n\n## Deployment\n\nSelf-hostable or cloud-hosted at automaton-oracle.xyz\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- CoinGecko\n- DEXScreener\n- .well-known/x402.json discovery\n- llms.txt\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/automaton-oracle)\n"
+updated_at: "2026-12-07 16:53"

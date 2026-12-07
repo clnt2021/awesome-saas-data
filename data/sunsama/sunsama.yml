@@ -1,0 +1,10 @@
+name: "Sunsama"
+description: "Calendar and scheduling application for teams, combining task and calendar integration with a focus on deep work and collaboration features."
+source_url: "https://sunsama.com/"
+category: "Appointment Scheduling"
+tags:
+  - "collaboration"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/sunsama.com.ico"
+markdown: "## Overview\n\nSunsama is a calendar and scheduling application designed for teams, integrating tasks and calendar management.\n\n## Key Features\n\n- Task and calendar integration\n- Focus on deep work\n- Collaboration features\n- User-friendly interface\n- Team scheduling\n\n## Pricing Model\n\nPaid application (free trial available; subscription pricing).\n\n## Deployment\n\nCloud.\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/sunsama)\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/sunsama)\n"
+updated_at: "2026-12-07 16:53"

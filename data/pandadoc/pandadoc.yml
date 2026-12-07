@@ -1,0 +1,9 @@
+name: "PandaDoc"
+description: "PandaDoc is an all-in-one document management solution combining basic file management with contract management and eSigning. It offers an extensive template library (1,000+ templates) for creating contracts, quotes, proposals, and forms. PandaDoc has a free plan with paid plans starting at $35/user/month."
+source_url: "https://pandadoc.com/"
+category: "Document Management"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/pandadoc.com.ico"
+markdown: "## Overview\n\nPandaDoc is an all-in-one document management solution for small businesses. It combines basic file management with contract management and eSigning, allowing users to create contracts, quotes, proposals, and forms from scratch or using templates.\n\n## Features\n\n- User-friendly interface\n- Extensive template library (1,000+ templates) for document generation\n- Contract management\n- eSigning capabilities\n- Real-time document sharing and review\n- Client view/click/download notifications\n- Zapier integration for workflow automation\n\n## Pricing\n\n- Free plan available\n- Paid plans start at $35/user/month\n\n## Deployment\n\nCloud-based platform.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/pandadoc)\n- [Awesome E-Signature](https://e-signature.ever.works/item/pandadoc)\n- [Awesome Legal Tech](https://legal-tech.ever.works/item/pandadoc)\n- [Awesome PDF Tools](https://pdf-tools.ever.works/item/pandadoc)\n"
+updated_at: "2026-12-07 16:53"

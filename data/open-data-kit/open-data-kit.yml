@@ -1,0 +1,10 @@
+name: "Open Data Kit"
+description: "Open Data Kit community produces free and open-source software for collecting, managing, and using data in resource-constrained environments. Provides tools for data collection, aggregation, and visualization for field-based organizations."
+source_url: "https://opendatakit.org/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/opendatakit.org.ico"
+markdown: "## Overview\n\nOpen Data Kit (ODK) is a free and open-source set of tools for collecting, managing, and using data in resource-constrained environments. It is designed for field-based organizations including nonprofits and NGOs.\n\n## Key Features\n\n- Mobile data collection forms\n- Data aggregation and management\n- Offline data collection\n- GPS and multimedia capture\n- Open source (self-hosted)\n\n## Pricing\n\nFree and open-source under the Apache License 2.0.\n\n## License\n\nApache License 2.0\n\n## Repository\n\nhttps://github.com/getodk\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/open-data-kit)\n"
+updated_at: "2026-12-07 16:53"

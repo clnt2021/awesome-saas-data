@@ -1,0 +1,11 @@
+name: "Portkey"
+description: "Portkey is a control panel for Gen AI applications featuring an observability suite and an AI gateway. It lets teams send and log up to 10,000 requests for free every month."
+source_url: "https://portkey.ai/"
+category: "AI Testing Tools"
+tags:
+  - "ai-powered"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/portkey.ai.ico"
+markdown: "## Overview\n\nPortkey is a control panel for generative AI applications that combines an observability suite with an AI gateway, helping teams manage and monitor Gen AI workloads.\n\n## Features\n\n- Control panel for Gen AI applications\n- Observability suite for AI workloads\n- AI gateway for routing and managing model requests\n- Free tier: send and log up to 10,000 requests per month\n\n## Pricing\n\nFreemium. Free tier includes up to 10,000 logged requests per month. Paid plans available for higher volumes.\n\n## Deployment\n\nCloud-hosted.\n\n## Integrations\n\nAI gateway integrations with multiple LLM providers.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/portkey)\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/portkey)\n"
+updated_at: "2026-12-07 16:53"

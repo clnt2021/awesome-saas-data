@@ -1,0 +1,10 @@
+name: "Descript"
+description: "AI-powered video and audio editing platform that lets users edit media by editing the transcribed text. Includes AI voice generation, filler word removal, studio sound enhancement, and AI Underlord for suggested cuts and repurposing."
+source_url: "https://www.descript.com/"
+category: "AI Meeting Assistants"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.descript.com.ico"
+markdown: "## Overview\n\nDescript is a transcript-based video and audio editor that allows users to edit media by modifying the transcribed text. When text is deleted from the transcript, the corresponding media is removed automatically.\n\n## Features\n\n- Edit video by editing the transcript text\n- Filler words automatically removed\n- AI voice generation to add or fix spoken lines post-recording\n- Split video scenes using forward slashes on the script\n- AI tools to generate titles, video descriptions, and promotional posts\n- AI Underlord for suggested cuts, repurposing, and enhancements like studio sound\n- Studio sound audio enhancement\n- Multi-track editing\n\n## Pricing\n\n- Free plan: 60 minutes of media per month\n- Hobbyist: $16/user/month (annual billing) for 10 media hours and 400 AI credits\n\n## Listed in\n\n- [Awesome AI Meeting Assistants](https://meeting-assistants.ever.works/item/descript)\n- [Awesome Podcasting](https://podcasting.ever.works/item/descript)\n- [Awesome Screen Recorders](https://screen-recorders.ever.works/item/descript)\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/descript)\n"
+updated_at: "2026-12-07 16:53"

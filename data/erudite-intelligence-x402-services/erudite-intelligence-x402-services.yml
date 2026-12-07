@@ -1,0 +1,10 @@
+name: "Erudite Intelligence x402 Services"
+description: "11 x402 payment-gated API endpoints (crypto data, web scraping, smart contract auditing, domain intelligence) + 1000 Relic Drop Genesis NFT mint endpoints on Base Mainnet. USDC micropayments."
+source_url: "https://services.eruditepay.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/services.eruditepay.com.ico"
+markdown: "## Overview\n\nErudite Intelligence x402 Services provides 11 payment-gated API endpoints and 1000 NFT mint endpoints on Base Mainnet. It covers crypto data, web scraping, smart contract auditing, and domain intelligence.\n\n## Features\n\n- 11 x402 payment-gated API endpoints\n- Crypto data\n- Web scraping\n- Smart contract auditing\n- Domain intelligence\n- 1000 Relic Drop Genesis NFT mint endpoints\n- Base Mainnet\n- USDC micropayments\n\n## Pricing\n\n- Pay-per-call via x402 USDC on Base Mainnet\n\n## Deployment\n\nCloud-hosted at services.eruditepay.com\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/erudite-intelligence-x402-services)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Scalekit"
+description: "Agent integration platform that brokers per-user OAuth access to 600+ apps with scoped permissions, serves selected tools to each agent through virtual MCP servers, and records every agent tool call in an audit log (SIEM streaming on Enterprise). Commercial with a free tier."
+source_url: "https://www.scalekit.com/"
+category: "AI Governance"
+tags:
+  - "commercial"
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/www.scalekit.com.ico"
+markdown: "## Overview\n\nScalekit is an agent integration platform that brokers per-user OAuth access to 600+ apps with scoped permissions, serves selected tools to each agent through virtual MCP servers, and records every agent tool call in an audit log.\n\n## Features\n\n- Brokers per-user OAuth access to 600+ apps\n- Scoped permissions\n- Serves selected tools to each agent through virtual MCP servers\n- Records every agent tool call in an audit log\n- SIEM streaming on Enterprise\n\n## Pricing\n\nCommercial with a free tier. Website: https://www.scalekit.com/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/scalekit)\n"
+updated_at: "2026-12-07 16:53"

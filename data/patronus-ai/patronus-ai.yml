@@ -1,0 +1,9 @@
+name: "Patronus AI"
+description: "Automated evaluation and security testing for LLMs."
+source_url: "https://www.patronus.ai/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/www.patronus.ai.ico"
+markdown: "# Patronus AI\n\n## Overview\n\nPatronus AI is an automated evaluation and security testing platform for LLMs.\n\n## Features\n\n- Automated evaluation\n- Security testing\n- LLM-focused\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/patronus-ai)\n"
+updated_at: "2026-12-07 16:53"

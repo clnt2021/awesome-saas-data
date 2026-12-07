@@ -1,0 +1,9 @@
+name: "HappyKit"
+description: "Feature flags for Next.js applications. A TypeScript-based solution that enables Next.js developers to manage feature flags and control feature availability in their frontend and edge applications."
+source_url: "https://happykit.dev/"
+category: "Feature Flags"
+tags:
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/happykit.dev.ico"
+markdown: "## Overview\n\nHappyKit is a feature flag solution designed specifically for Next.js applications. It enables Next.js developers to manage feature flags and control feature availability in both frontend and edge environments with TypeScript support.\n\n## Features\n\n- Next.js feature flag integration\n- Edge runtime support\n- TypeScript support\n- Client and server-side flags\n- Dynamic flag evaluation\n- Next.js middleware support\n\n## Pricing\n\nFreemium model with free tier available.\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/happykit)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Google Cloud Contact Center AI"
+description: "AI-powered virtual agents and agent assist for contact centers. Uses Dialogflow and speech-to-text for conversational automation. Paid usage-based pricing on Google Cloud."
+source_url: "https://cloud.google.com/contact-center"
+category: "Contact Center"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://cloud.google.com/contact-center>\n\n## Listed in\n\n- [Awesome Contact Center](https://contact-center.ever.works/item/google-cloud-contact-center-ai)\n"
+updated_at: "2026-12-07 16:53"

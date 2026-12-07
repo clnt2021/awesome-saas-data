@@ -1,0 +1,10 @@
+name: "Cadasta"
+description: "An open and flexible suite of mobile and web based tools designed to help users collect, manage, and store land and resource rights data. Supports land tenure documentation for communities and organizations."
+source_url: "https://cadasta.org/platform/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/cadasta.org.ico"
+markdown: "## Overview\n\nCadasta is an open and flexible suite of mobile and web-based tools designed to help users collect, manage, and store land and resource rights data. It supports land tenure documentation for communities and organizations.\n\n## Key Features\n\n- Mobile data collection for land rights\n- Web-based data management\n- Land tenure documentation\n- Geospatial data capture\n- Open source\n\n## Pricing\n\nOpen source platform.\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/Cadasta\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/cadasta)\n"
+updated_at: "2026-12-07 16:53"

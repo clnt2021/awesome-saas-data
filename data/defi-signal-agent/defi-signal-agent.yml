@@ -1,0 +1,13 @@
+name: "DeFi Signal Agent"
+description: "A real-time DeFi intelligence API for AI agents with new pool risk scoring (0–10) on Base and Ethereum, Solana whale alerts over $100K, and on-chain enrichment via Dune Analytics. 4 endpoints from $0.01–$0.10 USDC per call on Base Sepolia. Self-hostable. Open source at GitHub."
+source_url: "https://defi-signal-agent-production.up.railway.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/defi-signal-agent-production.up.railway.app.ico"
+markdown: "## Overview\n\nDeFi Signal Agent provides real-time DeFi intelligence for AI agents, including pool risk scoring, whale alerts, and on-chain enrichment.\n\n## Pricing\n\n- 4 endpoints from $0.01–$0.10 USDC per call on Base Sepolia\n\n## Features\n\n- New pool risk scoring (0–10) on Base and Ethereum\n- Solana whale alerts (>$100K)\n- On-chain enrichment via Dune Analytics\n- 4 endpoints\n- Self-hostable\n\n## Integrations\n\n- USDC on Base Sepolia for micropayments\n- x402 payment enforcement\n- Dune Analytics\n\n## License\n\nOpen source. Repository available on GitHub.\n\n## Repository\n\nhttps://github.com/dislovelhl/defi-signal-agent\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/defi-signal-agent)\n"
+updated_at: "2026-12-07 16:53"

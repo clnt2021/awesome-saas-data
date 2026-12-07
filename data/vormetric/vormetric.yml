@@ -1,0 +1,10 @@
+name: "Vormetric"
+description: "Vormetric is a data security platform, now part of Thales, that provides transparent data encryption, database encryption, tokenization, access control, and key management for on-premises and cloud environments. It helps enterprises protect sensitive data, enforce security policies, and meet compliance requirements while maintaining high availability. Vormetric is a commercial, paid enterprise product."
+source_url: "https://www.thalesgroup.com"
+category: "Secrets Management"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.thalesgroup.com.ico"
+markdown: "## Overview\n\nVormetric is a data security and encryption platform originally developed by Vormetric, now part of Thales following its acquisition. It provides data-at-rest encryption, tokenization, and access controls to protect sensitive information across databases, file systems, big data platforms, and cloud environments.\n\n## Key Features\n\n- Database encryption\n- Transparent data encryption\n- High availability\n- Audit logging\n- Policy management\n- Data masking\n- Cloud security\n- Access control\n- Tokenization\n- Key management\n\n## Deployment\n\nVormetric supports deployment on-premises and in cloud environments, integrated with Thales key management and CipherTrust Data Security Platform capabilities.\n\n## Pricing\n\nCommercial enterprise pricing; contact Thales for quotes.\n\n## Listed in\n\n- [Awesome Secrets Management](https://secrets-management.ever.works/item/vormetric)\n"
+updated_at: "2026-12-07 16:53"

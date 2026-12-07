@@ -1,0 +1,11 @@
+name: "Riak CS"
+description: "Riak CS is a self-hosted S3-compatible object storage server based on the Riak distributed database."
+source_url: "https://riak.com"
+category: "Object Storage"
+tags:
+  - "self-hosted"
+  - "s3-compatible"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/riak.com.ico"
+markdown: "## Overview\n\nRiak CS provides a self-hosted S3-compatible object storage server built on the Riak distributed database.\n\n## Deployment\n\nSelf-hosted.\n\n## Pricing Model\n\nOpen source, self-hosted.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/riak-cs)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "keel-verifier"
+description: "Open-source (MIT) CLI that checks signed AI Permit records (decisions, reviews and closures) offline against Keel's published keys, without contacting Keel. Does not detect manipulation by a privileged operator at signing time."
+source_url: "https://github.com/keelapi/keel-verifier"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "cli"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nkeel-verifier is an open-source (MIT) CLI that checks signed AI Permit records offline against Keel's published keys.\n\n## Features\n\n- Checks signed AI Permit records (decisions, reviews and closures)\n- Offline verification\n- Uses Keel's published keys\n- Does not contact Keel during verification\n- MIT licensed\n\n## Pricing\n\nOpen source under the MIT license. Repository: https://github.com/keelapi/keel-verifier\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/keel-verifier)\n"
+updated_at: "2026-12-07 16:53"

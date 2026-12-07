@@ -1,0 +1,10 @@
+name: "CronAlive"
+description: "CronAlive provides heartbeat monitoring for cron jobs, plus HTTP uptime and TLS expiry checks, and a Laravel package that creates checks from your scheduler. Free tier with 10 checks, HTTP interval from 5 min, 30 days of history, 50k pings/mo. It is a freemium, cloud-hosted cron monitoring service."
+source_url: "https://cronalive.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/cronalive.com.ico"
+markdown: "## Overview\n\nCronAlive provides heartbeat monitoring for cron jobs, plus HTTP uptime and TLS expiry checks.\n\n## Features\n\n- Heartbeat monitoring for cron jobs\n- HTTP uptime and TLS expiry checks\n- Laravel package\n- Free tier: 10 checks, HTTP interval from 5 min, 30 days history, 50k pings/mo\n\n## Pricing\n\nFreemium. Free tier includes 10 checks with 5 min HTTP interval.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/cronalive)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/cronalive)\n"
+updated_at: "2026-12-07 16:53"

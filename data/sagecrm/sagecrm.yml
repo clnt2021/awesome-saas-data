@@ -1,0 +1,12 @@
+name: "SageCRM"
+description: "SageCRM is a proprietary customer relationship management platform by Sage Group, first released in 1981. It is implemented in ASP.NET and ASP, uses MS SQL, Oracle, and DB2 databases, and runs on Windows."
+source_url: "https://www.sage.com/en-us/products/sage-crm"
+category: "CRM"
+tags:
+  - "proprietary"
+  - "enterprise"
+  - "saas"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sage.com.ico"
+markdown: "## Overview\n\nSageCRM is a customer relationship management platform by Sage Group, first released in 1981. It provides sales, marketing, and customer service functionality for small and medium-sized businesses.\n\n## Features\n\n- Sales force automation\n- Marketing automation\n- Customer service and support\n- Web-based interface\n- Multi-language support\n- Office integration\n- Email attachment to business objects\n- Global search\n- Time tracking\n- LDAP support\n\n## Pricing\n\nProprietary or SaaS licensing model. Pricing available from Sage sales.\n\n## Deployment\n\nOn-premise deployment on Windows or SaaS/cloud deployment.\n\n## Integrations\n\n- Microsoft Office\n- Email systems\n- LDAP directory services\n- Sage accounting products\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

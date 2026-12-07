@@ -1,0 +1,11 @@
+name: "AGT EU AI Act Compliance Checklist"
+description: "AGT EU AI Act Compliance Checklist maps Agent Governance Toolkit controls to EU AI Act requirements, supporting compliance mapping and validation."
+source_url: "https://github.com/microsoft/agent-governance-toolkit/blob/main/docs/compliance/eu-ai-act-checklist.md"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAGT EU AI Act Compliance Checklist maps Agent Governance Toolkit controls to EU AI Act requirements, supporting compliance mapping and validation for AI agent governance.\n\n## Features\n\n- Control-to-requirement mapping\n- EU AI Act compliance checklist\n- Agent Governance Toolkit integration\n- Compliance validation\n\n## Pricing\n\nFree and open-source under MIT license.\n\n## Repository\n\nhttps://github.com/microsoft/agent-governance-toolkit\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/agt-eu-ai-act-compliance-checklist)\n"
+updated_at: "2026-12-07 16:53"

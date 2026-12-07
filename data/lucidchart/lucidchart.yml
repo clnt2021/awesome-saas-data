@@ -1,0 +1,10 @@
+name: "Lucidchart"
+description: "Online diagram tool with collaboration features. Free plan with three editable documents, 100 professional templates, and basic collaboration features."
+source_url: "https://www.lucidchart.com"
+category: "RMM"
+tags:
+  - "collaboration"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.lucidchart.com.ico"
+markdown: "## Overview\n\nLucidchart is an online diagramming tool with collaboration features.\n\n## Features\n\n- Online diagrams\n- Collaboration features\n- Free plan: 3 editable documents, 100 templates, basic collaboration\n\n## Pricing\n\nFree plan available with limits on documents. Paid plans for more.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/lucidchart)\n"
+updated_at: "2026-12-07 16:53"

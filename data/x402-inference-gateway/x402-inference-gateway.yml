@@ -1,0 +1,12 @@
+name: "x402 inference gateway"
+description: "OpenAI-compatible LLM chat completions for AI agents, paid per request in USDC on Base mainnet via the Coinbase CDP facilitator. Uses x402 v2 upto scheme: authorize a ceiling derived from max_tokens, get billed actual token usage at upstream cost + 4%. Supports 8 models across gpt-5.4, gpt-5.5, gpt-4o, and gpt-4.1 families. No API key or signup required."
+source_url: "https://agent-production-1daa.up.railway.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/agent-production-1daa.up.railway.app.ico"
+markdown: "## Overview\n\nx402 inference gateway provides OpenAI-compatible LLM chat completions for AI agents, paid per request in USDC on Base mainnet via the Coinbase CDP facilitator.\n\n## Features\n\n- OpenAI-compatible LLM chat completions\n- x402 v2 upto scheme: authorize a ceiling derived from max_tokens\n- Billed actual token usage at upstream cost + 4%\n- From $0.001/call\n- 8 models: gpt-5.4-nano/mini, gpt-5.4, gpt-5.5, gpt-4o and gpt-4.1 families\n- No API key, no signup\n- Billing transparency headers: X-Billed-Usd, X-Quoted-Ceiling-Usd\n- Daily on-chain canary\n- Self-serve integration doc at GET /\n- Bazaar-indexed\n\n## Pricing\n\n- From $0.001/call (upstream cost + 4%)\n\n## Deployment\n\nCloud-hosted on Railway, settlement via Base mainnet x402 payment rail.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-inference-gateway)\n"
+updated_at: "2026-12-07 16:53"

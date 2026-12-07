@@ -1,0 +1,12 @@
+name: "Rug Scanner"
+description: "On-chain token risk analysis API. 7 parallel checks (bytecode, holders, liquidity, deployer, trading, verification, market), deterministic scoring, $0.05 USDC per scan via x402 on Base."
+source_url: "https://rug-scanner-production.up.railway.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+  - "security"
+icon_url: "https://icons.duckduckgo.com/ip3/rug-scanner-production.up.railway.app.ico"
+markdown: "## Overview\n\nRug Scanner is an on-chain token risk analysis API that performs multiple parallel checks to assess token risk, accessible via x402 micropayments on Base.\n\n## Features\n\n- 7 parallel risk checks: bytecode, holders, liquidity, deployer, trading, verification, market\n- Deterministic scoring\n- x402 pay-per-scan\n\n## Pricing\n\n$0.05 USDC per scan via x402 on Base.\n\n## License\n\nOpen source. Repository: https://github.com/LucianoLupo/rug-scanner\n\n## Deployment\n\nCloud-hosted API.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/rug-scanner)\n"
+updated_at: "2026-12-07 16:53"

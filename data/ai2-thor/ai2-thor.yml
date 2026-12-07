@@ -1,0 +1,9 @@
+name: "AI2-THOR"
+description: "Interactive 3D environments for embodied AI research, providing near-photorealistic indoor scenes for testing embodied AI agents."
+source_url: "https://ai2thor.allenai.org/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/ai2thor.allenai.org.ico"
+markdown: "## Overview\n\nAI2-THOR is a platform providing interactive 3D environments for embodied AI research, with near-photorealistic indoor scenes for testing embodied AI agents.\n\n## Features\n\n- Interactive 3D environments\n- Near-photorealistic indoor scenes\n- Embodied AI agent testing\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/ai2-thor)\n"
+updated_at: "2026-12-07 16:53"

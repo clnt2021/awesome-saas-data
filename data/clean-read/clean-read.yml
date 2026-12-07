@@ -1,0 +1,12 @@
+name: "clean-read"
+description: "Converts any URL into clean Markdown for AI agents by stripping navigation, ads, and boilerplate using trafilatura. It returns the main content with title and word count. Priced at $0.005 USDC per call on Base; no signup required, wallet is auth. Open source at GitHub."
+source_url: "https://eltociear-skill-audit.hf.space/read"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/eltociear-skill-audit.hf.space.ico"
+markdown: "## Overview\n\nclean-read fetches any webpage and converts it to clean Markdown for AI agents, stripping navigation, ads, and boilerplate using trafilatura. It returns the main content along with title and word count.\n\n## Pricing\n\n- $0.005 USDC per call on Base\n\n## License\n\nOpen source. Repository available on GitHub.\n\n## Repository\n\nhttps://github.com/eltociear/skill-audit-mcp\n\n## Features\n\n- URL to clean Markdown conversion\n- Strips nav, ads, and boilerplate via trafilatura\n- Returns title and word count\n- No signup required; wallet is auth\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/clean-read)\n"
+updated_at: "2026-12-07 16:53"

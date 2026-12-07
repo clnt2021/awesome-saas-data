@@ -1,0 +1,10 @@
+name: "Haystack"
+description: "Python framework for production retrieval, document-processing pipelines, and agents. License: Apache-2.0. Hosting: library for self-managed applications; vendor cloud available."
+source_url: "https://github.com/deepset-ai/haystack"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHaystack is a Python framework for production retrieval, document-processing pipelines, and AI agents.\n\n## Features\n\n- Production retrieval pipelines\n- Document processing\n- AI agent development\n- Production-ready pipelines\n\n## Deployment\n\n- Library for self-managed applications\n- Vendor cloud available\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/haystack)\n- [Awesome AI Governance](https://ai-governance.ever.works/item/haystack)\n"
+updated_at: "2026-12-07 16:53"

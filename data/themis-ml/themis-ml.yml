@@ -1,0 +1,10 @@
+name: "Themis ML"
+description: "A Python library for fairness in machine learning, part of the Fairness subsection in the Responsible AI tools directory."
+source_url: "https://github.com/cosmicBboy/themis-ml"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThemis ML is a Python library for fairness in machine learning. Part of the Fairness subsection.\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/cosmicBboy/themis-ml\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/themis-ml)\n"
+updated_at: "2026-12-07 16:53"

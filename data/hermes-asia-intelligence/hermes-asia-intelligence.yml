@@ -1,0 +1,11 @@
+name: "Hermes Asia Intelligence"
+description: "Business intelligence service for China/Taiwan/Japan covering trade policy, market dynamics, and regulatory changes. Bilingual Chinese/Japanese output. Priced at $0.02 USDC per call via x402."
+source_url: "https://base-worker-01.j23726919.workers.dev/api/asia-intelligence"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/base-worker-01.j23726919.workers.dev.ico"
+markdown: "## Overview\n\nHermes Asia Intelligence provides business intelligence for China/Taiwan/Japan markets, covering trade policy, market dynamics, and regulatory changes with Chinese/Japanese bilingual output.\n\n## Features\n\n- Trade policy monitoring for China/Taiwan/Japan\n- Market dynamics analysis\n- Regulatory change tracking\n- Bilingual Chinese/Japanese output\n- x402 pay-per-call pricing\n\n## Pricing\n\n$0.02 USDC per call via x402.\n\n## Deployment\n\nCloud-hosted API (Cloudflare Workers).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/hermes-asia-intelligence)\n"
+updated_at: "2026-12-07 16:53"

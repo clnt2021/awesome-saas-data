@@ -1,0 +1,11 @@
+name: "Upserve POS"
+description: "Upserve POS is a restaurant management system that handles tableside order management, floor plans, online payments, menu management, employee timetables, CRM, and reporting on a single platform. It supports multi-location sales analytics and offers tiered pricing per location per month. The software is paid, with Core and Pro plans available. It is deployed as a cloud-based SaaS solution for restaurants."
+source_url: "https://upserve.com/"
+category: "POS Systems"
+tags:
+  - "paid"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/upserve.com.ico"
+markdown: "## Overview\n\nUpserve POS is a restaurant point-of-sale and management system designed for restaurants of various sizes, from startups to enterprises.\n\n## Features\n\n- Customer Management\n- Offline Mode\n- Employee Management\n- Split Billing\n- Tableside Ordering\n- Sales Reporting\n- Real Time\n- Online Ordering\n\n## Pricing\n\n- Core: $99 per location per month\n- Pro: $249 per location per month\n\n## Deployment\n\nCloud-based SaaS deployment.\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/upserve-pos)\n"
+updated_at: "2026-12-07 16:53"

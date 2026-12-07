@@ -1,0 +1,11 @@
+name: "Manticore Search"
+description: "Full-text search and data analytics, with fast response time for small, medium and big data (alternative to Elasticsearch). Open source under the GPL-3.0 license."
+source_url: "https://manticoresearch.com/"
+category: "AI Search APIs"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/manticoresearch.com.ico"
+markdown: "# Manticore Search\n\nManticore Search is a full-text search and data analytics platform with fast response time for small, medium and big data, positioned as an alternative to Elasticsearch.\n\n## Deployment\n\nSupports Docker, deb packages, C++, Kubernetes deployment.\n\n## License\n\nGPL-3.0 License.\n\n## Repository\n\nSource code available on GitHub.\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/manticore-search)\n"
+updated_at: "2026-12-07 16:53"

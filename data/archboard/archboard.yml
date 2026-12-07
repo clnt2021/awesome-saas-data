@@ -1,0 +1,11 @@
+name: "Archboard"
+description: "Architecture diagrams your team and AI agents edit live. Free plan: 1 seat, 3 diagrams, all built-in node packs and live editing with AI agents (MCP)."
+source_url: "https://archboard.com"
+category: "RMM"
+tags:
+  - "ai-powered"
+  - "mcp"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/archboard.com.ico"
+markdown: "## Overview\n\nArchboard is an architecture diagramming tool that supports live editing by teams and AI agents.\n\n## Features\n\n- Architecture diagrams\n- Live editing by teams and AI agents\n- MCP server integration\n- Free plan: 1 seat, 3 diagrams\n- All built-in node packs\n\n## Pricing\n\nFree plan available with 1 seat and 3 diagrams. Paid plans for more.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/archboard)\n"
+updated_at: "2026-12-07 16:53"

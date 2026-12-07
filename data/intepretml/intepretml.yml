@@ -1,0 +1,10 @@
+name: "intepretML"
+description: "A Python tool for machine learning interpretability, part of the Interpretability/Explicability subsection."
+source_url: "https://interpret.ml"
+category: "AI Governance"
+tags:
+  - "python"
+  - "interpretability"
+icon_url: "https://icons.duckduckgo.com/ip3/interpret.ml.ico"
+markdown: "## Overview\n\nintepretML is a Python tool for machine learning interpretability. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nPython\n\n## Category\n\nInterpretability/Explicability\n\n## Website\n\nhttps://interpret.ml\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/intepretml)\n"
+updated_at: "2026-12-07 16:53"

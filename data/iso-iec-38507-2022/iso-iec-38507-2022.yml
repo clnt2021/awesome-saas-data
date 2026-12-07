@@ -1,0 +1,8 @@
+name: "ISO/IEC 38507:2022"
+description: "International standard for Governance implications of the use of artificial intelligence by organizations, published by ISO/IEC. It addresses AI governance from an organizational perspective."
+source_url: "https://www.iso.org/standard/56641.html"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.iso.org.ico"
+markdown: "## Overview\n\nISO/IEC 38507:2022 is an international standard on Information technology — Governance of IT — Governance implications of the use of artificial intelligence by organizations, published by ISO/IEC.\n\n## Status\n\nPublished\n\n## Scope\n\nAI Governance — governance implications of AI use by organizations.\n\n## Availability\n\nAvailable through the ISO standards catalog.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/iso-iec-38507-2022)\n"
+updated_at: "2026-12-07 16:53"

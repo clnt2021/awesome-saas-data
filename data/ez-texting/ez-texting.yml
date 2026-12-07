@@ -1,0 +1,11 @@
+name: "EZ Texting"
+description: "EZ Texting offers SMS marketing and mass texting tools for businesses through a web platform and API. It provides contact management, automation, and subscription pricing."
+source_url: "https://eztexting.com/"
+category: "SMS APIs"
+tags:
+  - "api"
+  - "freemium"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/eztexting.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://eztexting.com/>\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/ez-texting)\n"
+updated_at: "2026-12-07 16:53"

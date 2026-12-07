@@ -1,0 +1,11 @@
+name: "kube-opex-analytics"
+description: "Open-source tool that helps organizations track the resources consumed by their Kubernetes clusters to prevent overpaying."
+source_url: "https://github.com/rchakode/kube-opex-analytics"
+category: "FinOps"
+tags:
+  - "open-source"
+  - "kubernetes"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nkube-opex-analytics is an open-source tool to help organizations track the resources being consumed by their Kubernetes clusters to prevent overpaying.\n\n## Features\n\n- Tracks resources consumed by Kubernetes clusters\n- Supports Kubernetes cost monitoring and FinOps visibility\n- Helps prevent cloud overpaying\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted; runs on Kubernetes clusters.\n\n## Listed in\n\n- [Awesome FinOps](https://finops.ever.works/item/kube-opex-analytics)\n"
+updated_at: "2026-12-07 16:53"

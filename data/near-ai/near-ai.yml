@@ -1,0 +1,10 @@
+name: "NEAR AI"
+description: "Cross-chain agent settlements platform enabling AI agents to settle payments across multiple blockchain networks."
+source_url: "https://near.ai"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/near.ai.ico"
+markdown: "## Overview\n\nNEAR AI provides cross-chain agent settlement capabilities, allowing AI agents to send and receive payments across different blockchain networks.\n\n## Features\n\n- Cross-chain agent settlements\n- Multi-chain payment support\n- Designed for AI agent commerce\n\n## Pricing\n\nPricing details not specified on the official website.\n\n## Deployment\n\nCloud-based service.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/near-ai)\n"
+updated_at: "2026-12-07 16:53"

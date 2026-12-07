@@ -1,0 +1,11 @@
+name: "KubeStellar Console"
+description: "Multi-cluster Kubernetes management console with built-in cluster health dashboards; provides real-time status monitoring across cloud and edge Kubernetes deployments."
+source_url: "https://github.com/kubestellar/console"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nKubeStellar Console is a multi-cluster Kubernetes management console with built-in cluster health dashboards.\n\n## Features\n\n- Multi-cluster Kubernetes management\n- Built-in cluster health dashboards\n- Real-time status monitoring\n- Cloud and edge Kubernetes deployments\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/kubestellar/console\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/kubestellar-console)\n"
+updated_at: "2026-12-07 16:53"

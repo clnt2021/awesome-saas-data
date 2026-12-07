@@ -1,0 +1,9 @@
+name: "InfluxDB"
+description: "InfluxDB is a time series database with a free tier allowing up to 3MB/5 minutes writes, 30MB/5 minutes reads, and 10,000 cardinalities series."
+source_url: "https://www.influxdata.com"
+category: "Managed Databases"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/www.influxdata.com.ico"
+markdown: "## Overview\n\nInfluxDB is a time series database service.\n\n## Features\n\n- Time series data storage\n- Write and read throughput limits\n- Cardinality series tracking\n\n## Pricing\n\nFree tier allows up to 3MB/5 minutes writes, 30MB/5 minutes reads, and 10,000 cardinalities series.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/influxdb)\n"
+updated_at: "2026-12-07 16:53"

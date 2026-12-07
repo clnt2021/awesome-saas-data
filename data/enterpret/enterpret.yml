@@ -1,0 +1,11 @@
+name: "Enterpret"
+description: "AI-powered customer feedback analytics platform that unifies feedback from surveys, support tickets, and reviews. Helps product teams identify trends and themes automatically. Enterprise-focused with custom pricing."
+source_url: "https://enterpret.com/"
+category: "Customer Feedback"
+tags:
+  - "ai-powered"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/enterpret.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://enterpret.com/>\n\n## Listed in\n\n- [Awesome Customer Feedback](https://customer-feedback.ever.works/item/enterpret)\n"
+updated_at: "2026-12-07 16:53"

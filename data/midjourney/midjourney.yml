@@ -1,0 +1,10 @@
+name: "Midjourney"
+description: "An AI image generation service accessed via Discord. It is used for creating graphics, concept art, and visual assets."
+source_url: "https://www.midjourney.com/"
+category: "AI Design Tools"
+tags:
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.midjourney.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.midjourney.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome AI Design Tools](https://ai-design-tools.ever.works/item/midjourney)\n"
+updated_at: "2026-12-07 16:53"

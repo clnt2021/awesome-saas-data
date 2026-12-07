@@ -1,0 +1,11 @@
+name: "Demand Intel"
+description: "Demand-side analytics + cross-rail supply intelligence for the x402 ecosystem. Cross-source demand signal aggregation across 32+ community, builder, content, financial, and jobs sources, weighted by family-count agreement and filtered by query-intent classification. Builder Intel deduplicates builders across CDP Bazaar, Agentic Market, and MPP via `provider_key`. `unified_supply` SQL view spans facilitators. Pulse dashboard with KPI rail, Signal Pipeline visualizer, and AI Executive Summary."
+source_url: "https://intel.agent402.app"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/intel.agent402.app.ico"
+markdown: "## Overview\n\nDemand Intel provides demand-side analytics and cross-rail supply intelligence for the x402 ecosystem.\n\n## Features\n\n- Cross-source demand signal aggregation across 32+ sources\n- Weighted by family-count agreement\n- Filtered by query-intent classification\n- Builder Intel deduplication across CDP Bazaar, Agentic Market, and MPP via `provider_key`\n- `unified_supply` SQL view spanning facilitators\n- Pulse dashboard with KPI rail\n- Signal Pipeline visualizer\n- AI Executive Summary\n\n## Pricing\n\nFree partner preview, no payment required during preview phase.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/demand-intel)\n"
+updated_at: "2026-12-07 16:53"

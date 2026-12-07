@@ -1,0 +1,10 @@
+name: "Mandare"
+description: "Self-hosted LLM gateway that enforces human-signed per-agent spend mandates and writes every allow and refusal to a hash-chained, witnessable ledger. Apache-2.0 libraries, AGPL-3.0 servers."
+source_url: "https://github.com/mandarelabs/mandare"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMandare is a self-hosted LLM gateway that enforces human-signed per-agent spend mandates and writes every allow and refusal to a hash-chained, witnessable ledger.\n\n## Features\n\n- Self-hosted LLM gateway\n- Human-signed per-agent spend mandates\n- Hash-chained, witnessable ledger for allows and refusals\n- Apache-2.0 libraries, AGPL-3.0 servers\n\n## Pricing\n\nOpen source. Apache-2.0 libraries, AGPL-3.0 servers. Repository: https://github.com/mandarelabs/mandare\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/mandare)\n"
+updated_at: "2026-12-07 16:53"

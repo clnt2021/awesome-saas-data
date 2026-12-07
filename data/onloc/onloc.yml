@@ -1,0 +1,11 @@
+name: "Onloc"
+description: "Track and share your location in real time. Control and lock stolen or lost phones. Open-source project released under the AGPL-3.0 license, with Docker support and mobile clients."
+source_url: "https://github.com/onloc/onloc"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOnloc is a location tracking and sharing platform that enables real-time location sharing and remote control/locking of stolen or lost phones.\n\n## Features\n\n- Real-time location tracking\n- Location sharing\n- Remote phone control and locking\n- Anti-theft features\n- Docker support\n- Mobile clients\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted via Docker.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/onloc)\n"
+updated_at: "2026-12-07 16:53"

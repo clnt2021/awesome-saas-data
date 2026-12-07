@@ -1,0 +1,10 @@
+name: "abas ERP"
+description: "abas ERP is a proprietary ERP system from abas Software AG, designed for discrete manufacturing and engineering-to-order companies. It is a paid commercial ERP available in multiple countries."
+source_url: "https://www.abas-software.com/"
+category: "ERP"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.abas-software.com.ico"
+markdown: "## Overview\n\nabas ERP is a proprietary ERP system from abas Software AG, designed for discrete manufacturing and engineering-to-order companies.\n\n## Category\n\nProprietary commercial ERP for manufacturing.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/abas-erp)\n"
+updated_at: "2026-12-07 16:53"

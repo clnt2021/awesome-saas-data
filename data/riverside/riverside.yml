@@ -1,0 +1,10 @@
+name: "Riverside"
+description: "AI-powered podcasting platform for recording, transcribing, and publishing audio and video content. Supports remote guest recording with separate tracks, VideoDub for audio replacement with lip-sync adjustment, and auto-publishing to Spotify and Apple Music via RSS."
+source_url: "https://riverside.fm/"
+category: "AI Meeting Assistants"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/riverside.fm.ico"
+markdown: "## Overview\n\nRiverside is an AI-powered podcasting platform that handles the full workflow from recording to publishing. It supports in-person and remote guest recording with separate editable tracks, transcription-based editing, and auto-publishing to major podcast platforms.\n\n## Features\n\n- Record audio and video with separate tracks for remote guests\n- Edit video by editing the transcribed script\n- VideoDub: replace misspoken audio and adjust lip movements to match\n- Studio-quality audio enhancement\n- Auto-generate B-roll, show descriptions, chapters, and takeaways\n- Auto-publish to Spotify and Apple Music via RSS feed\n- Dedicated show page for hosting episodes\n- Multi-track recording\n\n## Pricing\n\n- Free plan: 2 hours of multi-track recording\n- Pro: $24/month (billed annually) for 15 hours of recordings and studio-quality video & sound\n\n## Listed in\n\n- [Awesome AI Meeting Assistants](https://meeting-assistants.ever.works/item/riverside)\n- [Awesome Podcasting](https://podcasting.ever.works/item/riverside)\n"
+updated_at: "2026-12-07 16:53"

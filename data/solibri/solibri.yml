@@ -1,0 +1,8 @@
+name: "Solibri"
+description: "Solibri is a BIM quality assurance and model checking software for architects, engineers, and contractors, enabling automated design validation, clash detection, and model coordination across building projects."
+source_url: "https://www.solibri.com/"
+category: "Construction Software"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.solibri.com.ico"
+markdown: "## Overview\n\nSolibri is a BIM quality assurance and model checking software for architects, engineers, and contractors, enabling automated design validation, clash detection, and model coordination across building projects.\n\n## Features\n\n- Automated model checking and code compliance\n- Clash detection and collision analysis\n- Model quality assurance and validation\n- Rule-based checking with customizable rulesets\n- BCF issue reporting\n- IFC support for interoperability\n- Reporting and documentation\n\n## Pricing\n\nPaid commercial software with subscription licensing available through Solibri.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/solibri)\n"
+updated_at: "2026-12-07 16:53"

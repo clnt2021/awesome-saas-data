@@ -1,0 +1,9 @@
+name: "Evidently"
+description: "Open-source Python library for evaluating, testing, and monitoring ML and LLM systems with 100+ built-in metrics for data quality, drift detection, and LLM output quality."
+source_url: "https://github.com/evidentlyai/evidently"
+category: "AI Testing Tools"
+tags:
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Evidently\n\n## Overview\n\nEvidently is an open-source Python library for evaluating, testing, and monitoring ML and LLM systems with 100+ built-in metrics for data quality, drift detection, and LLM output quality.\n\n## Features\n\n- ML and LLM system evaluation\n- Testing\n- Monitoring\n- 100+ built-in metrics\n- Data quality\n- Drift detection\n- LLM output quality\n- Open source\n\n## Pricing\n\nOpen core (free tier with paid features).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/evidently)\n"
+updated_at: "2026-12-07 16:53"

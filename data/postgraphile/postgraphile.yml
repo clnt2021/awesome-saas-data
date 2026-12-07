@@ -1,0 +1,10 @@
+name: "PostGraphile"
+description: "Extensible high-performance automatic GraphQL API for PostgreSQL. Automatically generates a GraphQL schema from PostgreSQL database structure. Open source under MIT license, self-hostable. Repository: https://github.com/graphile/postgraphile"
+source_url: "https://www.graphile.org/"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.graphile.org.ico"
+markdown: "## Overview\n\nPostGraphile is an extensible high-performance automatic GraphQL API for PostgreSQL databases.\n\n## Key Features\n\n- Automatically generates GraphQL schema from PostgreSQL\n- High-performance with smart SQL generation\n- Realtime subscriptions support\n- Extensible via plugins\n- Open source under MIT license\n\n## Pricing\n\nFree and open source under MIT license.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/postgraphile)\n"
+updated_at: "2026-12-07 16:53"

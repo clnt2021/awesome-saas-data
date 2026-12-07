@@ -1,0 +1,11 @@
+name: "Keyhole"
+description: "Keyhole is a social media analytics and listening tool that tracks hashtags, URLs, and keywords across platforms. It provides real-time data, influencer tracking, and campaign reporting."
+source_url: "https://keyhole.co/"
+category: "Social Media Tools"
+tags:
+  - "paid"
+  - "api"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/keyhole.co.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://keyhole.co/>\n\n## Listed in\n\n- [Awesome Social Media Tools](https://social-media-tools.ever.works/item/keyhole)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "SafeAgent Execution Guard"
+description: "Exactly-once execution guard for AI agents. Prevents duplicate payments, emails, and trades when agents retry. Two-phase PENDING → COMMITTED claim with crash-safe receipts, audit endpoint, and audit trail by agent wallet. Layer 2 in the DashClaw × SafeAgent × Mycelium Trails execution stack. $0.001 USDC per claim on Base."
+source_url: "https://github.com/azender1/SafeAgent"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSafeAgent Execution Guard is an exactly-once execution guard for AI agents that prevents duplicate payments, emails, and trades when agents retry.\n\n## Features\n\n- Prevents duplicate payments, emails, and trades on agent retry\n- Two-phase PENDING → COMMITTED claim\n- Crash-safe receipts\n- Audit endpoint and audit trail by agent wallet\n- Layer 2 in the DashClaw × SafeAgent × Mycelium Trails execution stack\n- $0.001 USDC per claim on Base\n- Indexed on Bazaar and agentic.market\n\n## Pricing\n\n$0.001 USDC per claim on Base.\n\n## Deployment\n\nWeb service and GitHub repository\n\n## Repository\n\nhttps://github.com/azender1/SafeAgent\n\n## Orbis\n\nhttps://orbisapi.com/proxy/safeagent-execution-guard-bb0b02\n\n## OpenAPI\n\nhttps://safeagent-production.up.railway.app/openapi.json\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/safeagent-execution-guard)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Open eClass"
+description: "Open eClass is an advanced open-source e-learning solution that enhances the teaching and learning process. It is released under the GPL-2.0 license and written in PHP."
+source_url: "https://www.openeclass.org/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.openeclass.org.ico"
+markdown: "## Overview\n\nOpen eClass is an advanced open-source e-learning solution designed to enhance the teaching and learning process.\n\n## Features\n\n- Advanced e-learning platform\n- Teaching and learning process enhancement\n- Self-hosted deployment\n- Web-based interface\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nGPL-2.0\n\n## Technology\n\nPHP\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/open-eclass)\n"
+updated_at: "2026-12-07 16:53"

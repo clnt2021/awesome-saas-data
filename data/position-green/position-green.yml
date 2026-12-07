@@ -1,0 +1,10 @@
+name: "Position Green"
+description: "ESG reporting software for European companies to manage CSRD, CSDDD, and other sustainability disclosures. Offers data collection, gap analysis, and audit-ready reporting. Paid SaaS subscription."
+source_url: "https://positiongreen.com/"
+category: "Carbon Accounting"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/positiongreen.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://positiongreen.com/>\n\n## Listed in\n\n- [Awesome Carbon Accounting](https://carbon-accounting.ever.works/item/position-green)\n"
+updated_at: "2026-12-07 16:53"

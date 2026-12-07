@@ -1,0 +1,9 @@
+name: "AIAAIC"
+description: "AIAAIC is a database that tracks AI and algorithmic incidents, controversies, and risks, providing resources for AI accountability and transparency."
+source_url: "https://www.aiaaic.org/"
+category: "AI Governance"
+tags:
+  - "database"
+icon_url: "https://icons.duckduckgo.com/ip3/www.aiaaic.org.ico"
+markdown: "## Overview\n\nAIAAIC is a database that tracks AI and algorithmic incidents, controversies, and risks, providing resources for AI accountability and transparency.\n\n## Features\n\n- Tracking of AI incidents and controversies\n- Algorithmic risk documentation\n- Resources for AI accountability\n\n## Pricing\n\nFree and open access.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/aiaaic)\n"
+updated_at: "2026-12-07 16:53"

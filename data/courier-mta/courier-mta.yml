@@ -1,0 +1,12 @@
+name: "Courier MTA"
+description: "Courier MTA is a fast, scalable, enterprise mail/groupware server providing ESMTP, IMAP, POP3, webmail, mailing list, and basic web-based calendaring and scheduling services. It is written in C and released under the GPL-3.0 license."
+source_url: "https://www.courier-mta.org/"
+category: "Transactional Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "smtp"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.courier-mta.org.ico"
+markdown: "## Overview\n\nCourier MTA is a fast, scalable, enterprise mail/groupware server providing ESMTP, IMAP, POP3, webmail, mailing list, basic web-based calendaring and scheduling services.\n\n## Deployment\n\nSelf-hosted.\n\n## License\n\nGPL-3.0\n\n## Source Code\n\nSource code repository available from the project website.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/courier-mta)\n"
+updated_at: "2026-12-07 16:53"

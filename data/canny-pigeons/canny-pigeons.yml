@@ -1,0 +1,9 @@
+name: "Canny Pigeons"
+description: "Canny Pigeons is a DMARC monitoring platform with DNS drift alerts, IP threat intel, and unlimited users. The first domain is free with no credit card required."
+source_url: "https://cannypigeons.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/cannypigeons.com.ico"
+markdown: "## Overview\n\nCanny Pigeons is a DMARC monitoring platform for email deliverability.\n\n## Key Features\n\n- DMARC monitoring\n- DNS drift alerts\n- IP threat intelligence\n- Unlimited users\n- First domain free\n- No credit card required\n\n## Pricing\n\nFree tier (first domain free). Paid plans for additional domains.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/canny-pigeons)\n"
+updated_at: "2026-12-07 16:53"

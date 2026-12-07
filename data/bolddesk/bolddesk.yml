@@ -1,0 +1,10 @@
+name: "Bolddesk"
+description: "Bolddesk is a proprietary help desk ticketing system developed by Syncfusion. Launched in 2022, it is implemented in the Microsoft .NET Framework with Google Cloud Platform back end."
+source_url: "https://www.bolddesk.com/"
+category: "ITSM"
+tags:
+  - "proprietary"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bolddesk.com.ico"
+markdown: "## Overview\n\nBolddesk is a proprietary help desk ticketing system developed by Syncfusion. It was launched in 2022.\n\n## Technical Details\n\n- Implementation language: Microsoft .NET Framework\n- Back end: Google Cloud Platform (GCP)\n- License: Proprietary\n\n## Deployment\n\nCloud-based help desk solution.\n\n## Listed in\n\n- [Awesome ITSM](https://itsm.ever.works/item/bolddesk)\n"
+updated_at: "2026-12-07 16:53"

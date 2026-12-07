@@ -1,0 +1,11 @@
+name: "x402 API Network"
+description: "16 micropayment-powered APIs for AI agents: email verification, domain health, web scraping, AI content generation (Llama 3.3 70B), DNS, WHOIS, SSL check, and more. Includes MCP server, Bazaar discovery, and .well-known/x402 manifest. Open source on GitHub."
+source_url: "https://x402.fatihai.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.fatihai.app.ico"
+markdown: "## Overview\n\nx402 API Network is a collection of 16 micropayment-powered APIs for AI agents. It covers email verification, domain health, web scraping, AI content generation, DNS, WHOIS, SSL checks, and more, with MCP server and Bazaar discovery support.\n\n## Features\n\n- 16 micropayment-powered APIs for AI agents\n- Email verification, domain health, web scraping\n- AI content generation (Llama 3.3 70B)\n- DNS, WHOIS, SSL check\n- MCP server included\n- Bazaar discovery\n- .well-known/x402 manifest\n- Open source on GitHub\n\n## Pricing\n\n- Pay-per-call via x402 USDC\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted at x402.fatihai.app\n\n## Integrations\n\n- x402 payment protocol\n- MCP server\n- x402 Bazaar discovery\n- .well-known/x402 manifest\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-api-network)\n"
+updated_at: "2026-12-07 16:53"

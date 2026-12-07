@@ -1,0 +1,9 @@
+name: "FastAPI example"
+description: "Complete implementation example for x402 with FastAPI."
+source_url: "https://github.com/coinbase/x402/tree/main/examples/python"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# FastAPI example\n\n## Overview\nComplete implementation example for x402 with FastAPI.\n\n## Pricing\nFree and open source.\n\n## Deployment\nServer-side Python example.\n\n## Integrations\n- GitHub: https://github.com/coinbase/x402/tree/main/examples/python\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/fastapi-example)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "itslearning"
+description: "itslearning is a cloud-based learning management system designed for K-12 and higher education institutions. It provides course management, content creation, assessment, and communication tools. It is a commercial/paid product with cloud deployment."
+source_url: "https://www.itslearning.com/"
+category: "LMS"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.itslearning.com.ico"
+markdown: "## Overview\n\nitslearning is a cloud-based learning management system (LMS) used by K-12 schools and higher education institutions worldwide. It provides a platform for teaching, learning, and communication.\n\n## Features\n\n- Course planning and management\n- Content creation and resource sharing\n- Assignment submission and grading\n- Communication and messaging tools\n- Calendar and scheduling\n- Student portfolios\n- Learning objectives and standards alignment\n- Mobile apps\n- Analytics and reporting\n- Cloud-hosted deployment\n- LTI integrations\n\n## Pricing\n\nCommercial/paid product. Pricing varies by institution size and needs. Contact vendor for pricing.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/itslearning)\n"
+updated_at: "2026-12-07 16:53"

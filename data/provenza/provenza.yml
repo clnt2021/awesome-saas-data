@@ -1,0 +1,11 @@
+name: "Provenza"
+description: "Self-hosted AI and agent governance control plane: discovers AI use and AI agents (endpoint agent for Linux, Windows and macOS, browser extension, DNS and proxy logs), enforces team- and agent-level policies with human approvals and a kill switch, and keeps a hash-chained audit log with signed Merkle checkpoints. Apache-2.0."
+source_url: "https://github.com/kironovlaziz-del/provenza"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nProvenza is a self-hosted AI and agent governance control plane.\n\n## Features\n\n- Discovers AI use and AI agents\n- Endpoint agent for Linux, Windows and macOS\n- Browser extension\n- DNS and proxy logs\n- Team- and agent-level policy enforcement\n- Human approvals\n- Kill switch\n- Hash-chained audit log with signed Merkle checkpoints\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/provenza)\n"
+updated_at: "2026-12-07 16:53"

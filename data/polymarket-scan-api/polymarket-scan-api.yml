@@ -1,0 +1,11 @@
+name: "Polymarket Scan API"
+description: "Automated Polymarket market scanner detecting liquidity anomalies and trade opportunities. Scans all active markets every 60s via Cron. Endpoints: /scan/liquidity-anomaly ($0.018 USDC) and /scan/history ($0.005 USDC, time-series data up to 24h). Cloudflare Workers + Hono. Open source on GitHub."
+source_url: "https://github.com/TKtokyo/polymarket-scan-api"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPolymarket Scan API is an automated market scanner for Polymarket that detects liquidity anomalies and trade opportunities. It scans all active markets every 60 seconds via Cron and provides two paid endpoints.\n\n## Features\n\n- Automated Polymarket market scanner\n- Detects liquidity anomalies and trade opportunities\n- Scans all active markets every 60s via Cron\n- Endpoint: /scan/liquidity-anomaly ($0.018 USDC)\n- Endpoint: /scan/history ($0.005 USDC, time-series data up to 24h)\n- Cloudflare Workers + Hono\n- Open source on GitHub\n- Live endpoint available\n\n## Pricing\n\n- /scan/liquidity-anomaly: $0.018 USDC\n- /scan/history: $0.005 USDC\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted on Cloudflare Workers\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- GitHub repository: github.com/TKtokyo/polymarket-scan-api\n- Live at polymarket-scan-api.tatsu77.workers.dev\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/polymarket-scan-api)\n"
+updated_at: "2026-12-07 16:53"

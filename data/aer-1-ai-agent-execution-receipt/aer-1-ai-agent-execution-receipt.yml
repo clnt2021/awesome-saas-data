@@ -1,0 +1,8 @@
+name: "AER-1 (AI Agent Execution Receipt)"
+description: "IETF Internet-Draft by Brennan Zambo (Zambo) defining a verifiable receipt for each AI agent tool call: SHA-256 over the exact saved output bytes in canonical_bytes, chained per job, so anyone can check the saved result was not changed. Open-source kit and conformance corpus (143 vectors, 146 checks); verifier at zambo.dev/verify."
+source_url: "https://datatracker.ietf.org/doc/draft-zambo-aer1/"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/datatracker.ietf.org.ico"
+markdown: "## Overview\n\nAER-1 (AI Agent Execution Receipt) is an IETF Internet-Draft that defines a verifiable receipt for each AI agent tool call using SHA-256 over canonical bytes, chained per job.\n\n## Features\n\n- Verifiable receipt for each AI agent tool call\n- SHA-256 over exact saved output bytes in canonical_bytes\n- Chained per job for tamper detection\n- Open-source kit and conformance corpus (143 vectors, 146 checks)\n- Verifier at zambo.dev/verify\n\n## Pricing\n\nOpen source. IETF Internet-Draft: https://datatracker.ietf.org/doc/draft-zambo-aer1/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/aer-1-ai-agent-execution-receipt)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Google Rich Results Test"
+description: "Free testing tool from Google for validating structured data markup on web pages. Helps verify that schema.org markup is correctly implemented and eligible for rich results in Google Search."
+source_url: "https://search.google.com/test/rich-results"
+category: "GEO Tools"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/search.google.com.ico"
+markdown: "## Overview\n\nGoogle Rich Results Test is a free tool from Google for testing and validating structured data markup on web pages to ensure eligibility for rich results.\n\n## Features\n\n- Structured data validation and testing\n- Rich results eligibility checking\n- Schema.org markup verification\n- Free Google-provided testing tool\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/google-rich-results-test)\n"
+updated_at: "2026-12-07 16:53"

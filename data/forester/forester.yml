@@ -1,0 +1,10 @@
+name: "forester"
+description: "An R package for extracting and visualizing decision rules from tree-based models, enabling model interpretation and rule extraction."
+source_url: "https://modeloriented.github.io/forester/"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/modeloriented.github.io.ico"
+markdown: "## Overview\n\nforester is an R package for extracting and visualizing decision rules from tree-based models.\n\n## Features\n\n- Decision rule extraction\n- Model visualization\n- Tree-based model interpretation\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/forester-r-model-interpretation)\n"
+updated_at: "2026-12-07 16:53"

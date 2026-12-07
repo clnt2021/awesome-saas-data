@@ -1,0 +1,9 @@
+name: "Future AGI"
+description: "Open-source self-hostable end-to-end agent engineering platform with tracing, evals, guardrails, and gateway."
+source_url: "https://github.com/future-agi/future-agi"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFuture AGI is an open-source self-hostable end-to-end agent engineering platform with tracing, evals, guardrails, and gateway capabilities.\n\n## Features\n\n- Open-source self-hostable agent engineering platform\n- Tracing\n- Evals\n- Guardrails\n- Gateway\n\n## Pricing\n\nOpen source. Repository: https://github.com/future-agi/future-agi\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/future-agi)\n"
+updated_at: "2026-12-07 16:53"

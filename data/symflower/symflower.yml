@@ -1,0 +1,9 @@
+name: "Symflower"
+description: "Commercial tool that combines symbolic execution, static analysis, and LLMs to generate unit tests for Java, Go, and Kotlin. Free CLI available with limitations."
+source_url: "https://symflower.com/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/symflower.com.ico"
+markdown: "# Symflower\n\n## Overview\n\nSymflower is a commercial tool that combines symbolic execution, static analysis, and LLMs to generate unit tests for Java, Go, and Kotlin. A free CLI is available with limitations.\n\n## Features\n\n- Unit test generation for Java, Go, and Kotlin\n- Symbolic execution\n- Static analysis\n- LLM-powered test generation\n- Free CLI available with limitations\n\n## Pricing\n\nCommercial (paid) with a free CLI available with limitations.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/symflower)\n"
+updated_at: "2026-12-07 16:53"

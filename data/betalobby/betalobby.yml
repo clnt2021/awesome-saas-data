@@ -1,0 +1,10 @@
+name: "BetaLobby"
+description: "BetaLobby is a closed testing platform for Android developers to distribute pre-release Google Play builds. It supports internal app sharing across 16-developer teams, install verification, and 14-day daily check-ins to meet the 12-tester production requirement. It is free with no paid plans."
+source_url: "https://betalobby.app"
+category: "AI Testing Tools"
+tags:
+  - "free"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/betalobby.app.ico"
+markdown: "## Overview\n\nBetaLobby is a closed testing platform for Android developers to distribute pre-release Google Play builds across teams.\n\n## Features\n\n- Distribute pre-release Google Play builds\n- Internal app sharing for 16-developer teams\n- Verify installs and track 14-day daily check-ins\n- Helps meet the 12-tester production requirement\n\n## Pricing\n\nFree, no paid plans.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/betalobby)\n"
+updated_at: "2026-12-07 16:53"

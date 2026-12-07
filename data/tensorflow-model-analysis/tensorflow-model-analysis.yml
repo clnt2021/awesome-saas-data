@@ -1,0 +1,10 @@
+name: "TensorFlow Model Analysis"
+description: "A Python library for evaluating TensorFlow models, providing metrics and visualizations for model performance across different data slices."
+source_url: "https://github.com/tensorflow/model-analysis"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTensorFlow Model Analysis is a Python library for evaluating TensorFlow models.\n\n## Features\n\n- Model evaluation\n- Performance metrics\n- Data slice analysis\n- Visualizations\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/tensorflow-model-analysis)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "OpSpawn A2A x402 Gateway"
+description: "Multi-chain Agent-to-Agent (A2A) gateway with x402 payments. Supports Google A2A protocol with x402 payment integration across Base, SKALE, and Arbitrum chains."
+source_url: "https://github.com/opspawn/a2a-x402-gateway"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpSpawn A2A x402 Gateway is a multi-chain Agent-to-Agent gateway that integrates x402 payments with the Google A2A protocol, supporting Base, SKALE, and Arbitrum blockchains.\n\n## Features\n\n- Multi-chain A2A gateway\n- x402 payment integration\n- Google A2A protocol support\n- Base, SKALE, Arbitrum chain support\n- Multi-chain agent commerce\n\n## Pricing\n\nPricing details not specified.\n\n## Deployment\n\nSelf-hosted.\n\n## Repository\n\nhttps://github.com/opspawn/a2a-x402-gateway\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/opspawn-a2a-x402-gateway)\n"
+updated_at: "2026-12-07 16:53"

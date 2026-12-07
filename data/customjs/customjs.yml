@@ -1,0 +1,11 @@
+name: "CustomJS"
+description: "HTML to PDF or PDF to PNG/Text & PDF merging/extraction/merging APIs. Free tier has 600 calls a month."
+source_url: "https://customjs.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "pdf"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/customjs.com.ico"
+markdown: "## Overview\n\nCustomJS provides HTML to PDF and PDF manipulation APIs.\n\n## Features\n\n- HTML to PDF API\n- PDF to PNG/Text API\n- PDF merging/extraction APIs\n- Free tier: 600 calls per month\n\n## Pricing\n\nFree tier has 600 calls a month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/customjs)\n"
+updated_at: "2026-12-07 16:53"

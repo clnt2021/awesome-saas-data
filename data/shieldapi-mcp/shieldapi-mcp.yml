@@ -1,0 +1,13 @@
+name: "ShieldAPI MCP"
+description: "A 9-tool security MCP server offering password breach, email breach, domain reputation, IP reputation, URL safety, full security scan, prompt injection detection, and skill security scanning. Supports x402 USDC micropayments on Base or free demo mode. Installable via npx shieldapi-mcp. Open source at GitHub."
+source_url: "https://www.npmjs.com/package/shieldapi-mcp"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+  - "open-source"
+  - "paid"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "## Overview\n\nShieldAPI MCP is a 9-tool security MCP server that provides password breach, email breach, domain reputation, IP reputation, URL safety, full security scan, prompt injection detection, and skill security scanning capabilities.\n\n## Pricing\n\n- x402 USDC micropayments on Base\n- Free demo mode available\n\n## Features\n\n- 9 security tools: password breach, email breach, domain reputation, IP reputation, URL safety, full security scan, prompt injection detection, skill security scanning\n- x402 USDC micropayments on Base\n- Free demo mode\n- Installable via npx shieldapi-mcp\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n- MCP protocol\n\n## License\n\nOpen source. Repository available on GitHub.\n\n## Repository\n\nhttps://github.com/alberthild/shieldapi-mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/shieldapi-mcp)\n"
+updated_at: "2026-12-07 16:53"

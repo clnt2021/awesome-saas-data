@@ -1,0 +1,11 @@
+name: "Shopify POS"
+description: "Shopify POS is a retail point-of-sale system that integrates with Shopify e-commerce. It is for merchants using Shopify plans and requires a paid subscription; hardware and payment processing are extra."
+source_url: "https://www.shopify.com/pos"
+category: "POS Systems"
+tags:
+  - "paid"
+  - "api"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/www.shopify.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.shopify.com/pos>\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/shopify-pos)\n"
+updated_at: "2026-12-07 16:53"

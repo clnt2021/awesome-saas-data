@@ -1,0 +1,12 @@
+name: "REI3"
+description: "REI3 is a free and open low-code platform for building internal tools, business applications, and operational dashboards. It provides a visual development environment that minimizes hand-coding for rapid deployment of business software."
+source_url: "https://rei3.org"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "free"
+  - "low-code"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/rei3.org.ico"
+markdown: "## Overview\n\nREI3 is a free and open low-code platform designed for building internal tools, business applications, and operational dashboards.\n\n## Key Features\n\n- Free and open low-code development\n- Visual development environment\n- Rapid deployment of business software\n- Minimal hand-coding required\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/rei3)\n"
+updated_at: "2026-12-07 16:53"

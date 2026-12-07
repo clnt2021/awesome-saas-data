@@ -1,0 +1,9 @@
+name: "Square 9"
+description: "Square 9 provides document management solutions with GlobalAction workflow automation for mapping document activities from data capture to archiving. It offers sharp OCR for scanning large volumes of documents and intelligent search functionality. Pricing starts from $50/user/month with a minimum of 5 users."
+source_url: "https://www.square9soft.com/"
+category: "Document Management"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.square9soft.com.ico"
+markdown: "## Overview\n\nSquare 9 provides a range of document management solutions for different business needs. Its GlobalAction workflow automation lets you map document activities from data capture to archiving, with workflows for extracting information from external and internal documents.\n\n## Features\n\n- GlobalAction workflow automation\n- Sharp OCR for scanning large volumes of documents\n- Intuitive and fast search functionality\n- Workflow creation for data extraction from internal and external documents\n- Document routing throughout the organization\n- Disposal and retention management for confidential information\n- Document capture tool for high-volume documents including emails and attachments\n\n## Pricing\n\nFrom $50/user/month (minimum 5 users)\n\n## Deployment\n\nCloud-based platform.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/square-9)\n"
+updated_at: "2026-12-07 16:53"

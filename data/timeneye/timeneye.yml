@@ -1,0 +1,9 @@
+name: "Timeneye"
+description: "Intuitive time and project tracking software with seamless Microsoft suite integration, offering customizable reporting, budget monitoring, and lightweight management features for teams of all sizes."
+source_url: "https://www.timeneye.com"
+category: "Remote Team Tools"
+tags:
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/www.timeneye.com.ico"
+markdown: "## Overview\n\nTimeneye is a time and project tracking tool that integrates seamlessly with the Microsoft ecosystem. It assigns every tracked minute to the relevant project, task, phase, and client, allowing users to log time with a single click.\n\n## Features\n\n- **Project Time Tracking**: Assign tracked minutes to projects, tasks, phases, and clients with one-click time logging\n- **Budget Monitoring**: Displays remaining budget via progress bar (monetary or time-based); alerts managers when budgets near limits\n- **Reporting & Analytics**: In-depth reporting and monitoring tools to identify time sinks and improve productivity\n- **Lightweight Monitoring**: Non-invasive monitoring functions that allow managers oversight without being disruptive\n- **Microsoft Integrations**: Seamless integration with Microsoft Planner, Azure DevOps, Outlook Calendar, Microsoft To Do, and a dedicated Microsoft Teams app\n- **User-Friendly Interface**: Intuitive design for both managers and team members\n\n## Pricing\n\n- Free plan: Up to 3 users with limited features and data history\n- Paid plans: Starting at $7 per user per month\n\n## Target Users\n\nTeams of all sizes who need visibility over their time and want to fit time tracking seamlessly into their Microsoft workflow.\n"
+updated_at: "2026-12-07 16:53"

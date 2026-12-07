@@ -1,0 +1,10 @@
+name: "TokenEx"
+description: "TokenEx is a cloud-based tokenization platform that replaces sensitive payment and personal data with tokens to reduce PCI compliance scope and minimize fraud risk. It provides a token vault, data encryption, access control, audit logs, and compliance reporting to help organizations secure sensitive data and streamline payment processor management. TokenEx is a paid commercial service with API-based integration."
+source_url: "https://tokenex.com"
+category: "Secrets Management"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/tokenex.com.ico"
+markdown: "## Overview\n\nTokenEx is a cloud-based tokenization and data security platform that replaces sensitive payment data with tokens, reducing PCI compliance scope by up to 90%. It helps organizations minimize fraud risk, improve authorization rates, and streamline processor management while keeping sensitive data out of their environment.\n\n## Key Features\n\n- User authentication\n- Audit logs\n- Data encryption\n- Access control\n- Data integrity\n- Compliance reporting\n- Privacy impact assessment\n- Token vault\n\n## Deployment\n\nTokenEx is a cloud-delivered SaaS platform accessed via APIs.\n\n## Pricing\n\nPaid commercial service; pricing is based on usage and volume. Contact TokenEx for pricing details.\n\n## Listed in\n\n- [Awesome Secrets Management](https://secrets-management.ever.works/item/tokenex)\n"
+updated_at: "2026-12-07 16:53"

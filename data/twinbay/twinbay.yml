@@ -1,0 +1,8 @@
+name: "Twinbay"
+description: "Stateful copies of third-party APIs (Shopify, Slack, Zendesk and ten more) for testing AI agents. A model compiles outcomes you write in plain language into checks, and Twinbay grades the agent's captured API calls against them."
+source_url: "https://twinbay.ai"
+category: "AI Testing Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/twinbay.ai.ico"
+markdown: "# Twinbay\n\n## Overview\n\nTwinbay provides stateful copies of third-party APIs (Shopify, Slack, Zendesk and ten more) for testing AI agents. A model compiles outcomes you write in plain language into checks, and Twinbay grades the agent's captured API calls against them.\n\n## Features\n\n- Stateful API copies\n- Third-party API simulation\n- AI agent testing\n- Plain language outcome compilation\n- API call grading\n\n## Pricing\n\nOpen core (free tier with paid features).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/twinbay)\n"
+updated_at: "2026-12-07 16:53"

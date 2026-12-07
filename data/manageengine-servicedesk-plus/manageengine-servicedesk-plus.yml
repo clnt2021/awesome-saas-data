@@ -1,0 +1,10 @@
+name: "ManageEngine ServiceDesk Plus"
+description: "ManageEngine ServiceDesk Plus is an ITIL-ready help desk software with incident, problem, change, and asset management, available in cloud and on-premise editions. It targets IT teams with tiered pricing and a free edition for up to 5 technicians."
+source_url: "https://www.manageengine.com/products/service-desk"
+category: "Help Desk"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.manageengine.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.manageengine.com/products/service-desk>\n\n## Listed in\n\n- [Awesome Help Desk](https://help-desk.ever.works/item/manageengine-servicedesk-plus)\n"
+updated_at: "2026-12-07 16:53"

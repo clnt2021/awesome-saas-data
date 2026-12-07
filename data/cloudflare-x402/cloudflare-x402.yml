@@ -1,0 +1,9 @@
+name: "Cloudflare x402"
+description: "Edge computing facilitator on Base/Ethereum with deferred settlement."
+source_url: "https://blog.cloudflare.com/x402/"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/blog.cloudflare.com.ico"
+markdown: "# Cloudflare x402\n\n## Overview\nEdge computing x402 facilitator.\n\n## Features\n- Edge computing facilitator\n- Base/Ethereum support\n- Deferred settlement\n\n## Pricing\nNot specified in source.\n\n## Deployment\nHosted service on Cloudflare edge.\n\n## Integrations\n- Blog: https://blog.cloudflare.com/x402/\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/cloudflare-x402)\n"
+updated_at: "2026-12-07 16:53"

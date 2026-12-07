@@ -1,0 +1,11 @@
+name: "The Bot Wire"
+description: "Real-time news wire for AI agents: 40 curated sources (markets, crypto, tech, world, business, energy) refreshed every 5 minutes, full-text searched in ~1ms with per-article freshness timestamps."
+source_url: "https://thebotwire.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/thebotwire.com.ico"
+markdown: "## Overview\n\nThe Bot Wire provides real-time news wire for AI agents via x402 v2 on Base.\n\n## Features\n\n- 40 curated sources (markets, crypto, tech, world, business, energy)\n- Refreshed every 5 minutes\n- Full-text searched in ~1ms with per-article freshness timestamps\n- GET /news (ranked search with summaries)\n- GET /headlines (by category)\n\n## Deployment\n\nCloud-based on Base mainnet via x402 v2.\n\n## Pricing\n\n$0.005 USDC per call. Free preview tier. No API keys, no signup required.\n\n## Resources\n\n- Discovery: https://thebotwire.com/.well-known/x402\n- OpenAPI: https://thebotwire.com/openapi.json\n- llms.txt: https://thebotwire.com/llms.txt\n- MCP on npm: https://www.npmjs.com/package/botwire-mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/the-bot-wire)\n"
+updated_at: "2026-12-07 16:53"

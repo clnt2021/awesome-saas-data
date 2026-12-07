@@ -1,0 +1,9 @@
+name: "Mockoon"
+description: "GUI-based open source API mocking tool, easy to set up."
+source_url: "https://github.com/mockoon/mockoon"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Mockoon\n\n## Overview\n\nMockoon is a GUI-based open source API mocking tool, easy to set up.\n\n## Features\n\n- API mocking\n- GUI-based\n- Easy setup\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/mockoon)\n"
+updated_at: "2026-12-07 16:53"

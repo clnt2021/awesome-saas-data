@@ -1,0 +1,10 @@
+name: "Jam"
+description: "Jam provides developer friendly bug reports in one click. Free plan with unlimited jams. It is a freemium, cloud-hosted bug reporting tool."
+source_url: "https://jam.dev"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/jam.dev.ico"
+markdown: "## Overview\n\nJam provides developer-friendly bug reports in one click.\n\n## Features\n\n- One-click bug reports\n- Free plan with unlimited jams\n\n## Pricing\n\nFreemium. Free plan includes unlimited jams.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/jam)\n"
+updated_at: "2026-12-07 16:53"

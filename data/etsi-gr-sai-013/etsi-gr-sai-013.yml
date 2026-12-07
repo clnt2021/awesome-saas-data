@@ -1,0 +1,8 @@
+name: "ETSI GR SAI 013"
+description: "ETSI Group Report on Securing Artificial Intelligence - Proofs of Concepts Framework, published by the European Telecommunications Standards Institute."
+source_url: "https://www.etsi.org/deliver/etsi_gr/SAI/001_099/013/01.01.01_60/gr_SAI013v010101p.pdf"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.etsi.org.ico"
+markdown: "## Overview\n\nETSI GR SAI 013 V1.1.1 (2023-03) is a Group Report on Securing Artificial Intelligence - Proofs of Concepts Framework, published by ETSI.\n\n## Status\n\nPublished\n\n## Scope\n\nSecuring Artificial Intelligence (SAI); Proofs of Concepts Framework.\n\n## Availability\n\nAvailable as PDF from the ETSI deliverables portal.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/etsi-gr-sai-013)\n"
+updated_at: "2026-12-07 16:53"

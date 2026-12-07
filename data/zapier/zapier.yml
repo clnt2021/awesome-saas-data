@@ -1,0 +1,11 @@
+name: "Zapier"
+description: "Zapier is an automation platform that connects over 1000 apps to automate workflows without coding. It enables users to create integrations between popular web applications, set up custom automations, and scale workflows as needed. The platform offers a free tier with paid plans for higher task volumes and premium features."
+source_url: "https://zapier.com"
+category: "API Gateways"
+tags:
+  - "automation"
+  - "freemium"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/zapier.com.ico"
+markdown: "## Overview\n\nZapier is an automation platform that lets you connect the apps you use every day to automate your work and be more productive. It supports 1000+ apps with easy integrations.\n\n## Features\n\n- Ease of Use: No-code visual workflow builder\n- Wide Range of Integrations: 1000+ app connections\n- Custom Automation: Multi-step workflows with conditional logic\n- Scalability: Plans for individuals, teams, and enterprises\n- App Triggers and Actions: Event-based automation between services\n\n## Pricing\n\n- Free: Limited tasks for basic automation\n- Starter: Paid plan for individuals\n- Professional: Advanced workflows for teams\n- Team and Company: Enterprise plans with admin controls\n\n## Deployment\n\nCloud-hosted SaaS platform.\n\n## Listed in\n\n- [Awesome API Gateways](https://api-gateways.ever.works/item/zapier)\n- [Awesome Document Management](https://document-management.ever.works/item/zapier)\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/zapier)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/zapier)\n- [Awesome Webhooks](https://webhooks.ever.works/item/zapier-webhooks)\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/zapier)\n"
+updated_at: "2026-12-07 16:53"

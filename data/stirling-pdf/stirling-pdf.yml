@@ -1,0 +1,11 @@
+name: "Stirling-PDF"
+description: "Locally hosted web application that allows you to perform various operations on PDF files, such as merging, splitting, file conversions and OCR. Licensed under Apache-2.0."
+source_url: "https://stirlingpdf.com/"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "pdf"
+icon_url: "https://icons.duckduckgo.com/ip3/stirlingpdf.com.ico"
+markdown: "## Overview\n\nStirling-PDF is a locally hosted web application that allows you to perform various operations on PDF files, such as merging, splitting, file conversions and OCR.\n\n## Features\n\n- PDF merging\n- PDF splitting\n- File conversion\n- OCR\n- Locally hosted\n\n## Deployment\n\nSelf-hosted via Docker\n\n## License\n\nApache-2.0\n\n## Repository\n\nhttps://github.com/Stirling-Tools/Stirling-PDF\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/stirling-pdf)\n"
+updated_at: "2026-12-07 16:53"

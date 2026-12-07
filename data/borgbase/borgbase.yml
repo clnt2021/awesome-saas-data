@@ -1,0 +1,9 @@
+name: "BorgBase"
+description: "Simple and secure offsite backup hosting for Borg Backup. Offers 10 GB of free backup space and two repositories."
+source_url: "https://www.borgbase.com/"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/www.borgbase.com.ico"
+markdown: "## Overview\n\nBorgBase provides simple and secure offsite backup hosting specifically for Borg Backup.\n\n## Features\n\n- Offsite backup hosting for Borg Backup\n- 10 GB free backup space\n- Two repositories included\n\n## Pricing\n\nFree tier includes 10 GB of backup space and two repositories.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/borgbase)\n"
+updated_at: "2026-12-07 16:53"

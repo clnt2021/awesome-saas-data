@@ -1,0 +1,11 @@
+name: "TRACE (Trust Runtime Attestation and Compliance Evidence)"
+description: "Open specification (a Series of LF Projects, with an AAIF Sandbox proposal open) and Python SDK for signed receipts of what an agent run did. Each run produces a signed record of the model, the runtime, the policy version and the tool calls, which anyone can check offline without contacting the operator; proving which hardware it ran on needs a separately verified attestation. Built on IETF RATS (RFC 9334), EAT (RFC 9711), SCITT, SLSA, and SPIFFE. Spec v0.2."
+source_url: "https://github.com/agentrust-io/trace-spec"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "python"
+  - "compliance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTRACE is an open specification and Python SDK for signed receipts of agent runs.\n\n## Features\n\n- Signed receipts of agent runs\n- Record of model, runtime, policy version, tool calls\n- Offline verification without contacting operator\n- Separately verified attestation for hardware proof\n- Built on IETF RATS (RFC 9334), EAT (RFC 9711), SCITT, SLSA, SPIFFE\n- Series of LF Projects\n- AAIF Sandbox proposal\n- Spec v0.2\n- Python SDK\n\n## Deployment\n\nSpecification/SDK\n\n## License\n\nOpen specification\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/trace-trust-runtime-attestation-and-compliance-evidence)\n"
+updated_at: "2026-12-07 16:53"

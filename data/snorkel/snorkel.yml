@@ -1,0 +1,10 @@
+name: "Snorkel"
+description: "A Python framework for programmatically building, managing, and training machine learning models using weak supervision and synthetic data."
+source_url: "https://github.com/snorkel-team/snorkel"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSnorkel is a Python framework for programmatically building ML models using weak supervision and synthetic data.\n\n## Features\n\n- Weak supervision\n- Programmatic labeling\n- Synthetic data\n- Model training\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/snorkel-python)\n"
+updated_at: "2026-12-07 16:53"

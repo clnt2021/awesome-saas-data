@@ -1,0 +1,9 @@
+name: "Qdrant"
+description: "Qdrant is a vector database for embedding data. The free tier offers a single node cluster with 0.5 vCPU, 1GB RAM, and 4GB disk."
+source_url: "https://qdrant.tech"
+category: "Managed Databases"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/qdrant.tech.ico"
+markdown: "## Overview\n\nQdrant is a vector database for embedding data.\n\n## Features\n\n- Vector storage and search\n- Single node cluster on free tier\n- Embedding data support\n\n## Pricing\n\nFree tier: single node cluster with 0.5 vCPU, 1GB RAM, and 4GB disk.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/qdrant)\n"
+updated_at: "2026-12-07 16:53"

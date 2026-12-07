@@ -1,0 +1,11 @@
+name: "x402-agent-pay"
+description: "Agent payments with MCP, spending controls, discovery & receipts. Provides x402 payment infrastructure for AI agents with MCP integration."
+source_url: "https://github.com/Omnivalent/x402-agent-pay"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "mcp"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nx402-agent-pay provides agent payments with MCP, spending controls, discovery & receipts. It offers x402 payment infrastructure for AI agents.\n\n## Key Features\n\n- Agent payments with MCP integration\n- Spending controls\n- Discovery and receipts\n- x402 payment infrastructure\n\n## Deployment\n\nSelf-hostable from GitHub repository.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-agent-pay)\n"
+updated_at: "2026-12-07 16:53"

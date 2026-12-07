@@ -1,0 +1,10 @@
+name: "Tinyfish"
+description: "Free web search and fetch API with rate limits."
+source_url: "https://tinyfish.dev/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/tinyfish.dev.ico"
+markdown: "## Overview\n\nTinyfish is a free web search and fetch API.\n\n## Features\n\n- Web search API\n- Fetch API\n- Rate limits\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/tinyfish)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "AppBeat Monitoring"
+description: "Uptime monitoring with integrated status page."
+source_url: "https://www.appbeat.io/"
+category: "Uptime Monitoring"
+tags:
+  - "uptime-monitoring"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/www.appbeat.io.ico"
+markdown: "## Overview\n\nAppBeat Monitoring provides uptime monitoring with an integrated status page.\n\n## Features\n\n- Uptime monitoring\n- Integrated status page\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://www.appbeat.io/\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/appbeat-monitoring)\n"
+updated_at: "2026-12-07 16:53"

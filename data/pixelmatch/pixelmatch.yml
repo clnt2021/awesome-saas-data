@@ -1,0 +1,9 @@
+name: "Pixelmatch"
+description: "Pixel-level image comparison library."
+source_url: "https://github.com/mapbox/pixelmatch"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Pixelmatch\n\n## Overview\n\nPixelmatch is a pixel-level image comparison library.\n\n## Features\n\n- Pixel-level image comparison\n- Image diff\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pixelmatch)\n"
+updated_at: "2026-12-07 16:53"

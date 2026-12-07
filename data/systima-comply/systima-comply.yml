@@ -1,0 +1,11 @@
+name: "Systima Comply"
+description: "A TypeScript-based audit and compliance tool for AI systems, created by Systima."
+source_url: "https://github.com/systima-ai/comply"
+category: "AI Governance"
+tags:
+  - "typescript"
+  - "compliance"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSystima Comply is a TypeScript-based audit and compliance tool for AI systems.\n\n## Features\n\n- AI audit and compliance\n\n## Language\n\nTypeScript\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/systima-ai/comply\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/systima-comply)\n"
+updated_at: "2026-12-07 16:53"

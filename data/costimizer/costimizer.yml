@@ -1,0 +1,10 @@
+name: "Costimizer"
+description: "Costimizer is an AI-powered cloud cost optimization platform designed for modern enterprises. It helps businesses reduce multi-cloud spend through real-time anomaly detection, automated rightsizing, autonomous recommendation agents, resource tagging, cost allocation, and chargeback. Pricing starts at $499 per month for the Growth plan."
+source_url: "https://www.costimizer.com"
+category: "FinOps"
+tags:
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.costimizer.com.ico"
+markdown: "## Overview\n\nCostimizer is an AI-powered cloud cost optimization platform designed for modern enterprises. It helps businesses cut multi-cloud spend through real-time anomaly detection, automated rightsizing, autonomous recommendation agents, and more.\n\n## Features\n\n- Resource Tagging\n- Cost Optimization\n- Usage Reporting\n- Cost Allocation\n- Role Based Access\n- Cost Governance\n- Real Time Monitoring\n- Chargeback\n\n## Pricing\n\n- Growth Plan: $499 per month\n\n## Listed in\n\n- [Awesome FinOps](https://finops.ever.works/item/costimizer)\n"
+updated_at: "2026-12-07 16:53"

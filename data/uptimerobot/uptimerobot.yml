@@ -1,0 +1,11 @@
+name: "UptimeRobot"
+description: "UptimeRobot provides free uptime monitoring for hobby projects. Includes 50 monitors with 5-minute check intervals, supports HTTP, ping, port, and keyword monitoring. It is a freemium, cloud-hosted uptime monitoring service."
+source_url: "https://uptimerobot.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/uptimerobot.com.ico"
+markdown: "## Overview\n\nUptimeRobot provides free uptime monitoring for hobby projects.\n\n## Features\n\n- 50 monitors with 5-minute check intervals\n- HTTP, ping, port, and keyword monitoring\n\n## Pricing\n\nFreemium. Free tier includes 50 monitors.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/uptimerobot)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/uptimerobot)\n"
+updated_at: "2026-12-07 16:53"

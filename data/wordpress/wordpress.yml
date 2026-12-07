@@ -1,0 +1,10 @@
+name: "Wordpress"
+description: "World's most famous open source CMS. Provides website creation, content publishing, and plugin extensibility for nonprofit organizations building websites and blogs."
+source_url: "https://wordpress.org/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/wordpress.org.ico"
+markdown: "## Overview\n\nWordPress is the world's most famous open-source content management system (CMS). It provides website creation, content publishing, themes, and plugin extensibility for nonprofit organizations building websites, blogs, and donation portals.\n\n## Key Features\n\n- Content creation and publishing\n- Themes and plugins\n- Media management\n- User management\n- Open source (self-hosted)\n\n## Pricing\n\nFree and open-source under the GNU General Public License v2.\n\n## License\n\nGNU General Public License v2 (GPLv2)\n\n## Repository\n\nhttps://github.com/WordPress/wordpress\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/wordpress-cms)\n- [Awesome Website Builders](https://website-builders.ever.works/item/wordpress-org)\n"
+updated_at: "2026-12-07 16:53"

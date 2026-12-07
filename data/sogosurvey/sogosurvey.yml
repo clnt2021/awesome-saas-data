@@ -1,0 +1,12 @@
+name: "SoGoSurvey"
+description: "Online survey software for employee engagement, customer experience, and market research. Provides enterprise-grade security, multilingual surveys, and advanced reporting."
+source_url: "https://www.sogosurvey.com/"
+category: "Survey Tools"
+tags:
+  - "freemium"
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sogosurvey.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.sogosurvey.com/>\n\n## Listed in\n\n- [Awesome Survey Tools](https://survey-tools.ever.works/item/sogosurvey)\n"
+updated_at: "2026-12-07 16:53"

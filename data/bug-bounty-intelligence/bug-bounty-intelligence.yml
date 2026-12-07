@@ -1,0 +1,13 @@
+name: "Bug Bounty Intelligence"
+description: "AI-powered smart contract security scanner for AI agents. Trained on 27,681 real accepted findings from Sherlock and Code4rena audit competitions. Submit a public GitHub repo and receive a ranked vulnerability report within 24h. $5 USDC on Base via x402 autopay."
+source_url: "https://wazir-x402.duckdns.org"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "security"
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/wazir-x402.duckdns.org.ico"
+markdown: "## Overview\n\nBug Bounty Intelligence is an AI-powered smart contract security scanner for AI agents.\n\n## Features\n\n- Trained on 27,681 real accepted findings from Sherlock and Code4rena audit competitions\n- Submit a public GitHub repo\n- Receive a ranked vulnerability report within 24h\n- $5 USDC on Base via x402 autopay\n- Free tool: `list_vulnerability_patterns` returns acceptance rates per vulnerability pattern\n\n## Integrations\n\n- MCP: https://github.com/holistis/bug-bounty-intelligence-mcp\n- OpenAPI: https://wazir-x402.duckdns.org/openapi.json\n- llms.txt: https://wazir-x402.duckdns.org/llms.txt\n- /.well-known/x402: https://wazir-x402.duckdns.org/.well-known/x402\n\n## Pricing\n\n$5 USDC on Base via x402 autopay for vulnerability reports. Free tool available for vulnerability pattern listing.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/bug-bounty-intelligence)\n"
+updated_at: "2026-12-07 16:53"

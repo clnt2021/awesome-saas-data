@@ -1,0 +1,10 @@
+name: "Django Waffle"
+description: "A feature flipper for Django applications written in Python. Allows Django developers to toggle features on/off, run A/B tests, and control feature availability for specific users or groups."
+source_url: "https://waffle.readthedocs.io"
+category: "Feature Flags"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/waffle.readthedocs.io.ico"
+markdown: "## Overview\n\nDjango Waffle is a feature flipper (feature flag) library for Django applications written in Python. It enables Django developers to dynamically enable or disable features, run A/B tests, and control feature availability based on user groups or other conditions.\n\n## Features\n\n- Feature flag toggles\n- A/B testing support\n- User and group targeting\n- Django integration\n- Middleware support\n- Template tags and decorators\n- Open-source (BSD license)\n\n## Pricing\n\nFree and open-source under the BSD license.\n\n## Repository\n\nhttps://github.com/waffle/waffle\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/django-waffle)\n"
+updated_at: "2026-12-07 16:53"

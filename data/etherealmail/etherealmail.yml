@@ -1,0 +1,11 @@
+name: "EtherealMail"
+description: "EtherealMail is a fake SMTP service mainly aimed at Nodemailer and EmailEngine users. It is an entirely free anti-transactional email service where messages never get delivered."
+source_url: "https://ethereal.email/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "smtp"
+  - "testing"
+icon_url: "https://icons.duckduckgo.com/ip3/ethereal.email.ico"
+markdown: "## Overview\n\nEtherealMail is a fake SMTP service for testing email sending.\n\n## Key Features\n\n- Fake SMTP service\n- Aimed at Nodemailer and EmailEngine users\n- Messages never get delivered (anti-transactional)\n- Entirely free\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/ethereal-mail)\n"
+updated_at: "2026-12-07 16:53"

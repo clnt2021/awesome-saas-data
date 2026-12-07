@@ -1,0 +1,10 @@
+name: "Sage 300"
+description: "Sage 300 (formerly Accpac) is a proprietary ERP system from Sage Group for small and medium businesses, offering financial management, distribution, and project management. It is a paid commercial ERP."
+source_url: "https://www.sage.com/products/sage-300cloud/"
+category: "ERP"
+tags:
+  - "paid"
+  - "smb"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sage.com.ico"
+markdown: "## Overview\n\nSage 300 (formerly Accpac) is a proprietary ERP system from Sage Group for small and medium businesses.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/sage-300)\n"
+updated_at: "2026-12-07 16:53"

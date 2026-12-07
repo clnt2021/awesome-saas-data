@@ -1,0 +1,10 @@
+name: "Transformer Debugger"
+description: "A Python tool for debugging transformer models, created by OpenAI."
+source_url: "https://github.com/openai/transformer-debugger"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTransformer Debugger is a Python tool for debugging transformer models. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Creator\n\nOpenAI\n\n## Repository\n\nhttps://github.com/openai/transformer-debugger\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/transformer-debugger)\n"
+updated_at: "2026-12-07 16:53"

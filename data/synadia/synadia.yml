@@ -1,0 +1,10 @@
+name: "Synadia"
+description: "Synadia is NATS.io as a service, available on Global, AWS, GCP, and Azure. It is free forever with 4k msg size, 50 active connections, and 5GB of data per month. It is a freemium, cloud-hosted NATS messaging service."
+source_url: "https://synadia.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/synadia.com.ico"
+markdown: "## Overview\n\nSynadia is NATS.io as a service on Global, AWS, GCP, and Azure.\n\n## Features\n\n- NATS.io as a service\n- Free forever: 4k msg size, 50 active connections, 5GB data per month\n\n## Pricing\n\nFreemium. Free forever tier with 4k msg size, 50 active connections, and 5GB of data per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/synadia)\n"
+updated_at: "2026-12-07 16:53"

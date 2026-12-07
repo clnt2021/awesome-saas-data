@@ -1,0 +1,11 @@
+name: "django-statusboard"
+description: "Django status page application with browser and REST interface."
+source_url: "https://github.com/edigiacomo/django-statusboard/"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ndjango-statusboard is a Django status page application with browser and REST interface.\n\n## Features\n\n- Django-based status page\n- Browser interface\n- REST interface\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/edigiacomo/django-statusboard/\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/django-statusboard)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Synology C2 Object Storage"
+description: "Synology C2 Object Storage is an S3-compatible cloud object storage service offered by Synology. It provides secure object storage with S3 API compatibility, designed for backup, archiving, and cloud storage use cases. The service is a paid cloud storage offering integrated with Synology's ecosystem."
+source_url: "https://www.synology.com/en-global/products/c2_object_storage"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.synology.com.ico"
+markdown: "## Overview\n\nSynology C2 Object Storage is an S3-compatible cloud object storage service offered by Synology for backup, archiving, and cloud storage use cases.\n\n## Features\n\n- S3 API compatibility\n- Secure object storage\n- Backup and archiving support\n- Cloud deployment model\n- Synology ecosystem integration\n\n## Pricing\n\nPaid cloud service. Specific pricing details available on the official website.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/synology-c2-object-storage)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Paperspace"
+description: "Build and scale AI models, develop, train, and deploy AI applications. Free plan includes public projects, 5GB storage, and basic instances."
+source_url: "https://www.paperspace.com/"
+category: "AI Testing Tools"
+tags:
+  - "ai-powered"
+  - "cloud"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.paperspace.com.ico"
+markdown: "## Overview\n\nPaperspace is a platform for building and scaling AI models.\n\n## Features\n\n- Develop, train, and deploy AI applications\n- Free plan for public projects\n- 5GB storage\n- Basic instances\n\n## Pricing\n\nFree tier: public projects, 5GB storage, basic instances.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/paperspace)\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/paperspace)\n"
+updated_at: "2026-12-07 16:53"

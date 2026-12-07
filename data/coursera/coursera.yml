@@ -1,0 +1,11 @@
+name: "Coursera"
+description: "Coursera is an online learning platform offering diverse courses from top universities. It provides flexible schedules, expert instructors, and certificates upon completion, empowering users to advance their careers and gain new skills at their own pace. The platform follows a freemium/paid model with financial aid available and is tailored for startups, SMBs, mid-market, and enterprises."
+source_url: "https://www.coursera.org"
+category: "LMS"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.coursera.org.ico"
+markdown: "## Overview\n\nCoursera is an innovative online learning platform offering diverse courses from top universities. It provides flexible schedules, expert instructors, and certificates upon completion, empowering users to advance their careers and gain new skills at their own pace.\n\n## Pricing Model\n\nFreemium/paid with financial aid available.\n\n## Features\n\n- Verified Certificates\n- Specializations\n- Wide Range Of Courses\n- Flexible Learning\n- Financial Aid\n- Discussion Forums\n- Course Recommendations\n- Interactive Quizzes\n\n## Audience\n\nTailored for StartUps, SMBs, Mid-Market, and Enterprises.\n\n## User Sentiment\n\nUsers describe Coursera as one of the best platforms for youth and professionals who want to gain skills, supporting courses from top universities worldwide with certifications that carry market value. Some reviews note value-for-money concerns.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/coursera)\n"
+updated_at: "2026-12-07 16:53"

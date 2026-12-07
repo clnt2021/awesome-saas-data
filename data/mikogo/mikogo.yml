@@ -1,0 +1,9 @@
+name: "Mikogo"
+description: "Mikogo is a screen sharing and remote support software solution developed by Beam Your Screen. It enables online meetings, web conferencing, and remote desktop access for support and collaboration. The software supports multiple platforms including Windows, macOS, Linux, Android, and iOS."
+source_url: "https://www.mikogo.com/"
+category: "RMM"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mikogo.com.ico"
+markdown: "## Overview\n\nMikogo is screen sharing and remote support software that enables online meetings, web conferencing, and remote desktop access for technical support and collaboration.\n\n## Features\n\n- Screen sharing and remote control\n- Online meetings and web conferencing\n- Cross-platform support (Windows, macOS, Linux, iOS, Android)\n- File transfer during sessions\n- Session recording\n- Remote support with access permission request\n\n## Pricing\n\nFree version available with limited features; paid plans for business use.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/mikogo)\n"
+updated_at: "2026-12-07 16:53"

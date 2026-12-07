@@ -1,0 +1,11 @@
+name: "ClawPay MCP"
+description: "Non-custodial x402 payment layer for AI agents. Agents sign locally with their own keys — no custodial infrastructure needed. Supports automatic 402 detection and USDC payments on Base."
+source_url: "https://www.npmjs.com/package/clawpay-mcp"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "# ClawPay MCP\n\n## Overview\nNon-custodial x402 payment layer for AI agents.\n\n## Features\n- Agents sign locally with their own keys\n- No custodial infrastructure needed\n- Automatic 402 detection\n- USDC payments on Base\n\n## Pricing\nFree and open source.\n\n## Deployment\nClient-side SDK, no server deployment required.\n\n## Integrations\n- npm package: `clawpay-mcp`\n- GitHub: linked via npm\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/clawpay-mcp)\n"
+updated_at: "2026-12-07 16:53"

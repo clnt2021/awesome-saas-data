@@ -1,0 +1,9 @@
+name: "Grafana On-Call"
+description: "Grafana On-Call is an on-call management tool by Grafana, part of Grafana Cloud. It helps teams manage on-call schedules, escalations, and alert routing as part of incident response. It is a commercial cloud service offered by Grafana Labs."
+source_url: "https://grafana.com/docs/grafana-cloud/on-call/"
+category: "Incident Management"
+tags:
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/grafana.com.ico"
+markdown: "## Overview\n\nGrafana On-Call is an on-call management tool by Grafana, part of Grafana Cloud.\n\n## Key Features\n\n- On-call schedule management\n- Escalation policies and routing\n- Alert centralization for incident response\n- Part of the Grafana Cloud observability stack\n\n## Pricing\n\nPaid commercial service (Grafana Cloud). A free tier of Grafana Cloud is available with limited usage.\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/grafana-on-call)\n"
+updated_at: "2026-12-07 16:53"

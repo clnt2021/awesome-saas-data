@@ -1,0 +1,9 @@
+name: "Estuary"
+description: "Real-time data integration platform for CDC, streaming, and batch data integration with 200+ managed connectors. Free plan includes 10 GB/month of data movement and up to 2 connector instances, with no time limit and no credit card required."
+source_url: "https://estuary.dev/"
+category: "AI Testing Tools"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/estuary.dev.ico"
+markdown: "## Overview\n\nEstuary is a real-time data integration platform for CDC, streaming, and batch data integration.\n\n## Features\n\n- CDC, streaming, and batch data integration\n- 200+ managed connectors\n- Free plan: 10 GB/month of data movement\n- Up to 2 connector instances\n- No time limit\n- No credit card required\n\n## Pricing\n\nFree plan includes 10 GB/month of data movement and up to 2 connector instances.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/estuary)\n"
+updated_at: "2026-12-07 16:53"

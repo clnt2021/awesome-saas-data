@@ -1,0 +1,10 @@
+name: "Vercel acp-handler"
+description: "Official ACP handler for Vercel, written in TypeScript. Implements the Agentic Commerce Protocol for serverless deployment on Vercel's platform."
+source_url: "https://github.com/vercel/acp-handler"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nVercel acp-handler is an official ACP handler from Vercel. It implements the Agentic Commerce Protocol in TypeScript for deployment on Vercel's serverless platform.\n\n## Features\n\n- ACP protocol handler\n- TypeScript implementation\n- Official Vercel project\n- Serverless deployment\n\n## Specification\n\n- Type: Handler\n- Protocols: ACP\n- Language: TypeScript\n- Maintainer: Vercel (official)\n\n## Pricing\n\nOpen source (MIT license). Vercel platform pricing applies for hosting.\n\n## Deployment\n\nCloud (Vercel) or self-hosted.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/vercel-acp-handler)\n"
+updated_at: "2026-12-07 16:53"

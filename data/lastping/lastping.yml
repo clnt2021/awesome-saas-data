@@ -1,0 +1,10 @@
+name: "LastPing"
+description: "LastPing is a dead man's switch for AI agents, cron jobs and CI. Free for individuals with unlimited monitors and destinations. Let AI agents build monitoring for everything including themselves. It is a freemium, cloud-hosted dead man's switch service."
+source_url: "https://lastping.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/lastping.com.ico"
+markdown: "## Overview\n\nLastPing is a dead man's switch for AI agents, cron jobs and CI.\n\n## Features\n\n- Dead man's switch monitoring\n- Free for individuals with unlimited monitors and destinations\n\n## Pricing\n\nFreemium. Free for individuals with unlimited monitors.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/lastping)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/lastping)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Paddle"
+description: "Merchant of record platform for B2B and B2C software sellers. Manages global tax, checkout, and subscription billing for digital creators. Charges a percentage of revenue with no monthly subscription fee."
+source_url: "https://paddle.com/"
+category: "Creator Tools"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/paddle.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://paddle.com/>\n\n## Listed in\n\n- [Awesome Creator Tools](https://creator-tools.ever.works/item/paddle)\n- [Awesome Invoicing](https://invoicing.ever.works/item/paddle)\n- [Awesome Merchant of Record](https://merchant-of-record.ever.works/item/paddle)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "CiviCRM"
+description: "CiviCRM is an open-source constituent relationship management system designed for non-profits and advocacy groups, first released in 2004. It is released under AGPLv3 license, implemented in PHP, and integrates with Drupal, WordPress, Joomla, or Backdrop CMS."
+source_url: "https://civicrm.org"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/civicrm.org.ico"
+markdown: "## Overview\n\nCiviCRM is an open-source constituent relationship management system designed specifically for non-profit and advocacy organizations. First released in 2004, it integrates with popular content management systems including Drupal, WordPress, Joomla, and Backdrop.\n\n## Features\n\n- Constituent and donor management\n- Membership management\n- Event management and registration\n- Email marketing and communications\n- Fundraising and contribution tracking\n- Case management\n- Volunteer management\n- Integration with Drupal, WordPress, Joomla, and Backdrop\n- Web-based interface\n- Multi-language support (over 40 languages)\n- Time tracking via Agiliway's Time Tracker or CiviMobile\n- Email attachment to business objects\n- Global search\n- LDAP support\n\n## Pricing\n\nFree and open-source under the AGPLv3 license. Hosted and support services available from partners.\n\n## Deployment\n\nSelf-hosted; cross-platform deployment.\n\n## Integrations\n\n- Drupal\n- WordPress\n- Joomla\n- Backdrop CMS\n- Email systems\n- LDAP directory services\n\n## Repository\n\nSource code available at https://github.com/civicrm/civicrm-core under AGPLv3 license.\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/civicrm)\n"
+updated_at: "2026-12-07 16:53"

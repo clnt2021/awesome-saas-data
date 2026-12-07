@@ -1,0 +1,9 @@
+name: "PettingZoo"
+description: "Multi-agent reinforcement learning environments library, providing a collection of multi-agent environments for RL research."
+source_url: "https://pettingzoo.farama.org/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/pettingzoo.farama.org.ico"
+markdown: "## Overview\n\nPettingZoo is a library of multi-agent reinforcement learning environments, providing a collection of multi-agent environments for RL research.\n\n## Features\n\n- Multi-agent RL environments\n- RL research platform\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pettingzoo)\n"
+updated_at: "2026-12-07 16:53"

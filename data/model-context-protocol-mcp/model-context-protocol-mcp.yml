@@ -1,0 +1,10 @@
+name: "Model Context Protocol (MCP)"
+description: "Open protocol connecting LLMs to tools and data sources with standardized server/client architecture."
+source_url: "https://modelcontextprotocol.io/"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/modelcontextprotocol.io.ico"
+markdown: "## Overview\n\nThe Model Context Protocol (MCP) is an open protocol connecting LLMs to tools and data sources with standardized server/client architecture.\n\n## Category\n\nFrameworks & Standards\n\n## Pricing\n\nOpen source, free to use.\n\n## Source\n\nWebsite: https://modelcontextprotocol.io/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/model-context-protocol-mcp)\n"
+updated_at: "2026-12-07 16:53"

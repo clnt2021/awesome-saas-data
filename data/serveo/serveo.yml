@@ -1,0 +1,9 @@
+name: "serveo"
+description: "Expose local servers to the internet with no installation and no signup required. Provides a free subdomain with no limits."
+source_url: "https://serveo.net"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/serveo.net.ico"
+markdown: "## Overview\n\nserveo is a service that exposes local servers to the internet without installation or signup, providing a free subdomain.\n\n## Features\n\n- Expose local servers to internet\n- No installation required\n- No signup required\n- Free subdomain with no limits\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/serveo)\n"
+updated_at: "2026-12-07 16:53"

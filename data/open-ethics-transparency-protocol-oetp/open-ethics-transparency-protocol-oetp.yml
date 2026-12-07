@@ -1,0 +1,9 @@
+name: "Open Ethics Transparency Protocol (OETP)"
+description: "OETP is a transparency protocol by Open Ethics that provides a standardized way to document and communicate AI system transparency information."
+source_url: "https://openethics.ai/oetp/"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/openethics.ai.ico"
+markdown: "## Overview\n\nOETP is a transparency protocol by Open Ethics that provides a standardized way to document and communicate AI system transparency information.\n\n## Features\n\n- AI transparency documentation\n- Standardized transparency protocol\n- Open Ethics framework\n\n## Pricing\n\nOpen source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/open-ethics-transparency-protocol-oetp)\n"
+updated_at: "2026-12-07 16:53"

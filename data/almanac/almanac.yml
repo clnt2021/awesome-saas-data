@@ -1,0 +1,8 @@
+name: "Almanac"
+description: "Cloud document management with real-time collaboration, version tracking, and integrations."
+source_url: "https://www.getalmanac.com"
+category: "Remote Team Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.getalmanac.com.ico"
+markdown: "## Features\n\n- Cloud storage for global document access\n- Real-time editing and asynchronous collaboration\n- Document version tracking and analytics\n- Bi-directional integrations with other tools\n- Activity feed and thread commenting\n\n## Pricing\n\n- Free Plan: Basic features for individuals\n- Team Plan: $49/month (up to 10 users)\n- Pro Plan: $129/month (up to 30 users)\n- Enterprise: Custom pricing\n"
+updated_at: "2026-12-07 16:53"

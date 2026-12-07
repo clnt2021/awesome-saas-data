@@ -1,0 +1,11 @@
+name: "Trevor"
+description: "Query your live data, without code. Provides a natural language interface for exploring and analyzing data from connected databases and data sources. Pricing: freemium with paid plans."
+source_url: "https://www.trevor.io"
+category: "Internal Tools"
+tags:
+  - "no-code"
+  - "analytics"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.trevor.io.ico"
+markdown: "## Overview\n\nTrevor lets you query your live data without writing code.\n\n## Key Features\n\n- Natural language data queries\n- Connect to live databases\n- Data exploration and analysis\n- No SQL required\n\n## Pricing\n\nFreemium model with paid plans for advanced features.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/trevor)\n"
+updated_at: "2026-12-07 16:53"

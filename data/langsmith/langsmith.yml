@@ -1,0 +1,11 @@
+name: "LangSmith"
+description: "LangChain's platform for debugging, testing, evaluating, and monitoring LLM applications."
+source_url: "https://smith.langchain.com/"
+category: "AI Governance"
+tags:
+  - "commercial"
+  - "testing"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/smith.langchain.com.ico"
+markdown: "## Overview\n\nLangSmith is LangChain's platform for debugging, testing, evaluating, and monitoring LLM applications.\n\n## Features\n\n- Debugging LLM applications\n- Testing\n- Evaluating\n- Monitoring\n\n## Pricing\n\nCommercial. Website: https://smith.langchain.com/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/langsmith)\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/langsmith)\n"
+updated_at: "2026-12-07 16:53"

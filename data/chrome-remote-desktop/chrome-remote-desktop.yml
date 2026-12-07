@@ -1,0 +1,10 @@
+name: "Chrome Remote Desktop"
+description: "A free remote desktop application by Google that allows users to remotely access another computer through the Chrome browser or a Chromebook. It offers practically no limit on the number of devices and requires a Google account to use. Available as a free tier with no time limit restrictions."
+source_url: "https://remotedesktop.google.com"
+category: "RMM"
+tags:
+  - "free-plan"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/remotedesktop.google.com.ico"
+markdown: "## Overview\n\nChrome Remote Desktop is a free remote desktop app developed by Google that enables users to remotely access another computer through the Chrome browser or a Chromebook. It requires a Google account for authentication.\n\n## Features\n\n- Free remote desktop access with practically no limit on the number of devices\n- Access through Chrome browser or Chromebook\n- Requires Google account\n- No time limit on free usage\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/chrome-remote-desktop)\n"
+updated_at: "2026-12-07 16:53"

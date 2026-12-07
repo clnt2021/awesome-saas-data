@@ -1,0 +1,11 @@
+name: "x402scan Explorer"
+description: "Blockchain explorer for x402 payments with transaction search and verification, payment requirement inspection, and settlement status tracking."
+source_url: "https://x402scan.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "pay-per-call"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/x402scan.com.ico"
+markdown: "## Overview\n\nx402scan Explorer is a blockchain explorer dedicated to x402 payments.\n\n## Features\n\n- Transaction search and verification\n- Payment requirement inspection\n- Settlement status tracking\n\n## Pricing\n\nFree to use blockchain explorer.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402scan-explorer)\n"
+updated_at: "2026-12-07 16:53"

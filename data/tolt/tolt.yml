@@ -1,0 +1,10 @@
+name: "Tolt"
+description: "Affiliate tracking software built for SaaS companies, with native integrations for Stripe and Paddle. It handles referral tracking, commission automation, and partner dashboards. Paid subscription model."
+source_url: "https://tolt.io/"
+category: "Affiliate Marketing"
+tags:
+  - "saas"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/tolt.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://tolt.io/>\n\n## Listed in\n\n- [Awesome Affiliate Marketing](https://affiliate-marketing.ever.works/item/tolt)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "SEMAPRAX"
+description: "Apache-2.0 experimental systems programming language whose compiler gives declarations stable semantic identities, independently replays patch evidence before supported mutations, and models explicit capability and authority boundaries for agent-driven code changes. v0.2 pre-alpha; no built-in model, autonomous agent, transport, keys, or production authority."
+source_url: "https://wavect.io/semaprax/"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/wavect.io.ico"
+markdown: "## Overview\n\nSEMAPRAX is an Apache-2.0 experimental systems programming language for agent-driven code changes.\n\n## Features\n\n- Stable semantic identities for declarations\n- Independent replay of patch evidence\n- Explicit capability and authority boundaries\n- v0.2 pre-alpha\n\n## Deployment\n\nNot applicable (programming language)\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/semaprax)\n"
+updated_at: "2026-12-07 16:53"

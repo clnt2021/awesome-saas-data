@@ -1,0 +1,12 @@
+name: "Adobe Commerce (Magento)"
+description: "Adobe Commerce is an enterprise e-commerce platform built on Magento, available as a cloud service or self-managed option. Magento Open Source is the free, self-hosted edition. It serves B2B and B2C merchants requiring extensive customization."
+source_url: "https://magento.com/"
+category: "E-commerce Platforms"
+tags:
+  - "enterprise"
+  - "self-hosted"
+  - "api"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/magento.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://magento.com/>\n- Repository: <https://github.com/magento/magento2>\n\nLicense: Proprietary (Adobe Commerce); OSL-3.0 (Magento Open Source).\n\n## Listed in\n\n- [Awesome E-commerce Platforms](https://ecommerce-platforms.ever.works/item/adobe-commerce-magento)\n- [Awesome Review Management](https://review-management.ever.works/item/magento-open-source)\n"
+updated_at: "2026-12-07 16:53"

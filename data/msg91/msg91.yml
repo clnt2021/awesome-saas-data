@@ -1,0 +1,12 @@
+name: "Msg91"
+description: "Msg91 provides SMS, OTP, WhatsApp, and email APIs for customer verification and engagement, primarily in India. It offers developer APIs with free credits and volume-based pricing."
+source_url: "https://msg91.com/"
+category: "SMS APIs"
+tags:
+  - "api"
+  - "free-plan"
+  - "freemium"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/msg91.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://msg91.com/>\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/msg91)\n"
+updated_at: "2026-12-07 16:53"

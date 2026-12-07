@@ -1,0 +1,11 @@
+name: "Nozbe"
+description: "A task management app based on the Getting Things Done methodology. It supports projects, comments, and team collaboration across devices. Offers free and paid plans."
+source_url: "https://nozbe.com/"
+category: "To-Do Apps"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "cross-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/nozbe.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://nozbe.com/>\n\n## Listed in\n\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/nozbe)\n"
+updated_at: "2026-12-07 16:53"

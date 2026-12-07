@@ -1,0 +1,9 @@
+name: "Linkin.bio by Later"
+description: "Later's link-in-bio feature that lets Instagram users create a clickable, shoppable landing page from their Instagram feed. It is part of Later's social media marketing platform."
+source_url: "https://later.com/link-in-bio/"
+category: "Link in Bio"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/later.com.ico"
+markdown: "## Overview\n\nLinkin.bio by Later is a link-in-bio tool integrated into Later's social media scheduling platform. It converts Instagram posts into clickable links on a bio landing page, supporting shoppable feeds.\n\n## Pricing Model\n\nFreemium, included as part of Later's social media plans.\n\n## Deployment\n\nCloud-hosted SaaS.\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/later-link-in-bio)\n"
+updated_at: "2026-12-07 16:53"

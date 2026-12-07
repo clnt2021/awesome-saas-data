@@ -1,0 +1,9 @@
+name: "BucketDesk"
+description: "BucketDesk turns Amazon S3 buckets into a secure file workspace that teams can use without AWS console logins. Files stay in the user's own bucket and it connects through a scoped IAM role. Features include password protection, link sharing, link expiration, file preview, cost management, IAM integration, activity log, and role-based permissions."
+source_url: "https://bucketdesk.com"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/bucketdesk.com.ico"
+markdown: "## Overview\n\nBucketDesk turns Amazon S3 buckets into a secure file workspace for teams, eliminating the need for AWS console logins. Files remain in the user's own S3 bucket and connect via a scoped IAM role.\n\n## Key Features\n\n- Password Protection\n- Link Sharing\n- Link Expiration\n- File Preview\n- Cost Management\n- IAM Integration\n- Activity Log\n- Role Based Permissions\n\n## Storage Backend\n\nAmazon S3\n\n## Deployment\n\nCloud (S3-based)\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/bucketdesk)\n"
+updated_at: "2026-12-07 16:53"

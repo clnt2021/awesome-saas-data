@@ -1,0 +1,11 @@
+name: "Talkyard"
+description: "Create a community where your users can suggest ideas and get questions answered. And have friendly open-ended discussions and chat — a Slack/StackOverflow/Discourse/Reddit/Disqus hybrid. It is an open-source, self-hosted platform written in Scala, licensed under AGPL-3.0."
+source_url: "https://www.talkyard.io"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "docker"
+icon_url: "https://icons.duckduckgo.com/ip3/www.talkyard.io.ico"
+markdown: "## Overview\n\nTalkyard is a community platform where users can suggest ideas and get questions answered, with friendly open-ended discussions and chat. It combines features of Slack, StackOverflow, Discourse, Reddit, and Disqus.\n\n## Features\n\n- Community platform\n- Idea suggestions\n- Q&A discussions\n- Open-ended discussions\n- Chat\n- Self-hosted deployment\n- Scala-based backend\n- Docker support\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted via Docker or from source.\n\n## Repository\n\nhttps://github.com/talkyard/talkyard\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/talkyard)\n"
+updated_at: "2026-12-07 16:53"

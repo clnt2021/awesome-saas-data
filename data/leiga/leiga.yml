@@ -1,0 +1,12 @@
+name: "Leiga"
+description: "SaaS product that uses AI to automatically manage projects, helping teams stay focused. Free for up to 10 users, 20 custom fields, 2GB storage, video recording with AI limited to 5 mins/video, automation runs at 20/user/month."
+source_url: "https://leiga.com"
+category: "RMM"
+tags:
+  - "ai-powered"
+  - "project-management"
+  - "automation"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/leiga.com.ico"
+markdown: "## Overview\n\nLeiga is an AI-powered SaaS project management tool that automates project management.\n\n## Features\n\n- AI-powered project management\n- Free for up to 10 users\n- 20 custom fields, 2GB storage\n- Video recording with AI (5 mins/video limit)\n- Automation runs (20/user/month)\n\n## Pricing\n\nFree plan available with limits on users, storage, and AI features. Paid plans for larger teams.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/leiga)\n"
+updated_at: "2026-12-07 16:53"

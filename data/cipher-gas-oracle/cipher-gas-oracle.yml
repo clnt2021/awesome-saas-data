@@ -1,0 +1,11 @@
+name: "cipher-gas-oracle"
+description: "x402-gated multi-chain gas oracle. One call returns live slow/standard/fast gwei for Base, Ethereum, Arbitrum, and Optimism (gasPrice, maxPriorityFee, baseFee, typical transfer cost). $0.005 USDC/Base per call."
+source_url: "https://cipher-gas-oracle.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/cipher-gas-oracle.vercel.app.ico"
+markdown: "## Overview\n\ncipher-gas-oracle is an x402-gated multi-chain gas price oracle providing live gas data across multiple EVM networks.\n\n## Features\n\n- Live slow/standard/fast gwei pricing\n- Supported chains: Base, Ethereum, Arbitrum, Optimism\n- Returns gasPrice, maxPriorityFee, baseFee, typical transfer cost\n- Single-call multi-chain data\n- x402-gated access\n\n## Pricing\n\n$0.005 USDC/Base per call.\n\n## Deployment\n\nCloud-hosted on Vercel.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/cipher-gas-oracle)\n"
+updated_at: "2026-12-07 16:53"

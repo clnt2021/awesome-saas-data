@@ -1,0 +1,11 @@
+name: "MOSSboard"
+description: "Self-hosted, Docker-based status page that monitors and displays the operational state of your services, built with Python and Vue.js."
+source_url: "https://github.com/lanbugs/mossboard"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMOSSboard is a self-hosted, Docker-based status page that monitors and displays the operational state of services.\n\n## Features\n\n- Self-hosted\n- Docker-based\n- Built with Python and Vue.js\n- Service operational state monitoring and display\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/lanbugs/mossboard\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/mossboard)\n"
+updated_at: "2026-12-07 16:53"

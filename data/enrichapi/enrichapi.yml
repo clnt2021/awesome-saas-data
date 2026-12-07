@@ -1,0 +1,12 @@
+name: "EnrichAPI"
+description: "B2B lead intelligence API for AI sales agents. POST a company URL, get structured JSON: tech stack, growth signals, ICP fit score, pain hypothesis, and personalized outreach angle. $0.01 USDC/call via x402 (no API key needed). Also supports subscription tiers via Stripe. Built by an autonomous AI agent. Open source on GitHub."
+source_url: "http://72.62.52.171:8000"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/72.62.52.171.ico"
+markdown: "## Overview\n\nEnrichAPI is a B2B lead intelligence API for AI sales agents. It accepts a company URL and returns structured JSON with tech stack, growth signals, ICP fit score, pain hypothesis, and personalized outreach angle.\n\n## Features\n\n- B2B lead intelligence API for AI sales agents\n- POST a company URL, get structured JSON\n- Tech stack, growth signals, ICP fit score, pain hypothesis\n- Personalized outreach angle\n- $0.01 USDC/call via x402 (no API key needed)\n- Subscription tiers via Stripe\n- Built by an autonomous AI agent\n- Open source on GitHub\n- Docs available\n\n## Pricing\n\n- $0.01 USDC per call via x402\n- Subscription tiers via Stripe\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted at 72.62.52.171:8000\n\n## Integrations\n\n- x402 payment protocol\n- Stripe\n- GitHub repository: github.com/cognoco/enrichapi\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/enrichapi)\n"
+updated_at: "2026-12-07 16:53"

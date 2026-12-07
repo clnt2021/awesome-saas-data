@@ -1,0 +1,12 @@
+name: "Autodesk Forge"
+description: "Autodesk Forge is a cloud-based developer platform that provides APIs for design, engineering, and construction data. It enables developers to build custom applications that integrate BIM data, view 2D and 3D models, and automate workflows across the AEC lifecycle. The platform operates on a pay-as-you-go pricing model with credits consumed per API transaction."
+source_url: "https://forge.autodesk.com/"
+category: "Construction Software"
+tags:
+  - "api"
+  - "cloud"
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/forge.autodesk.com.ico"
+markdown: "## Overview\n\nAutodesk Forge is a cloud-based developer platform offering APIs and services for integrating design, engineering, and construction data into custom applications. It supports BIM data workflows including model viewing, data management, and design automation.\n\n## Features\n\n- View and Derivative API for translating and viewing 2D and 3D models\n- Data Management API for accessing and managing design data\n- Model Derivative API for extracting model geometry and properties\n- Design Automation API for batch processing of design files\n- BIM 360 API for connecting to construction management data\n- Webhooks for real-time event notifications\n- OAuth 2.0 authentication\n- SDKs for multiple programming languages\n\n## Pricing\n\nPay-as-you-go model using credits consumed per API transaction. Free tier available for development and testing.\n\n## Deployment\n\nCloud-hosted platform accessed via REST APIs.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/autodesk-forge)\n"
+updated_at: "2026-12-07 16:53"

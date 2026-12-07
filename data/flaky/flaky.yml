@@ -1,0 +1,11 @@
+name: "flaky"
+description: "A mock API where you can paste your JSON and simulate API problems like delays, errors, failed requests, and malformed responses. 1,000 requests per day without a key, or 10,000 requests per day with a free key. No paid tier."
+source_url: "https://flakyapi.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "testing"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/flakyapi.com.ico"
+markdown: "## Overview\n\nflaky is a mock API for simulating API problems during development and testing.\n\n## Features\n\n- Paste JSON to create mock APIs\n- Simulate delays, errors, failed requests, and malformed responses\n- 1,000 requests per day without a key\n- 10,000 requests per day with a free key\n- No paid tier\n\n## Pricing\n\nFree: 1,000 requests/day without key, 10,000 requests/day with free key. No paid tier.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/flaky)\n"
+updated_at: "2026-12-07 16:53"

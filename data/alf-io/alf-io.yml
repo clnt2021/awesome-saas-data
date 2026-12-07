@@ -1,0 +1,10 @@
+name: "Alf.io"
+description: "Alf.io is a ticket reservation system for events, written in Java and released under the GPL-3.0 license. It supports self-hosted deployment and is designed for managing event registrations and ticketing workflows."
+source_url: "https://alf.io/"
+category: "Appointment Scheduling"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/alf.io.ico"
+markdown: "# Alf.io\n\n## Overview\n\nAlf.io is an open-source ticket reservation system for managing event registrations and ticketing.\n\n## Features\n\n- Ticket reservation system\n- Event registration management\n- Self-hosted deployment support\n\n## Technology\n\n- Language: Java\n- License: GPL-3.0\n- Repository: https://github.com/alf-io/alfio\n\n## Deployment\n\nSelf-hosted\n\n## Pricing\n\nFree and open-source under GPL-3.0.\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/alf-io)\n"
+updated_at: "2026-12-07 16:53"

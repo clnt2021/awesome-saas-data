@@ -1,0 +1,10 @@
+name: "APIPark"
+description: "AI gateway and API developer portal that connects 100+ models behind a standard request format, turns prompts into APIs, and shares them across teams. Open source under Apache-2.0, implemented in Go."
+source_url: "https://github.com/APIParkLab/APIPark"
+category: "LLM Gateways"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAPIPark is an AI gateway and API developer portal that connects 100+ models behind a standard request format, turns prompts into APIs, and shares them across teams.\n\n## Features\n\n- Connects 100+ models behind a standard request format\n- Turns prompts into APIs\n- Shares APIs across teams\n- API developer portal\n\n## License\n\nApache-2.0\n\n## Implementation Language\n\nGo\n\n## Repository\n\nhttps://github.com/APIParkLab/APIPark\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/apipark)\n"
+updated_at: "2026-12-07 16:53"

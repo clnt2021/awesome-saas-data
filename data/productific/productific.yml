@@ -1,0 +1,9 @@
+name: "Productific"
+description: "Productific is a SaaS platform for product roadmap voting and user feedback that helps product owners decide what to build next. It supports milestone tracking, budget management, sprint planning, idea management, risk management, product vision, and resource management across startups, SMBs, mid-market, and enterprises."
+source_url: "https://productific.com"
+category: "Customer Feedback"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/productific.com.ico"
+markdown: "## Overview\n\nProductific is a SaaS product roadmap voting and user feedback tool designed to help product owners prioritize what to build next.\n\n## Pricing Model\n\n- Free: $0 per month\n- Start-Up: $7 per month\n- Business: $50 per month\n\n## Key Features\n\n- Milestone Tracking\n- Budget Management\n- Sprint Planning\n- Integration With Tools\n- Idea Management\n- Risk Management\n- Product Vision\n- Resource Management\n\n## Deployment\n\nCloud-based SaaS with a free tier available.\n\n## Listed in\n\n- [Awesome Customer Feedback](https://customer-feedback.ever.works/item/productific)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "SeaTable"
+description: "SeaTable is a flexible, spreadsheet-like database built by the Seafile team. It offers unlimited tables, 2,000 lines, 1-month versioning, and up to 25 team members on the free tier."
+source_url: "https://seatable.com"
+category: "Managed Databases"
+tags:
+  - "database"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/seatable.com.ico"
+markdown: "## Overview\n\nSeaTable is a flexible, spreadsheet-like database built by the Seafile team.\n\n## Features\n\n- Unlimited tables\n- Spreadsheet-like interface\n- Database capabilities\n- Versioning\n- Team collaboration\n\n## Pricing\n\nFree tier includes:\n- Unlimited tables\n- 2,000 lines\n- 1-month versioning\n- Up to 25 team members\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/seatable)\n"
+updated_at: "2026-12-07 16:53"

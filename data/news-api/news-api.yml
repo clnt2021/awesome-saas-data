@@ -1,0 +1,10 @@
+name: "News API"
+description: "Search news on the web with code, and get JSON results. Developers get 100 queries free each day. Articles have a 24 hour delay."
+source_url: "https://newsapi.org/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/newsapi.org.ico"
+markdown: "## Overview\n\nNews API allows searching news on the web with code.\n\n## Features\n\n- Search news on the web\n- JSON results\n- 100 queries free each day\n- Articles have 24 hour delay\n\n## Pricing\n\nDevelopers get 100 queries free each day.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/news-api)\n"
+updated_at: "2026-12-07 16:53"

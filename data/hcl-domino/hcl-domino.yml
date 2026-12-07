@@ -1,0 +1,12 @@
+name: "HCL Domino"
+description: "HCL Domino is a commercial email and collaboration server platform originally developed by IBM as Lotus Domino. It provides SMTP, IMAP, and POP3 services along with calendaring, scheduling, and application development capabilities. HCL Domino is designed for enterprise environments and supports both on-premises and cloud deployment."
+source_url: "https://www.hcltechsw.com/products/domino"
+category: "Transactional Email"
+tags:
+  - "paid"
+  - "enterprise"
+  - "self-hosted"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hcltechsw.com.ico"
+markdown: "## Overview\n\nHCL Domino is a commercial email and collaboration server platform originally developed by IBM as Lotus Domino.\n\n## Features\n\n- SMTP, IMAP, and POP3 email protocols\n- Calendaring and scheduling\n- Application development platform\n- Internet password lockout\n- SMTP inbound routing restrictions\n- DKIM signing for outbound messages\n- Spam reduction configuration options\n\n## Pricing\n\nCommercial product with paid licensing. Subscription plans available.\n\n## Deployment\n\nAvailable for on-premises and cloud deployment.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/hcl-domino)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "JubJub MCP"
+description: "JubJub MCP is a 65-tool MCP server for media publishing, cross-platform analytics, and automated on-chain royalty splits. Agents can publish content, track performance, and surface claimable USDC balances autonomously. Endpoint: api.jubjubapp.com/v2/mcp."
+source_url: "https://api.jubjubapp.com/v2/mcp"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/api.jubjubapp.com.ico"
+markdown: "## Overview\n\nJubJub MCP is an MCP server for media publishing and on-chain royalty management.\n\n## Features\n\n- 65 MCP tools\n- Media publishing\n- Cross-platform analytics\n- Automated on-chain royalty splits\n- Agents publish content\n- Track performance\n- Surface claimable USDC balances autonomously\n- Endpoint: api.jubjubapp.com/v2/mcp\n\n## Pricing\n\nNot specified.\n\n## Deployment\n\nRemote MCP at https://api.jubjubapp.com/v2/mcp.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/jubjub-mcp)\n"
+updated_at: "2026-12-07 16:53"

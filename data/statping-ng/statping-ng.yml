@@ -1,0 +1,11 @@
+name: "Statping-ng"
+description: "Fork of Statping with active maintenance and modern features. Self-hosted status page tool with beautiful status pages, multiple database support, mobile app, and metrics and graphs."
+source_url: "https://github.com/statping-ng/statping-ng"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nStatping-ng is a fork of Statping with active maintenance and modern features.\n\n## Key Features\n\n- Beautiful status pages\n- Multiple databases supported\n- Mobile app\n- Metrics and graphs\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/statping-ng/statping-ng\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/statping-ng)\n"
+updated_at: "2026-12-07 16:53"

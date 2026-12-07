@@ -1,0 +1,11 @@
+name: "IsItDownStatus"
+description: "IsItDownStatus is a free public JSON API returning real-time status for 500+ popular services (GitHub, Stripe, AWS, etc.). No auth required, CORS enabled. It is a free, web-based status API."
+source_url: "https://isitdownstatus.com"
+category: "AI Testing Tools"
+tags:
+  - "free"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/isitdownstatus.com.ico"
+markdown: "## Overview\n\nIsItDownStatus is a free public JSON API returning real-time status for 500+ popular services.\n\n## Features\n\n- Real-time status for 500+ services\n- No auth required\n- CORS enabled\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/isitdownstatus)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/isitdownstatus)\n"
+updated_at: "2026-12-07 16:53"

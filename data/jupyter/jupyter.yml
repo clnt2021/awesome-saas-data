@@ -1,0 +1,10 @@
+name: "Jupyter"
+description: "Open-source web application for interactive computing, supporting live code, visualizations, and narrative text across many programming languages. Widely used as a code interpreter for data science and AI workflows."
+source_url: "https://jupyter.org/"
+category: "Agent Sandboxes"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/jupyter.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jupyter.org/>\n- Repository: <https://github.com/jupyter/jupyter>\n\nLicense: BSD-3-Clause.\n\n## Listed in\n\n- [Awesome Agent Sandboxes](https://agent-sandboxes.ever.works/item/jupyter)\n"
+updated_at: "2026-12-07 16:53"

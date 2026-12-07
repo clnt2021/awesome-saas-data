@@ -1,0 +1,10 @@
+name: "Fluix"
+description: "Fluix is a document management system designed for companies with a mobile workforce. It offers an offline mode that allows field teams to capture information in remote locations and sync when internet access is available. Fluix is available as an iOS app and starts at $20/user/month for up to 10 users."
+source_url: "https://www.fluix.io/"
+category: "Document Management"
+tags:
+  - "mobile"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.fluix.io.ico"
+markdown: "## Overview\n\nFluix is a DMS software solution for companies with mobile workforces and field teams. Its offline mode enables document workflows in remote locations, with data syncing when connectivity is restored.\n\n## Features\n\n- Offline mode for field engineers and mobile teams\n- Simplified data collection for mobile workers\n- iOS app for mobile access\n- Document capture in remote locations\n- Sync to system when internet access is available\n- Report generation and customer data access in the field\n\n## Pricing\n\nStarting at $20/user/month (for up to 10 users) plus optional add-ons for enhanced support and custom integrations.\n\n## Deployment\n\nCloud-based with mobile offline capabilities.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/fluix)\n"
+updated_at: "2026-12-07 16:53"

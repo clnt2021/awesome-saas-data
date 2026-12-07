@@ -1,0 +1,12 @@
+name: "ServerAvatar"
+description: "ServerAvatar manages and monitors PHP-based web servers with automated configurations. It is free for one server. It is a freemium, cloud-hosted server management and monitoring platform."
+source_url: "https://serveravatar.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "php"
+  - "cloud"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/serveravatar.com.ico"
+markdown: "## Overview\n\nServerAvatar manages and monitors PHP-based web servers with automated configurations.\n\n## Features\n\n- Manage and monitor PHP-based web servers\n- Automated configurations\n- Free for one server\n\n## Pricing\n\nFreemium. Free for one server.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/serveravatar)\n- [Awesome RMM](https://rmm.ever.works/item/serveravatar)\n"
+updated_at: "2026-12-07 16:53"

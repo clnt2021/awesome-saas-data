@@ -1,0 +1,9 @@
+name: "Cacti"
+description: "Cacti is an open-source network monitoring and graphing tool built on PHP and RRDtool. It collects performance data via SNMP and provides graphing, trending, threshold alerts, and web-based management under the GNU GPL license."
+source_url: "https://cacti.net"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cacti.net.ico"
+markdown: "## Overview\n\nCacti is an open-source network monitoring and graphing solution designed to collect time-series data and render network performance graphs.\n\n## Features\n\n- SNMP-based polling for network devices\n- RRDtool, MySQL, and MariaDB data storage backends\n- Logical grouping of hosts and devices\n- Trending and trend prediction\n- Auto-discovery of hosts\n- Agentless operation\n- Syslog and plugin support\n- Threshold triggers and alerts\n- Full-control web application\n- Distributed monitoring and inventory tracking\n- Access control and IPv6 support\n- Network maps via plugin\n\n## License\n\nReleased under the GNU General Public License (GPL).\n\n## Repository\n\nhttps://github.com/Cacti/cacti\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/cacti)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Frisk"
+description: "Pre-transaction screening for agent payments. The frisk-screen SDK (TypeScript + Python, MIT, no runtime deps) returns an allow/review/block verdict before an agent pays an x402 seller, checking for the V2 payTo swap, spending-policy violations, plaintext-HTTP quotes, and malformed or blocklisted counterparties. Lite mode runs offline with no API key; a hosted reputation tier is in early access."
+source_url: "https://github.com/Jiangw2718i/frisk"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFrisk is a pre-transaction screening SDK for agent payments that returns allow/review/block verdicts before an agent pays an x402 seller.\n\n## Features\n\n- allow/review/block verdict before agent pays x402 seller\n- Checks V2 payTo swap\n- Spending-policy violation detection\n- Plaintext-HTTP quote detection\n- Malformed or blocklisted counterparty detection\n- TypeScript + Python SDK\n- MIT license\n- No runtime dependencies\n- Lite mode runs offline with no API key\n- Hosted reputation tier in early access\n\n## Pricing\n\nOpen source, free to use.\n\n## License\n\nMIT\n\n## Repository\n\nhttps://github.com/Jiangw2718i/frisk\n\n## npm Package\n\nhttps://www.npmjs.com/package/frisk-screen\n\n## PyPI Package\n\nhttps://pypi.org/project/frisk-screen/\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/frisk)\n"
+updated_at: "2026-12-07 16:53"

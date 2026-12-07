@@ -1,0 +1,10 @@
+name: "meter402"
+description: "Per-second streaming/metered settlement for x402 — turns one-shot 402 calls into pay-as-you-consume billing (pay a tick, get the next chunk; stop paying, the gate shuts). One-line `createMeterRouter` Express adapter over a framework-free `StreamingMeter` core, plus an MCP server so agents open a session and pay tick-by-tick, and an EVM on-chain verifier that re-derives every settlement total straight from the token's Transfer ledger. MIT license."
+source_url: "https://github.com/Risingtell/meter402"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# meter402\n\n## Overview\nPer-second streaming/metered settlement for x402.\n\n## Features\n- Turns one-shot 402 calls into pay-as-you-consume billing\n- Pay a tick, get the next chunk; stop paying, the gate shuts\n- One-line `createMeterRouter` Express adapter\n- Framework-free `StreamingMeter` core\n- MCP server for agents to open sessions and pay tick-by-tick\n- EVM on-chain verifier re-derives settlement totals from token Transfer ledger\n- MIT license\n\n## Pricing\nFree and open source (MIT).\n\n## Deployment\nServer-side library with Express adapter.\n\n## Integrations\n- GitHub: https://github.com/Risingtell/meter402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/meter402)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Bio.link"
+description: "Bio.link is a link-in-bio tool that lets users create a simple landing page with multiple links and media blocks. It includes analytics, custom domains, and integrations with popular services. Freemium model with a free tier."
+source_url: "https://bio.link/"
+category: "Link in Bio"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/bio.link.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://bio.link/>\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/bio-link)\n"
+updated_at: "2026-12-07 16:53"

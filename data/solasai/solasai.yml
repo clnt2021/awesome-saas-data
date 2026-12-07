@@ -1,0 +1,10 @@
+name: "SolasAI"
+description: "A library of curated disparity testing metrics for use in real-world settings. Created by SolasAI and currently active."
+source_url: "https://github.com/SolasAI/solas-ai-disparity"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSolasAI is a Python library of curated disparity testing metrics designed for use in real-world settings.\n\n## Features\n\n- Curated disparity testing metrics\n- Real-world deployment focus\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Status\n\nActive\n\n## Repository\n\nhttps://github.com/SolasAI/solas-ai-disparity\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/solasai)\n"
+updated_at: "2026-12-07 16:53"

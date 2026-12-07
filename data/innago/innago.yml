@@ -1,0 +1,9 @@
+name: "Innago"
+description: "Free property management software for landlords and tenants. It offers rent collection, leasing, and maintenance tracking. A freemium model exists for advanced features."
+source_url: "https://www.innago.com/"
+category: "Property Management"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.innago.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.innago.com/>\n\n## Listed in\n\n- [Awesome Property Management](https://property-management.ever.works/item/innago)\n"
+updated_at: "2026-12-07 16:53"

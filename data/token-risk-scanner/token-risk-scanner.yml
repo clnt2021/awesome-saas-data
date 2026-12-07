@@ -1,0 +1,11 @@
+name: "Token Risk Scanner"
+description: "Smart contract security scanner for AI agents. Honeypot detection, rug pull analysis, tax traps, hidden owners, and risk scoring (0-100) across 10+ EVM chains."
+source_url: "https://token-risk-scanner-production.up.railway.app"
+category: "Agentic Payments"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/token-risk-scanner-production.up.railway.app.ico"
+markdown: "## Overview\n\nToken Risk Scanner is a smart contract security scanner for AI agents across 10+ EVM chains.\n\n## Features\n\n- Honeypot detection\n- Rug pull analysis\n- Tax traps detection\n- Hidden owners detection\n- Risk scoring (0-100)\n- Crosses 10+ EVM chains\n\n## Pricing\n\n$0.003 USDC per scan on Base mainnet.\n\n## Integrations\n\n- Discovery: https://token-risk-scanner-production.up.railway.app/.well-known/x402\n- Documentation: https://token-risk-scanner-production.up.railway.app/llms.txt\n- Source: https://github.com/xuansun/token-risk-scanner\n- x402 payment protocol on Base (eip155:8453)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/token-risk-scanner)\n"
+updated_at: "2026-12-07 16:53"

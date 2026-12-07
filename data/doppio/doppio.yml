@@ -1,0 +1,11 @@
+name: "Doppio"
+description: "Managed API to generate and privately store PDFs and Screenshots using top rendering technology. The free plan allows 400 PDFs and Screenshots per month."
+source_url: "https://doppio.io/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "pdf"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/doppio.io.ico"
+markdown: "## Overview\n\nDoppio is a managed API to generate and privately store PDFs and screenshots.\n\n## Features\n\n- Generate PDFs and screenshots\n- Privately store documents\n- Top rendering technology\n- Free plan: 400 PDFs and screenshots per month\n\n## Pricing\n\nFree plan allows 400 PDFs and screenshots per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/doppio)\n"
+updated_at: "2026-12-07 16:53"

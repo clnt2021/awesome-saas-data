@@ -1,0 +1,12 @@
+name: "x402 Entity-ID Resolver"
+description: "Canonical cross-registry entity-ID resolver for AI agents. Resolves one ambiguous company or crypto name/ticker (\"Apple\", \"ETH\", \"Stripe\") to ranked candidates with verified IDs fused across registries: SEC CIK + ticker, GLEIF LEI, Wikidata QID, CoinGecko slug, each tagged with the sources that agreed so every ID is checkable. $0.005 USDC per call on Base mainnet, gasless (EIP-3009), no API key. v2 with Bazaar discovery extension."
+source_url: "https://entityresolver.xyz"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/entityresolver.xyz.ico"
+markdown: "## Overview\n\nx402 Entity-ID Resolver is a canonical cross-registry entity-ID resolver for AI agents that fuses verified IDs across multiple registries.\n\n## Features\n\n- Cross-registry entity-ID resolution for companies and crypto names/tickers\n- Fused IDs from: SEC CIK + ticker, GLEIF LEI, Wikidata QID, CoinGecko slug\n- Each ID tagged with sources that agreed for verifiability\n- $0.005 USDC per call on Base mainnet\n- Gasless (EIP-3009)\n- No API key required\n- v2 with Bazaar discovery extension\n- OpenAPI specification\n- llms.txt for agent discovery\n\n## Pricing\n\n- $0.005 USDC per call on Base mainnet\n\n## Deployment\n\nCloud-hosted on Base mainnet via x402 payment rail.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-entity-id-resolver)\n"
+updated_at: "2026-12-07 16:53"

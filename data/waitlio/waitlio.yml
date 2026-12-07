@@ -1,0 +1,10 @@
+name: "Waitlio"
+description: "Waitlio is waitlist management software for product launches. It lets you create branded waitlist pages, collect and verify email subscribers, manage signups with tags and analytics. The free plan includes 100 subscribers per month, 1 waitlist, and API access."
+source_url: "https://waitlio.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/waitlio.com.ico"
+markdown: "## Overview\n\nWaitlio is waitlist management software for product launches.\n\n## Key Features\n\n- Branded waitlist pages\n- Collect and verify email subscribers\n- Manage signups with tags and analytics\n- Free plan: 100 subscribers per month, 1 waitlist, API access\n\n## Pricing\n\nFree tier (100 subscribers/month). Paid plans for more.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/waitlio)\n"
+updated_at: "2026-12-07 16:53"

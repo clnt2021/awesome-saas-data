@@ -1,0 +1,10 @@
+name: "sipi.bot"
+description: "Pre-spend firewall for autonomous AI agents. One call before a payment returns APPROVED, BLOCKED, or FLAGGED, enforcing per-transaction caps, daily totals, velocity limits, merchant allow/block, category rules, and time windows, plus a human-in-the-loop approval queue and a tamper-evident audit log. Rail-agnostic — governs x402, AP2, and AgentKit payments. MCP + HTTP + CLI, open-source core (MIT), free to self-host."
+source_url: "https://sipi.bot"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/sipi.bot.ico"
+markdown: "## Overview\n\nsipi.bot is a pre-spend firewall for autonomous AI agents that enforces spending policies before payments are made.\n\n## Features\n\n- One call before payment returns APPROVED, BLOCKED, or FLAGGED\n- Per-transaction caps\n- Daily totals enforcement\n- Velocity limits (runaway-loop protection)\n- Merchant allow/block lists\n- Category rules\n- Time windows\n- Human-in-the-loop approval queue\n- Tamper-evident audit log\n- Rail-agnostic: governs x402, AP2, and AgentKit payments\n- MCP + HTTP + CLI interfaces\n- Open-source core (MIT)\n- Free to self-host\n\n## Pricing\n\nOpen source, free to self-host.\n\n## License\n\nMIT\n\n## Repository\n\nhttps://github.com/kindrat86/sipi-bot\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/sipi-bot)\n"
+updated_at: "2026-12-07 16:53"

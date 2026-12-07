@@ -1,0 +1,11 @@
+name: "Productroad"
+description: "Productroad is a customer feedback and product roadmap platform that helps teams collect user insights, track sentiment, and predict churn. It offers automated surveys, journey mapping, NPS tracking, sentiment analysis, churn prediction, and predictive analytics with role-based access and customizable dashboards. Pricing is paid, starting at $38 per month for the Start plan and $188 per month for the Pro plan."
+source_url: "https://www.productroad.com/"
+category: "Customer Feedback"
+tags:
+  - "ai-powered"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.productroad.com.ico"
+markdown: "## Overview\n\nProductroad is a customer feedback and product roadmap platform designed to help product teams gather user insights, measure satisfaction, and prioritize product decisions. It combines feedback collection with analytics to support data-driven roadmap planning.\n\n## Features\n\n- Automated Surveys\n- Journey Mapping\n- Sentiment Analysis\n- NPS Tracking\n- Churn Prediction\n- Predictive Analytics\n- Role Based Access\n- Customizable Dashboards\n\n## Pricing\n\n- Start: $38 per month\n- Pro: $188 per month\n\nPricing model: Paid.\n\n## Listed in\n\n- [Awesome Customer Feedback](https://customer-feedback.ever.works/item/productroad)\n"
+updated_at: "2026-12-07 16:53"

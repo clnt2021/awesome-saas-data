@@ -1,0 +1,9 @@
+name: "SFtunes"
+description: "Hand-made human mixtapes with per-track liner notes, curated by real friends, served as a paid catalog for AI agents. $0.01 USDC per tape via x402 on Base (CDP facilitator, Bazaar discovery on every 402), and 80% of every payment goes to the human who made the tape."
+source_url: "https://sftunes.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/sftunes.com.ico"
+markdown: "## Overview\n\nSFtunes offers hand-made human mixtapes with per-track liner notes, curated by real friends, as a paid catalog for AI agents.\n\n## Features\n\n- Hand-made human mixtapes with per-track liner notes\n- Curated by real friends\n- Paid catalog for AI agents\n- 80% of every payment goes to the human who made the tape\n\n## Pricing\n\n- $0.01 USDC per tape via x402 on Base (CDP facilitator, Bazaar discovery on every 402)\n- No API keys, no signup\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/sftunes)\n"
+updated_at: "2026-12-07 16:53"

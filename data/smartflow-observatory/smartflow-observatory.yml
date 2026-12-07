@@ -1,0 +1,12 @@
+name: "SmartFlow Observatory"
+description: "Public observatory for the x402 endpoint network on Base. Canary probes, settlement tracing, weekly Atlas drill-downs. 22,251 endpoints catalogued. Companion to the Mapper API and Weekly Intel."
+source_url: "https://smartflowproai.com"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "x402"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/smartflowproai.com.ico"
+markdown: "## Overview\n\nSmartFlow Observatory is a public observatory for the x402 endpoint network on Base.\n\n## Features\n\n- Canary probes\n- Settlement tracing\n- Weekly Atlas drill-downs\n- 22,251 endpoints catalogued\n\n## Integrations\n\n- Companion to the Mapper API (https://api.smartflowproai.com)\n- Companion to Weekly Intel (https://smartflowproai.substack.com)\n\n## Pricing\n\nFree public observatory.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/smartflow-observatory)\n"
+updated_at: "2026-12-07 16:53"

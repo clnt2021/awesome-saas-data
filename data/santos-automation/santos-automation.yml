@@ -1,0 +1,13 @@
+name: "Santos Automation"
+description: "Website intelligence MCP server for AI agents (Streamable HTTP). Pay-per-call tools via x402 (USDC on Base mainnet): SSRF-guarded safe fetch, RSS/Atom/JSON feed parsing, page link maps, screenshots/PDF, page-to-markdown, schema-validated structured extraction, page summaries, quick and browser-rendered website audits, and agent-readiness scoring. No accounts or API keys; free daily preview endpoints."
+source_url: "https://api.santosautomation.com/mcp"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+  - "free-plan"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/api.santosautomation.com.ico"
+markdown: "## Overview\n\nSantos Automation is a website intelligence MCP server for AI agents.\n\n## Features\n\n- SSRF-guarded safe fetch\n- RSS/Atom/JSON feed parsing\n- Page link maps\n- Screenshots/PDF\n- Page-to-markdown\n- Schema-validated structured extraction\n- Page summaries\n- Quick and browser-rendered website audits\n- Agent-readiness scoring\n- Pay-per-call via x402 (USDC on Base mainnet)\n- No accounts or API keys\n- Free daily preview endpoints\n- Streamable HTTP\n\n## Pricing\n\n- Free daily preview endpoints\n- Pay-per-call via x402 (USDC on Base mainnet)\n\n## Deployment\n\nCloud-hosted MCP server (Streamable HTTP); self-hostable via GitHub.\n\n## Links\n\n- GitHub: https://github.com/thereal-baitjet/santos-audit-api\n- Website: https://www.santosautomation.com\n- MCP: https://api.santosautomation.com/mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/santos-automation)\n"
+updated_at: "2026-12-07 16:53"

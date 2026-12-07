@@ -1,0 +1,10 @@
+name: "Snipe-IT"
+description: "Open source asset management platform for teams to track equipment, manage bookings, prevent double-bookings, and handle custody and audits across locations. Licensed under AGPL-3.0 and designed for self-hosted deployment."
+source_url: "https://snipeitapp.com/"
+category: "ERP"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/snipeitapp.com.ico"
+markdown: "## Overview\n\nSnipe-IT is an open source IT asset management system that helps organizations track hardware and software assets, manage equipment bookings and checkouts, prevent double-bookings, and record custody and audit history across multiple locations.\n\n## Features\n\n- Asset lifecycle tracking (purchase, assignment, maintenance, retirement)\n- Equipment booking and checkout with double-booking prevention\n- Custody tracking and audit trails across locations\n- License and software asset management\n- Consumables and accessories tracking\n- Location and department management\n- Reporting and audit history\n- REST API for integrations\n- Self-hosted deployment\n\n## Pricing\n\nFree and open source under the AGPL-3.0 license. Self-hosted; community support available.\n\n## Repository\n\nhttps://github.com/snipe/snipe-it\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/snipe-it)\n- [Awesome Inventory Management](https://inventory.ever.works/item/snipe-it)\n- [Awesome ITSM](https://itsm.ever.works/item/snipe-it)\n"
+updated_at: "2026-12-07 16:53"

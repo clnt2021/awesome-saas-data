@@ -1,0 +1,11 @@
+name: "DocRaptor"
+description: "DocRaptor is a commercial HTML-to-PDF API service that converts HTML and CSS to PDF documents. It supports advanced formatting, page headers, and JavaScript rendering for complex layouts. The service is aimed at developers and businesses requiring reliable document generation."
+source_url: "https://docraptor.com/"
+category: "PDF Tools"
+tags:
+  - "paid"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/docraptor.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://docraptor.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome PDF Tools](https://pdf-tools.ever.works/item/docraptor)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "drifter"
+description: "An R package for drift detection, part of the Drift subsection in the Responsible AI tools directory."
+source_url: "https://cran.r-project.org/web/packages/drifter/"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cran.r-project.org.ico"
+markdown: "## Overview\n\ndrifter is an R package for drift detection included in the Drift subsection.\n\n## Language\n\nR\n\n## Category\n\nDrift\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/drifter)\n"
+updated_at: "2026-12-07 16:53"

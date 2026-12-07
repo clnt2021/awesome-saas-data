@@ -1,0 +1,10 @@
+name: "Flagpool"
+description: "Flagpool is a feature flag management platform focused on simplicity and ease of use. Its free plan allows creating up to 10 new flags per month with unlimited requests and targeting rules. Designed for teams that want straightforward feature toggle management without complexity."
+source_url: "https://flagpool.io"
+category: "Feature Flags"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/flagpool.io.ico"
+markdown: "## Overview\n\nFlagpool is a feature flag management platform with a focus on simplicity and ease of use.\n\n## Key Features\n\n- Feature flag management\n- Unlimited requests\n- Unlimited targeting rules\n- Free plan includes creating up to 10 new flags per month\n\n## Deployment\n\nCloud-hosted managed platform\n\n## Pricing\n\nFree tier with paid options for higher usage.\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/flagpool)\n"
+updated_at: "2026-12-07 16:53"

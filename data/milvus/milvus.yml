@@ -1,0 +1,10 @@
+name: "Milvus"
+description: "Milvus is an open-source vector database optimized for similarity search, scaling to billions of vectors with minimal performance loss. It is designed for GenAI and machine learning applications. Pricing: open source (Apache-2.0)."
+source_url: "https://milvus.io"
+category: "Managed Databases"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/milvus.io.ico"
+markdown: "## Overview\n\nMilvus is an open-source vector database built for AI applications, optimized for similarity search over embeddings at massive scale.\n\n## Features\n\n- Open-source vector database optimized for similarity search\n- Scales to billions of vectors with minimal performance loss\n- Built for GenAI and machine learning workloads\n- Supports hybrid search and metadata filtering\n- SDK support for multiple languages\n\n## Pricing\n\nOpen source under the Apache-2.0 license.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/milvus)\n"
+updated_at: "2026-12-07 16:53"

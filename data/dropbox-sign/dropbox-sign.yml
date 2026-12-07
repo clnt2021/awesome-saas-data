@@ -1,0 +1,11 @@
+name: "Dropbox Sign"
+description: "Dropbox Sign, formerly HelloSign, provides electronic signatures and document workflows for individuals and teams. It integrates with Dropbox, Google Workspace, and other business apps. Offers free and paid plans."
+source_url: "https://www.dropbox.com/sign"
+category: "E-Signature"
+tags:
+  - "freemium"
+  - "api"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/www.dropbox.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.dropbox.com/sign>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/dropbox-sign)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Coinbase CDP"
+description: "Official hosted facilitator on Base/Base Sepolia with instant settlement."
+source_url: "https://www.coinbase.com/cloud"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "base"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/www.coinbase.com.ico"
+markdown: "# Coinbase CDP\n\n## Overview\nOfficial hosted x402 facilitator.\n\n## Features\n- Hosted on Base/Base Sepolia\n- Instant settlement\n\n## Pricing\nNot specified in source.\n\n## Deployment\nHosted service.\n\n## Integrations\n- Website: https://www.coinbase.com/cloud\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/coinbase-cdp)\n"
+updated_at: "2026-12-07 16:53"

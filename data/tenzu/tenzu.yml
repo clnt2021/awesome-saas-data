@@ -1,0 +1,10 @@
+name: "Tenzu"
+description: "Lightweight project management tool for agile teams. The SaaS relies on free contributions; users can always choose to give 0 and there is no features paywall."
+source_url: "https://tenzu.io"
+category: "RMM"
+tags:
+  - "project-management"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/tenzu.io.ico"
+markdown: "## Overview\n\nTenzu is a lightweight project management tool for agile teams with a pay-what-you-want model.\n\n## Features\n\n- Project management\n- Agile teams\n- Pay-what-you-want model\n- No features paywall\n\n## Pricing\n\nFree contributions model - users can choose to give 0.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/tenzu)\n"
+updated_at: "2026-12-07 16:53"

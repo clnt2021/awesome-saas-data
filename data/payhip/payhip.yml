@@ -1,0 +1,9 @@
+name: "Payhip"
+description: "E-commerce platform for selling digital products, memberships, and physical items. Provides a free plan with transaction fees and paid plans with lower fees. Includes VAT handling and affiliate marketing tools."
+source_url: "https://payhip.com/"
+category: "Creator Tools"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/payhip.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://payhip.com/>\n\n## Listed in\n\n- [Awesome Creator Tools](https://creator-tools.ever.works/item/payhip)\n- [Awesome Merchant of Record](https://merchant-of-record.ever.works/item/payhip)\n"
+updated_at: "2026-12-07 16:53"

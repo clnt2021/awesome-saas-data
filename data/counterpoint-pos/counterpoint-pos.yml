@@ -1,0 +1,10 @@
+name: "Counterpoint POS"
+description: "Counterpoint POS is a retail point-of-sale software for small and mid-sized businesses, offered by NCR Voyix. It is a commercial paid solution with cloud and on-premise deployment, supporting inventory, customer loyalty, and e-commerce integration."
+source_url: "https://www.ncrvoyix.com/"
+category: "POS Systems"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ncrvoyix.com.ico"
+markdown: "## Overview\n\nCounterpoint is a retail point-of-sale and business management system originally developed by Radiant Systems and now part of NCR Voyix. It serves specialty retailers, convenience stores, and other small-to-mid-size merchants.\n\n## Features\n\n- Point of sale transactions\n- Inventory and purchasing\n- Customer loyalty and marketing\n- Employee management\n- E-commerce integration\n- Reporting and analytics\n\n## Deployment\n\nCloud and on-premise\n\n## Pricing\n\nCommercial paid software; pricing available via NCR Voyix sales.\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/counterpoint-pos)\n- [Awesome POS Systems](https://pos-systems.ever.works/item/ncr-aloha)\n"
+updated_at: "2026-12-07 16:53"

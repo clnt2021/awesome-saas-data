@@ -1,0 +1,10 @@
+name: "Barracuda Backup"
+description: "Backup with offsite replication and cloud-to-cloud protection for Microsoft 365."
+source_url: "https://www.barracuda.com/products/backup"
+category: "RMM"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.barracuda.com.ico"
+markdown: "## Overview\n\nBarracuda Backup is backup with offsite replication and cloud-to-cloud protection for Microsoft 365.\n\n## Features\n\n- Backup\n- Offsite replication\n- Cloud-to-cloud protection\n- Microsoft 365 backup\n- Deduplication\n- Encryption\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/barracuda-backup)\n"
+updated_at: "2026-12-07 16:53"

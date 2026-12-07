@@ -1,0 +1,9 @@
+name: "NetLogo"
+description: "Open-source multi-agent programmable modeling environment for simulating natural and social phenomena, with testing capabilities for agent-based models. Licensed under GPL."
+source_url: "https://ccl.northwestern.edu/netlogo/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/ccl.northwestern.edu.ico"
+markdown: "## Overview\n\nNetLogo is an open-source multi-agent programmable modeling environment for simulating natural and social phenomena.\n\n## Features\n\n- Multi-agent programmable modeling\n- Agent-based simulation\n- Testing capabilities for agent models\n- Behavior space for parameter exploration\n- Extensive model library\n\n## Pricing\n\nFree and open-source under the GPL license.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/netlogo)\n"
+updated_at: "2026-12-07 16:53"

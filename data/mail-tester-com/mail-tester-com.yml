@@ -1,0 +1,10 @@
+name: "mail-tester.com"
+description: "mail-tester.com tests whether an email's DNS/SPF/DKIM/DMARC settings are correct, with 20 free tests per month."
+source_url: "https://www.mail-tester.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "testing"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mail-tester.com.ico"
+markdown: "## Overview\n\nmail-tester.com tests email DNS/SPF/DKIM/DMARC settings.\n\n## Key Features\n\n- Test DNS/SPF/DKIM/DMARC settings\n- 20 free tests per month\n\n## Pricing\n\nFree tier (20 tests/month). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/mail-tester-com)\n"
+updated_at: "2026-12-07 16:53"

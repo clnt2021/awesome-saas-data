@@ -1,0 +1,10 @@
+name: "BeyondTrust Remote Support"
+description: "Remote access and support platform with session auditing, formerly Bomgar."
+source_url: "https://www.beyondtrust.com/products/remote-support"
+category: "RMM"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.beyondtrust.com.ico"
+markdown: "## Overview\n\nBeyondTrust Remote Support is a remote access and support platform with session auditing capabilities, formerly known as Bomgar.\n\n## Features\n\n- Remote access and support\n- Session auditing\n- Remote control\n- Cross-platform support\n- Privileged access management\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/beyondtrust-remote-support)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Bloomerang"
+description: "Bloomerang is a donor management and fundraising software platform designed for nonprofit organizations. It provides tools for volunteer management, mobile access, marketing and engagement, reporting and analytics, payment processing, and data management, with pricing tiered by plan level."
+source_url: "https://bloomerang.co/"
+category: "Nonprofit Software"
+tags:
+  - "paid"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/bloomerang.co.ico"
+markdown: "## Overview\n\nBloomerang is a donor management and fundraising software platform engineered for nonprofit organizations to enhance and streamline their fundraising endeavors.\n\n## Features\n\n- Volunteer management\n- Mobile App\n- Marketing & engagement\n- Reporting & analytics\n- Bloomerang payments\n- Data management\n\n## Pricing\n\n- Bloomerang grow: $79 per month\n- Standard: $119 per month\n- Standard: $239 per month\n- Standard: $349 per month\n\n## Deployment\n\nCloud-based (SaaS)\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/bloomerang)\n"
+updated_at: "2026-12-07 16:53"

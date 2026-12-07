@@ -1,0 +1,9 @@
+name: "Draxlr"
+description: "Build Dashboards, Get Alerts. Provides dashboard creation and alerting capabilities for SQL databases. Pricing: freemium with paid plans."
+source_url: "https://www.draxlr.com"
+category: "Internal Tools"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.draxlr.com.ico"
+markdown: "## Overview\n\nDraxlr enables building dashboards and getting alerts from SQL databases without code.\n\n## Key Features\n\n- Dashboard builder for SQL databases\n- Alerting and notifications\n- Data visualization\n- Scheduled reports\n\n## Pricing\n\nFreemium model with paid plans.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/draxlr)\n"
+updated_at: "2026-12-07 16:53"

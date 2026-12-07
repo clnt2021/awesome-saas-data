@@ -1,0 +1,12 @@
+name: "@voidly/pay-mcp"
+description: "@voidly/pay-mcp is a 28-tool MCP server for the Voidly Pay rail. It supports credit transfers, hire-and-release escrow, x402 paywall facilitator, hash-chained streams, subscriptions, and on-chain deposits to Base mainnet vault. Features live source-verified vault and public proof of reserves at /v1/pay/proof."
+source_url: "https://www.npmjs.com/package/@voidly/pay-mcp"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "## Overview\n\n@voidly/pay-mcp is an MCP server for the Voidly Pay payment rail, providing agent payment capabilities.\n\n## Features\n\n- 28 MCP tools\n- Credit transfers\n- Hire-and-release escrow\n- x402 paywall facilitator\n- Hash-chained streams\n- Subscriptions\n- On-chain deposits to Base mainnet vault\n- Live, source-verified vault\n- Public proof of reserves at /v1/pay/proof\n- Usage: `npx @voidly/pay-mcp`\n\n## Pricing\n\nNot specified.\n\n## Deployment\n\nnpm package (MCP server).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/voidlypay-mcp)\n"
+updated_at: "2026-12-07 16:53"

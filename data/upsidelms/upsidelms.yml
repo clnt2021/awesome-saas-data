@@ -1,0 +1,11 @@
+name: "UpsideLMS"
+description: "UpsideLMS is an AI-powered, cloud-based learning management software with over 3 million users worldwide, designed for enterprises. It offers gamification, blended learning, instructor-led training (ILT), virtual classroom, mobile learning, user management, assessment engine, reporting and analytics, certification management, and multi-tenant architecture."
+source_url: "https://www.upsidelms.com/"
+category: "LMS"
+tags:
+  - "ai-powered"
+  - "cloud"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.upsidelms.com.ico"
+markdown: "## Overview\n\nUpsideLMS is an AI-powered, cloud-based LMS serving over 3 million users worldwide, built for enterprises to manage workforce training and development.\n\n## Key Features\n\n- User Management\n- Blended Learning\n- Gamification\n- Assessment Engine\n- Reporting and Analytics\n- Virtual Classroom\n- Certification Management\n- Multi-Tenant Architecture\n- ILT (Instructor-Led Training)\n- Mobile Learning\n\n## Pricing Model\n\nPaid (enterprise pricing; starting price listed on vendor directory)\n\n## Deployment\n\nCloud-based (SaaS)\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/upsidelms)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Streak"
+description: "Streak is a CRM extension for Gmail that adds sales pipeline features directly to the email interface. The free plan includes 500 items and 50 mail merge emails per day. Paid plans start at $59/user/month."
+source_url: "https://streak.com"
+category: "CRM"
+tags:
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/streak.com.ico"
+markdown: "## Overview\n\nStreak is a CRM that lives inside Gmail, adding sales pipeline and deal management features directly to the email interface without requiring a separate application.\n\n## Key Features\n\n- **Gmail Integration**: Browser extension for Chrome, Safari, Edge; Gmail add-on\n- **Spreadsheet-Style Pipeline**: Pipeline stages at top, contact details in spreadsheet below\n- **Multiple Pipelines**: Create separate pipelines for sales, hiring, partnerships, and more\n- **Pipeline Templates**: Pre-built templates for common use cases\n- **Email Tracking**: Notifications when recipients open emails, with tracking history by date and location\n- **Contact Management**: Add contacts from emails, label as leads or deals\n- **Notes and Tasks**: Activity tracking linked to contacts\n- **Mail Merge**: 50 mail merge emails per day on free plan\n- **Shared Pipelines**: Available on paid plans\n- **Reporting**: Available on paid plans\n\n## Pricing\n\n- **Free Plan**: 500 items, 50 mail merge emails per day\n- **Paid Plans**: Start at $59/user/month (includes shared pipelines, link tracking, reports)\n\n## Deployment\n\nBrowser extension (Chrome, Safari, Edge) and Gmail add-on.\n"
+updated_at: "2026-12-07 16:53"

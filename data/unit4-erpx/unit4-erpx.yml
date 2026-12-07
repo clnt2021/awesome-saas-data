@@ -1,0 +1,9 @@
+name: "Unit4 ERPx"
+description: "Unit4 ERPx is a proprietary ERP system from Unit4 for service organizations, offering financial management, project management, and human capital management. It is a paid commercial ERP for professional services and public sector."
+source_url: "https://www.unit4.com/"
+category: "ERP"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.unit4.com.ico"
+markdown: "## Overview\n\nUnit4 ERPx is a proprietary ERP system from Unit4 for service organizations.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/unit4-erpx)\n"
+updated_at: "2026-12-07 16:53"

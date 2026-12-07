@@ -1,0 +1,11 @@
+name: "KR Crypto Intelligence"
+description: "Korean crypto market data API with 11 paid endpoints: real-time Kimchi Premium across 180+ tokens, Upbit/Bithumb prices, AI-powered Korean sentiment analysis, Global vs Korea divergence with structured AI breakdown, and market alerts. $0.001-$0.10 USDC per call on Base, Polygon, and Solana. Open source on GitHub."
+source_url: "https://api.printmoneylab.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/api.printmoneylab.com.ico"
+markdown: "## Overview\n\nKR Crypto Intelligence is a Korean crypto market data API providing Kimchi Premium data, exchange prices, and AI-powered sentiment analysis for the Korean market. It supports multiple chains and is open source.\n\n## Features\n\n- 11 paid endpoints\n- Real-time Kimchi Premium across 180+ tokens\n- Upbit/Bithumb prices\n- AI-powered Korean sentiment analysis (world's first)\n- Global vs Korea divergence with structured AI breakdown\n- Market alerts\n- $0.001-$0.10 USDC per call on Base, Polygon, and Solana\n- Open source on GitHub\n\n## Pricing\n\n- $0.001-$0.10 USDC per call depending on endpoint and chain\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted at api.printmoneylab.com\n\n## Integrations\n\n- x402 payment protocol\n- Base, Polygon, and Solana USDC\n- GitHub repository: github.com/bakyang2/kr-crypto-intelligence\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/kr-crypto-intelligence)\n"
+updated_at: "2026-12-07 16:53"

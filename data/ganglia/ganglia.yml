@@ -1,0 +1,9 @@
+name: "Ganglia"
+description: "Ganglia is an open-source scalable distributed monitoring system for high-performance computing clusters and grids. It uses RRDtool for data storage, supports logical grouping, trending, plugins, and a web viewing frontend, and is released under the BSD license."
+source_url: "https://ganglia.info"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/ganglia.info.ico"
+markdown: "## Overview\n\nGanglia is an open-source distributed monitoring system designed for clusters and grids. It monitors hundreds to thousands of nodes in real time using a hierarchical design.\n\n## Features\n\n- Scalable distributed monitoring\n- Logical grouping of hosts\n- Trending of network data over time\n- Plugin support\n- Triggers and alerts\n- Web-based viewing frontend\n- RRDtool data storage\n- Network maps\n- IPv6 support with unknown status\n\n## License\n\nReleased under the BSD license.\n\n## Repository\n\nhttps://github.com/ganglia/gmond\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/ganglia)\n"
+updated_at: "2026-12-07 16:53"

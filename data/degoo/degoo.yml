@@ -1,0 +1,9 @@
+name: "Degoo"
+description: "AI-based cloud storage service offering up to 20 GB of free storage, support for three devices, and a 5 GB referral bonus (with 90 days of account inactivity policy)."
+source_url: "https://degoo.com"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/degoo.com.ico"
+markdown: "## Overview\n\nDegoo is an AI-based cloud storage service.\n\n## Features\n\n- Up to 20 GB of free storage\n- Support for three devices\n- 5 GB referral bonus\n- 90 days account inactivity policy\n\n## Pricing\n\nFree plan with up to 20 GB storage.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/degoo)\n"
+updated_at: "2026-12-07 16:53"

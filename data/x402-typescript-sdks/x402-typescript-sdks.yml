@@ -1,0 +1,11 @@
+name: "x402 TypeScript SDKs"
+description: "Official TypeScript SDKs for the x402 protocol. Provides client, server, facilitator, and MCP helpers for integrating x402 payments into JavaScript/TypeScript applications."
+source_url: "https://github.com/x402-foundation/x402/tree/main/typescript"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "typescript"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOfficial TypeScript SDKs for the x402 protocol from the x402 Foundation. These SDKs provide client, server, facilitator, and MCP helpers for integrating x402 payments into JavaScript and TypeScript applications.\n\n## Key Features\n\n- Official TypeScript client for x402 payments\n- Server-side payment verification helpers\n- Facilitator integration utilities\n- MCP (Model Context Protocol) helpers\n- Part of the x402 Foundation monorepo\n\n## Deployment\n\nPublished as npm packages, can be self-hosted.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-typescript-sdks)\n"
+updated_at: "2026-12-07 16:53"

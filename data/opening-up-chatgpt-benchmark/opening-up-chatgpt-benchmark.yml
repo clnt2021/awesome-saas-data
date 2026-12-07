@@ -1,0 +1,9 @@
+name: "Opening Up ChatGPT Benchmark"
+description: "A benchmark for evaluating open-washing claims in generative AI, contextualized within the EU AI Act framework."
+source_url: "https://opening-up-chatgpt.github.io"
+category: "AI Governance"
+tags:
+  - "benchmark"
+icon_url: "https://icons.duckduckgo.com/ip3/opening-up-chatgpt.github.io.ico"
+markdown: "## Overview\n\nThe Opening Up ChatGPT benchmark evaluates open-washing claims in generative AI systems, providing assessment criteria relevant to EU AI Act compliance.\n\n## Key Features\n\n- Open-washing evaluation for generative AI\n- Benchmarking framework\n- EU AI Act contextualization\n\n## Pricing\n\nResearch benchmark, freely accessible.\n\n## Source\n\nReferenced in Awesome Responsible AI README under Academic Research > Evaluation (of model explanations), alongside Liesenfeld et al. (2024) paper on open-washing and the EU AI Act.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/opening-up-chatgpt-benchmark)\n"
+updated_at: "2026-12-07 16:53"

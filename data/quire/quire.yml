@@ -1,0 +1,12 @@
+name: "Quire"
+description: "Quire is a simple, stripped-down project and task management app offering clean, customizable views including tree, board, table, timeline, schedule, panorama, and calendar. It features freeform task details with slash commands, billable time entries, and a Peekaboo task snooze feature. The free plan supports up to 4 projects and 10 members; paid plans start at $7.65/user/month."
+source_url: "https://quire.io/"
+category: "Project Management"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/quire.io.ico"
+markdown: "## Overview\n\nQuire is a super simple and stripped-down project management app with clean, customizable views and a freeform approach to task details.\n\n## Features\n\n- View options: tree, board, table, timeline, schedule, panorama, and calendar\n- Toggle between views and pin favorites as tabs along the top of each project\n- Freeform task details screen resembling a small Notion doc\n- Slash commands for adding rich text, charts, tables, code blocks, and checkboxes\n- Time entries with billable/not-billable toggle\n- Peekaboo feature to snooze tasks until a selected timeframe\n- Ready-to-use templates\n- Fewer than 30 native integrations\n- Zapier integration for connecting with thousands of other apps\n\n## Pricing\n\n- **Free plan**: Up to 4 projects, 10 members, nested list and Kanban views\n- **Professional plan**: From $7.65/user/month, adds additional view options, up to 100 projects, time tracking, task dependencies, Peekaboo, and more\n\n## Deployment\n\nCloud-based SaaS (Web, iOS, Android)\n\n## Integrations\n\nFewer than 30 native integrations; Zapier integration connects with thousands of additional tools.\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/quire)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "INKY"
+description: "Behavioral email security with in-message warning banners for users."
+source_url: "https://www.inky.com/"
+category: "RMM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.inky.com.ico"
+markdown: "## Overview\n\nINKY is behavioral email security with in-message warning banners for users.\n\n## Features\n\n- Behavioral email security\n- Phishing protection\n- In-message warning banners\n- Email security\n- User awareness\n- AI-powered threat detection\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/inky)\n"
+updated_at: "2026-12-07 16:53"

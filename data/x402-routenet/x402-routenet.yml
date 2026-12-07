@@ -1,0 +1,11 @@
+name: "x402 RouteNet"
+description: "Smart routing layer for x402-enabled services. Selects the optimal endpoint from 251+ indexed services based on price, latency, health score, or composite trust. Four routing strategies: best (composite score), cheapest, fastest, most_trusted. Works with the Discovery API. Open source on GitHub."
+source_url: "https://x402-routenet.onrender.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-routenet.onrender.com.ico"
+markdown: "## Overview\n\nx402 RouteNet is a smart routing layer that selects the optimal x402-enabled service endpoint based on multiple criteria. It works with the Discovery API to help agents find and route to the best service.\n\n## Features\n\n- Smart routing layer for x402-enabled services\n- Selects optimal endpoint from 251+ indexed services\n- Routing criteria: price, latency, health score, composite trust\n- Four routing strategies: best (composite score), cheapest, fastest, most_trusted\n- Works with x402 Service Discovery API\n- Open source on GitHub\n\n## Pricing\n\n- Pay-per-call via x402 USDC\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted on Render\n\n## Integrations\n\n- x402 payment protocol\n- x402 Service Discovery API\n- GitHub repository: github.com/rplryan/x402-routenet\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-routenet)\n"
+updated_at: "2026-12-07 16:53"

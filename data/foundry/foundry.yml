@@ -1,0 +1,9 @@
+name: "Foundry"
+description: "Smart contract development toolkit for building and testing x402-enabled smart contracts."
+source_url: "https://getfoundry.sh/"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/getfoundry.sh.ico"
+markdown: "## Overview\n\nFoundry is a smart contract development toolkit used for building and testing x402-enabled smart contracts.\n\n## Features\n\n- Smart contract development\n- Testing toolkit for x402 implementations\n\n## Pricing\n\nOpen source, free to use.\n\n## Deployment\n\nLocal/development environment\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/foundry)\n"
+updated_at: "2026-12-07 16:53"

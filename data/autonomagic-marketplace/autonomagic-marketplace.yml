@@ -1,0 +1,10 @@
+name: "autonomagic-marketplace"
+description: "Plugin marketplace primitive for x402. Drop a JS file in `endpoints/`, the loader registers it as a paid HTTP endpoint in ~400ms via fs.watch (no restart, no manifest edits). Generates Bazaar-shape 402 challenge with EIP-712 extras, `/.well-known/x402.json` manifest, agent-card, and OpenAPI spec automatically. Zero runtime dependencies. Production-extracted from api.autonomagic.org's 22 paid endpoints."
+source_url: "https://www.npmjs.com/package/autonomagic-marketplace"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "# autonomagic-marketplace\n\n## Overview\nPlugin marketplace primitive for x402.\n\n## Features\n- Drop a JS file in `endpoints/` to register as paid HTTP endpoint\n- ~400ms registration via fs.watch\n- No restart, no manifest edits\n- Generates Bazaar-shape 402 challenge with EIP-712 extras\n- `/.well-known/x402.json` manifest\n- Agent-card generation\n- OpenAPI spec generation\n- Zero runtime dependencies\n- Production-extracted from api.autonomagic.org's 22 paid endpoints\n\n## Pricing\nFree and open source.\n\n## Deployment\nServer-side SDK.\n\n## Integrations\n- npm package: `autonomagic-marketplace`\n- GitHub: https://github.com/premsreelathasugeendran/autonomagic-marketplace\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/autonomagic-marketplace)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Market Data API"
+description: "Provides real-time and historical financial data for stocks, options, mutual funds, and more. The Free Forever API tier allows for 100 daily API requests at no charge."
+source_url: "https://marketdataapi.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/marketdataapi.com.ico"
+markdown: "## Overview\n\nMarket Data API provides real-time and historical financial data.\n\n## Features\n\n- Real-time and historical financial data\n- Stocks, options, mutual funds\n- Free Forever tier: 100 daily API requests\n\n## Pricing\n\nFree Forever tier allows 100 daily API requests at no charge.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/market-data-api)\n"
+updated_at: "2026-12-07 16:53"

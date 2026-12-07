@@ -1,0 +1,10 @@
+name: "Mendix"
+description: "A rapid application development platform for enterprises, offering unlimited accessible sandbox environments supporting total users, with 0.5 GB storage and 1 GB RAM per app. Studio and Studio Pro IDEs are included in the free tier."
+source_url: "https://mendix.com/"
+category: "Internal Tools"
+tags:
+  - "enterprise"
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/mendix.com.ico"
+markdown: "## Overview\n\nMendix is a rapid application development platform for enterprises.\n\n## Features\n\n- Unlimited accessible sandbox environments\n- Support for total users\n- 0.5 GB storage and 1 GB RAM per app\n- Studio and Studio Pro IDEs included in the free tier\n\n## Pricing\n\nFree tier includes unlimited sandbox environments, 0.5 GB storage and 1 GB RAM per app, and access to Studio and Studio Pro IDEs.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/mendix)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "LibreBooking"
+description: "LibreBooking is a resource scheduling solution offering a flexible, mobile-friendly, and extensible interface for organizations to manage resource reservations. It is written in PHP with Docker support and released under the GPL-3.0 license."
+source_url: "https://librebooking.com/"
+category: "Appointment Scheduling"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/librebooking.com.ico"
+markdown: "# LibreBooking\n\n## Overview\n\nLibreBooking is an open-source resource scheduling system for managing reservations of resources within organizations.\n\n## Features\n\n- Resource scheduling and reservation management\n- Mobile-friendly interface\n- Extensible architecture\n\n## Technology\n\n- Language: PHP\n- Container: Docker\n- License: GPL-3.0\n- Repository: https://github.com/librebooking/librebooking\n\n## Deployment\n\nSelf-hosted\n\n## Pricing\n\nFree and open-source under GPL-3.0.\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/librebooking)\n"
+updated_at: "2026-12-07 16:53"

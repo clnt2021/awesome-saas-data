@@ -1,0 +1,11 @@
+name: "Fairlearn"
+description: "Fairlearn is an open-source Python package for assessing and mitigating bias in AI models. It is maintained by a community of researchers and engineers. Pricing is open source."
+source_url: "https://fairlearn.org/"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/fairlearn.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://fairlearn.org/>\n- Repository: <https://github.com/fairlearn/fairlearn>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/fairlearn)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "SamCart"
+description: "Checkout page builder for digital products, courses, and subscriptions. Offers one-click upsells, order bumps, and A/B testing. Not a merchant of record; monthly subscription pricing."
+source_url: "https://samcart.com/"
+category: "Merchant of Record"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/samcart.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://samcart.com/>\n\n## Listed in\n\n- [Awesome Merchant of Record](https://merchant-of-record.ever.works/item/samcart)\n"
+updated_at: "2026-12-07 16:53"

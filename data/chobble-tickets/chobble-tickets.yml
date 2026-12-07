@@ -1,0 +1,11 @@
+name: "Chobble Tickets"
+description: "Chobble Tickets is an event ticketing platform with QR check-in and encrypted attendee records. The complete product is AGPL-3.0 licensed with no open core and no branding requirement, running as an edge script without an always-on server, positioning it as an Eventbrite alternative."
+source_url: "https://chobble.io/"
+category: "Appointment Scheduling"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "agpl-3-0"
+icon_url: "https://icons.duckduckgo.com/ip3/chobble.io.ico"
+markdown: "# Chobble Tickets\n\n## Overview\n\nChobble Tickets is an event ticketing solution featuring QR check-in and encrypted attendee records. It serves as an alternative to Eventbrite.\n\n## Features\n\n- Event ticketing with QR check-in\n- Encrypted attendee records\n- Edge script deployment (no always-on server required)\n- No open core\n- No branding requirement\n\n## Technology\n\n- Runtime: Deno\n- Container: Docker\n- License: AGPL-3.0\n- Repository: https://github.com/chobble/tickets\n\n## Deployment\n\nSelf-hosted / Edge deployment\n\n## Pricing\n\nFree and open-source under AGPL-3.0.\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/chobble-tickets)\n"
+updated_at: "2026-12-07 16:53"

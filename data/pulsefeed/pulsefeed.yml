@@ -1,0 +1,11 @@
+name: "PulseFeed"
+description: "Independent trust & safety oracle + payment guard for x402. Verifies any endpoint before you pay: liveness, uptime/reputation, scam/anomaly scan, and on-chain receiver profile. Continuously audits the whole ecosystem. Free /verify + live /status observatory; paid /trust deep check. Also publishes a live Security Disclosures feed and a cross-domain Data API."
+source_url: "https://pulsefeed.dev/status"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/pulsefeed.dev.ico"
+markdown: "## Overview\n\nPulseFeed is an independent trust & safety oracle and payment guard for x402 that verifies endpoints before payment.\n\n## Features\n\n- Verify any endpoint before payment\n- Liveness check\n- Uptime/reputation check\n- Scam/anomaly scan (payTo hijack between crawls, price bait-and-switch, honeypot/zero payTo, non-USDC asset)\n- On-chain receiver profile (does payTo actually hold/receive USDC)\n- Continuously audits the whole ecosystem\n- Only ~49% of services catalogs call \"healthy\" actually return a valid x402 challenge\n- Drop-in guardFetch(payingFetch) blocks dead/scam endpoints before payment (zero deps)\n- Free /verify + live /status observatory\n- Paid /trust deep check\n- Live Security Disclosures feed (receiver hijacks, bait-and-switch, honeypots with on-chain proof)\n- Cross-domain Data API (x402 + MCP trust data in one call)\n\n## Pricing\n\nFree /verify and /status; paid /trust deep check.\n\n## Deployment\n\nWeb service at pulsefeed.dev\n\n## npm Packages\n\n- guard SDK: https://www.npmjs.com/package/pulsefeed-x402-guard\n- Vercel AI SDK + LangChain tools: https://www.npmjs.com/package/pulsefeed-x402-ai-tools\n- MCP: https://www.npmjs.com/package/pulsefeed-x402-mcp\n\n## Disclosures\n\nhttps://pulsefeed.dev/incidents\n\n## Data API\n\nhttps://pulsefeed.dev/data\n\n## Observatory\n\nhttps://pulsefeed.dev/status\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/pulsefeed)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "AlignEval: Making Evals Easy, Fun, and Semi-Automated"
+description: "A Python tool for AI evaluations, part of the LLM Evaluations and Benchmarks section."
+source_url: "https://aligneval.com"
+category: "AI Governance"
+tags:
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/aligneval.com.ico"
+markdown: "## Overview\n\nAlignEval is a Python tool for AI evaluations. Part of the LLM Evaluations and Benchmarks section.\n\n## Language\n\nPython\n\n## Category\n\nLLM Evaluations and Benchmarks\n\n## Website\n\nhttps://aligneval.com\n\n## Motivation\n\nhttps://eugeneyan.com/writing/aligneval/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/aligneval-making-evals-easy-fun-and-semi-automated)\n"
+updated_at: "2026-12-07 16:53"

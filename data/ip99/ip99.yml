@@ -1,0 +1,11 @@
+name: "IP99"
+description: "IP risk and geolocation API with passive DNS and certificate transparency. Free without a key: 500 IP lookups/day; 10 domain/cert trial lookups/day."
+source_url: "https://ip99.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "security"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/ip99.com.ico"
+markdown: "## Overview\n\nIP99 is an IP risk and geolocation API with passive DNS and certificate transparency.\n\n## Features\n\n- IP risk and geolocation\n- Passive DNS\n- Certificate transparency\n- Free without key: 500 IP lookups/day\n- 10 domain/cert trial lookups/day\n\n## Pricing\n\nFree without a key: 500 IP lookups/day; 10 domain/cert trial lookups/day.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/ip99)\n"
+updated_at: "2026-12-07 16:53"

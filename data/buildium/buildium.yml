@@ -1,0 +1,10 @@
+name: "Buildium"
+description: "Property management solution for residential rental portfolios and HOAs. Features include online rent collection, maintenance tracking, and accounting. It operates on a paid subscription model."
+source_url: "https://www.buildium.com/"
+category: "Property Management"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.buildium.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.buildium.com/>\n\n## Listed in\n\n- [Awesome Property Management](https://property-management.ever.works/item/buildium)\n"
+updated_at: "2026-12-07 16:53"

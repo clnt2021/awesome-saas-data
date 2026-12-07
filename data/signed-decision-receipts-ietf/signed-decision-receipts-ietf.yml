@@ -1,0 +1,8 @@
+name: "Signed Decision Receipts (IETF)"
+description: "Internet-Draft defining a portable, cryptographically signed receipt format for machine-to-machine access control decisions. Ed25519 + JCS canonicalization. Independently verifiable offline."
+source_url: "https://datatracker.ietf.org/doc/draft-farley-acta-signed-receipts/"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/datatracker.ietf.org.ico"
+markdown: "## Overview\n\nSigned Decision Receipts is an IETF Internet-Draft defining a portable, cryptographically signed receipt format for machine-to-machine access control decisions.\n\n## Features\n\n- Portable, cryptographically signed receipt format\n- For machine-to-machine access control decisions\n- Ed25519 + JCS canonicalization\n- Independently verifiable offline\n\n## Pricing\n\nOpen specification. IETF Internet-Draft: https://datatracker.ietf.org/doc/draft-farley-acta-signed-receipts/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/signed-decision-receipts-ietf)\n"
+updated_at: "2026-12-07 16:53"

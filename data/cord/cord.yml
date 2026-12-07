@@ -1,0 +1,9 @@
+name: "CoRD"
+description: "CoRD is an open source Remote Desktop Protocol (RDP) client for macOS, providing an alternative to Microsoft's official RDP client for Mac. It allows users to connect to Windows computers using RDP and supports features like fullscreen mode, multiple connections, and keyboard shortcuts. The software is designed for Mac OS X."
+source_url: "https://cord.sourceforge.net/"
+category: "RMM"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cord.sourceforge.net.ico"
+markdown: "## Overview\n\nCoRD is an open source Remote Desktop Protocol (RDP) client for macOS that provides an alternative to Microsoft's Remote Desktop Connection for Mac.\n\n## Features\n\n- RDP client for macOS\n- Connect to Windows Remote Desktop Services\n- Fullscreen mode\n- Multiple simultaneous connections\n- Keyboard shortcuts\n- Address book for saved connections\n\n## Pricing\n\nFree and open source software.\n\n## Repository\n\nhttps://sourceforge.net/projects/cord/\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/cord)\n"
+updated_at: "2026-12-07 16:53"

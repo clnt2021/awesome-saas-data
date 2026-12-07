@@ -1,0 +1,10 @@
+name: "Hygger"
+description: "Project management platform. The free plan offers unlimited users, projects & boards with 100 MB of storage."
+source_url: "https://hygger.io"
+category: "RMM"
+tags:
+  - "project-management"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/hygger.io.ico"
+markdown: "## Overview\n\nHygger is a project management platform with Kanban boards and prioritization features.\n\n## Features\n\n- Project management\n- Kanban boards\n- Free plan: unlimited users, projects & boards, 100 MB storage\n\n## Pricing\n\nFree plan available with unlimited users/projects/boards and 100 MB storage. Paid plans for more storage and features.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/hygger)\n"
+updated_at: "2026-12-07 16:53"

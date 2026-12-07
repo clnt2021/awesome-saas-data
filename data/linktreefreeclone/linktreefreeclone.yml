@@ -1,0 +1,10 @@
+name: "LinkTreeFreeClone"
+description: "A LinkTree clone built with Astro and Tailwind CSS, providing a lightweight, open-source alternative for creating a link-in-bio page. Self-hosted static site deployable on GitHub Pages."
+source_url: "https://github.com/LinkTreeFreeClone/LinkTreeFreeClone"
+category: "Link in Bio"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLinkTreeFreeClone is a LinkTree clone built with Astro and Tailwind CSS. It provides a lightweight, open-source alternative for creating a link-in-bio page that can be self-hosted.\n\n## Features\n\n- Link-in-bio page clone\n- Built with Astro framework\n- Styled with Tailwind CSS\n- Open-source and self-hostable\n\n## Deployment\n\nSelf-hosted static site, deployable on GitHub Pages.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/linktreefreeclone)\n"
+updated_at: "2026-12-07 16:53"

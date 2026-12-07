@@ -1,0 +1,11 @@
+name: "BELLS (Benchmark for the Evaluation of LLM Safeguards)"
+description: "A Python benchmark for evaluating LLM safeguards, providing standardized tests for AI safety and security measures."
+source_url: "https://github.com/CentreSecuriteIA/BELLS"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+  - "benchmark"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBELLS is a Python benchmark for evaluating LLM safeguards.\n\n## Features\n\n- LLM safeguard evaluation\n- Standardized safety tests\n- AI security assessment\n- Benchmarking framework\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/bells-llm-safeguards-benchmark)\n"
+updated_at: "2026-12-07 16:53"

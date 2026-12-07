@@ -1,0 +1,11 @@
+name: "Pushy"
+description: "Reliable push notification service for iOS and Android with a REST API, delivery receipts, and scheduling. Offers a free developer plan and paid production plans based on device count."
+source_url: "https://pushy.me/"
+category: "Notification Infrastructure"
+tags:
+  - "api"
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/pushy.me.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://pushy.me/>\n\n## Listed in\n\n- [Awesome Notification Infrastructure](https://notifications.ever.works/item/pushy)\n"
+updated_at: "2026-12-07 16:53"

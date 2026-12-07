@@ -1,0 +1,8 @@
+name: "Have I been pwned?"
+description: "A consumer service for checking if email addresses and passwords have been involved in data breaches."
+source_url: "https://haveibeenpwned.com"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/haveibeenpwned.com.ico"
+markdown: "## Overview\n\nHave I been pwned? is a consumer service for checking if email addresses and passwords have been involved in data breaches.\n\n## Features\n\n- Email breach checking\n- Password exposure checking\n- Data breach notifications\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/have-i-been-pwned)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Wordtune"
+description: "Wordtune is an AI-powered rewriting tool that suggests alternative phrasing for sentences. It integrates with browsers and editors to adjust tone and clarity. A free plan exists, with premium features behind a subscription."
+source_url: "https://www.wordtune.com/"
+category: "AI Writing Tools"
+tags:
+  - "ai-powered"
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.wordtune.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.wordtune.com/>\n\n## Listed in\n\n- [Awesome AI Writing Tools](https://ai-writing-tools.ever.works/item/wordtune)\n"
+updated_at: "2026-12-07 16:53"

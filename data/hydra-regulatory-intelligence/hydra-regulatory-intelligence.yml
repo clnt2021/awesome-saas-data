@@ -1,0 +1,12 @@
+name: "HYDRA Regulatory Intelligence"
+description: "Real-time regulatory risk scoring, FOMC signals, and prediction market data. 22 paid endpoints via x402."
+source_url: "https://hydra-api-nlnj.onrender.com"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "x402"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/hydra-api-nlnj.onrender.com.ico"
+markdown: "## Overview\n\nHYDRA Regulatory Intelligence provides real-time regulatory risk scoring, FOMC signals, and prediction market data via x402 payments.\n\n## Features\n\n- Real-time regulatory risk scoring\n- FOMC signals\n- Prediction market data\n- 22 paid endpoints via x402\n\n## Pricing\n\nPay-per-call via x402 USDC on Base.\n\n## Repository\n\nGitHub: https://github.com/OGCryptoKitty/hydra-arm3\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/hydra-regulatory-intelligence)\n"
+updated_at: "2026-12-07 16:53"

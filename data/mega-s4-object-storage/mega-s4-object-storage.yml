@@ -1,0 +1,11 @@
+name: "MEGA S4 Object Storage"
+description: "MEGA S4 Object Storage is an S3-compatible cloud object storage service offered by MEGA. It provides end-to-end encrypted object storage with S3 API compatibility, emphasizing privacy and security. The service is a paid cloud storage offering built on MEGA's zero-knowledge encryption infrastructure."
+source_url: "https://mega.io/s4"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/mega.io.ico"
+markdown: "## Overview\n\nMEGA S4 Object Storage is an S3-compatible cloud object storage service offered by MEGA with end-to-end encryption.\n\n## Features\n\n- S3 API compatibility\n- End-to-end encrypted object storage\n- Zero-knowledge encryption\n- Privacy-focused cloud storage\n- Cloud deployment model\n\n## Pricing\n\nPaid cloud service. Specific pricing details available on the official website.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/mega-s4-object-storage)\n"
+updated_at: "2026-12-07 16:53"

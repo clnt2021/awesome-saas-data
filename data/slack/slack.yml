@@ -1,0 +1,10 @@
+name: "Slack"
+description: "Slack is a business messaging platform that also serves as a community hub for teams and interest groups. It has a free tier and paid plans with advanced features."
+source_url: "https://slack.com/"
+category: "Community Platforms"
+tags:
+  - "freemium"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/slack.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://slack.com/>\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/slack)\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/slack)\n- [Awesome Project Management](https://project-management.ever.works/item/slack)\n"
+updated_at: "2026-12-07 16:53"

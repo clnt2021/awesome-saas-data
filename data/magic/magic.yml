@@ -1,0 +1,11 @@
+name: "Magic"
+description: "Embedded wallet infrastructure allowing developers to create non-custodial wallets via email or social login. Suitable for agent wallet provisioning."
+source_url: "https://magic.link/"
+category: "Agentic Payments"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/magic.link.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://magic.link/>\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/magic)\n"
+updated_at: "2026-12-07 16:53"

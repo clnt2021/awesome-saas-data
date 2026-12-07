@@ -1,0 +1,9 @@
+name: "Apptimize"
+description: "Enables teams to run A/B tests, rollout and manage new features, and deliver personalized user experiences. A cross-platform feature management and experimentation solution for web and mobile applications."
+source_url: "https://apptimize.com"
+category: "Feature Flags"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/apptimize.com.ico"
+markdown: "## Overview\n\nApptimize is a cross-platform feature management and experimentation solution that enables teams to run A/B tests, rollout and manage new features, and deliver personalized user experiences across web and mobile applications.\n\n## Features\n\n- Feature flag management\n- A/B testing\n- Mobile and web SDKs\n- Feature rollouts\n- Personalization\n- Visual editor\n- Managed cloud platform\n\n## Pricing\n\nPaid platform with custom pricing plans.\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/apptimize)\n"
+updated_at: "2026-12-07 16:53"

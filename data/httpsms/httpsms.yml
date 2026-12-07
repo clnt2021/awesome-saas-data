@@ -1,0 +1,10 @@
+name: "httpSMS"
+description: "httpSMS lets you send and receive text messages using your Android phone as an SMS Gateway. It is free to send and receive up to 200 messages per month. It is a freemium, cloud-hosted SMS gateway service."
+source_url: "https://httpsms.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/httpsms.com.ico"
+markdown: "## Overview\n\nhttpSMS sends and receives text messages using your Android phone as an SMS Gateway.\n\n## Features\n\n- Android phone as SMS Gateway\n- Free to send and receive up to 200 messages per month\n\n## Pricing\n\nFreemium. Free tier allows up to 200 messages/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/httpsms)\n"
+updated_at: "2026-12-07 16:53"

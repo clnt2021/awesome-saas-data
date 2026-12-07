@@ -1,0 +1,9 @@
+name: "FunWithFlags"
+description: "Feature flags for Elixir applications. An open-source library that enables Elixir and Phoenix developers to manage feature toggles, target specific users, and control feature rollouts within their applications."
+source_url: "https://github.com/tompave/fun_with_flags"
+category: "Feature Flags"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFunWithFlags is an open-source feature flag library for Elixir applications. It enables Elixir and Phoenix developers to manage feature toggles, target specific users or segments, and control feature rollouts directly within their Elixir applications.\n\n## Features\n\n- Feature flag management for Elixir\n- Phoenix integration\n- User and segment targeting\n- Dashboard UI for flag management\n- Ecto backend support\n- Open-source (MIT license)\n\n## Pricing\n\nFree and open-source under the MIT license.\n\n## Repository\n\nhttps://github.com/tompave/fun_with_flags\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/funwithflags)\n"
+updated_at: "2026-12-07 16:53"

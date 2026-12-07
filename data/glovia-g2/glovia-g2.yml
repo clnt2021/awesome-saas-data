@@ -1,0 +1,9 @@
+name: "GLOVIA G2"
+description: "GLOVIA G2 is a proprietary ERP system from Fujitsu Glovia Inc., offering manufacturing and supply chain management functionality. It is a paid commercial ERP for discrete and process manufacturing."
+source_url: "https://www.fujitsu.com/"
+category: "ERP"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.fujitsu.com.ico"
+markdown: "## Overview\n\nGLOVIA G2 is a proprietary ERP system from Fujitsu Glovia Inc., offering manufacturing and supply chain management functionality.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/glovia-g2)\n"
+updated_at: "2026-12-07 16:53"

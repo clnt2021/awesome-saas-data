@@ -1,0 +1,11 @@
+name: "Ghost"
+description: "Open-source publishing platform for newsletters and memberships. Creators can run self-hosted instances or use Ghost(Pro) managed hosting. Supports paid subscriptions, email newsletters, and custom themes."
+source_url: "https://ghost.org/"
+category: "Creator Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/ghost.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ghost.org/>\n- Repository: <https://github.com/TryGhost/Ghost>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome Creator Tools](https://creator-tools.ever.works/item/ghost)\n- [Awesome Email Marketing](https://email-marketing.ever.works/item/ghost)\n- [Awesome Headless CMS](https://headless-cms.ever.works/item/ghost)\n- [Awesome Website Builders](https://website-builders.ever.works/item/ghost)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "4EVERLAND"
+description: "S3-compatible object storage service compatible with AWS S3 APIs, interface operations, CLI, and other upload methods. Enables users to upload and store files from IPFS and Arweave networks in a safe, convenient, and efficient manner. Registered users receive 6 GB of IPFS storage and 300 MB of Arweave storage for free, with Arweave file uploads smaller than 150 KB offered free of charge."
+source_url: "https://4everland.org"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/4everland.org.ico"
+markdown: "## Overview\n\n4EVERLAND is an S3-compatible object storage platform that supports AWS S3 APIs, interface operations, CLI, and various upload methods. It allows users to upload and store files from IPFS and Arweave networks.\n\n## Key Features\n\n- AWS S3 API compatibility\n- IPFS storage integration\n- Arweave storage integration\n- CLI and multiple upload methods supported\n\n## Pricing\n\nFree tier for registered users includes:\n- 6 GB of IPFS storage\n- 300 MB of Arweave storage\n- Arweave file uploads smaller than 150 KB are free\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/4everland)\n"
+updated_at: "2026-12-07 16:53"

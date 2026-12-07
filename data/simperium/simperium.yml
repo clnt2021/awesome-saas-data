@@ -1,0 +1,10 @@
+name: "Simperium"
+description: "Data synchronization service that moves data everywhere instantly and automatically across multiple platforms. Supports unlimited sending and storage of structured data with a maximum of 2,500 users/month on the free tier."
+source_url: "https://simperium.com/"
+category: "Managed Databases"
+tags:
+  - "cross-platform"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/simperium.com.ico"
+markdown: "## Overview\n\nSimperium is a data synchronization service that moves structured data instantly and automatically across multiple platforms and devices.\n\n## Features\n\n- Unlimited sending and storage of structured data\n- Multi-platform synchronization\n- Max 2,500 users/month on free tier\n- Real-time data sync\n\n## Pricing\n\nFree tier supports up to 2,500 users/month. Paid plans for larger scale.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/simperium)\n"
+updated_at: "2026-12-07 16:53"

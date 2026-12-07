@@ -1,0 +1,11 @@
+name: "Statsig's Status Page"
+description: "A simple, pure HTML/JS, zero-dependency status page powered by GitHub Pages and Actions."
+source_url: "https://github.com/statsig-io/statuspage"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nStatsig's Status Page is a simple, pure HTML/JS, zero-dependency status page.\n\n## Features\n\n- Pure HTML/JS\n- Zero dependencies\n- GitHub Pages and Actions powered\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/statsig-io/statuspage\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/statsig-status-page)\n"
+updated_at: "2026-12-07 16:53"

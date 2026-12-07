@@ -1,0 +1,9 @@
+name: "Dynamo Libraries for Revit"
+description: "Dynamo Libraries for Revit provides visual programming tools for computational design and automation within Autodesk Revit. A C# open-source project hosted on GitHub."
+source_url: "https://github.com/DynamoDS/Dynamo"
+category: "Construction Software"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDynamo Libraries for Revit is an open-source visual programming platform for computational design and automation within Autodesk Revit. It enables users to create custom scripts, automate repetitive tasks, and perform generative design workflows.\n\n## Features\n\n- Visual programming for Revit\n- Computational design\n- Task automation\n- Generative design\n- C# libraries\n- Revit API integration\n\n## Pricing\n\nFree and open-source. Repository: https://github.com/DynamoDS/Dynamo\n\n## Deployment\n\nDesktop plug-in for Autodesk Revit.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/dynamo-libraries-for-revit)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Xenition"
+description: "One AI workspace with 23 editing surfaces: describe what you want in chat and get full-stack apps, docs, decks, spreadsheets, images, or research, all sharing the same memory and asset library. Free tier with 25,000 credits per month."
+source_url: "https://xenition.com"
+category: "Internal Tools"
+tags:
+  - "ai-powered"
+  - "no-code"
+icon_url: "https://icons.duckduckgo.com/ip3/xenition.com.ico"
+markdown: "## Overview\n\nXenition is an AI workspace with 23 editing surfaces for building full-stack apps, docs, decks, spreadsheets, images, or research from chat descriptions.\n\n## Features\n\n- 23 editing surfaces\n- Describe what you want in chat\n- Full-stack apps, docs, decks, spreadsheets, images, or research\n- Shared memory and asset library across all content\n- Free tier with 25,000 credits per month\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/xenition)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Amazon CloudWatch"
+description: "AWS CloudWatch is a monitoring and observability service that provides metrics, logs, and alarms for AWS resources and applications. The free tier includes 10 custom metrics and alarms, 1 million API requests, and 5 GB of log data ingestion and archive per month."
+source_url: "https://aws.amazon.com/cloudwatch/"
+category: "Uptime Monitoring"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\n\nAmazon CloudWatch is a monitoring and observability service built for DevOps engineers, developers, site reliability engineers (SREs), and IT managers. It provides data and actionable insights to monitor applications, understand and respond to system-wide performance changes, and optimize resource utilization.\n\n## Free Tier\n\n- 10 custom metrics and alarms\n- 1 million API requests per month\n- 5 GB of log data ingestion per month\n- 5 GB of log data archive per month\n\n## Source\n\nListed under Amazon Web Services in the free-for-dev repository: https://github.com/ripienaar/free-for-dev#monitoring\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/amazon-cloudwatch)\n"
+updated_at: "2026-12-07 16:53"

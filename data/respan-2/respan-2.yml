@@ -1,0 +1,10 @@
+name: "Respan"
+description: "An observability-first LLM gateway providing tracing, logging, and analytics for AI model requests. Helps teams monitor LLM usage, costs, and performance across multiple providers."
+source_url: "https://respan.ai"
+category: "LLM Gateways"
+tags:
+  - "observability"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/respan.ai.ico"
+markdown: "## Overview\n\nRespan is an observability-first LLM gateway providing tracing, logging, and analytics for AI model requests. It helps teams monitor LLM usage, costs, and performance across multiple providers.\n\n## Features\n\n- LLM request tracing and logging\n- Usage analytics and monitoring\n- Cost tracking and attribution\n- Performance observability\n- Multi-provider support\n- Observability-first architecture\n\n## Pricing\n\nFreemium model with free tier and paid plans based on usage volume.\n\n## Deployment\n\nCloud-hosted\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/respan)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "OpenHands"
+description: "Platform for software development agents that runs coding agents across local, remote, and cloud backends. License: MIT. Hosting: self-hosted; vendor cloud available."
+source_url: "https://github.com/All-Hands-AI/OpenHands"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenHands is a platform for software development agents that runs coding agents across local, remote, and cloud backends.\n\n## Features\n\n- Software development agent platform\n- Coding agent execution\n- Local, remote, and cloud backends\n- Multi-backend support\n\n## Deployment\n\n- Self-hosted\n- Vendor cloud available\n\n## License\n\nMIT License\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/openhands)\n"
+updated_at: "2026-12-07 16:53"

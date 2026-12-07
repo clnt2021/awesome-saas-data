@@ -1,0 +1,12 @@
+name: "Monica"
+description: "Personal relationship manager for keeping track of friends, family and business contacts. Open-source self-hosted CRM licensed under AGPL-3.0, with features for relationship tracking, reminders, and contact management."
+source_url: "https://github.com/monicahq/monica"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "agpl-3-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMonica is an open-source personal relationship manager (PRM) for keeping track of friends, family, and business contacts. It helps users manage relationships, set reminders, and organize contact information.\n\n## Features\n\n- Contact management for friends, family, and business contacts\n- Relationship tracking\n- Reminders and follow-ups\n- Self-hostable\n- Open-source licensed under AGPL-3.0\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted via GitHub repository: https://github.com/monicahq/monica\n\n## Repository\n\nhttps://github.com/monicahq/monica\n\n## License\n\nAGPL-3.0\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Appium"
+description: "Industry standard mobile automation, with AI plugins for self-healing."
+source_url: "https://appium.io/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/appium.io.ico"
+markdown: "# Appium\n\n## Overview\n\nAppium is the industry standard mobile automation framework, with AI plugins for self-healing.\n\n## Features\n\n- Industry standard mobile automation\n- iOS and Android support\n- AI plugins for self-healing\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/appium)\n"
+updated_at: "2026-12-07 16:53"

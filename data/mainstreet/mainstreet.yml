@@ -1,0 +1,11 @@
+name: "MainStreet"
+description: "Reputation oracle for onchain AI agents on Base. /preflight/{address} returns BLOCK/CAUTION/PROCEED in <100ms with EIP-712 signatures. Vet any wallet/token before x402 payments. Covers Virtuals agents, Clanker tokens, DEX launches (Aerodrome/UniV3/BaseSwap), DexScreener trending, sniper detection, allowlist + denylist with cluster analysis. Free reads + paywalled premium audits ($0.25-$25 USDC on Base). ERC-8004 registered (agentId 53953). MCP server @raskhaaa/mainstreet-oracle."
+source_url: "https://avisradar-production.up.railway.app/mainstreet.html"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/avisradar-production.up.railway.app.ico"
+markdown: "## Overview\n\nMainStreet is a reputation oracle for onchain AI agents on Base that provides preflight checks before x402 payments.\n\n## Features\n\n- /preflight/{address} returns BLOCK/CAUTION/PROCEED in <100ms\n- EIP-712 signatures\n- Vet any wallet/token before x402 payments\n- Covers Virtuals agents, Clanker tokens, DEX launches (Aerodrome/UniV3/BaseSwap)\n- DexScreener trending monitoring\n- Sniper detection\n- Allowlist + denylist with cluster analysis\n- Free reads + paywalled premium audits ($0.25-$25 USDC on Base)\n- ERC-8004 registered (agentId 53953)\n- MCP server @raskhaaa/mainstreet-oracle\n\n## Pricing\n\nFree reads; premium audits $0.25-$25 USDC on Base.\n\n## Deployment\n\nWeb application at avisradar-production.up.railway.app/mainstreet.html\n\n## Repository\n\nhttps://github.com/philpof102-svg/avisradar\n\n## Agent Card\n\nhttps://avisradar-production.up.railway.app/.well-known/agent.json\n\n## OpenAPI\n\nhttps://avisradar-production.up.railway.app/api/agent/openapi.json\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/mainstreet)\n"
+updated_at: "2026-12-07 16:53"

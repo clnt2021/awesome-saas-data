@@ -1,0 +1,10 @@
+name: "Prufa MCP"
+description: "Open-source (Apache-2.0) MCP server connected to Prufa's hosted audit backend; an AI agent runs a QA audit of a web app (analytics, broken flows, security headers, accessibility) and gets back machine-verified findings. First audit is free; further audits and features require a paid plan."
+source_url: "https://github.com/prufa-dev/prufa-mcp"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Prufa MCP\n\n## Overview\n\nPrufa MCP is an open-source (Apache-2.0) MCP server connected to Prufa's hosted audit backend. An AI agent runs a QA audit of a web app (analytics, broken flows, security headers, accessibility) and gets back machine-verified findings.\n\n## Features\n\n- MCP server for QA audits\n- Web app auditing (analytics, broken flows, security headers, accessibility)\n- Machine-verified findings\n- Apache-2.0 licensed\n- First audit free; paid plan for further audits\n\n## Pricing\n\nOpen core: open source with paid plan for further audits and features. First audit is free.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/prufa-mcp)\n"
+updated_at: "2026-12-07 16:53"

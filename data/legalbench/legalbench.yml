@@ -1,0 +1,10 @@
+name: "LegalBench"
+description: "Open-source legal reasoning evaluation benchmark with 162 legal reasoning tasks, issue spotting and rule application, and multi-jurisdiction support. Licensed under MIT."
+source_url: "https://github.com/HazyResearch/legalbench"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLegalBench is an open-source legal reasoning evaluation benchmark with 162 legal reasoning tasks.\n\n## Features\n\n- 162 legal reasoning tasks\n- Issue spotting and rule application\n- Multi-jurisdiction support\n- Legal text understanding\n- Reasoning trace evaluation\n\n## Pricing\n\nFree and open-source under the MIT license. Repository: https://github.com/HazyResearch/legalbench\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/legalbench)\n"
+updated_at: "2026-12-07 16:53"

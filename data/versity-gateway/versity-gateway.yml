@@ -1,0 +1,11 @@
+name: "Versity Gateway"
+description: "Versity Gateway is an open-source S3 gateway with pluggable backends that puts an S3 API in front of a POSIX file system or other stores. It is useful for exposing existing file storage, including tape-backed archives, over S3. It is self-hosted and exposes S3 on port 7070 with path-style addressing."
+source_url: "https://versity.io/"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/versity.io.ico"
+markdown: "## Overview\n\nVersity Gateway is an open-source S3 gateway with pluggable backends. It allows you to put an S3 API in front of a POSIX file system or other stores, making it useful for exposing existing file storage, including tape-backed archives, over S3.\n\n## Features\n\n- Open-source S3 gateway\n- Pluggable backends\n- S3-compatible API\n- Exposes POSIX file systems over S3\n- Supports tape-backed archives over S3\n- Self-hosted deployment\n\n## Deployment\n\nSelf-hosted. Endpoint format: `http://<your-gateway-host>:7070`. Addressing: path-style.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/versity-gateway)\n"
+updated_at: "2026-12-07 16:53"

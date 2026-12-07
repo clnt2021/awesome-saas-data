@@ -1,0 +1,11 @@
+name: "eFileCabinet"
+description: "eFileCabinet is a document management system for small and medium-sized businesses. It provides document capture, secure storage, version control, workflow automation, and electronic signatures, available as both cloud and on-premise (self-hosted) solutions."
+source_url: "https://www.efilecabinet.com/"
+category: "Document Management"
+tags:
+  - "paid"
+  - "cloud"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.efilecabinet.com.ico"
+markdown: "## Overview\n\neFileCabinet is a document management system (DMS) designed for small and medium-sized businesses to capture, store, and manage digital documents.\n\n## Features\n\n- Document capture and scanning\n- Secure document storage and retrieval\n- Version control\n- Workflow automation\n- Electronic signatures (RightSignature)\n- Role-based access control\n- Full-text search with OCR\n- Integrations with Microsoft Office and Outlook\n\n## Deployment\n\nAvailable as cloud-hosted and on-premise (self-hosted) editions.\n\n## Pricing\n\nCommercial, paid software with subscription pricing; pricing varies by deployment model and user count.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/efilecabinet)\n"
+updated_at: "2026-12-07 16:53"

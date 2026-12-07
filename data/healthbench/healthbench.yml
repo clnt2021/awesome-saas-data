@@ -1,0 +1,10 @@
+name: "HealthBench"
+description: "Open-source medical AI agent evaluation benchmark with 5,000+ multi-turn medical dialogues, physician-created evaluation rubrics, and safety and accuracy metrics. Licensed under MIT."
+source_url: "https://github.com/microsoft/HealthBench"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHealthBench is an open-source medical AI agent evaluation benchmark with physician-created rubrics and safety metrics.\n\n## Features\n\n- 5,000+ multi-turn medical dialogues\n- Physician-created evaluation rubrics\n- Safety and accuracy metrics\n- Medical dialogue evaluation\n- Clinical guideline alignment\n\n## Pricing\n\nFree and open-source under the MIT license. Repository: https://github.com/microsoft/HealthBench\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/healthbench)\n"
+updated_at: "2026-12-07 16:53"

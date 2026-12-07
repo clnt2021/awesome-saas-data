@@ -1,0 +1,10 @@
+name: "Tate Programs x402 Surface Checks"
+description: "Paid public-surface readiness checks for x402, MPP, Pay.sh, A2A, and agent-skill launches. Four Base mainnet USDC endpoints for x402 launch triage, 402 Index watch, agent-skill trust checks, and A2A payment-surface triage."
+source_url: "https://the402.tateprograms.com"
+category: "Agentic Payments"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/the402.tateprograms.com.ico"
+markdown: "## Overview\n\nTate Programs x402 Surface Checks provides paid public-surface readiness checks for x402, MPP, Pay.sh, A2A, and agent-skill launches.\n\n## Features\n\n- Four Base mainnet USDC endpoints for x402 launch triage\n- 402 Index watch\n- Agent-skill trust checks\n- A2A payment-surface triage\n- Supports x402, MPP, Pay.sh, A2A, and agent-skill launches\n\n## Pricing\n\nPaid service via USDC on Base mainnet.\n\n## Deployment\n\nCloud-hosted at the402.tateprograms.com\n\n## Links\n\n- [Discovery](https://the402.tateprograms.com/.well-known/x402)\n- [Agent Card](https://the402.tateprograms.com/.well-known/agent.json)\n- [OpenAPI](https://the402.tateprograms.com/openapi.json)\n- [Docs](https://tateprograms.com/x402-surface-check.html)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/tate-programs-x402-surface-checks)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "PRTG"
+description: "PRTG is a commercial network monitoring solution by Paessler written in Delphi. It uses flat file data storage, offers auto-discovery, SNMP, syslog, plugins, trending, triggers, a full-control web app, distributed monitoring, and inventory under a limited free / commercial license model."
+source_url: "https://www.paessler.com"
+category: "Uptime Monitoring"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/www.paessler.com.ico"
+markdown: "## Overview\n\nPRTG Network Monitor is an agentless network monitoring software that monitors IT infrastructure, bandwidth, and applications using SNMP, WMI, and other protocols. It is developed by Paessler and written in Delphi.\n\n## Features\n\n- Auto-discovery of hosts and network devices\n- Agentless monitoring\n- SNMP, Syslog, and plugin support\n- Trending\n- Threshold triggers and alerts\n- MIB compiler\n- Full-control web application\n- Distributed monitoring and inventory\n- Access control and IPv6 support\n- Network maps\n- Flat file data storage\n\n## Pricing\n\nLimited free edition available (up to 100 sensors); commercial licensing for full features.\n\n## Platform\n\nWindows\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/prtg)\n"
+updated_at: "2026-12-07 16:53"

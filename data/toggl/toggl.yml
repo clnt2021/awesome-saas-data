@@ -1,0 +1,9 @@
+name: "Toggl"
+description: "Provides two free productivity tools: Toggl Track for time management and tracking, and Toggl Plan for task planning. Toggl Track has unlimited tracking records, projects, clients, tags, and reporting. Toggl Plan has a free plan for solo developers with unlimited tasks, milestones, and timelines."
+source_url: "https://toggl.com"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/toggl.com.ico"
+markdown: "## Overview\n\nToggl provides productivity tools including Toggl Track (time tracking) and Toggl Plan (task planning), both with free plans.\n\n## Features\n\n- Toggl Track: time management and tracking app\n- Unlimited tracking records, projects, clients, tags, reporting\n- Toggl Plan: task planning for solo developers\n- Unlimited tasks, milestones, and timelines on free plan\n\n## Pricing\n\nFree plans available for both Toggl Track and Toggl Plan. Paid plans for team features.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/toggl)\n"
+updated_at: "2026-12-07 16:53"

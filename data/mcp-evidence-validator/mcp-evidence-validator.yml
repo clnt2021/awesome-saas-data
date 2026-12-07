@@ -1,0 +1,11 @@
+name: "mcp-evidence-validator"
+description: "Reference implementation of SHA-256 evidence chains for MCP agents: verifies declared tool contracts against observed runtime behavior (declared vs observed). Apache-2.0, OpenSSF Best Practices badge."
+source_url: "https://github.com/narko4u/mcp-evidence-validator"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "mcp"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nmcp-evidence-validator is a reference implementation of SHA-256 evidence chains for MCP agents.\n\n## Features\n\n- SHA-256 evidence chains for MCP agents\n- Verifies declared tool contracts against observed runtime behavior\n- Declared vs observed comparison\n- Apache-2.0 licensed\n- OpenSSF Best Practices badge\n\n## Pricing\n\nOpen source under the Apache-2.0 license. Repository: https://github.com/narko4u/mcp-evidence-validator\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/mcp-evidence-validator)\n"
+updated_at: "2026-12-07 16:53"

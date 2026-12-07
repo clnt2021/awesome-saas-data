@@ -1,0 +1,10 @@
+name: "FinancialForce ERP"
+description: "FinancialForce ERP is a proprietary cloud ERP built on the Salesforce platform, offering accounting, professional services automation, and billing for services businesses. It is a paid commercial cloud ERP."
+source_url: "https://www.financialforce.com/"
+category: "ERP"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.financialforce.com.ico"
+markdown: "## Overview\n\nFinancialForce ERP is a proprietary cloud ERP built on the Salesforce platform, offering accounting, professional services automation, and billing.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/financialforce-erp)\n"
+updated_at: "2026-12-07 16:53"

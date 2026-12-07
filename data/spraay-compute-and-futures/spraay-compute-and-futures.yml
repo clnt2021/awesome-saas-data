@@ -1,0 +1,10 @@
+name: "Spraay Compute & Futures"
+description: "GPU compute and AI model inference (LLM, image, video, speech-to-text, text-to-speech, embeddings) over x402, plus prepaid compute-futures credits with tier discounts up to 15% — deposit USDC once and draw down per job. USDC on Base + Solana, no API keys. Installable as an OpenClaw/Claude Code skill via npx clawhub install spraay-compute."
+source_url: "https://github.com/plagtech/spraay-compute"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSpraay Compute & Futures provides GPU compute and AI model inference over x402 with prepaid compute-futures credits.\n\n## Features\n\n- GPU compute and AI model inference (LLM, image, video, speech-to-text, text-to-speech, embeddings)\n- Over x402\n- Prepaid compute-futures credits with tier discounts up to 15%\n- Deposit USDC once and draw down per job\n- USDC on Base + Solana\n- No API keys\n- Installable as OpenClaw/Claude Code skill via npx clawhub install spraay-compute\n- Part of the Spraay x402 gateway\n\n## Pricing\n\nUSDC on Base + Solana via x402; tier discounts up to 15% with prepaid credits.\n\n## Deployment\n\nGitHub repository at plagtech/spraay-compute\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/spraay-compute-futures)\n"
+updated_at: "2026-12-07 16:53"

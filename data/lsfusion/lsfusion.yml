@@ -1,0 +1,10 @@
+name: "lsFusion"
+description: "lsFusion is a free, open-source, self-hosted ERP and CRM platform for small businesses that includes inventory, invoicing, manufacturing, sales, projects, HR, and point-of-sale functionality. Built on the lsFusion platform, it provides a unified business management system with POS capabilities. Pricing model: free and open source."
+source_url: "https://lsfusion.org/"
+category: "POS Systems"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/lsfusion.org.ico"
+markdown: "## Overview\n\nlsFusion is a free, open-source, self-hosted ERP and CRM platform for small businesses. It unifies inventory, invoicing, manufacturing, sales, projects, HR, and point-of-sale functionality in a single system.\n\n## Features\n\n- Point-of-sale functionality for retail operations\n- Inventory management and stock tracking\n- Invoicing and billing\n- Manufacturing and production management\n- Sales and CRM modules\n- Project management\n- Human resources management\n- Self-hosted deployment\n- Open-source platform\n\n## Pricing\n\nFree and open source.\n\n## Deployment\n\nSelf-hosted.\n\n## Repository\n\nhttps://github.com/lsfusion\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/lsfusion)\n"
+updated_at: "2026-12-07 16:53"

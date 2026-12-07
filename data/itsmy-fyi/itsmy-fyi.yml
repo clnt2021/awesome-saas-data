@@ -1,0 +1,10 @@
+name: "itsmy.fyi"
+description: "An open-source alternative to Linktree that lets users take control of their online presence by creating a personalized link-in-bio page. Self-hosted solution built with TypeScript. Open-source project hosted on GitHub."
+source_url: "https://github.com/itsmyfyi/itsmy.fyi"
+category: "Link in Bio"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nitsmy.fyi is an open-source alternative to Linktree that enables users to take control of their online presence by creating a personalized link-in-bio page hosted on their own infrastructure.\n\n## Features\n\n- Self-hosted link-in-bio page\n- Open-source codebase\n- TypeScript implementation\n- Privacy-focused alternative to commercial link-in-bio services\n\n## Deployment\n\nSelf-hosted.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/itsmyfyi)\n"
+updated_at: "2026-12-07 16:53"

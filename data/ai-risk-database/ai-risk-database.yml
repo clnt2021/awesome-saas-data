@@ -1,0 +1,10 @@
+name: "AI Risk Database"
+description: "AI Risk Database by MITRE is a platform for tracking and analyzing AI-related risks and vulnerabilities."
+source_url: "https://airisk.io/"
+category: "AI Governance"
+tags:
+  - "database"
+  - "security"
+icon_url: "https://icons.duckduckgo.com/ip3/airisk.io.ico"
+markdown: "## Overview\n\nAI Risk Database by MITRE is a platform for tracking and analyzing AI-related risks and vulnerabilities.\n\n## Features\n\n- AI risk tracking\n- Vulnerability analysis\n- Risk management platform\n\n## Pricing\n\nFree access.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ai-risk-database)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Vask"
+description: "Vask is a realtime messaging service, Pusher-compatible. The dev tier is limited to local development only and is free with 100 concurrent connections, 1,000,000 broadcasts/month, unlimited client events, and 32kb message size. It is a freemium, cloud-hosted realtime messaging platform."
+source_url: "https://vask.dev"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/vask.dev.ico"
+markdown: "## Overview\n\nVask is a realtime messaging service, Pusher-compatible.\n\n## Features\n\n- Pusher-compatible realtime messaging\n- Dev tier: local development only, free\n- 100 concurrent connections, 1,000,000 broadcasts/month\n- Unlimited client events, 32kb message size\n\n## Pricing\n\nFreemium. Dev tier is free for local development.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/vask)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "OnPage"
+description: "OnPage is an incident alert management platform that enhances team collaboration, ensures HIPAA-compliant messaging, and improves response times. It is ideal for healthcare, IT, and other industries, providing real-time alerts and robust reporting features for critical communication workflows."
+source_url: "https://www.onpage.com"
+category: "Incident Management"
+tags:
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.onpage.com.ico"
+markdown: "## Overview\n\nOnPage is an incident alert management platform designed to enhance team collaboration, ensure HIPAA-compliant messaging, and improve response times. It serves healthcare, IT, and other industries with real-time alerts and robust reporting features for critical communication workflows.\n\n## Features\n\n- Mobile Access\n- Integration With Monitoring Tools\n- Real Time Alerts\n- Custom Alert Templates\n- API Access\n- Audit Trail\n- Escalation Policies\n- Incident Management\n\n## Integrations\n\n- ConnectWise\n- ServiceNow\n- AutoTask\n\n## Deployment\n\nCloud-based (SaaS)\n\n## Pricing\n\nPricing details not specified on the source page. Contact vendor for pricing information.\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/onpage)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "GenRank"
+description: "GenRank provides timeline visualization and competitor benchmarking for AI visibility trends. It helps track how brands perform across AI search platforms over time."
+source_url: "https://genrank.io/"
+category: "GEO Tools"
+tags:
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/genrank.io.ico"
+markdown: "## Overview\n\nGenRank is an AI visibility tracking platform focused on timeline visualization and competitor benchmarking.\n\n## Features\n\n- Timeline visualization of AI visibility trends\n- Competitor benchmarking across AI search platforms\n\n## Pricing\n\nPaid platform.\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/genrank)\n"
+updated_at: "2026-12-07 16:53"

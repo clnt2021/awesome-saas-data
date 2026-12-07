@@ -1,0 +1,11 @@
+name: "MarketMuse"
+description: "AI content planning and optimization platform that identifies topic authority and content gaps. Supports enterprise content teams building LLM-visible content. Paid subscription."
+source_url: "https://www.marketmuse.com/"
+category: "GEO Tools"
+tags:
+  - "paid"
+  - "enterprise"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.marketmuse.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.marketmuse.com/>\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/marketmuse)\n"
+updated_at: "2026-12-07 16:53"

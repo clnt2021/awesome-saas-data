@@ -1,0 +1,10 @@
+name: "TurboScribe"
+description: "TurboScribe converts audio and video to accurate text in seconds using AI. It emphasizes efficiency, accuracy, a user-friendly interface, and multi-language support for transcription tasks."
+source_url: "https://turboscribe.ai/"
+category: "AI Meeting Assistants"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/turboscribe.ai.ico"
+markdown: "## Overview\n\nTurboScribe is an AI-powered transcription service that converts audio and video files into accurate text quickly.\n\n## Key Features\n\n- Efficiency - fast transcription turnaround\n- Accuracy - AI-driven speech recognition\n- User-Friendly Interface\n- Multi-Language Support\n\n## Pricing Model\n\nFreemium model with free and paid tiers.\n\n## Listed in\n\n- [Awesome AI Meeting Assistants](https://meeting-assistants.ever.works/item/turboscribe)\n"
+updated_at: "2026-12-07 16:53"

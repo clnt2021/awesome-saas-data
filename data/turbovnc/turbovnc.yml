@@ -1,0 +1,9 @@
+name: "TurboVNC"
+description: "TurboVNC is a VNC implementation optimized for 3D graphics and video applications, derived from TigerVNC. It uses the VirtualGL library to provide hardware-accelerated 3D rendering over remote connections. The software is designed for engineers, scientists, and researchers working with visualization workloads."
+source_url: "https://turbovnc.org/"
+category: "RMM"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/turbovnc.org.ico"
+markdown: "## Overview\n\nTurboVNC is a VNC implementation optimized for 3D graphics and video applications, using VirtualGL for hardware-accelerated OpenGL rendering over remote connections.\n\n## Features\n\n- High-performance 3D graphics over VNC\n- Hardware-accelerated OpenGL via VirtualGL\n- Cross-platform support\n- JPEG compression for low-bandwidth connections\n- File transfer\n- Encryption support\n\n## Pricing\n\nFree and open source software.\n\n## Repository\n\nhttps://github.com/TurboVNC/turbovnc\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/turbovnc)\n"
+updated_at: "2026-12-07 16:53"

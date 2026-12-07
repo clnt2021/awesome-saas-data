@@ -1,0 +1,11 @@
+name: "SignServer"
+description: "SignServer is an open-source enterprise-grade server for digital signatures and seals, developed by PrimeKey. It supports PKI, eIDAS, and qualified signature creation. Self-hosted deployment."
+source_url: "https://www.signserver.com/"
+category: "E-Signature"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.signserver.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.signserver.com/>\n- Repository: <https://github.com/PrimeKey/SignServer>\n\nLicense: LGPL-2.1.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/signserver)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Network Dissection"
+description: "A Python tool for neural network interpretation, created by MIT."
+source_url: "http://netdissect.csail.mit.edu"
+category: "AI Governance"
+tags:
+  - "python"
+  - "interpretability"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/netdissect.csail.mit.edu.ico"
+markdown: "## Overview\n\nNetwork Dissection is a Python tool for neural network interpretation. Part of the Interpretability/Explicability subsection.\n\n## Features\n\n- Neural network interpretation\n\n## Language\n\nPython\n\n## Creator\n\nMIT\n\n## Website\n\nhttp://netdissect.csail.mit.edu\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/network-dissection)\n"
+updated_at: "2026-12-07 16:53"

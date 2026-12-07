@@ -1,0 +1,10 @@
+name: "Motor Admin"
+description: "Open-source, self-hosted Admin Panel and Business Intelligence software. Provides admin dashboards, SQL editor, and data management capabilities. Repository: https://github.com/getmotoradmin/motoradmin"
+source_url: "https://www.getmotoradmin.com/"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.getmotoradmin.com.ico"
+markdown: "## Overview\n\nMotor Admin is open-source, self-hosted Admin Panel and Business Intelligence software.\n\n## Key Features\n\n- Admin panel and dashboards\n- SQL editor for data exploration\n- Data management capabilities\n- Self-hosted deployment\n- Open source\n\n## Pricing\n\nOpen source, free to self-host.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/motor-admin)\n"
+updated_at: "2026-12-07 16:53"

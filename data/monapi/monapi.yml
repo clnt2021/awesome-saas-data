@@ -1,0 +1,11 @@
+name: "monapi"
+description: "One-line API monetization SDK. Wraps x402 setup into a single function call. Express, Next.js, and MCP support. Per-route pricing, Base/Arbitrum/Polygon, gas-free agent payments via EIP-3009."
+source_url: "https://monapi.dev"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/monapi.dev.ico"
+markdown: "# monapi\n\n## Overview\nOne-line API monetization SDK wrapping x402 setup.\n\n## Features\n- One-line x402 setup\n- Express support\n- Next.js support\n- MCP support\n- Per-route pricing\n- Base/Arbitrum/Polygon\n- Gas-free agent payments via EIP-3009\n\n## Pricing\nNot specified in source.\n\n## Deployment\nServer-side SDK.\n\n## Integrations\n- npm package: `@monapi/sdk`\n- GitHub: https://github.com/DenisTheM/monapi\n- Website: https://monapi.dev\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/monapi)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Sweep"
+description: "Carbon accounting and ESG platform for enterprises to track emissions, engage suppliers, and meet CSRD and other regulatory requirements. Offers data collection, scenario modeling, and reporting workflows. Paid enterprise subscription."
+source_url: "https://sweep.net/"
+category: "Carbon Accounting"
+tags:
+  - "enterprise"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/sweep.net.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://sweep.net/>\n\n## Listed in\n\n- [Awesome Carbon Accounting](https://carbon-accounting.ever.works/item/sweep)\n"
+updated_at: "2026-12-07 16:53"

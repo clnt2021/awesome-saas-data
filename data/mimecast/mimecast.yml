@@ -1,0 +1,9 @@
+name: "Mimecast"
+description: "Email security, archiving, and continuity."
+source_url: "https://www.mimecast.com/"
+category: "RMM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mimecast.com.ico"
+markdown: "## Overview\n\nMimecast is email security, archiving, and continuity.\n\n## Features\n\n- Email security\n- Email archiving\n- Email continuity\n- Phishing protection\n- Data leak prevention\n- Email backup\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/mimecast)\n"
+updated_at: "2026-12-07 16:53"

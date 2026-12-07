@@ -1,0 +1,10 @@
+name: "Cron Calendar"
+description: "Cron Calendar is a calendar application featuring a user-friendly interface, cloud-based integration, robust error handling, and detailed analytics."
+source_url: "https://cron.com/"
+category: "Appointment Scheduling"
+tags:
+  - "analytics"
+  - "cross-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/cron.com.ico"
+markdown: "## Overview\n\nCron Calendar is a calendar application designed for modern scheduling needs.\n\n## Key Features\n\n- User-friendly interface\n- Cloud-based integration\n- Robust error handling\n- Detailed analytics\n\n## Pricing Model\n\nPricing not specified on source page.\n\n## Deployment\n\nCloud-based.\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/cron-calendar)\n"
+updated_at: "2026-12-07 16:53"

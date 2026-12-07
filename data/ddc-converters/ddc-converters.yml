@@ -1,0 +1,10 @@
+name: "DDC Converters"
+description: "DDC Converters 2.0 converts RVT/RFA to GLB, IFC4 and JSONL; IFC to Excel; DWG to Excel, DXF and SVG. Provides offline CLI and desktop apps, n8n workflows, and AI-agent instructions. A Python-based open-source project."
+source_url: "https://github.com/ddc-converters/ddc-converters"
+category: "Construction Software"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDDC Converters 2.0 is a suite of file conversion tools for AEC data formats. It converts RVT/RFA to GLB, IFC4, and JSONL; IFC to Excel; and DWG to Excel, DXF, and SVG. Available as offline CLI, desktop apps, n8n workflows, and AI-agent instructions.\n\n## Features\n\n- RVT/RFA to GLB, IFC4, JSONL conversion\n- IFC to Excel conversion\n- DWG to Excel, DXF, SVG conversion\n- Offline CLI\n- Desktop applications\n- n8n workflows\n- AI-agent instructions\n\n## Pricing\n\nFree and open-source. Repository: https://github.com/ddc-converters/ddc-converters\n\n## Deployment\n\nDesktop application and CLI (self-hosted).\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/ddc-converters)\n"
+updated_at: "2026-12-07 16:53"

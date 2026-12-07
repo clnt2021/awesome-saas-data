@@ -1,0 +1,10 @@
+name: "Oracle OPERA Cloud"
+description: "Oracle OPERA Cloud is a cloud-based property management system for large hotel chains and enterprises. It supports reservations, front office, reporting, and integrations across global hospitality operations under an enterprise license."
+source_url: "https://www.oracle.com/hospitality"
+category: "Hotel Software"
+tags:
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.oracle.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.oracle.com/hospitality>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Hotel Software](https://hotel-software.ever.works/item/oracle-opera-cloud)\n- [Awesome POS Systems](https://pos-systems.ever.works/item/oracle-micros)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "EthosCE"
+description: "EthosCE is a learning management system designed for continuing education and professional associations. It provides course management, accreditation tracking, e-commerce, and reporting. It is a commercial/paid product with cloud deployment."
+source_url: "https://www.ethosce.com/"
+category: "LMS"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ethosce.com.ico"
+markdown: "## Overview\n\nEthosCE is a learning management system (LMS) built for continuing education providers, professional associations, and academic institutions. It supports course delivery, accreditation management, and e-commerce for selling educational content.\n\n## Features\n\n- Course catalog and learning paths\n- Accreditation and credit tracking\n- E-commerce for course sales\n- Registration and enrollment management\n- Reporting and analytics\n- Mobile-responsive design\n- SCORM and AICC support\n- Integration with association management systems\n- Certificate generation\n- Cloud-hosted deployment\n\n## Pricing\n\nCommercial/paid product. Pricing varies by organization size and needs. Contact vendor for quotes.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/ethosce)\n"
+updated_at: "2026-12-07 16:53"

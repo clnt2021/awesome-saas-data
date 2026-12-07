@@ -1,0 +1,12 @@
+name: "Harvey Budget"
+description: "Harvey Budget is an x402-paid MCP server for agent spending management with budget tracking, ROI analysis, and spend approval. It offers 6 tools at $0.001–0.005 USDC on Solana."
+source_url: "https://budget.rugslayer.com"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "solana"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/budget.rugslayer.com.ico"
+markdown: "## Overview\n\nHarvey Budget is an x402-paid MCP server for managing agent spending with budget tracking and ROI analysis.\n\n## Features\n\n- Agent spending management\n- Budget tracking\n- ROI analysis\n- Spend approval\n- 6 MCP tools\n- Pricing: $0.001–0.005 USDC on Solana\n\n## Pricing\n\n$0.001–0.005 USDC on Solana.\n\n## Deployment\n\nRemote MCP at https://budget.rugslayer.com.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/harvey-budget)\n"
+updated_at: "2026-12-07 16:53"

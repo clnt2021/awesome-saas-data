@@ -1,0 +1,11 @@
+name: "MetricStream"
+description: "MetricStream provides solutions for quality management, regulatory compliance, risk management, and corporate governance. It offers a comprehensive GRC solution, customization, scalability, and a user-friendly interface. The product is commercial (paid), enterprise-focused, and cloud-deployed."
+source_url: "https://www.metricstream.com/"
+category: "AI Governance"
+tags:
+  - "enterprise"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.metricstream.com.ico"
+markdown: "## Overview\n\nMetricStream is a governance, risk, and compliance platform that provides solutions for quality management, regulatory compliance, risk management, and corporate governance.\n\n## Features\n\n- Comprehensive GRC Solution\n- Customization\n- Scalability\n- User-Friendly Interface\n\n## Pricing\n\nPaid (enterprise pricing, contact vendor for details)\n\n## Deployment\n\nCloud-based\n\n## Integrations\n\nThird-party integrations available\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/metricstream)\n"
+updated_at: "2026-12-07 16:53"

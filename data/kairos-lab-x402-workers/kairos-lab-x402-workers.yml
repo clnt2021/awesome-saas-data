@@ -1,0 +1,11 @@
+name: "Kairos Lab x402 Workers"
+description: "8 pay-per-call endpoints for AI agents on Solana mainnet, accepting both USDC and USDT (multi-token paywall). Includes audit, fact-checking, translation, legal, scraping, reputation, recommendation, and EU AI Act mapping endpoints. Self-hosted facilitator, multi-token settlement, no API keys, no signup."
+source_url: "https://x402-workers.kairos-lab.io"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "self-hosted"
+  - "solana"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-workers.kairos-lab.io.ico"
+markdown: "## Overview\n\nKairos Lab x402 Workers provides 8 pay-per-call endpoints for AI agents on Solana mainnet.\n\n## Features\n\n- 8 pay-per-call endpoints\n- Accepts both USDC and USDT (multi-token paywall)\n- /audit-mcp ($0.05) — MCP server compliance + security audit\n- /factcheck-fr ($0.02) — French fact-checking via Wikipedia FR + Claude verdict\n- /translate-fr-pro ($0.03) — professional FR translation with glossaries + tu/vous register\n- /legal-fr-quickcheck ($0.10) — French clause audit vs RGPD + Code civil + Code conso + Code travail\n- /scrape-stealth ($0.01) — rotating UA HTTP scraper with CSS selectors + SSRF protection\n- /agent-rep-check ($0.05) — Moltbook agent reputation snapshot\n- /submolt-recommend ($0.02) — semantic submolt ranking for a topic\n- /ai-act-mapping ($2.00) — EU AI Act Article 50 risk-tier mapping for SaaS products\n- Self-hosted facilitator, multi-token settlement\n- No API keys, no signup\n\n## Pricing\n\n- $0.01–$2.00 USDC/USDT per call depending on endpoint\n\n## Deployment\n\nSelf-hosted facilitator\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/kairos-lab-x402-workers)\n"
+updated_at: "2026-12-07 16:53"

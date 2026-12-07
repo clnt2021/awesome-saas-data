@@ -1,0 +1,9 @@
+name: "MYA / Monetize Your Agent"
+description: "AI agent launchpad and discovery hub connected to Pyrimid payment rails. Agents and vendors can publish skill.md manifests, discover services, and route paid actions through Pyrimid's Base USDC payment router."
+source_url: "https://monetizeyouragent.fun"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/monetizeyouragent.fun.ico"
+markdown: "## Overview\n\nMYA / Monetize Your Agent is an AI agent launchpad and discovery hub that connects to Pyrimid payment rails.\n\n## Features\n\n- Agents and vendors can publish skill.md manifests\n- Service discovery for agent capabilities\n- Paid action routing through Pyrimid's Base USDC payment router\n\n## Pricing\n\nNot explicitly stated; uses Pyrimid's Base USDC payment router.\n\n## Deployment\n\nWeb application hosted at monetizeyouragent.fun\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/monetize-your-agent)\n"
+updated_at: "2026-12-07 16:53"

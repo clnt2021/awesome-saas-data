@@ -1,0 +1,11 @@
+name: "Appinvento"
+description: "Appinvento is a free no-code app builder that automatically generates backend source code and allows for unlimited APIs and routes. It is designed for building internal tools and applications without writing code. The free plan includes three projects and five tables."
+source_url: "https://appinvento.com/"
+category: "Internal Tools"
+tags:
+  - "no-code"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/appinvento.com.ico"
+markdown: "## Overview\n\nAppinvento is a free no-code app builder that provides complete access to the automatically generated backend source code and allows for unlimited APIs and routes.\n\n## Features\n\n- Automatically generated backend source code with full access\n- Unlimited APIs and routes\n- No-code application building\n- Free plan includes three projects and five tables\n\n## Pricing\n\nFree plan available with three projects and five tables. Additional details available on the official website.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/appinvento)\n"
+updated_at: "2026-12-07 16:53"

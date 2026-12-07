@@ -1,0 +1,13 @@
+name: "eFront"
+description: "eFront is an enterprise learning management system developed by Epignosis LLC. It offers corporate training capabilities including course management, user management, reporting, and e-commerce features. Available as both cloud-hosted and self-hosted options, with a commercial licensing model."
+source_url: "https://www.efrontlearning.com/"
+category: "LMS"
+tags:
+  - "paid"
+  - "enterprise"
+  - "cloud"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.efrontlearning.com.ico"
+markdown: "## Overview\n\neFront is an enterprise learning management system (LMS) developed by Epignosis LLC, designed for corporate training and e-learning deployment.\n\n## Features\n\n- Course creation and management\n- User and group management\n- Advanced reporting and analytics\n- E-commerce integration for selling courses\n- White-label customization\n- SCORM and xAPI (Tin Can) support\n- Mobile learning support\n- API and integrations with third-party systems\n\n## Pricing\n\nCommercial/paid licensing. Pricing varies based on deployment model (cloud or self-hosted) and number of users. Contact vendor for pricing details.\n\n## Deployment\n\nAvailable as cloud-hosted SaaS or self-hosted on-premise deployment.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/efront)\n"
+updated_at: "2026-12-07 16:53"

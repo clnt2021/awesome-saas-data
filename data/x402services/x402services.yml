@@ -1,0 +1,11 @@
+name: "x402services"
+description: "DeFi data APIs for AI agents on Base. 8 endpoints: gas oracle, token price oracle, wallet analyzer, token security scanner, ENS resolution (forward + reverse), DEX trade simulation, and contract event history."
+source_url: "https://github.com/x402services/api"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nx402services provides DeFi data APIs for AI agents on Base blockchain.\n\n## Features\n\n- 8 endpoints: gas oracle, token price oracle, wallet analyzer, token security scanner, ENS resolution (forward + reverse), DEX trade simulation, contract event history\n- Bazaar discovery enabled\n\n## Pricing\n\n$0.001–$0.01 USDC per call on Base mainnet (eip155:8453).\n\n## Integrations\n\n- Source: https://github.com/x402services/api\n- x402 payment protocol on Base (eip155:8453)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402services)\n"
+updated_at: "2026-12-07 16:53"

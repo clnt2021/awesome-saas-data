@@ -1,0 +1,11 @@
+name: "Breeze-TTS-2"
+description: "Breeze-TTS-2 is an open-source text-to-speech model by BreezeBlue, hosted on Hugging Face. It is a 3B parameter model for speech synthesis."
+source_url: "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "model-weights"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nBreeze-TTS-2 is an open-source text-to-speech model developed by BreezeBlue and hosted on Hugging Face.\n\n## Details\n\n- Task: Text-to-Speech\n- Parameters: 3B\n- Platform: Hugging Face Hub\n- Updated: Sep 9\n- Downloads: 24.9k\n- Likes: 1.01k\n\n## License\n\nLicense information is available on the Hugging Face model page.\n\n## Repository\n\nhttps://huggingface.co/BreezeBlue/Breeze-TTS-2\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/breeze-tts-2)\n"
+updated_at: "2026-12-07 16:53"

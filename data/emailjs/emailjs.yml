@@ -1,0 +1,10 @@
+name: "EmailJS"
+description: "EmailJS is an email client that lets you send emails right from the client without exposing your credentials. The free tier includes 200 monthly requests, 2 email templates, requests up to 50Kb, and limited contacts history."
+source_url: "https://www.emailjs.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.emailjs.com.ico"
+markdown: "## Overview\n\nEmailJS allows sending emails directly from the client side without exposing credentials.\n\n## Key Features\n\n- Send emails from client without exposing credentials\n- Free tier: 200 monthly requests\n- 2 email templates\n- Requests up to 50Kb\n- Limited contacts history\n\n## Pricing\n\nFree tier (200 monthly requests). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/emailjs)\n"
+updated_at: "2026-12-07 16:53"

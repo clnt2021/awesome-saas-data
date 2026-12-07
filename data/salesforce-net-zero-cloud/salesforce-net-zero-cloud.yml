@@ -1,0 +1,10 @@
+name: "Salesforce Net Zero Cloud"
+description: "Sustainability management cloud built on Salesforce for carbon accounting, ESG reporting, and climate action planning. Integrates with Salesforce CRM and supports scope 1, 2, and 3 emissions tracking. Paid enterprise subscription."
+source_url: "https://www.salesforce.com/products/net-zero-cloud/overview"
+category: "Carbon Accounting"
+tags:
+  - "enterprise"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.salesforce.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.salesforce.com/products/net-zero-cloud/overview>\n\n## Listed in\n\n- [Awesome Carbon Accounting](https://carbon-accounting.ever.works/item/salesforce-net-zero-cloud)\n"
+updated_at: "2026-12-07 16:53"

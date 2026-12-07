@@ -1,0 +1,10 @@
+name: "LiveAgent"
+description: "LiveAgent is a multi-channel help desk software with ticketing, live chat, call center, knowledge base, and social media integration. It offers a free plan for small teams and paid tiers with advanced features and per-agent pricing."
+source_url: "https://www.liveagent.com/"
+category: "Help Desk"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.liveagent.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.liveagent.com/>\n\n## Listed in\n\n- [Awesome Help Desk](https://help-desk.ever.works/item/liveagent)\n"
+updated_at: "2026-12-07 16:53"

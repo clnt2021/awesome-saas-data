@@ -1,0 +1,13 @@
+name: "PaySentry"
+description: "Control plane for AI agent payments. Spending limits, circuit breakers, anomaly detection, and audit trails for x402 integrations. npm: @paysentry/x402."
+source_url: "https://github.com/mkmkkkkk/paysentry"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "security"
+  - "x402"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPaySentry is a control plane for AI agent payments.\n\n## Features\n\n- Spending limits\n- Circuit breakers\n- Anomaly detection\n- Audit trails for x402 integrations\n\n## License\n\nOpen source.\n\n## Pricing\n\nOpen source, free to use. npm package: @paysentry/x402.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/paysentry)\n"
+updated_at: "2026-12-07 16:53"

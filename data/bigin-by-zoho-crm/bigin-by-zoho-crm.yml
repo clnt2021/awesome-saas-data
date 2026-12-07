@@ -1,0 +1,11 @@
+name: "Bigin by Zoho CRM"
+description: "Bigin by Zoho CRM is a lightweight CRM designed for freelancers, startups, and SMBs, offering pipeline management, contact management, task management, and email integration. It includes a free plan with annual billing."
+source_url: "https://www.zoho.com/bigin"
+category: "CRM"
+tags:
+  - "free-plan"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zoho.com.ico"
+markdown: "## Overview\n\nBigin by Zoho CRM is a pipeline-focused CRM built for small businesses, freelancers, and startups. It simplifies customer relationship management with essential sales tools.\n\n## Key Features\n\n- Pipeline Management\n- Contact Management\n- Task Management\n- Email Integration\n- Deal tracking\n- Activity reminders\n\n## Pricing\n\nStarts from $0 per user per month, billed annually (free plan). Paid plans available for additional features.\n\n## Deployment\n\nCloud-based deployment.\n\n## Integrations\n\nNative integrations with Zoho ecosystem and third-party applications. API-based integrations available.\n"
+updated_at: "2026-12-07 16:53"

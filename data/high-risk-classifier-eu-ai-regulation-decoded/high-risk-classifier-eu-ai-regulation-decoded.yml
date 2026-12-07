@@ -1,0 +1,10 @@
+name: "High-Risk Classifier (EU AI Regulation Decoded)"
+description: "High-Risk Classifier is an Article 6 / Annex III decision aid that maps an AI system to its risk tier and expected evidence under the EU AI Act."
+source_url: "https://euaird.vercel.app/high-risk-classifier.html"
+category: "AI Governance"
+tags:
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/euaird.vercel.app.ico"
+markdown: "## Overview\n\nHigh-Risk Classifier (EU AI Regulation Decoded) is a decision aid tool based on Article 6 and Annex III of the EU AI Act that maps an AI system to its risk tier and expected evidence.\n\n## Features\n\n- Article 6 / Annex III decision aid\n- AI system risk tier mapping\n- Expected evidence identification\n- EU AI Act compliance support\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/high-risk-classifier-euaird)\n"
+updated_at: "2026-12-07 16:53"

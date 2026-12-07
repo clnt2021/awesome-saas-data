@@ -1,0 +1,9 @@
+name: "Contabo"
+description: "German hosting company offering low-cost VPS, dedicated servers, and web hosting. Focuses on budget-conscious users with high resource allocations. Paid plans with setup fees on some products."
+source_url: "https://contabo.com/"
+category: "VPS Hosting"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/contabo.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://contabo.com/>\n\n## Listed in\n\n- [Awesome VPS Hosting](https://vps-hosting.ever.works/item/contabo)\n"
+updated_at: "2026-12-07 16:53"

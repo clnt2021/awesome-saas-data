@@ -1,0 +1,11 @@
+name: "TYPO3"
+description: "Fully featured and reliable, free, open source enterprise CMS. Provides enterprise-grade content management, multi-site capabilities, and extensibility for large nonprofit organizations."
+source_url: "https://typo3.org/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/typo3.org.ico"
+markdown: "## Overview\n\nTYPO3 is a fully featured and reliable, free, open-source enterprise content management system (CMS). It provides enterprise-grade content management, multi-site capabilities, workflow management, and extensibility for large nonprofit organizations.\n\n## Key Features\n\n- Enterprise content management\n- Multi-site and multi-language support\n- Workflow management\n- Extensible architecture\n- Open source (self-hosted)\n\n## Pricing\n\nFree and open-source under the GNU General Public License v2.\n\n## License\n\nGNU General Public License v2 (GPLv2)\n\n## Repository\n\nhttps://github.com/TYPO3/typo3\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/typo3)\n"
+updated_at: "2026-12-07 16:53"

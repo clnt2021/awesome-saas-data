@@ -1,0 +1,9 @@
+name: "AsterPay"
+description: "European x402 Facilitator with EUR off-ramp via SEPA Instant. MiCA compliant, ERC-8004 ready, ElizaOS plugin. First European-focused x402 infrastructure."
+source_url: "https://asterpay.io"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/asterpay.io.ico"
+markdown: "# AsterPay\n\n## Overview\nEuropean x402 Facilitator.\n\n## Features\n- EUR off-ramp via SEPA Instant\n- MiCA compliant\n- ERC-8004 ready\n- ElizaOS plugin\n- First European-focused x402 infrastructure\n\n## Pricing\nNot specified in source.\n\n## Deployment\nHosted service.\n\n## Integrations\n- Website: https://asterpay.io\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/asterpay)\n"
+updated_at: "2026-12-07 16:53"

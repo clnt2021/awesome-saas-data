@@ -1,0 +1,12 @@
+name: "Agenthof"
+description: "Config-driven control plane that governs external agents at the model, tool/MCP, and exec boundaries, injecting each credential per call so the agent never holds it, enforcing per-agent least-privilege (per-tool allowlists, read-only grants), and recording every action and refusal in a hash-chained, tamper-evident audit ledger. Apache-2.0, Go."
+source_url: "https://github.com/agenthof/agenthof"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "apache-2-0"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgenthof is a config-driven control plane for governing external agents.\n\n## Features\n\n- Governs at model, tool/MCP, and exec boundaries\n- Per-call credential injection\n- Per-agent least-privilege enforcement\n- Hash-chained, tamper-evident audit ledger\n- Apache-2.0 licensed\n- Written in Go\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/agenthof)\n"
+updated_at: "2026-12-07 16:53"

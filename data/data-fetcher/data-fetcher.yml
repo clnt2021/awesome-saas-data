@@ -1,0 +1,10 @@
+name: "Data Fetcher"
+description: "Connect Airtable to any application or API with no code. Postman-like interface for running API requests in Airtable. Pre-built integrations with dozens of apps. The free plan includes 100 runs per month."
+source_url: "https://datafetcher.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/datafetcher.com.ico"
+markdown: "## Overview\n\nData Fetcher connects Airtable to any application or API with no code.\n\n## Features\n\n- Connect Airtable to any application or API\n- No code required\n- Postman-like interface for running API requests in Airtable\n- Pre-built integrations with dozens of apps\n- Free plan: 100 runs per month\n\n## Pricing\n\nFree plan includes 100 runs per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/data-fetcher)\n"
+updated_at: "2026-12-07 16:53"

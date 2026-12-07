@@ -1,0 +1,10 @@
+name: "Cursor"
+description: "Cursor is a code editor with built-in AI agents, including cloud agents that run in the background. It is designed for developers who want low-level control over agent behavior and is a better fit for technical teams than business users. Deployment is cloud-based with a desktop application."
+source_url: "https://cursor.com/"
+category: "AI Agent Builders"
+tags:
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/cursor.com.ico"
+markdown: "## Overview\n\nCursor is a code editor with built-in AI agents, including cloud agents that run in the background. It provides developers with an environment for building and working with AI agents directly within their code editor.\n\n## Features\n\n- Built-in AI agents within the code editor\n- Cloud agents that run in the background\n- Developer-focused agent building environment\n\n## Pricing\n\nPricing details not specified in the source.\n\n## Deployment\n\nCloud-based with desktop application.\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/cursor)\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/cursor)\n"
+updated_at: "2026-12-07 16:53"

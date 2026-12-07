@@ -1,0 +1,11 @@
+name: "BlockRun"
+description: "AI Gateway + Service Directory with 600+ x402 services indexed, trust scores, and 31+ AI models via pay-per-use USDC. Provides discovery and routing for x402-enabled services."
+source_url: "https://blockrun.ai"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/blockrun.ai.ico"
+markdown: "## Overview\n\nBlockRun is an AI Gateway and Service Directory that indexes 600+ x402 services with trust scores. It provides access to 31+ AI models via pay-per-use USDC payments, enabling AI agents to discover and pay for services.\n\n## Features\n\n- AI Gateway + Service Directory\n- 600+ x402 services indexed\n- Trust scores for services\n- 31+ AI models via pay-per-use USDC\n- Service discovery and routing\n\n## Pricing\n\n- Pay-per-use via x402 USDC\n\n## Deployment\n\nCloud-hosted at blockrun.ai\n\n## Integrations\n\n- x402 payment protocol\n- USDC\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/blockrun)\n"
+updated_at: "2026-12-07 16:53"

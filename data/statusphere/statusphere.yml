@@ -1,0 +1,11 @@
+name: "Statusphere"
+description: "API-first status page aggregator."
+source_url: "https://github.com/metoro-io/statusphere"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nStatusphere is an API-first status page aggregator.\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/metoro-io/statusphere\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/statusphere)\n"
+updated_at: "2026-12-07 16:53"

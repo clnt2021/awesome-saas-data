@@ -1,0 +1,10 @@
+name: "Google Cloud Speech-to-Text"
+description: "Google Cloud Speech-to-Text provides automatic speech recognition in over 125 languages with streaming and batch modes. It integrates with Google Cloud ecosystem. Pay-as-you-go with free tier."
+source_url: "https://cloud.google.com/speech-to-text"
+category: "AI Voice Agents"
+tags:
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://cloud.google.com/speech-to-text>\n\n## Listed in\n\n- [Awesome AI Voice Agents](https://ai-voice-agents.ever.works/item/google-cloud-speech-to-text)\n"
+updated_at: "2026-12-07 16:53"

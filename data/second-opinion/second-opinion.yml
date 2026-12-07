@@ -1,0 +1,9 @@
+name: "Second Opinion"
+description: "Structured second-opinion critique of a claim, plan, or draft output for AI agents, across five lenses (correctness, risk, completeness, security, assumptions). Every issue ships a concrete suggestion and the matched evidence span. Model-backed (Claude), heuristic engine as a zero-cost fallback. $0.01 USDC per call on Base mainnet (eip155:8453)."
+source_url: "https://secondopinionapi.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/secondopinionapi.com.ico"
+markdown: "## Overview\n\nSecond Opinion provides structured second-opinion critique of claims, plans, or draft outputs for AI agents.\n\n## Features\n\n- Critique across five lenses (correctness, risk, completeness, security, assumptions)\n- Every issue ships a concrete suggestion and matched evidence span\n- Model-backed (Claude)\n- Heuristic engine as zero-cost fallback so a call never hard-fails after payment settles\n- Free rate-limited preview at GET/POST /sample\n\n## Pricing\n\n- $0.01 USDC per call on Base mainnet (eip155:8453)\n- No API keys, no signup\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/second-opinion)\n"
+updated_at: "2026-12-07 16:53"

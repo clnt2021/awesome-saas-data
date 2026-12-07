@@ -1,0 +1,11 @@
+name: "Fast2SMS"
+description: "User-friendly platform offering affordable bulk SMS services in India for businesses of all sizes. Provides quick delivery, high open rates, and seamless integration with various programming languages for efficient communication and marketing. Pricing model: Paid, deployed as cloud-based software."
+source_url: "https://www.fast2sms.com/"
+category: "SMS APIs"
+tags:
+  - "api"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.fast2sms.com.ico"
+markdown: "## Overview\n\nFast2SMS is a bulk SMS platform focused on the Indian market, serving startups, SMBs, mid-market, and enterprises. It enables businesses to send bulk SMS with quick delivery and high open rates.\n\n## Features\n\n- Language Support\n- Custom Sender Id\n- User Interface\n- Personalized Messaging\n- Group Messaging\n- Campaign Management\n- Customer Support\n- Bulk Sms\n\n## Deployment\n\nCloud-based software.\n\n## Pricing\n\nStarting price not publicly listed on the source page. Contact vendor for pricing details.\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/fast2sms)\n"
+updated_at: "2026-12-07 16:53"

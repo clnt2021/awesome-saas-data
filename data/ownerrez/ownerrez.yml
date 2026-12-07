@@ -1,0 +1,9 @@
+name: "OwnerRez"
+description: "OwnerRez is vacation rental management software for property owners and managers. It offers booking engine, channel management, accounting, and guest communication tools."
+source_url: "https://www.ownerrez.com/"
+category: "Hotel Software"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ownerrez.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.ownerrez.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Hotel Software](https://hotel-software.ever.works/item/ownerrez)\n"
+updated_at: "2026-12-07 16:53"

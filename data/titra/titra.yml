@@ -1,0 +1,10 @@
+name: "Titra"
+description: "A time-tracking solution for freelancers and small teams. Provides project time tracking, reporting, and invoicing capabilities. Licensed under GPL-3.0."
+source_url: "https://titra.app/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/titra.app.ico"
+markdown: "## Overview\n\nTitra is a time-tracking solution for freelancers and small teams.\n\n## Features\n\n- Time tracking\n- Project tracking\n- Reporting\n- Invoicing\n- Team timesheets\n\n## License\n\nGPL-3.0\n\n## Deployment\n\nSelf-hosted, Javascript, Docker\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/titra)\n"
+updated_at: "2026-12-07 16:53"

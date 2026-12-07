@@ -1,0 +1,11 @@
+name: "COT Intelligence API"
+description: "A CFTC Commitments of Traders data API for FX trading agents. It provides weekly futures positioning with z-score analysis for JPY, EUR, GBP, CHF, CAD, AUD. Detects positioning extremes, yield-momentum cross signals, and provides 26-week z-score history. Priced at $0.01–$0.02 USDC per call on Base."
+source_url: "https://cot.hugen.tokyo"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/cot.hugen.tokyo.ico"
+markdown: "## Overview\n\nCOT Intelligence API delivers CFTC Commitments of Traders data for FX trading agents, including weekly futures positioning and z-score analysis.\n\n## Pricing\n\n- $0.01–$0.02 USDC per call on Base\n\n## Features\n\n- Weekly futures positioning for JPY, EUR, GBP, CHF, CAD, AUD\n- Z-score analysis\n- Positioning extremes detection\n- Yield-momentum cross signals\n- 26-week z-score history\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/cot-intelligence-api)\n"
+updated_at: "2026-12-07 16:53"

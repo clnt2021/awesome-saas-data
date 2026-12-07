@@ -1,0 +1,10 @@
+name: "Shortcut"
+description: "Project management platform. Free for up to 10 users forever."
+source_url: "https://shortcut.com"
+category: "RMM"
+tags:
+  - "project-management"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/shortcut.com.ico"
+markdown: "## Overview\n\nShortcut is a project management platform designed for software development teams.\n\n## Features\n\n- Project management\n- Agile workflows\n- Free for up to 10 users forever\n\n## Pricing\n\nFree for up to 10 users forever. Paid plans for larger teams.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/shortcut)\n"
+updated_at: "2026-12-07 16:53"

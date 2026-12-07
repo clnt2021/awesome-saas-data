@@ -1,0 +1,11 @@
+name: "OneSpan Sign"
+description: "OneSpan Sign is an enterprise-grade electronic signature and digital transaction management platform. It supports eIDAS-compliant qualified signatures and offers APIs for integration. Targets financial services and regulated industries. Paid enterprise licensing."
+source_url: "https://www.onespan.com/"
+category: "E-Signature"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.onespan.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.onespan.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/onespan-sign)\n"
+updated_at: "2026-12-07 16:53"

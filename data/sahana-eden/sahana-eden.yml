@@ -1,0 +1,10 @@
+name: "Sahana EDEN"
+description: "Open source disaster management software. Provides disaster response coordination, needs assessment, and resource management for humanitarian organizations during crises."
+source_url: "https://sahanafoundation.org/eden/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/sahanafoundation.org.ico"
+markdown: "## Overview\n\nSahana EDEN is open-source disaster management software. It provides disaster response coordination, needs assessment, and resource management for humanitarian organizations during crises and disasters.\n\n## Key Features\n\n- Disaster response coordination\n- Needs assessment\n- Resource management\n- Shelter management\n- Open source (self-hosted)\n\n## Pricing\n\nFree and open-source under the MIT License.\n\n## License\n\nMIT License\n\n## Repository\n\nhttps://github.com/Sahana-Eden/eden\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/sahana-eden)\n"
+updated_at: "2026-12-07 16:53"

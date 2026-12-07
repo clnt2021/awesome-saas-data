@@ -1,0 +1,10 @@
+name: "FeatureHub"
+description: "A highly scalable cloud-native platform serving features in near real time. Provides feature flag management with enterprise-grade scalability and real-time flag evaluation."
+source_url: "https://www.featurehub.io"
+category: "Feature Flags"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.featurehub.io.ico"
+markdown: "## Overview\n\nFeatureHub is a highly scalable cloud-native platform for feature flag management, serving features in near real time. It provides enterprise-grade scalability and real-time flag evaluation for modern applications.\n\n## Features\n\n- Feature flag management\n- Real-time flag evaluation\n- Cloud-native architecture\n- High scalability\n- Enterprise-grade security\n- API-first design\n\n## Pricing\n\nPaid platform with tiered pricing.\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/featurehub)\n"
+updated_at: "2026-12-07 16:53"

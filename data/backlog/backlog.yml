@@ -1,0 +1,10 @@
+name: "Backlog"
+description: "Project management platform with everything your team needs to release great projects in one place. The free plan offers 1 project with ten users and 100MB of storage."
+source_url: "https://backlog.com"
+category: "RMM"
+tags:
+  - "project-management"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/backlog.com.ico"
+markdown: "## Overview\n\nBacklog is a project management platform for teams to release great projects.\n\n## Features\n\n- Project management\n- Release management\n- Free plan: 1 project, 10 users, 100MB storage\n- All-in-one platform\n\n## Pricing\n\nFree plan offers 1 project with ten users and 100MB storage. Paid plans available.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/backlog)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Changesets"
+description: "Changesets is a tool for managing versioning and changelogs in multi-package JavaScript repositories. It uses markdown files to describe changes and generates changelogs automatically. The project is open source."
+source_url: "https://github.com/changesets/changesets"
+category: "Changelog Tools"
+tags:
+  - "open-source"
+  - "javascript"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/changesets/changesets>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome Changelog Tools](https://changelog-tools.ever.works/item/changesets)\n"
+updated_at: "2026-12-07 16:53"

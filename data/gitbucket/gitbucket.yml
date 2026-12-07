@@ -1,0 +1,11 @@
+name: "Gitbucket"
+description: "A Git platform powered by Scala with easy installation, high extensibility, and GitHub API compatibility. Provides repository hosting, issue tracking, pull requests, and wiki as a self-hosted alternative to GitHub. Licensed under Apache-2.0."
+source_url: "https://gitbucket.github.io/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "git"
+icon_url: "https://icons.duckduckgo.com/ip3/gitbucket.github.io.ico"
+markdown: "## Overview\n\nGitbucket is a Git platform powered with easy installation, high extensibility, and GitHub API compatibility. It serves as a self-hosted alternative to GitHub.\n\n## Features\n\n- Git repository hosting\n- Issue tracking\n- Pull requests\n- Wiki\n- GitHub API compatibility\n- Plugin system for extensibility\n\n## License\n\nApache-2.0\n\n## Deployment\n\nSelf-hosted, Scala, Java\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/gitbucket)\n"
+updated_at: "2026-12-07 16:53"

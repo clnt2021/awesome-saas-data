@@ -1,0 +1,10 @@
+name: "Everframe"
+description: "Everframe is bug tracking, crash collection tool with AI triage, reporter conversations and boards all in one platform - for mobile, web, TV and Roku apps. Free tier includes 1000 monthly active installs with unlimited bug and crash reports, unlimited apps and seats, every SDK and AI triage on 50 reports per month. It is a freemium, cloud-hosted bug tracking platform."
+source_url: "https://everframe.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/everframe.io.ico"
+markdown: "## Overview\n\nEverframe is a bug tracking and crash collection tool with AI triage.\n\n## Features\n\n- Bug tracking and crash collection\n- AI triage\n- Reporter conversations\n- Boards\n- Mobile, web, TV and Roku apps\n- Free tier: 1000 monthly active installs, unlimited bug/crash reports, unlimited apps and seats\n- AI triage on 50 reports per month\n\n## Pricing\n\nFreemium. Free tier includes 1000 monthly active installs.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/everframe)\n"
+updated_at: "2026-12-07 16:53"

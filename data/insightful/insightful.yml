@@ -1,0 +1,8 @@
+name: "Insightful"
+description: "Insightful is a workforce analytics and employee monitoring platform featuring automatic time tracking, app and website monitoring, productivity scoring, screenshot capture, and payroll integration. It is ideal for remote-first companies seeking data-driven workforce management without the heavy security focus of platforms like Teramind, offering a lighter, productivity-oriented approach that employees find more acceptable."
+source_url: "https://insightful.io"
+category: "Remote Team Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/insightful.io.ico"
+markdown: "## Overview\n\nInsightful (formerly Workpuls) is a flexible employee monitoring platform offering real-time visibility into team activities. It supports two deployment modes: automatic tracking for teams on company computers and a clock in/out system for remote workers on personal devices, balancing oversight with employee trust.\n\n## Features\n\n- Real-time monitoring and productivity tracking\n- App usage analytics and website monitoring\n- Two deployment modes: automatic tracking (company computers) and clock in/out (personal devices)\n- Custom reports with clear visuals to identify productivity trends and workflow issues\n- Manual time entry and activity alerts\n- Historical data access\n- Role-based labeling of apps and websites as productive or non-productive\n- Simple, clean user interface requiring minimal training\n\n## Integrations\n\n- HR and productivity tools\n\n## Pricing\n\nStarting at $6.40 per user per month. No video recording is offered for compliance reasons.\n"
+updated_at: "2026-12-07 16:53"

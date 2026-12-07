@@ -1,0 +1,9 @@
+name: "TridentStack"
+description: "TridentStack is a patch, vulnerability, and compliance management platform for Windows, macOS, and Linux endpoints. It helps IT teams keep endpoints patched and compliant. The service is free forever for up to 200 endpoints with every feature included and no credit card required."
+source_url: "https://tridentstack.com"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/tridentstack.com.ico"
+markdown: "## Overview\n\nTridentStack is an endpoint management platform focused on patch, vulnerability, and compliance management across Windows, macOS, and Linux.\n\n## Key Features\n\n- Patch management for Windows, macOS, and Linux endpoints\n- Vulnerability management\n- Compliance management\n- Endpoint visibility and reporting\n\n## Pricing\n\nFree forever for up to 200 endpoints, with every feature included and no credit card required.\n\n## Deployment\n\nCloud-hosted SaaS platform.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/tridentstack)\n"
+updated_at: "2026-12-07 16:53"

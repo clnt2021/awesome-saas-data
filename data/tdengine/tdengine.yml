@@ -1,0 +1,9 @@
+name: "TDengine"
+description: "TDengine is a high-performance time-series database with industrial data management, built-in stream analytics, and AI-driven anomaly detection for operational environments. It is purpose-built for industrial IoT data. Pricing: open source (AGPL-3.0), with commercial and cloud options."
+source_url: "https://tdengine.com"
+category: "Managed Databases"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/tdengine.com.ico"
+markdown: "## Overview\n\nTDengine is a high-performance time-series database and historian built for industrial data and IoT workloads.\n\n## Features\n\n- High-performance time-series database with industrial data management\n- Built-in stream analytics\n- AI-driven anomaly detection\n- Purpose-built for operational environments\n- High compression and efficient storage\n\n## Pricing\n\nOpen source under the AGPL-3.0 license. Commercial and cloud options available.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/tdengine)\n"
+updated_at: "2026-12-07 16:53"

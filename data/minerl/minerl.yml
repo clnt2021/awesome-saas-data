@@ -1,0 +1,10 @@
+name: "MineRL"
+description: "Minecraft competitions for RL, providing a platform for reinforcement learning research using Minecraft as a testbed."
+source_url: "https://minerl.io/"
+category: "AI Testing Tools"
+tags:
+  - "benchmark"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/minerl.io.ico"
+markdown: "## Overview\n\nMineRL is a platform for Minecraft competitions for reinforcement learning research, using Minecraft as a testbed.\n\n## Features\n\n- Minecraft competitions\n- RL research platform\n- Minecraft testbed for AI\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/minerl)\n"
+updated_at: "2026-12-07 16:53"

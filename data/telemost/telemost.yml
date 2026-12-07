@@ -1,0 +1,11 @@
+name: "Telemost"
+description: "Telegram channel analytics and statistics for AI agents: subscriber growth, average views and reach, engagement (ER/ERR/ERR24), full-text post search across public channels, mention and brand tracking, sentiment, and similar-channel discovery. 19 pay-per-call tools plus a free catalog, USDC on Base and Solana via x402."
+source_url: "https://api.telemost.io"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "analytics"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/api.telemost.io.ico"
+markdown: "## Overview\n\nTelemost provides Telegram channel analytics and statistics for AI agents.\n\n## Features\n\n- Subscriber growth, average views and reach\n- Engagement (ER/ERR/ERR24)\n- Full-text post search across public channels\n- Mention and brand tracking\n- Sentiment analysis\n- Similar-channel discovery\n- 19 pay-per-call tools plus a free catalog\n- USDC on Base and Solana via x402\n- No accounts or API keys\n\n## Pricing\n\n- Pay-per-call USDC\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/telemost)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Meerkat CRM"
+description: "Digital rolodex with contact circles, relationships, employment history and birthday reminders. Open-source personal CRM, self-hostable via GitHub repository."
+source_url: "https://github.com/meerkatcrm/meerkat-crm"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMeerkat CRM is an open-source digital rolodex for personal relationship management. It features contact circles, relationship tracking, employment history, and birthday reminders.\n\n## Features\n\n- Contact circles\n- Relationship tracking\n- Employment history\n- Birthday reminders\n- Self-hostable\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted via GitHub repository: https://github.com/meerkatcrm/meerkat-crm\n\n## Repository\n\nhttps://github.com/meerkatcrm/meerkat-crm\n"
+updated_at: "2026-12-07 16:53"

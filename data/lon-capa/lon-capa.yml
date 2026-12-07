@@ -1,0 +1,10 @@
+name: "LON-CAPA"
+description: "LON-CAPA (Learning Online Network with Computer-Assisted Personalized Approach) is an open-source learning management system and content management system for higher education, particularly STEM disciplines. It provides course management, assessments, and content sharing. Released under the GNU General Public License (GPL), it supports self-hosted deployment."
+source_url: "https://www.lon-capa.org/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.lon-capa.org.ico"
+markdown: "## Overview\n\nLON-CAPA (Learning Online Network with Computer-Assisted Personalized Approach) is an open-source course management system and content sharing network primarily used in higher education STEM disciplines.\n\n## Features\n\n- Open-source under the GNU General Public License (GPL)\n- Course management and delivery\n- Personalized assessment with algorithmically generated questions\n- Content sharing across institutions\n- Dropbox for assignments\n- Gradebook and student tracking\n- Discussion forums\n- Self-hosted deployment\n- Supports math and science content\n\n## Pricing\n\nFree and open-source under the GPL license. Self-hosted with no licensing fees.\n\n## Repository\n\nSource code available on GitHub.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/lon-capa)\n"
+updated_at: "2026-12-07 16:53"

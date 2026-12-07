@@ -1,0 +1,10 @@
+name: "Namirial"
+description: "Namirial provides digital trust services including qualified electronic signatures and seals compliant with eIDAS. It serves enterprises and public administrations across Europe. Paid subscription and transaction-based pricing."
+source_url: "https://www.namirial.com/"
+category: "E-Signature"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.namirial.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.namirial.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/namirial)\n"
+updated_at: "2026-12-07 16:53"

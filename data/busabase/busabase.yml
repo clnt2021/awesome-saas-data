@@ -1,0 +1,11 @@
+name: "Busabase"
+description: "Open source self-hosted workspace and database for AI agents (Claude Code, Codex, or any MCP client). Turns agent output into data, docs, skills and small apps you can reuse, with every change carrying its own diff, author and history. Pricing: open source with self-hosting option."
+source_url: "https://busabase.com"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/busabase.com.ico"
+markdown: "## Overview\n\nBusabase is an open source self-hosted workspace and database for AI agents.\n\n## Key Features\n\n- Turns agent output into data, docs, skills and small apps you can reuse\n- Every change carries its own diff, author and history\n- Works with Claude Code, Codex, or any MCP client\n- Open source and self-hostable\n\n## Pricing\n\nOpen source, free to self-host.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/busabase)\n"
+updated_at: "2026-12-07 16:53"

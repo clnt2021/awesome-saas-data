@@ -1,0 +1,11 @@
+name: "ILLA Cloud"
+description: "A low-code platform for developers to build internal tools in minutes. Provides drag-and-drop components, data source connections, and self-hosting options. Open source with cloud and self-hosted deployment."
+source_url: "https://www.illacloud.com/"
+category: "Internal Tools"
+tags:
+  - "low-code"
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.illacloud.com.ico"
+markdown: "## Overview\n\nILLA Cloud is a low-code platform for developers to build internal tools in minutes.\n\n## Key Features\n\n- Drag-and-drop component library\n- Connect to databases and APIs\n- JavaScript support for custom logic\n- Self-hosted and cloud deployment\n- Role-based access control\n\n## Pricing\n\nOpen source with cloud hosted and self-hosted options.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/illa-cloud)\n"
+updated_at: "2026-12-07 16:53"

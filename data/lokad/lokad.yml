@@ -1,0 +1,12 @@
+name: "Lokad"
+description: "AI-powered inventory optimization and demand forecasting software for supply chains, helping businesses set stock levels and purchase quantities. Paid enterprise service."
+source_url: "https://lokad.com/"
+category: "Inventory Management"
+tags:
+  - "paid"
+  - "enterprise"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/lokad.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://lokad.com/>\n\n## Listed in\n\n- [Awesome Inventory Management](https://inventory.ever.works/item/lokad)\n"
+updated_at: "2026-12-07 16:53"

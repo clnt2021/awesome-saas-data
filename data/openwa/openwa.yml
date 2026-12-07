@@ -1,0 +1,10 @@
+name: "OpenWA"
+description: "OpenWA (wa-automate-nodejs) is a WhatsApp automation framework for Node.js that enables chatbot creation and message automation through WhatsApp Web. It provides a REST API, webhooks, and session management. Open source and self-hosted."
+source_url: "https://github.com/open-wa/wa-automate-nodejs"
+category: "WhatsApp Business"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenWA (wa-automate-nodejs) is a WhatsApp automation framework for Node.js that enables chatbot creation and message automation through WhatsApp Web.\n\n## Features\n\n- WhatsApp automation via WhatsApp Web\n- REST API for message sending and receiving\n- Webhooks for event notifications\n- Session management\n- Chatbot building capabilities\n- Media and contact handling\n\n## Pricing\n\nFree and open source.\n\n## Deployment\n\nSelf-hosted.\n\n## Repository\n\nhttps://github.com/open-wa/wa-automate-nodejs\n\n## Listed in\n\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/openwa)\n"
+updated_at: "2026-12-07 16:53"

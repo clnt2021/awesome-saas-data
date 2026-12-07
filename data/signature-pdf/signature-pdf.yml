@@ -1,0 +1,11 @@
+name: "Signature PDF"
+description: "Sign and manipulate PDFs with collaboration, organization, compression and metadata editing. Licensed under AGPL-3.0."
+source_url: "https://signature-pdf.com/"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "pdf"
+icon_url: "https://icons.duckduckgo.com/ip3/signature-pdf.com.ico"
+markdown: "## Overview\n\nSignature PDF allows users to sign and manipulate PDFs with collaboration, organization, compression and metadata editing.\n\n## Features\n\n- PDF signing\n- PDF manipulation\n- Collaboration\n- Document organization\n- PDF compression\n- Metadata editing\n\n## Deployment\n\nSelf-hosted via Docker\n\n## License\n\nAGPL-3.0\n\n## Repository\n\nhttps://github.com/signature-pdf/signature-pdf\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/signature-pdf)\n"
+updated_at: "2026-12-07 16:53"

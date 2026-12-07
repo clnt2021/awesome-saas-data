@@ -1,0 +1,11 @@
+name: "seo-analyzer"
+description: "Open-source command-line SEO audit tool for analyzing website technical SEO factors."
+source_url: "https://github.com/stevenbenner/seo-analyzer"
+category: "GEO Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nseo-analyzer is an open-source command-line tool for performing SEO audits on websites.\n\n## Features\n\n- Command-line interface for SEO auditing\n- Technical SEO analysis\n- Open-source and self-hosted\n\n## License\n\nOpen-source. Repository: https://github.com/stevenbenner/seo-analyzer\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/seo-analyzer)\n"
+updated_at: "2026-12-07 16:53"

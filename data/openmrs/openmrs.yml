@@ -1,0 +1,10 @@
+name: "OpenMRS"
+description: "Free and open-source medical record system. Provides electronic medical records (EMR) functionality for healthcare organizations in resource-constrained environments, particularly in developing countries."
+source_url: "https://openmrs.org/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/openmrs.org.ico"
+markdown: "## Overview\n\nOpenMRS is a free and open-source medical record system (EMR/EHR platform). It provides electronic medical records functionality for healthcare organizations in resource-constrained environments, particularly in developing countries.\n\n## Key Features\n\n- Electronic medical records\n- Patient management\n- Clinical workflows\n- Modular architecture\n- Open source (self-hosted)\n\n## Pricing\n\nFree and open-source under the Mozilla Public License 2.0.\n\n## License\n\nMozilla Public License 2.0 (MPL 2.0)\n\n## Repository\n\nhttps://github.com/openmrs\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/openmrs)\n"
+updated_at: "2026-12-07 16:53"

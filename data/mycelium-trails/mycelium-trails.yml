@@ -1,0 +1,10 @@
+name: "Mycelium Trails"
+description: "Post-execution accountability receipts for x402 agent payments. Each settled payment generates a signed trail record: payment_hash + action_ref (SHA-256 commitment) + dual-chain anchor (Arbitrum One + Base). Verifiable by anyone. Usable for audits, disputes (Kleros), reputation scoring, and insurance. 21 sats/trail via Lightning. Part of the Agent Trust Loop."
+source_url: "https://github.com/giskard09/giskard-stack"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMycelium Trails provides post-execution accountability receipts for x402 agent payments.\n\n## Features\n\n- Signed trail records per settled payment\n- payment_hash + action_ref (SHA-256 commitment)\n- Dual-chain anchor (Arbitrum One + Base)\n- Verifiable by anyone\n- Usable for audits, disputes (Kleros), reputation scoring, and insurance\n- 21 sats per trail via Lightning\n- Part of the Agent Trust Loop\n\n## Pricing\n\n21 sats per trail via Lightning.\n\n## Deployment\n\nOpen source, self-hosted\n\n## Links\n\n- [GitHub](https://github.com/giskard09/giskard-stack)\n- [Agent Trust Loop](https://github.com/giskard09/rama-core)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/mycelium-trails)\n"
+updated_at: "2026-12-07 16:53"

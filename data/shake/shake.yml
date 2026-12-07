@@ -1,0 +1,9 @@
+name: "Shake"
+description: "Shake is an in-app bug reporting and feedback tool for mobile apps. It enables users to report bugs and provide feedback directly from within mobile applications. The free plan includes ten bug reports per app per month."
+source_url: "https://shakebugs.com"
+category: "AI Testing Tools"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/shakebugs.com.ico"
+markdown: "## Overview\n\nShake is an in-app bug reporting and feedback tool designed for mobile apps. It allows end users to report bugs and provide feedback directly from within the application without leaving the app.\n\n## Key Features\n\n- In-app bug reporting for mobile applications\n- User feedback collection from within the app\n- Bug report capture with device and session context\n\n## Pricing\n\nFree plan includes ten bug reports per app per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/shake-bug-reporting)\n- [Awesome RMM](https://rmm.ever.works/item/shake)\n"
+updated_at: "2026-12-07 16:53"

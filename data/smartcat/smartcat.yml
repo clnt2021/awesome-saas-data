@@ -1,0 +1,11 @@
+name: "Smartcat"
+description: "Smartcat is a cloud-based translation management platform and marketplace for linguists. It supports CAT tools, translation memory, and automated project workflows for teams and agencies. A free plan is available for individual freelancers, with paid team plans."
+source_url: "https://smartcat.com/"
+category: "Localization"
+tags:
+  - "cloud"
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/smartcat.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://smartcat.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Localization](https://localization.ever.works/item/smartcat)\n"
+updated_at: "2026-12-07 16:53"

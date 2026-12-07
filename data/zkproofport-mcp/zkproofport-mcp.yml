@@ -1,0 +1,12 @@
+name: "ZKProofport MCP"
+description: "ZKProofport MCP is a zero-knowledge identity proof MCP server. It generates Coinbase KYC, Country, Google OIDC, Workspace, and MS 365 proofs without revealing personal data. Uses AWS Nitro Enclave TEE proving and is ERC-8004 registered (token ID 25331). x402 USDC payments on Base. NPM package: @zkproofport-ai/mcp."
+source_url: "https://github.com/zkproofport/proofport-ai"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nZKProofport MCP is a zero-knowledge identity proof MCP server for AI agents.\n\n## Features\n\n- Zero-knowledge identity proofs\n- Coinbase KYC proofs\n- Country proofs\n- Google OIDC proofs\n- Workspace proofs\n- MS 365 proofs\n- No personal data revealed\n- AWS Nitro Enclave TEE proving\n- ERC-8004 registered (token ID 25331)\n- x402 USDC payments on Base\n- NPM: @zkproofport-ai/mcp\n\n## Pricing\n\nNot specified.\n\n## Deployment\n\nnpm package (MCP server).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/zkproofport-mcp)\n"
+updated_at: "2026-12-07 16:53"

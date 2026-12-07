@@ -1,0 +1,11 @@
+name: "Wingify Data Platform"
+description: "A unified customer data platform that stitches sessions, devices, and actions into a single visitor profile. Enriches raw behavior with computed metrics such as predicted lifetime value, affinity, and intent, and exports segments to analytics, marketing, and sales tools. Part of the Wingify ecosystem (VWO, AB Tasty)."
+source_url: "https://wingify.com/data-platform/"
+category: "A/B Testing"
+tags:
+  - "paid"
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/wingify.com.ico"
+markdown: "## Overview\n\nWingify Data Platform is a customer data platform that unifies visitor profiles across sessions, devices, and actions. It is part of the Wingify ecosystem, which includes VWO and AB Tasty following their merger.\n\n## Features\n\n- **One identity**: Sessions, devices, and actions stitched into a single visitor profile\n- **Data enrichment**: Add metrics like predicted lifetime value, affinity, and intent computed on top of raw behavior\n- **Segment export**: Segments export to analytics, marketing, and sales tools\n- **Data residency**: Data centers in the US, EU, and India\n- **Security certifications**: SOC 2, CCPA, HIPAA, PCI DSS, GDPR, ISO 27001, ISO 27701, ISO 27017, ISO 27018, ISO 45001, ISO 14001\n- **Support**: 24/7 priority support with dedicated success manager and technical experts\n\n## Pricing\n\nPaid enterprise platform. Contact Wingify for pricing details.\n\n## Deployment\n\nCloud-hosted with data center options in the US, EU, and India.\n\n## Listed in\n\n- [Awesome A/B Testing](https://ab-testing.ever.works/item/wingify-data-platform)\n"
+updated_at: "2026-12-07 16:53"

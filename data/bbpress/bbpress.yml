@@ -1,0 +1,11 @@
+name: "bbPress"
+description: "bbPress is an open-source forum software package built as a plugin for WordPress, developed by the WordPress Foundation. It is written in PHP and supports MariaDB and MySQL databases, released under the GNU General Public License (GPL)."
+source_url: "https://bbpress.org/"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/bbpress.org.ico"
+markdown: "## Overview\n\nbbPress is an open-source forum software package designed as a plugin for WordPress, allowing users to add discussion forums to a WordPress site.\n\n## Technical Details\n\n- Programming language: PHP\n- Supported databases: MariaDB, MySQL\n- License: GNU General Public License (GPL)\n- Creator: WordPress Foundation\n- Latest release: 7.1.2 (2026-09-22)\n\n## Deployment\n\nSelf-hosted; installed as a WordPress plugin on PHP-capable web servers.\n\n## Pricing\n\nFree and open-source under the GPL license.\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/bbpress)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,8 @@
+name: "Outlook"
+description: "Microsoft's email and calendar management application with integrated task management, meeting scheduling, and AI-powered features via Copilot, offering focused inbox, calendar scheduling assistant, and deep Microsoft 365 ecosystem integration. Built for business email management, scheduling, and asynchronous team coordination across time zones. Provides more structured email organization and deeper enterprise calendar integration than Gmail."
+source_url: "https://www.microsoft.com/outlook"
+category: "Remote Team Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.microsoft.com.ico"
+markdown: "## Overview\n\nOutlook is Microsoft's email and personal information management platform used for asynchronous communication. It combines email, calendar, contacts, and task management capabilities to help remote teams stay organized and productive across time zones.\n\n## Features\n\n- Email with threaded conversations, focused inbox, and categorization\n- Integrated calendar for scheduling and sharing availability\n- Task management with assignment and tracking capabilities\n- Deep integration with Microsoft 365 apps (Word, Excel, Teams, OneDrive)\n- Focused inbox to prioritize important messages\n- Shared mailboxes and calendars for team coordination\n\n## Use Cases\n\n- Professional email communication with internal and external stakeholders\n- Scheduling meetings across time zones\n- Managing team calendars and shared availability\n- Task tracking and project coordination\n\n## Pricing\n\n- Included with Microsoft 365 subscriptions starting at $6.99 per user per month for Business Basic\n- Higher tiers available with additional desktop apps and security features\n"
+updated_at: "2026-12-07 16:53"

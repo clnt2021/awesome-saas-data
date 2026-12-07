@@ -1,0 +1,10 @@
+name: "Exact Software"
+description: "Exact Software is a proprietary ERP vendor offering Exact Online (cloud) and Globe Next for small and medium businesses and enterprises. It covers accounting, finance, inventory, manufacturing, and payroll with paid commercial licensing."
+source_url: "https://www.exact.com/"
+category: "ERP"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.exact.com.ico"
+markdown: "## Overview\n\nExact Software is a proprietary ERP vendor offering Exact Online (cloud) and Globe Next for small and medium businesses and enterprises.\n\n## Products\n\n- Exact Online\n- Globe Next\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/exact-software)\n"
+updated_at: "2026-12-07 16:53"

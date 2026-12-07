@@ -1,0 +1,11 @@
+name: "Wati"
+description: "Wati is a WhatsApp-based shared team inbox and CRM for small and medium businesses. It includes broadcast messaging, chatbots, and Shopify integration. Subscription plans start at a monthly fee."
+source_url: "https://wati.io/"
+category: "WhatsApp Business"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/wati.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://wati.io/>\n\n## Listed in\n\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/wati)\n"
+updated_at: "2026-12-07 16:53"

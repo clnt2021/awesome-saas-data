@@ -1,0 +1,12 @@
+name: "Any.do"
+description: "Any.do is a task and project management platform that combines individual productivity tools with team collaboration features through Any.do Workspace. It offers chat, file sharing, Kanban, calendar, table, and Gantt views, plus simple if/then automation. The free plan covers personal task management; paid Teams plans start at $4.99/user/month (billed annually)."
+source_url: "https://www.any.do/"
+category: "Project Management"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.any.do.ico"
+markdown: "## Overview\n\nAny.do is a task management platform that expanded into team project management with Any.do Workspace, balancing personal productivity with collaborative project features.\n\n## Features\n\n- Any.do Workspace for team project management\n- Chat and file sharing for collaboration\n- View options: Kanban, calendar, table, and Gantt\n- Simple if/then automation\n- My Day daily agenda builder for individual task focus\n- Fewer than 20 native integrations\n- Zapier integration for connecting with thousands of other apps\n- Unlimited project boards and team members (Teams plan)\n\n## Pricing\n\n- **Free plan**: Personal task management and individual features\n- **Teams plan**: From $4.99/user/month (billed annually), includes collaborative workspace, unlimited project boards and team members, plus advanced project management features\n\n## Deployment\n\nCloud-based SaaS (Web, iOS, Android)\n\n## Integrations\n\nFewer than 20 native integrations; Zapier integration connects with thousands of additional tools.\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/anydo)\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/any-do)\n"
+updated_at: "2026-12-07 16:53"

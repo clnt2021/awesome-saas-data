@@ -1,0 +1,11 @@
+name: "Uptimepage"
+description: "Rust-based self-hosted monitoring and public status pages. Auto-opened incidents and IaC via Terraform, REST API and MCP."
+source_url: "https://uptimepage.dev"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/uptimepage.dev.ico"
+markdown: "## Overview\n\nUptimepage is a Rust-based self-hosted monitoring and public status pages solution.\n\n## Features\n\n- Rust-based\n- Self-hosted monitoring\n- Public status pages\n- Auto-opened incidents\n- IaC via Terraform\n- REST API\n- MCP support\n\n## Pricing\n\nFree and open-source.\n\n## Website\n\nhttps://uptimepage.dev\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/uptimepage)\n"
+updated_at: "2026-12-07 16:53"

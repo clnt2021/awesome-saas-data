@@ -1,0 +1,11 @@
+name: "China Telecom CTYun OOS"
+description: "China Telecom CTYun OOS offers S3-compatible object storage with regional endpoints under ctyunapi.cn."
+source_url: "https://www.ctyun.cn"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ctyun.cn.ico"
+markdown: "## Overview\n\nChina Telecom CTYun OOS provides S3-compatible object storage accessible through regional endpoints.\n\n## Endpoint Format\n\noos-<region>.ctyunapi.cn\n\n## Addressing Style\n\nVirtual-hosted (bucket in subdomain).\n\n## Pricing Model\n\nPaid service.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/china-telecom-ctyun-oos)\n"
+updated_at: "2026-12-07 16:53"

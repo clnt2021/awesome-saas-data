@@ -1,0 +1,10 @@
+name: "huggingface.co"
+description: "Build, train, and deploy NLP models for Pytorch, TensorFlow, and JAX. Free up to 30k input characters/mo."
+source_url: "https://huggingface.co/"
+category: "AI Testing Tools"
+tags:
+  - "ai-powered"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nhuggingface.co is a platform for building, training, and deploying NLP models.\n\n## Features\n\n- Build, train, and deploy NLP models\n- Support for PyTorch, TensorFlow, and JAX\n- Free tier: up to 30k input characters per month\n\n## Pricing\n\nFree up to 30k input characters/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/huggingfaceco)\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/hugging-face)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Pinata IPFS"
+description: "IPFS pinning service for uploading and managing files on IPFS. Provides a user interface and IPFS API for platforms, creators, and collectors. 1 GB of storage is free, along with access to the API."
+source_url: "https://pinata.cloud"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/pinata.cloud.ico"
+markdown: "## Overview\n\nPinata is an IPFS pinning service that makes it simple to upload and manage files on IPFS.\n\n## Features\n\n- IPFS file pinning and management\n- User-friendly interface\n- IPFS API access\n- 1 GB of free storage\n\n## Pricing\n\nFree tier includes 1 GB of storage and API access.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/pinata-ipfs)\n"
+updated_at: "2026-12-07 16:53"

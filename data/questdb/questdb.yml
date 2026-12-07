@@ -1,0 +1,9 @@
+name: "QuestDB"
+description: "QuestDB is a high-performance time-series database offering massive ingestion throughput, millisecond queries, and SQL extensions, designed for optimal performance at any hardware scale. It is built for time-series data with high ingest rates. Pricing: open source (Apache-2.0)."
+source_url: "https://questdb.io"
+category: "Managed Databases"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/questdb.io.ico"
+markdown: "## Overview\n\nQuestDB is an open-source time-series database designed for high ingestion throughput and fast SQL queries on time-series data.\n\n## Features\n\n- High-performance time-series database for massive data scale\n- Massive ingestion throughput\n- Millisecond query response times\n- SQL extensions for time-series analytics\n- No external dependencies; zero-config deployment\n\n## Pricing\n\nOpen source under the Apache-2.0 license.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/questdb)\n"
+updated_at: "2026-12-07 16:53"

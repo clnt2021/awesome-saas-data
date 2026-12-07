@@ -1,0 +1,11 @@
+name: "DeFi Intelligence Engine"
+description: "Complete DeFi intelligence across Yield, Liquid Staking, Restaking, RWA, Perpetuals, Gas Optimization and Smart Contract Security. Risk-adjusted single recommendations with reasoning — 97% fewer tokens than raw data. 18 tools including gas window prediction, GoPlus contract scoring, APY alerts, and A2A Agent Card."
+source_url: "https://defi-yield-engine-production.up.railway.app/mcp"
+category: "Agentic Payments"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/defi-yield-engine-production.up.railway.app.ico"
+markdown: "## Overview\n\nDeFi Intelligence Engine provides complete DeFi intelligence across Yield, Liquid Staking, Restaking, RWA, Perpetuals, Gas Optimization and Smart Contract Security.\n\n## Features\n\n- Risk-adjusted single recommendations with reasoning\n- 97% fewer tokens than raw data\n- 18 tools including gas window prediction, GoPlus contract scoring, APY alerts\n- A2A Agent Card\n- MCP streamable-http\n- x402 native\n\n## Pricing\n\n0.05 USDC per call on Base mainnet.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/defi-intelligence-engine)\n"
+updated_at: "2026-12-07 16:53"

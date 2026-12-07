@@ -1,0 +1,11 @@
+name: "nOps"
+description: "AWS cost optimization platform focused on commitment automation, anomaly detection, and cost allocation. Helps FinOps teams reduce waste and manage Savings Plans. Offers free and paid tiers."
+source_url: "https://www.nops.io/"
+category: "FinOps"
+tags:
+  - "freemium"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nops.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.nops.io/>\n\n## Listed in\n\n- [Awesome FinOps](https://finops.ever.works/item/nops)\n"
+updated_at: "2026-12-07 16:53"

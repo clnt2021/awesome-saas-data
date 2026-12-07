@@ -1,0 +1,10 @@
+name: "Lune"
+description: "Carbon emissions API for businesses to calculate and offset the carbon footprint of transactions, flights, and shipping. Provides developer tools and emission factor data. Paid API."
+source_url: "https://lune.co/"
+category: "Carbon Accounting"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/lune.co.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://lune.co/>\n\n## Listed in\n\n- [Awesome Carbon Accounting](https://carbon-accounting.ever.works/item/lune)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "RealUptime Errors"
+description: "RealUptime Errors provides error tracking that works with Sentry SDKs. Free for 10,000 events a month with 14-day retention; past the cap, events are refused and counted, never billed. It is a freemium, cloud-hosted error tracking service."
+source_url: "https://realuptime.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/realuptime.com.ico"
+markdown: "## Overview\n\nRealUptime Errors provides error tracking compatible with Sentry SDKs.\n\n## Features\n\n- Error tracking\n- Sentry SDK compatible\n- Free for 10,000 events/month with 14-day retention\n- Events refused and counted past cap, never billed\n\n## Pricing\n\nFreemium. Free tier includes 10,000 events/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/realuptime-errors)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/realuptime)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Sanctions Screening"
+description: "Screen a person, company, or crypto wallet address against the OFAC SDN list (US Treasury) and the UN Security Council Consolidated List in one call: matches with source list, sanction programs, alias matched, and match type (exact/token/address), plus list-freshness metadata. Covers 20k+ sanctioned entities and 400+ sanctioned wallet addresses across chains (ETH, BTC, TRX, XMR...). $0.02 USDC on Base via Coinbase CDP facilitator."
+source_url: "https://sanctions-screening.xplowdiaka.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/sanctions-screening.xplowdiaka.workers.dev.ico"
+markdown: "## Overview\n\nSanctions Screening screens people, companies, and crypto wallet addresses against sanctions lists.\n\n## Features\n\n- Screen against OFAC SDN list (US Treasury) and UN Security Council Consolidated List\n- Matches with source list, sanction programs, alias matched, and match type (exact/token/address)\n- List-freshness metadata\n- Covers 20k+ sanctioned entities and 400+ sanctioned wallet addresses across chains (ETH, BTC, TRX, XMR...)\n- Data: US Treasury + UN (public government data)\n\n## Pricing\n\n- $0.02 USDC on Base via Coinbase CDP facilitator\n- No API key, no account\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/sanctions-screening)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "evalship"
+description: "evalship tests, monitors, and optimizes every AI call a product makes, notifying the team when a call fails. It offers a free tier for one private repository (two users, 5,000 events/month, 30 days of history) and is free for public repositories."
+source_url: "https://evalship.com/"
+category: "AI Testing Tools"
+tags:
+  - "ai-powered"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/evalship.com.ico"
+markdown: "## Overview\n\nevalship is an AI testing and observability platform that tests, monitors, and optimizes every AI call a product makes, alerting teams when a call fails.\n\n## Features\n\n- Tests, monitors, and optimizes AI calls made by a product\n- Notifies when an AI call fails\n- Free for one private repository with up to 2 users\n- 5,000 events per month on the free private-repo tier\n- 30 days of history on the free private-repo tier\n- Free for public repositories\n\n## Pricing\n\nFreemium. Free for one private repository (2 users, 5,000 events/month, 30 days history) and free for public repositories. Paid plans available for higher usage.\n\n## Deployment\n\nCloud-hosted.\n\n## Integrations\n\nIntegrates with product AI call instrumentation to monitor LLM and AI agent calls.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/evalship)\n"
+updated_at: "2026-12-07 16:53"

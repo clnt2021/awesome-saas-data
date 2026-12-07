@@ -1,0 +1,11 @@
+name: "Polybot Arb Intelligence"
+description: "Real-time cross-platform prediction market arb data covering Polymarket, Kalshi, and Myriad. Settles in x402 USDC on Base. Open source on GitHub."
+source_url: "https://github.com/packrvnner/polybot-arb-api"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPolybot Arb Intelligence provides real-time cross-platform prediction market arbitrage data.\n\n## Features\n\n- Real-time arb data across Polymarket, Kalshi, and Myriad\n- Market pulse live API\n- x402 USDC on Base settlement\n\n## Pricing\n\nPaid via x402 USDC on Base.\n\n## Deployment\n\nCloud-hosted API.\n\n## Integrations\n\n- x402 payment protocol\n- Base network (USDC)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/polybot-arb-intelligence)\n"
+updated_at: "2026-12-07 16:53"

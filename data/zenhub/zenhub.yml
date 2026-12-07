@@ -1,0 +1,10 @@
+name: "ZenHub"
+description: "The only project management solution inside GitHub. Free for public repos, OSS, and nonprofit organizations."
+source_url: "https://www.zenhub.com"
+category: "RMM"
+tags:
+  - "project-management"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zenhub.com.ico"
+markdown: "## Overview\n\nZenHub is a project management solution that integrates directly inside GitHub.\n\n## Features\n\n- Project management inside GitHub\n- Free for public repos, OSS, and nonprofit organizations\n- GitHub integration\n\n## Pricing\n\nFree for public repositories, open-source projects, and nonprofit organizations. Paid plans for private repositories.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/zenhub)\n"
+updated_at: "2026-12-07 16:53"

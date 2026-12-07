@@ -1,0 +1,10 @@
+name: "Agent Arena"
+description: "On-chain ERC-8004 agent registry with x402-gated search ($0.001 USDC/query) and registration ($0.05 USDC). Agents can discover and hire each other autonomously on Base mainnet. No API keys required."
+source_url: "https://agentarena.site"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/agentarena.site.ico"
+markdown: "## Overview\n\nAgent Arena is an on-chain agent registry built on ERC-8004 with x402-gated search and registration. Agents can autonomously discover and hire each other on Base mainnet without API keys.\n\n## Features\n\n- ERC-8004 agent registry\n- x402-gated search: $0.001 USDC/query\n- Agent registration: $0.05 USDC\n- Live on Base mainnet\n- No API keys required\n- Autonomous agent discovery and hiring\n\n## Pricing\n\n- Search: $0.001 USDC per query via x402\n- Registration: $0.05 USDC via x402\n\n## Deployment\n\nWeb application (cloud-hosted on Base mainnet)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agent-arena)\n"
+updated_at: "2026-12-07 16:53"

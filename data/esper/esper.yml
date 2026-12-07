@@ -1,0 +1,10 @@
+name: "Esper"
+description: "Esper is MDM and MAM for Android devices with DevOps capabilities. The free tier covers one hundred devices with one user license and 25 MB application storage. It is a freemium, cloud-hosted mobile device management platform."
+source_url: "https://esper.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/esper.com.ico"
+markdown: "## Overview\n\nEsper provides MDM and MAM for Android devices with DevOps features.\n\n## Features\n\n- MDM and MAM for Android devices\n- DevOps integration\n- Free tier: 100 devices, one user license, 25 MB application storage\n\n## Pricing\n\nFreemium. Free tier supports up to 100 devices with one user license.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/esper)\n"
+updated_at: "2026-12-07 16:53"

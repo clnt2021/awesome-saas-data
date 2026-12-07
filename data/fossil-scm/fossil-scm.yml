@@ -1,0 +1,10 @@
+name: "Fossil SCM"
+description: "Fossil SCM is a lightweight, self-hosting web-based distributed software configuration management system with bug tracking, wiki, and project management capabilities. It is distributed as a single executable for multiple platforms."
+source_url: "https://www.fossil-scm.org/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.fossil-scm.org.ico"
+markdown: "## Overview\n\nFossil SCM is a simple, high-reliability, distributed free and open-source software configuration management system with integrated bug tracking, wiki, and project management features.\n\n## Features\n\n- Distributed version control\n- Bug and issue tracking\n- Integrated wiki\n- Project management\n- Self-hosting web interface\n- Single executable distribution\n\n## Pricing\n\nFree and open-source under the BSD 2-Clause License.\n\n## Repository\n\nhttps://www.fossil-scm.org/index.html/doc/trunk/www/index.wiki\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/fossil-scm)\n"
+updated_at: "2026-12-07 16:53"

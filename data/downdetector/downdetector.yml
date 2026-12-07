@@ -1,0 +1,10 @@
+name: "DownDetector"
+description: "DownDetector is a simple service that tells you whether a website is down, featuring real-time monitoring, user reports, a wide range of services, and geographical insights. Pricing model: freemium. Deployment: cloud."
+source_url: "https://downdetector.com/"
+category: "Uptime Monitoring"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/downdetector.com.ico"
+markdown: "## Overview\n\nDownDetector is a service that reports whether websites and online services are down based on real-time monitoring and user reports.\n\n## Features\n\n- Real-time Monitoring\n- User Reports\n- Wide Range of Services\n- Geographical Insights\n\n## Pricing\n\n- Freemium\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/downdetector)\n"
+updated_at: "2026-12-07 16:53"

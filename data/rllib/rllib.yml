@@ -1,0 +1,9 @@
+name: "RLlib"
+description: "Scalable reinforcement learning library, providing distributed RL training and serving capabilities for production AI systems."
+source_url: "https://docs.ray.io/en/latest/rllib/index.html"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.ray.io.ico"
+markdown: "## Overview\n\nRLlib is a scalable reinforcement learning library, providing distributed RL training and serving capabilities for production AI systems.\n\n## Features\n\n- Scalable RL training\n- Distributed RL\n- Production serving capabilities\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/rllib)\n"
+updated_at: "2026-12-07 16:53"

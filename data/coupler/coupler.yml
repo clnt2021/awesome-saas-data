@@ -1,0 +1,10 @@
+name: "Coupler"
+description: "Data integration tool that syncs between apps. It can create live dashboards and reports, transform and manipulate values, and collect and back up insights. The free plan is limited to one user, data connection, data source, and data destination. Also requires manual data refresh."
+source_url: "https://coupler.io/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/coupler.io.ico"
+markdown: "## Overview\n\nCoupler is a data integration tool that syncs between apps.\n\n## Features\n\n- Sync data between apps\n- Create live dashboards and reports\n- Transform and manipulate values\n- Collect and back up insights\n- Free plan: one user, one data connection, one data source, one data destination\n- Manual data refresh required\n\n## Pricing\n\nFree plan limited to one user, data connection, data source, and data destination.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/coupler)\n"
+updated_at: "2026-12-07 16:53"

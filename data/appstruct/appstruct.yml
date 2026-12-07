@@ -1,0 +1,11 @@
+name: "AppStruct"
+description: "Visual no-code app builder with reusable components, workflows, built-in tables, Supabase and HTTP API connections, and web publishing. Pricing: freemium with paid plans."
+source_url: "https://appstruct.ai/app-builder"
+category: "Internal Tools"
+tags:
+  - "no-code"
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/appstruct.ai.ico"
+markdown: "## Overview\n\nAppStruct is a visual no-code app builder with reusable components, workflows, built-in tables, Supabase and HTTP API connections, and web publishing.\n\n## Key Features\n\n- Visual no-code app builder\n- Reusable components\n- Workflows\n- Built-in tables\n- Supabase and HTTP API connections\n- Web publishing\n\n## Pricing\n\nFreemium model with paid plans.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/appstruct)\n"
+updated_at: "2026-12-07 16:53"

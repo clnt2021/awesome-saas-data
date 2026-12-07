@@ -1,0 +1,11 @@
+name: "rclone serve S3"
+description: "rclone serve S3 is a feature of rclone that serves any of its remotes over the S3 protocol, turning anything rclone supports into a temporary S3 endpoint. It is handy for bridging an odd backend to S3 tools for a one-off transfer. It is self-hosted and exposes S3 on port 8080 with path-style addressing."
+source_url: "https://rclone.org/"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/rclone.org.ico"
+markdown: "## Overview\n\nrclone serve S3 is a feature of rclone that serves any of its remotes over the S3 protocol, turning anything rclone supports into a temporary S3 endpoint. It is handy for bridging an odd backend to S3 tools for a one-off transfer.\n\n## Features\n\n- Serves any rclone remote over the S3 protocol\n- Turns any rclone-supported backend into a temporary S3 endpoint\n- Useful for one-off transfers between odd backends and S3 tools\n- Self-hosted deployment\n\n## Deployment\n\nSelf-hosted. Endpoint format: `http://<host>:8080`. Addressing: path-style.\n\n## License\n\nOpen source (MIT).\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/rclone-serve-s3)\n"
+updated_at: "2026-12-07 16:53"

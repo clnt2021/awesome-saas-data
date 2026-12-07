@@ -1,0 +1,10 @@
+name: "Country-State-City Microservice API"
+description: "API and Microservice to provides a wide range of information including countries, regions, provinces, cities, postal codes, and much more. The free tier includes up to 100 requests per day."
+source_url: "https://countrystatecity.in/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/countrystatecity.in.ico"
+markdown: "## Overview\n\nCountry-State-City Microservice API provides geographic information.\n\n## Features\n\n- Information on countries, regions, provinces, cities, postal codes\n- Free tier: up to 100 requests per day\n\n## Pricing\n\nFree tier includes up to 100 requests per day.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/country-state-city-microservice-api)\n"
+updated_at: "2026-12-07 16:53"

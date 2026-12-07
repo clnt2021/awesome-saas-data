@@ -1,0 +1,10 @@
+name: "Sage Intacct"
+description: "Sage Intacct is a cloud-based financial management solution that handles core financial operations including multi-currency support and donor entries. It supports recurring gifting programs for nonprofits and enables detailed financial reporting across teams."
+source_url: "https://www.sage.com/intacct"
+category: "Nonprofit Software"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sage.com.ico"
+markdown: "## Overview\n\nSage Intacct is a cloud financial management solution designed for nonprofits and other organizations. It handles core financial operations by supporting multiple currencies and donor entries simultaneously.\n\n## Features\n\n- Core financial operations\n- Multi-currency support\n- Donor entry management\n- Recurring gifting program\n- Inventory Management\n- Budgeting And Planning\n- Multi Entity\n- Fixed Assets\n- Audit Trail\n- Project Accounting\n- Customer Management\n- Revenue Recognition\n\n## Pricing\n\nPaid solution. License costs vary based on organization size and requirements.\n\n## Deployment\n\nCloud-based deployment.\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/sage-intacct)\n"
+updated_at: "2026-12-07 16:53"

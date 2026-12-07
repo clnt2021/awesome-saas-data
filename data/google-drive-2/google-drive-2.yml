@@ -1,0 +1,9 @@
+name: "Google Drive"
+description: "Google Drive provides cloud storage with 15GB free, real-time document collaboration via Google Docs/Sheets/Slides, shared drives, and advanced search capabilities. It is essential for teams using Google Workspace for collaborative document creation and project-based file management. Compared to Dropbox, it offers better built-in document editing but fewer third-party integrations for file management."
+source_url: "https://workspace.google.com/intl/ru/products/drive/"
+category: "Remote Team Tools"
+tags:
+  - "collaboration"
+icon_url: "https://icons.duckduckgo.com/ip3/workspace.google.com.ico"
+markdown: "## Overview\n\nGoogle Drive offers a generous 15gb of free storage for personal use. The web interface is simple and intuitive, which makes it easy even for the least tech-savvy users to store, access, and share files. The platform removes productivity bottlenecks by allowing remote teams to share files easily with one another and collaborate on documents, spreadsheets, and presentations. It's especially a must-have for the remote teams who produce content or share calendars.\n"
+updated_at: "2026-12-07 16:53"

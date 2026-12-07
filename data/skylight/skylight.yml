@@ -1,0 +1,10 @@
+name: "Skylight"
+description: "Skylight is free for first 100,000 requests (Rails only). It is a freemium, cloud-hosted APM service for Rails."
+source_url: "https://skylight.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/skylight.io.ico"
+markdown: "## Overview\n\nSkylight is an APM for Rails applications.\n\n## Features\n\n- Rails APM\n- Free for first 100,000 requests\n\n## Pricing\n\nFreemium. Free for first 100,000 requests.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/skylight)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/skylight)\n"
+updated_at: "2026-12-07 16:53"

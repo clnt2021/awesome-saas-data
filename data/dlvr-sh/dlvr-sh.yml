@@ -1,0 +1,10 @@
+name: "dlvr.sh"
+description: "Temporary file delivery service for agents and automation. The free tier includes 10 deliveries every 24 hours with API, MCP, and CLI access."
+source_url: "https://dlvr.sh"
+category: "Object Storage"
+tags:
+  - "automation"
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/dlvr.sh.ico"
+markdown: "## Overview\n\ndlvr.sh provides temporary file delivery for agents and automation.\n\n## Features\n\n- Temporary file delivery\n- API access\n- MCP access\n- CLI access\n\n## Pricing\n\nFree tier includes 10 deliveries every 24 hours.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/dlvrsh)\n"
+updated_at: "2026-12-07 16:53"

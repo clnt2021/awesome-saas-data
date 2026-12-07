@@ -1,0 +1,13 @@
+name: "melis.ai x402 Tools"
+description: "23 audit-verified pay-per-call utility endpoints for AI agents, settling in USDC on Base via Coinbase CDP Facilitator. Covers web scraping, HTML-to-markdown token reduction, cached fetch, structured HTML extraction, format conversion, notifications, JSON Schema validation, prompt-injection screening, URL safety, embeddings + memory, image moderation, wallet trust scoring, response auditing, and multi-agent orchestration. No API keys or signup required."
+source_url: "https://agents.melis.ai"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/agents.melis.ai.ico"
+markdown: "## Overview\n\nmelis.ai x402 Tools provides 23 audit-verified pay-per-call utility endpoints for AI agents, settling in USDC on Base via Coinbase CDP Facilitator.\n\n## Features\n\n- Web scraping (ScrapePay, $0.01, Playwright + robots.txt-aware)\n- HTML-to-markdown token reduction (MarkdownOpt, $0.005)\n- Cached fetch (CacheServe, $0.001)\n- Structured HTML extraction (StructExtract, $0.002)\n- Format conversion: DocConvert-Text ($0.001), DocConvert-PDF ($0.005)\n- Notifications: NotifyRelay/email ($0.005), /notify Telegram ($0.002), /webhook ($0.001 HMAC-signed, SSRF-protected)\n- JSON Schema validation (SchemaGate, $0.001)\n- Prompt-injection screening: PromptGuard ($0.002), MemScrub ($0.001)\n- URL safety: LinkRisk ($0.005 lightweight), LinkSafe ($0.01 Playwright+VirusTotal)\n- Embeddings + memory: EmbedPay ($0.00005/1k tok), MemoryServe/write ($0.001), /query ($0.001)\n- Image moderation (ImageGuard, $0.002)\n- Wallet trust scoring (KYA Oracle, $0.005)\n- Response auditing (xAudit, $0.002)\n- Multi-agent orchestration: IntentFlow ($0.001), LoopWall/issue ($0.001), /hop ($0.0005)\n- No API keys, no signup\n- MCP Server available\n\n## Pricing\n\n- $0.00005–$0.01 USDC per call depending on endpoint\n\n## Deployment\n\nCloud-hosted on Base mainnet via x402 payment rail. Production fleet at *.melis.ai.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/melisai-x402-tools)\n"
+updated_at: "2026-12-07 16:53"

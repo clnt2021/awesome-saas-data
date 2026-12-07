@@ -1,0 +1,11 @@
+name: "APITemplate.io"
+description: "Auto-generate images and PDF documents with a simple API or automation tools like Zapier & Airtable. No CSS/HTML is required. The free plan comes with 50 images/month and three templates."
+source_url: "https://apitemplate.io/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "pdf"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/apitemplate.io.ico"
+markdown: "## Overview\n\nAPITemplate.io auto-generates images and PDF documents via API.\n\n## Features\n\n- Auto-generate images and PDF documents\n- Simple API or automation tools (Zapier, Airtable)\n- No CSS/HTML required\n- Free plan: 50 images/month and three templates\n\n## Pricing\n\nFree plan comes with 50 images/month and three templates.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/apitemplateio)\n"
+updated_at: "2026-12-07 16:53"

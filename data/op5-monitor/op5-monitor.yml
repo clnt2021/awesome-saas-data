@@ -1,0 +1,10 @@
+name: "op5 Monitor"
+description: "op5 Monitor is a network and infrastructure monitoring platform written in C and PHP. It offers auto-discovery, SNMP, syslog, plugins, trending, trend prediction, triggers, a web app, distributed monitoring, and inventory under a limited free / commercial license model."
+source_url: "https://www.op5.com"
+category: "Uptime Monitoring"
+tags:
+  - "commercial"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.op5.com.ico"
+markdown: "## Overview\n\nop5 Monitor is a monitoring solution for IT infrastructure that provides availability and performance monitoring with alerting and reporting. It is written in C and PHP.\n\n## Features\n\n- Auto-discovery of hosts and network devices\n- Agentless monitoring\n- SNMP, Syslog, and plugin support\n- Trending and trend prediction\n- Threshold triggers and alerts\n- Web application\n- Distributed monitoring and inventory\n- Access control and IPv6 support\n- Network maps\n\n## Pricing\n\nLimited free edition available; commercial licensing for full features.\n\n## Platform\n\nFlat file, SQL data storage\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/op5-monitor)\n"
+updated_at: "2026-12-07 16:53"

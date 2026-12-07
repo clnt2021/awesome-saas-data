@@ -1,0 +1,11 @@
+name: "Surfer"
+description: "Content optimization platform that analyzes SERPs and provides data-driven recommendations for AI-friendly content. Used by content marketers and SEOs. Freemium with paid plans."
+source_url: "https://surfer.ai/"
+category: "GEO Tools"
+tags:
+  - "freemium"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/surfer.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://surfer.ai/>\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/surfer)\n"
+updated_at: "2026-12-07 16:53"

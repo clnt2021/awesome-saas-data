@@ -1,0 +1,9 @@
+name: "AIluminate"
+description: "A benchmark for AI safety by MLCommons."
+source_url: "https://mlcommons.org/ailuminate/"
+category: "AI Governance"
+tags:
+  - "benchmark"
+icon_url: "https://icons.duckduckgo.com/ip3/mlcommons.org.ico"
+markdown: "## Overview\n\nAIluminate is a benchmark for AI safety by MLCommons. Part of the LLM Evaluations and Benchmarks section.\n\n## Category\n\nLLM Evaluations and Benchmarks\n\n## Website\n\nhttps://mlcommons.org/ailuminate/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ailuminate)\n"
+updated_at: "2026-12-07 16:53"

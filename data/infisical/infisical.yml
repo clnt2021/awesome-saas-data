@@ -1,0 +1,13 @@
+name: "Infisical"
+description: "Infisical is an open-source secrets management platform with a cloud-hosted free tier and self-hosted option. It manages API keys, certificates, and environment variables with Git-like versioning. Designed for developers and DevOps teams."
+source_url: "https://infisical.com/"
+category: "Secrets Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/infisical.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://infisical.com/>\n- Repository: <https://github.com/Infisical/infisical>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome Secrets Management](https://secrets-management.ever.works/item/infisical)\n"
+updated_at: "2026-12-07 16:53"

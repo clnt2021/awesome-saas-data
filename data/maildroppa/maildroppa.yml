@@ -1,0 +1,10 @@
+name: "Maildroppa"
+description: "Maildroppa offers up to 100 subscribers and unlimited emails as well as automations for free."
+source_url: "https://maildroppa.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/maildroppa.com.ico"
+markdown: "## Overview\n\nMaildroppa is a newsletter and email marketing service.\n\n## Key Features\n\n- Up to 100 subscribers free\n- Unlimited emails\n- Automations included\n\n## Pricing\n\nFree tier (100 subscribers, unlimited emails). Paid plans for more.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/maildroppa)\n"
+updated_at: "2026-12-07 16:53"

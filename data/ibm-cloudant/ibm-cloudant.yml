@@ -1,0 +1,11 @@
+name: "IBM Cloudant"
+description: "IBM Cloudant is a fully managed NoSQL database service offered by IBM Cloud with a free tier that includes 1GB of data storage. It is based on Apache CouchDB and is part of IBM Cloud's free tier offerings."
+source_url: "https://www.ibm.com/cloud/cloudant"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ibm.com.ico"
+markdown: "## Overview\n\nIBM Cloudant is a fully managed NoSQL database service provided by IBM Cloud. It is based on Apache CouchDB and offers a free tier with 1GB of data storage.\n\n## Features\n\n- Fully managed NoSQL database\n- Based on Apache CouchDB\n- 1GB data storage on free tier\n- Part of IBM Cloud\n\n## Pricing\n\nFreemium model. Free tier includes 1GB of data storage. Paid tiers available beyond free tier limits.\n\n## Deployment\n\nCloud (IBM Cloud)\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/ibm-cloudant)\n"
+updated_at: "2026-12-07 16:53"

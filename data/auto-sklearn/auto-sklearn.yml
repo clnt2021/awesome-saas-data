@@ -1,0 +1,10 @@
+name: "Auto-Sklearn"
+description: "An automated machine learning toolkit that automates the selection and hyperparameter tuning of scikit-learn models using Bayesian optimization and meta-learning."
+source_url: "https://github.com/automl/auto-sklearn"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAuto-Sklearn is an automated machine learning toolkit that automates model selection and hyperparameter tuning for scikit-learn models.\n\n## Features\n\n- Automated model selection\n- Hyperparameter tuning\n- Bayesian optimization\n- Meta-learning\n- scikit-learn integration\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/auto-sklearn-automl)\n"
+updated_at: "2026-12-07 16:53"

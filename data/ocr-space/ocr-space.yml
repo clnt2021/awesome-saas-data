@@ -1,0 +1,11 @@
+name: "OCR.Space"
+description: "An OCR API parses image and pdf files that return the text results in JSON format. 25,000 requests per month are free and a 1MB file size limit."
+source_url: "https://ocr.space/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "pdf"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/ocr.space.ico"
+markdown: "## Overview\n\nOCR.Space is an OCR API that parses image and PDF files.\n\n## Features\n\n- OCR API for images and PDFs\n- Returns text results in JSON\n- 25,000 requests per month free\n- 1MB file size limit\n\n## Pricing\n\n25,000 requests per month are free.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/ocrspace)\n"
+updated_at: "2026-12-07 16:53"

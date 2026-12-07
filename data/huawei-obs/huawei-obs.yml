@@ -1,0 +1,10 @@
+name: "Huawei OBS"
+description: "Huawei Object Storage Service (OBS) is a scalable, secure object storage service for storing unlimited amounts of unstructured data. It offers high reliability, lifecycle management, object lock, event notifications, and static website hosting with seamless integration into Huawei Cloud services."
+source_url: "https://www.huaweicloud.com/product/obs.html"
+category: "Object Storage"
+tags:
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.huaweicloud.com.ico"
+markdown: "## Overview\n\nHuawei OBS (Object Storage Service) is a versatile cloud object storage service that allows users to store unlimited amounts of unstructured data securely and efficiently.\n\n## Key Features\n\n- Multipart Upload\n- Logging And Monitoring\n- Data Encryption\n- Lifecycle Management\n- Event Notifications\n- Object Lock\n- Static Website Hosting\n- Scalability\n\n## Deployment\n\nHuawei OBS is a cloud service provided by Huawei Cloud.\n\n## Pricing\n\nPricing information is not publicly listed; contact Huawei Cloud for details.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/huawei-obs)\n"
+updated_at: "2026-12-07 16:53"

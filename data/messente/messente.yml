@@ -1,0 +1,10 @@
+name: "Messente"
+description: "Messente is a global messaging API provider supporting SMS, MMS, and WhatsApp messaging across 197 countries. It offers message templates, scheduled message delivery, and GDPR compliance with custom pricing for enterprise customers. Suitable for companies seeking a reliable global messaging solution with strong customer support."
+source_url: "https://messente.com/"
+category: "SMS APIs"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/messente.com.ico"
+markdown: "## Overview\n\nMessente is a global messaging API provider that supports SMS, MMS, and WhatsApp messaging across 197 countries.\n\n## Key Features\n\n- Message templates for transactional updates, promotional messages, and alerts\n- Schedule messages for future delivery based on specific triggers or events\n- GDPR compliance\n- Global coverage in 197 countries\n\n## Pricing\n\n- Starts at 0.01 EUR (approx. 0.011 USD) per message\n- Custom pricing available by contacting their sales team\n\n## Pros\n\n- Easy to integrate\n- Solid customer support\n- User-friendly interface\n\n## Cons\n\n- Expensive for bulk messages\n- Possible delays in sending SMS due to network partner reliability\n\n## Reviews and Ratings\n\n- G2: 5 stars (2 reviews)\n\n## Suitable For\n\nCompanies seeking a reliable global messaging solution with strong customer support.\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/messente)\n"
+updated_at: "2026-12-07 16:53"

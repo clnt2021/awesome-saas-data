@@ -1,0 +1,11 @@
+name: "Replex"
+description: "Commercial FinOps platform for cloud cost management and visibility across cloud providers."
+source_url: "https://www.replex.io/technology"
+category: "FinOps"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.replex.io.ico"
+markdown: "## Overview\n\nReplex is a commercial FinOps platform for cloud cost management.\n\n## Features\n\n- Cloud cost management across providers\n- FinOps visibility and reporting\n\n## Pricing\n\nPaid commercial product.\n\n## Listed in\n\n- [Awesome FinOps](https://finops.ever.works/item/replex)\n"
+updated_at: "2026-12-07 16:53"

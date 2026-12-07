@@ -1,0 +1,12 @@
+name: "n0brains"
+description: "Crypto intelligence with a live, auditable per-signal-type win-rate at /proof (forward returns vs BTC, 95% CI; underperforming types demoted in the open). 6 pay-per-call x402 endpoints on Base at $0.005/signal USDC, no account required: signals, rotation, correlation, DEX liquidation map, S/R levels, and macro. Also hosts an MCP server (23 tools) and pip-installable n0brains-cli."
+source_url: "https://n0brains.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/n0brains.com.ico"
+markdown: "## Overview\n\nn0brains provides crypto intelligence with auditable per-signal-type win-rates, accessible via 6 pay-per-call x402 endpoints on Base.\n\n## Features\n\n- Live auditable per-signal-type win-rate at /proof\n- Forward returns vs BTC with 95% CI\n- Underperforming signal types demoted in the open\n- 6 pay-per-call x402 endpoints on Base:\n  - Signals\n  - Rotation\n  - Correlation\n  - DEX liquidation map\n  - S/R levels\n  - Macro\n- $0.005/signal USDC\n- No account required\n- MCP server with 23 tools\n- pip install n0brains-cli\n- x402 discovery at api.n0brains.com/.well-known/x402.json\n\n## Pricing\n\n- $0.005 per signal USDC on Base\n\n## Deployment\n\nCloud-hosted on Base mainnet via x402 payment rail.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/n0brains)\n"
+updated_at: "2026-12-07 16:53"

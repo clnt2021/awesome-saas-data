@@ -1,0 +1,9 @@
+name: "repsy.io"
+description: "1 GB free private/public Maven Repository."
+source_url: "https://repsy.io/"
+category: "AI Testing Tools"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/repsy.io.ico"
+markdown: "## Overview\n\nrepsy.io provides Maven repository hosting.\n\n## Features\n\n- 1 GB free private/public Maven Repository\n\n## Pricing\n\nFree tier: 1 GB private/public Maven Repository.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/repsyio)\n"
+updated_at: "2026-12-07 16:53"

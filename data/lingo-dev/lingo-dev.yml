@@ -1,0 +1,11 @@
+name: "Lingo.dev"
+description: "Lingo.dev is an open-source AI-powered CLI for web and mobile localization. You can bring your own LLM, or use 10,000 free words every month via Lingo.dev-managed localization engine. It is open-source and cloud-hosted."
+source_url: "https://lingo.dev"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "ai-powered"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/lingo.dev.ico"
+markdown: "## Overview\n\nLingo.dev is an open-source AI-powered CLI for web and mobile localization.\n\n## Features\n\n- AI-powered CLI for localization\n- Bring your own LLM or use Lingo.dev-managed engine\n- 10,000 free words every month via managed engine\n\n## Pricing\n\nOpen-source; 10,000 free words/month via managed localization engine.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/lingodev)\n"
+updated_at: "2026-12-07 16:53"

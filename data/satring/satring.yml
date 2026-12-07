@@ -1,0 +1,11 @@
+name: "Satring"
+description: "Curated L402 + x402 API directory with human ratings, health monitoring, and MCP server for AI agent discovery. Dual-protocol support for Lightning and USDC on Base. Open source on GitHub with MCP server available on PyPI."
+source_url: "https://satring.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/satring.com.ico"
+markdown: "## Overview\n\nSatring is a curated API directory supporting both L402 (Lightning) and x402 (USDC on Base) protocols. It features human ratings, health monitoring, and an MCP server for AI agent discovery of paid APIs.\n\n## Features\n\n- Curated L402 + x402 API directory\n- Human ratings and health monitoring\n- MCP server for AI agent discovery\n- Dual-protocol support: Lightning + USDC on Base\n- Open source on GitHub\n- MCP server available on PyPI (satring-mcp)\n\n## Pricing\n\n- Free browse and discovery\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted at satring.com\n\n## Integrations\n\n- x402 payment protocol\n- L402 (Lightning) protocol\n- Base mainnet USDC\n- MCP server\n- PyPI package\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/satring)\n"
+updated_at: "2026-12-07 16:53"

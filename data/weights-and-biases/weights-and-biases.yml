@@ -1,0 +1,12 @@
+name: "Weights & Biases"
+description: "MLOps platform for experiment tracking, model registry, and performance monitoring for GPU training runs, providing tools to track, visualize, and optimize machine learning experiments."
+source_url: "https://wandb.ai/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "api"
+  - "enterprise"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/wandb.ai.ico"
+markdown: "## Overview\n\nWeights & Biases is an MLOps platform for experiment tracking, model registry, and performance monitoring for GPU training runs.\n\n## Features\n\n- Experiment tracking for ML training\n- Model registry and versioning\n- Performance monitoring and visualization\n- GPU training run tracking\n- Hyperparameter optimization\n- Collaboration tools for ML teams\n\n## Pricing\n\nPaid. Free tier available for individuals; team and enterprise plans with usage-based pricing.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/weights-biases)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "The Network Tools"
+description: "The Network Tools provides automated domain and network infrastructure monitoring: scheduled DNS health, SSL certificate expiry, and email security (SPF/DKIM/DMARC) checks with public API and MCP server. Free tier includes 3 monitored domains, webhooks, and 100 req/min API. It is a freemium, cloud-hosted network monitoring service."
+source_url: "https://thenettools.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/thenettools.com.ico"
+markdown: "## Overview\n\nThe Network Tools provides automated domain and network infrastructure monitoring.\n\n## Features\n\n- DNS health, SSL expiry, email security checks\n- Public API and MCP server\n- Free tier: 3 monitored domains, webhooks, 100 req/min API\n\n## Pricing\n\nFreemium. Free tier includes 3 monitored domains.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/the-network-tools)\n"
+updated_at: "2026-12-07 16:53"

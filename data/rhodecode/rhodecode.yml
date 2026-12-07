@@ -1,0 +1,11 @@
+name: "RhodeCode"
+description: "A platform to unify and simplify repository management for Git, Subversion, and Mercurial. Provides code review, pull requests, and access control with a focus on enterprise-grade security. Licensed under AGPL-3.0."
+source_url: "https://rhodecode.com/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "git"
+icon_url: "https://icons.duckduckgo.com/ip3/rhodecode.com.ico"
+markdown: "## Overview\n\nRhodeCode is a platform to unify and simplify repository management for Git, Subversion, and Mercurial.\n\n## Features\n\n- Git, Subversion, and Mercurial support\n- Code review\n- Pull requests\n- Access control\n- Repository management\n- Enterprise-grade security\n\n## License\n\nAGPL-3.0\n\n## Deployment\n\nSelf-hosted, Python\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/rhodecode)\n"
+updated_at: "2026-12-07 16:53"

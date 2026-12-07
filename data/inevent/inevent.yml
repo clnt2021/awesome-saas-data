@@ -1,0 +1,10 @@
+name: "InEvent"
+description: "Event management platform prioritizing attendee experience with travel and booking management for guests and an AI-powered facial recognition tool that helps find attendees' photos automatically across all event images."
+source_url: "https://inevent.com/"
+category: "Event Management"
+tags:
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/inevent.com.ico"
+markdown: "## Overview\n\nInEvent is an event management platform focused on prioritizing the attendee experience. The platform provides travel and booking management for guests, along with AI-powered photo recognition capabilities for event imagery.\n\n## Features\n\n- Travel and booking management for guests\n- AI-powered facial recognition tool to find attendees' photos across event images\n- Attendee experience prioritization\n- Event management tools\n\n## Pricing\n\nPricing not specified on the source page.\n\n## Deployment\n\nCloud-based\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/inevent)\n"
+updated_at: "2026-12-07 16:53"

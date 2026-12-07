@@ -1,0 +1,10 @@
+name: "HELM"
+description: "Stanford CRFM's open-source Python framework for holistic, reproducible, and transparent evaluation of LLMs and multimodal models across dozens of scenarios covering accuracy, robustness, efficiency, bias, and safety."
+source_url: "https://github.com/stanford-crfm/helm"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "benchmark"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHELM (Holistic Evaluation of Language Models) is an open-source Python framework developed by Stanford CRFM for the holistic, reproducible, and transparent evaluation of LLMs and multimodal models.\n\n## Features\n\n- Evaluation across dozens of scenarios\n- Covers accuracy, robustness, efficiency, bias, and safety\n- Supports both LLMs and multimodal models\n- Designed for reproducibility and transparency\n\n## License\n\nOpen-source (GitHub repository)\n\n## Repository\n\nhttps://github.com/stanford-crfm/helm\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/helm-benchmark)\n"
+updated_at: "2026-12-07 16:53"

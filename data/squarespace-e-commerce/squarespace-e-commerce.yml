@@ -1,0 +1,9 @@
+name: "Squarespace E-commerce"
+description: "Squarespace is a hosted website builder with integrated e-commerce capabilities. It supports product sales, subscriptions, and inventory management through tiered subscription plans. Transaction fees apply on lower-tier plans."
+source_url: "https://www.squarespace.com/ecommerce"
+category: "E-commerce Platforms"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.squarespace.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.squarespace.com/ecommerce>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-commerce Platforms](https://ecommerce-platforms.ever.works/item/squarespace-e-commerce)\n"
+updated_at: "2026-12-07 16:53"

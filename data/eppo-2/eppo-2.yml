@@ -1,0 +1,9 @@
+name: "Eppo"
+description: "A next-generation A/B experimentation platform that enables entrepreneurial culture. Provides warehouse-native experimentation with feature flags, metric tracking, and experiment analysis."
+source_url: "https://www.geteppo.com"
+category: "Feature Flags"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.geteppo.com.ico"
+markdown: "## Overview\n\nEppo is a next-generation A/B experimentation platform designed to enable entrepreneurial culture through data-driven experimentation. It provides warehouse-native experimentation capabilities with feature flags, metric tracking, and experiment analysis.\n\n## Features\n\n- A/B testing and experimentation\n- Warehouse-native architecture\n- Feature flag management\n- Metric tracking and analysis\n- Experiment design and monitoring\n- Statistical significance testing\n\n## Pricing\n\nPaid platform with custom pricing.\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/eppo)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Profound"
+description: "Profound is an enterprise benchmark platform that tracks brand visibility across ChatGPT, Claude, Perplexity, and Gemini. It offers share of voice, sentiment analysis, and prompt-level rankings. The company has raised $35M Series B from Sequoia Capital."
+source_url: "https://www.tryprofound.com/"
+category: "GEO Tools"
+tags:
+  - "ai-powered"
+  - "enterprise"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tryprofound.com.ico"
+markdown: "## Overview\n\nProfound is an enterprise-grade AI visibility benchmark platform tracking brand performance across major AI search engines.\n\n## Features\n\n- Tracks ChatGPT, Claude, Perplexity, and Gemini visibility\n- Share of voice measurement\n- Sentiment analysis\n- Prompt-level rankings\n- Enterprise benchmark reporting\n\n## Pricing\n\nPaid enterprise platform. $35M Series B funding from Sequoia Capital.\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/profound)\n"
+updated_at: "2026-12-07 16:53"

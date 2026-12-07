@@ -1,0 +1,11 @@
+name: "glim.sh"
+description: "Live data from Twitter, Reddit, the web, GitHub, Amazon, and YouTube for AI agents. 11 MCP tools, $0.002-$0.015 USDC per call on Base/Solana/Monad. No API keys, no scraping stack."
+source_url: "https://glim.sh"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "mcp"
+  - "micropayments"
+icon_url: "https://icons.duckduckgo.com/ip3/glim.sh.ico"
+markdown: "## Overview\n\nglim.sh provides live data from Twitter, Reddit, the web, GitHub, Amazon, and YouTube for AI agents via 11 MCP tools.\n\n## Deployment\n\nCloud-based on Base/Solana/Monad via x402 USDC micropayments.\n\n## Pricing\n\n$0.002–$0.015 USDC per call. No API keys, no scraping stack required.\n\n## Resources\n\n- MCP Server: https://glim.sh/mcp\n- OpenAPI: https://glim.sh/openapi.json\n- GitHub: https://github.com/glim-sh/glim-mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/glim-sh)\n"
+updated_at: "2026-12-07 16:53"

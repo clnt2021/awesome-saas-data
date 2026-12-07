@@ -1,0 +1,10 @@
+name: "NolaPro"
+description: "NolaPro is a proprietary ERP system from Noguska Inc, offering free accounting and ERP functionality for small businesses with paid modules for advanced features. It is a freemium commercial ERP."
+source_url: "https://www.nolapro.com/"
+category: "ERP"
+tags:
+  - "freemium"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nolapro.com.ico"
+markdown: "## Overview\n\nNolaPro is a proprietary ERP system from Noguska Inc, offering free accounting and ERP functionality for small businesses with paid modules for advanced features.\n\n## Pricing\n\nFreemium - free base version with paid modules.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/nolapro)\n"
+updated_at: "2026-12-07 16:53"

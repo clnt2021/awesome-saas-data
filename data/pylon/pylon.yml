@@ -1,0 +1,11 @@
+name: "Pylon"
+description: "x402-payable utility API gateway for AI agents with 20 capabilities including web extraction, search, translation, code execution, and image generation on Base mainnet. Includes MCP server (npx @pylonapi/mcp), agent reputation network, and gateway orchestration. USDC on Base. Open source on GitHub."
+source_url: "https://pylonapi.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/pylonapi.com.ico"
+markdown: "## Overview\n\nPylon is an x402-payable utility API gateway designed for AI agents. It offers 20 capabilities spanning web extraction, search, translation, code execution, and image generation, all settled via USDC on Base mainnet.\n\n## Features\n\n- 20 capabilities: web extraction, search, translation, code execution, image generation, and more\n- x402-payable utility API gateway\n- Base mainnet USDC settlement\n- MCP server: npx @pylonapi/mcp\n- Agent reputation network\n- Gateway orchestration\n- Open source on GitHub\n\n## Pricing\n\n- Pay-per-call via x402 USDC on Base\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted at pylonapi.com\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- MCP server via @pylonapi/mcp npm package\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/pylonapi)\n"
+updated_at: "2026-12-07 16:53"

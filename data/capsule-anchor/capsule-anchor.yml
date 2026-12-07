@@ -1,0 +1,10 @@
+name: "capsule-anchor"
+description: "Software for anyone to run their own vendor-neutral SCITT Transparency Service (RFC 9162): submit a digest, get a COSE receipt anchoring it into an append-only, independently auditable log that anyone can verify offline. Run your own, or use the free community instance at witness.agentactioncapsule.org. Apache-2.0."
+source_url: "https://github.com/action-state-group/capsule-anchor"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ncapsule-anchor is software for running a vendor-neutral SCITT Transparency Service (RFC 9162).\n\n## Features\n\n- Vendor-neutral SCITT Transparency Service\n- Submit a digest, get a COSE receipt\n- Append-only, independently auditable log\n- Offline verification\n- Self-hosted or free community instance\n\n## Pricing\n\nOpen source under the Apache-2.0 license. Repository: https://github.com/action-state-group/capsule-anchor\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/capsule-anchor)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Cerebrus Pulse MCP"
+description: "Cerebrus Pulse MCP is a real-time crypto intelligence MCP server with technical analysis (RSI, EMAs, Bollinger Bands), sentiment, and funding rates for 30+ Hyperliquid perpetuals. Uses x402 USDC micropayments on Base."
+source_url: "https://github.com/0xsl1m/cerebrus-pulse-mcp"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCerebrus Pulse MCP provides real-time crypto intelligence for AI agents via the Model Context Protocol.\n\n## Features\n\n- Real-time crypto intelligence\n- Technical analysis (RSI, EMAs, Bollinger Bands)\n- Sentiment analysis\n- Funding rates\n- 30+ Hyperliquid perpetuals\n- x402 USDC micropayments on Base\n\n## Pricing\n\nNot specified.\n\n## Deployment\n\nMCP server (GitHub repository).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/cerebrus-pulse-mcp)\n"
+updated_at: "2026-12-07 16:53"

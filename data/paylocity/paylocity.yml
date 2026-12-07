@@ -1,0 +1,11 @@
+name: "Paylocity"
+description: "Payroll and human capital management software for small and midsize businesses. Includes HR, benefits, time and labor, and employee engagement tools."
+source_url: "https://www.paylocity.com/"
+category: "HR Software"
+tags:
+  - "paid"
+  - "api"
+  - "smb"
+icon_url: "https://icons.duckduckgo.com/ip3/www.paylocity.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.paylocity.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome HR Software](https://hr-software.ever.works/item/paylocity)\n- [Awesome Payroll](https://payroll.ever.works/item/paylocity)\n"
+updated_at: "2026-12-07 16:53"

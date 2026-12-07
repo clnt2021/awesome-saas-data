@@ -1,0 +1,10 @@
+name: "Open Self-Hosted IFC-Native AEC Platform"
+description: "Open, self-hosted, IFC-native AEC platform featuring a web BIM viewer and modeling, ~100-module GC portal (RFIs, pay apps, CPM, construction accounting — double-entry GL/WIP → QuickBooks, e-sign), AI assist, IDS authoring, estimating + embodied carbon, development proforma, and operate/dispose (CMMS, facility condition, rent roll, waterfall)."
+source_url: "https://github.com/open-aec-platform/open-aec-platform"
+category: "Construction Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpen, self-hosted, IFC-native AEC platform combining web BIM viewer and modeling with a ~100-module GC portal covering RFIs, pay applications, CPM scheduling, construction accounting (double-entry GL/WIP → QuickBooks), e-signatures, AI assist, IDS authoring, estimating with embodied carbon, development proforma, and operate/dispose capabilities (CMMS, facility condition, rent roll, waterfall).\n\n## Features\n\n- Web BIM viewer + modeling\n- IFC-native\n- Self-hosted\n- ~100-module GC portal\n- RFIs, pay apps, CPM scheduling\n- Construction accounting: double-entry GL/WIP → QuickBooks\n- E-signatures\n- AI assist\n- IDS authoring\n- Estimating + embodied carbon\n- Development proforma\n- CMMS, facility condition, rent roll, waterfall\n- Python\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted, Python.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/open-self-hosted-ifc-native-aec-platform)\n"
+updated_at: "2026-12-07 16:53"

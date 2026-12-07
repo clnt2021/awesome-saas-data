@@ -1,0 +1,9 @@
+name: "General Input"
+description: "Web application that turns everyday business processes into AI-powered systems your whole team can understand, monitor, and share. License: proprietary. Hosting: vendor-hosted; managed on-prem deployment available."
+source_url: "https://www.generalinput.com"
+category: "AI Agent Builders"
+tags:
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.generalinput.com.ico"
+markdown: "## Overview\n\nGeneral Input is a web application that converts everyday business processes into AI-powered systems that teams can understand, monitor, and share.\n\n## Features\n\n- Business process transformation into AI systems\n- Team understanding and monitoring\n- Process sharing capabilities\n\n## Deployment\n\n- Vendor-hosted\n- Managed on-prem deployment available\n\n## License\n\nProprietary\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/general-input)\n"
+updated_at: "2026-12-07 16:53"

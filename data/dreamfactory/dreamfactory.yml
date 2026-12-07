@@ -1,0 +1,11 @@
+name: "DreamFactory"
+description: "Turns any SQL/NoSQL/Structured data into RESTful API. Open source platform released under Apache-2.0 license with Docker and Kubernetes support for self-hosted deployment."
+source_url: "https://github.com/dreamfactorysoftware/dreamfactory"
+category: "API Gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDreamFactory turns any SQL/NoSQL/Structured data into RESTful API.\n\n## License\n\nApache-2.0\n\n## Deployment\n\nSelf-hosted via Docker and Kubernetes.\n\n## Repository\n\nGitHub: https://github.com/dreamfactorysoftware/dreamfactory (1,789 stars)\n\n## Listed in\n\n- [Awesome API Gateways](https://api-gateways.ever.works/item/dreamfactory)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "LogMeIn Hamachi"
+description: "Hosted VPN service that lets you securely extend LAN-like networks to distributed teams. Free plan allows unlimited networks with up to 5 people per network."
+source_url: "https://vpn.net"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/vpn.net.ico"
+markdown: "## Overview\n\nLogMeIn Hamachi is a hosted VPN service that enables secure extension of LAN-like networks to distributed teams.\n\n## Features\n\n- Hosted VPN service\n- Securely extend LAN-like networks\n- Free plan: unlimited networks with up to 5 people\n- Distributed team support\n\n## Pricing\n\nFree plan available with unlimited networks (up to 5 people per network). Paid plans available for larger teams.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/logmein-hamachi)\n"
+updated_at: "2026-12-07 16:53"

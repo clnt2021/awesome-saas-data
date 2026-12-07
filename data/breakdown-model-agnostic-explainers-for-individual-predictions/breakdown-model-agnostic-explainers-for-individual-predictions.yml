@@ -1,0 +1,10 @@
+name: "breakDown: Model Agnostic Explainers for Individual Predictions"
+description: "An R package for model-agnostic explainers for individual predictions, part of the Interpretability/Explicability subsection."
+source_url: "https://cran.r-project.org/web/packages/breakDown/index.html"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cran.r-project.org.ico"
+markdown: "## Overview\n\nbreakDown: Model Agnostic Explainers for Individual Predictions is an R package. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nR\n\n## Category\n\nInterpretability/Explicability\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/breakdown-model-agnostic-explainers-for-individual-predictions)\n"
+updated_at: "2026-12-07 16:53"

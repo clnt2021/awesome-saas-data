@@ -1,0 +1,9 @@
+name: "disban.io"
+description: "disban.io protects user signups from disposable emails or validates an email against disposable services. It offers 2,000 free check credits per month with no credit card required."
+source_url: "https://disban.io/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/disban.io.ico"
+markdown: "## Overview\n\ndisban.io validates email addresses and blocks disposable email signups.\n\n## Key Features\n\n- Protect user signups from disposable emails\n- Validate emails against disposable services\n- Free: 2,000 check credits per month\n- No credit card required\n\n## Pricing\n\nFree tier (2,000 checks/month). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/disban-io)\n"
+updated_at: "2026-12-07 16:53"

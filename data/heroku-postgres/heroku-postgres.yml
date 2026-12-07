@@ -1,0 +1,10 @@
+name: "Heroku Postgres"
+description: "Managed PostgreSQL database service as a Heroku add-on with automatic backups, rollback, and high availability. Includes a free hobby-tier database and paid production plans."
+source_url: "https://heroku.com/postgres"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/heroku.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://heroku.com/postgres>\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/heroku-postgres)\n"
+updated_at: "2026-12-07 16:53"

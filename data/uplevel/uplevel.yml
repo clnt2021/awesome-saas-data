@@ -1,0 +1,11 @@
+name: "Uplevel"
+description: "Engineering effectiveness platform that aggregates data from Git, Jira, and calendars to provide insights on team capacity, burnout risk, and delivery metrics."
+source_url: "https://uplevel.io/"
+category: "Engineering Metrics"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/uplevel.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://uplevel.io/>\n\n## Listed in\n\n- [Awesome Engineering Metrics](https://engineering-metrics.ever.works/item/uplevel)\n"
+updated_at: "2026-12-07 16:53"

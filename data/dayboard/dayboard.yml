@@ -1,0 +1,8 @@
+name: "Dayboard"
+description: "A task management system that replaces browser tabs and prompts users to list their top five priorities for the day. It helps remote workers stay focused by showing reminders each time a new tab is opened."
+source_url: "https://dayboard.app"
+category: "Remote Team Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/dayboard.app.ico"
+markdown: "## Overview\nDayboard is a productivity tool designed for remote workers who want to manage daily tasks effectively. It integrates with the browser's new tab page to display a prioritized to-do list.\n\n## Features\n- Create to-do lists\n- Keep track of task progress\n- Organize tasks in a single dashboard\n- Collaborate with teams on tasks on a single platform\n\n## Pricing\nDayboard offers a 30-day free trial. For pricing details, contact the company.\n"
+updated_at: "2026-12-07 16:53"

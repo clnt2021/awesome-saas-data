@@ -1,0 +1,9 @@
+name: "Paw"
+description: "Paw is a REST client for macOS that provides a native Mac interface for designing, testing, and debugging HTTP APIs. It features team collaboration capabilities, advanced request capabilities, and support for extensions and plugins. The tool is designed for macOS developers who need a full-featured HTTP client for API development."
+source_url: "https://paw.cloud"
+category: "API Gateways"
+tags:
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/paw.cloud.ico"
+markdown: "## Overview\n\nPaw is a full-featured REST client for macOS that helps developers build, test, and describe the APIs they are building or consuming.\n\n## Features\n\n- User Interface: Native macOS application with elegant design\n- Team Collaboration: Shared environments and team workspaces\n- Advanced Request Capabilities: Support for REST, GraphQL, and other HTTP-based APIs\n- Extensions and Plugins: Extensible plugin ecosystem for custom functionality\n- Dynamic Values: Variables and dynamic values in requests\n- Code Generation: Generate code in multiple languages from requests\n- Environment Management: Multiple environments for development, staging, production\n- Import/Export: Support for OpenAPI, Postman collections, cURL, and more\n\n## Pricing\n\n- Paid application with free trial\n- One-time purchase or subscription options\n\n## Deployment\n\nmacOS desktop application.\n\n## Listed in\n\n- [Awesome API Gateways](https://api-gateways.ever.works/item/paw)\n"
+updated_at: "2026-12-07 16:53"

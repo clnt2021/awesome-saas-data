@@ -1,0 +1,11 @@
+name: "SiteSure"
+description: "SiteSure provides website and cron monitoring - 2 monitors free. It is a freemium, cloud-hosted website monitoring service."
+source_url: "https://sitesure.net"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/sitesure.net.ico"
+markdown: "## Overview\n\nSiteSure provides website and cron monitoring.\n\n## Features\n\n- Website monitoring\n- Cron monitoring\n- 2 monitors free\n\n## Pricing\n\nFreemium. Free tier includes 2 monitors.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/sitesure)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/sitesure)\n"
+updated_at: "2026-12-07 16:53"

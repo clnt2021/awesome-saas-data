@@ -1,0 +1,10 @@
+name: "Agent Action Capsule (AAC)"
+description: "Open SCITT statement profile (IETF draft-mih-scitt-agent-action-capsule) for recording and verifying what an AI agent did: each action is sealed into a content-addressed, offline-verifiable capsule (JCS/RFC 8785) a third party can check without calling the operator. Apache-2.0; reference library, test vectors, and standard site at agentactioncapsule.org."
+source_url: "https://github.com/action-state-group/agent-action-capsule"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgent Action Capsule (AAC) is an open SCITT statement profile for recording and verifying what an AI agent did. Each action is sealed into a content-addressed, offline-verifiable capsule that a third party can check without calling the operator.\n\n## Features\n\n- Open SCITT statement profile\n- IETF draft-mih-scitt-agent-action-capsule\n- Content-addressed, offline-verifiable capsules\n- JCS/RFC 8785 canonicalization\n- Third-party verification without calling the operator\n- Reference library, test vectors, and standard site\n\n## Pricing\n\nOpen source under the Apache-2.0 license. Repository: https://github.com/action-state-group/agent-action-capsule\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/agent-action-capsule-aac)\n"
+updated_at: "2026-12-07 16:53"

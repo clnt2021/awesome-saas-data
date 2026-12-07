@@ -1,0 +1,10 @@
+name: "Diawi"
+description: "Diawi deploys iOS and Android apps directly to devices via install links. The free plan includes app uploads, password-protected links, 1-day expiration, and ten installations per upload. It is a freemium, cloud-hosted mobile distribution service."
+source_url: "https://diawi.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/diawi.com.ico"
+markdown: "## Overview\n\nDiawi deploys iOS and Android apps directly to devices through install links.\n\n## Features\n\n- App uploads for iOS and Android\n- Password-protected links\n- 1-day expiration on free plan\n- Ten installations per upload on free plan\n\n## Pricing\n\nFreemium. Free plan includes uploads, password-protected links, 1-day expiration, and ten installations.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/diawi)\n"
+updated_at: "2026-12-07 16:53"

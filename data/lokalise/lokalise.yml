@@ -1,0 +1,11 @@
+name: "Lokalise"
+description: "Lokalise is a translation management platform for web, mobile, and game localization. It offers collaborative editing, API access, and integrations with GitHub, Figma, and mobile SDKs. Plans range from a free tier to paid business and enterprise options."
+source_url: "https://lokalise.com/"
+category: "Localization"
+tags:
+  - "cloud"
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/lokalise.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://lokalise.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Localization](https://localization.ever.works/item/lokalise)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Adobe Target"
+description: "A/B testing and personalization solution within Adobe Experience Cloud for enterprise digital experiences. It supports automated targeting, multivariate testing, and omnichannel optimization. Pricing is enterprise and part of Adobe Experience Cloud contracts."
+source_url: "https://business.adobe.com/products/target/adobe-target.html"
+category: "A/B Testing"
+tags:
+  - "enterprise"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/business.adobe.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://business.adobe.com/products/target/adobe-target.html>\n\n## Listed in\n\n- [Awesome A/B Testing](https://ab-testing.ever.works/item/adobe-target)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "QVD"
+description: "QVD is an open source Linux VDI (Virtual Desktop Infrastructure) platform for delivering virtual desktops to users. It provides remote desktop access to virtual machines and supports multiple connection protocols. The project is released under the GNU Affero General Public License."
+source_url: "https://www.qvd.com/"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.qvd.com.ico"
+markdown: "## Overview\n\nQVD (QVD Virtual Desktop) is an open source Linux VDI platform that delivers virtual desktops to end users over the network.\n\n## Features\n\n- Virtual desktop infrastructure for Linux\n- Remote desktop access to virtual machines\n- HTML5 client access via browser\n- Multiple connection protocol support\n- Centralized management console\n- User and group management\n\n## Pricing\n\nOpen source, released under the GNU Affero General Public License (AGPL).\n\n## Repository\n\nhttps://github.com/QVD\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/qvd)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Strale MCP Server"
+description: "250+ business data and compliance tools for AI agents via MCP. IBAN validation, VAT format checks, sanctions screening, company lookups, SSL certificate checks, domain reputation, and more. Each capability independently tested with quality scores. x402 USDC micropayments on Base. Also available as REST API."
+source_url: "https://api.strale.io/mcp"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+  - "compliance"
+icon_url: "https://icons.duckduckgo.com/ip3/api.strale.io.ico"
+markdown: "## Overview\n\nStrale MCP Server provides 250+ business data and compliance tools for AI agents via MCP with x402 USDC micropayments on Base.\n\n## Features\n\n- 250+ business data and compliance tools\n- IBAN validation\n- VAT format checks\n- Sanctions screening\n- Company lookups\n- SSL certificate checks\n- Domain reputation\n- Each capability independently tested with quality scores\n- x402 USDC micropayments on Base\n- Also available as REST API\n\n## Pricing\n\nx402 USDC micropayments on Base.\n\n## Deployment\n\nREST API and MCP server at api.strale.io/mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/strale-mcp-server)\n"
+updated_at: "2026-12-07 16:53"

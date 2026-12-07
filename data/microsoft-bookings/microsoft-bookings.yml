@@ -1,0 +1,11 @@
+name: "Microsoft Bookings"
+description: "Microsoft Bookings is an appointment scheduling app included with Microsoft 365 that lets small businesses create booking pages and manage customer appointments. It integrates with Outlook and Microsoft Teams for calendar synchronization and offers SMS reminders, staff scheduling, and customizable booking pages. Pricing is paid as part of Microsoft 365 Business and Enterprise subscriptions; cloud-deployed only."
+source_url: "https://www.microsoft.com/en-us/microsoft-365/business/scheduling-app"
+category: "Appointment Scheduling"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.microsoft.com.ico"
+markdown: "## Overview\n\nMicrosoft Bookings is an appointment scheduling and booking management app included with Microsoft 365 Business and Enterprise subscriptions. It enables small businesses and service providers to create online booking pages where customers can schedule appointments with staff members.\n\n## Features\n\n- Online booking page for customers\n- Staff calendar and schedule management\n- Integration with Outlook and Microsoft Teams\n- SMS reminders and notifications\n- Customizable service offerings, duration, and pricing\n- Staff availability and working hours configuration\n- Mobile apps for iOS and Android\n- Integration with Microsoft 365 ecosystem\n\n## Pricing\n\nPaid — included with Microsoft 365 Business Basic, Business Standard, Business Premium, and Enterprise plans. No standalone free tier.\n\n## Deployment\n\nCloud-hosted (SaaS) only; no self-hosted option.\n\n## Integrations\n\n- Microsoft Outlook\n- Microsoft Teams\n- Microsoft 365\n- Exchange Online\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/microsoft-bookings)\n"
+updated_at: "2026-12-07 16:53"

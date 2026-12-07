@@ -1,0 +1,11 @@
+name: "Apache Airflow"
+description: "Python platform for developing, scheduling, and monitoring batch workflows as code. License: Apache-2.0. Hosting: self-hosted; third-party managed services available."
+source_url: "https://github.com/apache/airflow"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "apache-2-0"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nApache Airflow is a Python platform for developing, scheduling, and monitoring batch workflows as code.\n\n## Features\n\n- Workflow development as code\n- Scheduling capabilities\n- Workflow monitoring\n- Batch workflow processing\n- Python-based workflow definition\n\n## Deployment\n\n- Self-hosted\n- Third-party managed services available\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/apache-airflow)\n"
+updated_at: "2026-12-07 16:53"

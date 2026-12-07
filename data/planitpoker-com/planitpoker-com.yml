@@ -1,0 +1,9 @@
+name: "planitpoker.com"
+description: "Free online planning poker (estimation tool) for agile teams."
+source_url: "https://planitpoker.com"
+category: "RMM"
+tags:
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/planitpoker.com.ico"
+markdown: "## Overview\n\nplanitpoker.com is a free online planning poker estimation tool for agile teams.\n\n## Features\n\n- Online planning poker\n- Agile estimation\n- Free\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/planitpokercom)\n"
+updated_at: "2026-12-07 16:53"

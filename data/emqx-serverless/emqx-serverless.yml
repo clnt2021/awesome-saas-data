@@ -1,0 +1,10 @@
+name: "EMQX Serverless"
+description: "EMQX Serverless is a scalable and secure serverless MQTT broker you can get in seconds. It offers 1 million session minutes per month free forever (no credit card required). It is a free, cloud-hosted MQTT broker service."
+source_url: "https://www.emqx.com"
+category: "AI Testing Tools"
+tags:
+  - "free"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.emqx.com.ico"
+markdown: "## Overview\n\nEMQX Serverless is a scalable and secure serverless MQTT broker.\n\n## Features\n\n- Scalable and secure serverless MQTT broker\n- 1M session minutes/month free forever\n- No credit card required\n\n## Pricing\n\nFree forever (1M session minutes/month, no credit card required).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/emqx-serverless)\n"
+updated_at: "2026-12-07 16:53"

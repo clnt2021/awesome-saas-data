@@ -1,0 +1,11 @@
+name: "ClearStatus"
+description: "Hugo-based status page that supports Netlify. Supports events from GitHub, GitLab or any git repo with markdown."
+source_url: "https://github.com/weeblrpress/clearstatus/"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nClearStatus is a Hugo-based status page that supports Netlify deployment.\n\n## Features\n\n- Hugo-based static site generation\n- Netlify support\n- Supports events from GitHub, GitLab or any git repo with markdown\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/weeblrpress/clearstatus/\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/clearstatus)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Email Spam Tester"
+description: "Email Spam Tester tests the technical part, content, link authority, and overall score of your email, and where it will land (inbox, spam, or promotions). It includes inbox tests on Gmail, GMX, Yahoo, AOL, and other providers. Free to use with no card or registration required, and works via API and MCP."
+source_url: "https://emailspamtester.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "testing"
+icon_url: "https://icons.duckduckgo.com/ip3/emailspamtester.com.ico"
+markdown: "## Overview\n\nEmail Spam Tester evaluates email deliverability and spam score.\n\n## Key Features\n\n- Tests technical setup, content, link authority, and overall score\n- Inbox placement tests (inbox, spam, or promotions)\n- Tests on Gmail, GMX, Yahoo, AOL, and other providers\n- Free to use, no card or registration required\n- Works via API and MCP\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/email-spam-tester)\n"
+updated_at: "2026-12-07 16:53"

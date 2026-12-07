@@ -1,0 +1,11 @@
+name: "API Factory x402"
+description: "100 x402 APIs for AI agents covering crypto (Hyperliquid, DEX quotes, whale tracking), B2B (email verification, company enrichment), SEO (audit, web scraping), security (trust scoring, GDPR scanner), and 70+ utilities. Each API is also an MCP server. npm SDK: x402-agent-tools (103 tools, LangChain + Vercel AI SDK). Pay-per-call USDC on Base."
+source_url: "https://github.com/Br0ski777/x402-agent-tools"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAPI Factory x402 provides 100 x402 APIs for AI agents across crypto, B2B, SEO, security, and 70+ utilities. Each API is also an MCP server.\n\n## Features\n\n- 100 x402 APIs for AI agents\n- Crypto: Hyperliquid, DEX quotes, whale tracking\n- B2B: email verification, company enrichment\n- SEO: audit, web scraping\n- Security: trust scoring, GDPR scanner\n- 70+ utilities\n- Each API is also an MCP server\n- npm SDK: x402-agent-tools (103 tools, LangChain + Vercel AI SDK)\n- Pay-per-call USDC on Base\n\n## Pricing\n\nPay-per-call USDC on Base.\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/Br0ski777/x402-agent-tools\n\n## Integrations\n\n- npm: www.npmjs.com/package/x402-agent-tools\n- Smithery: smithery.ai/server/axel-belfort/trust-score\n- LangChain + Vercel AI SDK\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/api-factory-x402)\n"
+updated_at: "2026-12-07 16:53"

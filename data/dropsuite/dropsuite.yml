@@ -1,0 +1,9 @@
+name: "Dropsuite"
+description: "Cloud-to-cloud backup for Microsoft 365 and Google Workspace, now owned by NinjaOne."
+source_url: "https://dropsuite.com/"
+category: "RMM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/dropsuite.com.ico"
+markdown: "## Overview\n\nDropsuite is cloud-to-cloud backup for Microsoft 365 and Google Workspace, now owned by NinjaOne.\n\n## Features\n\n- Cloud-to-cloud backup\n- Microsoft 365 backup\n- Google Workspace backup\n- Email backup\n- OneDrive backup\n- SharePoint backup\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/dropsuite)\n"
+updated_at: "2026-12-07 16:53"

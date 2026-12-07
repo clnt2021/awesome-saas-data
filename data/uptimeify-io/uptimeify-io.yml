@@ -1,0 +1,10 @@
+name: "Uptimeify.io"
+description: "Website and API monitoring with hosted status pages to visualize service uptime and performance."
+source_url: "https://uptimeify.io"
+category: "Uptime Monitoring"
+tags:
+  - "uptime-monitoring"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/uptimeify.io.ico"
+markdown: "## Overview\n\nUptimeify.io provides website and API monitoring with hosted status pages.\n\n## Features\n\n- Website monitoring\n- API monitoring\n- Hosted status pages\n- Uptime and performance visualization\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://uptimeify.io\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/uptimeify)\n"
+updated_at: "2026-12-07 16:53"

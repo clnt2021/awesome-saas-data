@@ -1,0 +1,11 @@
+name: "LitmusChaos"
+description: "Open-source cloud-native chaos engineering platform with Kubernetes-native experiments, application-level chaos, and infrastructure chaos. Licensed under Apache 2.0."
+source_url: "https://litmuschaos.io/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "kubernetes"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/litmuschaos.io.ico"
+markdown: "## Overview\n\nLitmusChaos is an open-source cloud-native chaos engineering platform with Kubernetes-native experiments.\n\n## Features\n\n- Kubernetes-native experiments\n- Application-level chaos\n- Infrastructure chaos\n- Chaos hub with pre-built experiments\n- Chaos operator and custom resources\n\n## Pricing\n\nFree and open-source under the Apache 2.0 license.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/litmuschaos)\n"
+updated_at: "2026-12-07 16:53"

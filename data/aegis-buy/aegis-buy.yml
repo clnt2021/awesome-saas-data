@@ -1,0 +1,10 @@
+name: "aegis-buy"
+description: "Trust-gated x402 buyer client with a local spend policy. Checks a service's delivery-verified trust score before paying it, then enforces per-call, per-day and lifetime USD caps plus allow/deny domains — all policy checks are local and free. `procure(need, budget)` picks and pays a service under a hard budget and returns an Ed25519-signed receipt. Python and JS. USDC on Base."
+source_url: "https://github.com/Donk338/aegis-buy"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# aegis-buy\n\n## Overview\nTrust-gated x402 buyer client with a local spend policy.\n\n## Features\n- Checks service's delivery-verified trust score before paying\n- Enforces per-call, per-day and lifetime USD caps\n- Allow/deny domains\n- All policy checks are local and free\n- `procure(need, budget)` picks and pays a service under a hard budget\n- Returns Ed25519-signed receipt\n- Python and JS implementations\n- USDC on Base\n\n## Pricing\nFree (all policy checks local and free).\n\n## Deployment\nClient-side client, no server deployment required.\n\n## Integrations\n- PyPI: https://pypi.org/project/aegis-buy/\n- npm: https://www.npmjs.com/package/aegis-buy\n- GitHub: https://github.com/Donk338/aegis-buy\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/aegis-buy)\n"
+updated_at: "2026-12-07 16:53"

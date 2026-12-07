@@ -1,0 +1,12 @@
+name: "AutoGPT"
+description: "AutoGPT is an open-source platform for building autonomous AI agents. It allows agents to plan, execute tasks, and access the internet independently. The project is hosted on GitHub under the MIT license."
+source_url: "https://agpt.co/"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/agpt.co.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://agpt.co/>\n- Repository: <https://github.com/Significant-Gravitas/AutoGPT>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/autogpt)\n"
+updated_at: "2026-12-07 16:53"

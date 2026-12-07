@@ -1,0 +1,10 @@
+name: "Dovecot"
+description: "Dovecot is an open-source IMAP and POP3 server for Unix-like operating systems, written primarily with security in mind. It is released under the GNU GPL v2 license and is designed to be lightweight and easy to set up. Dovecot supports multiple mailbox formats including Maildir and mbox, and integrates with various authentication backends."
+source_url: "https://dovecot.org/"
+category: "Transactional Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/dovecot.org.ico"
+markdown: "## Overview\n\nDovecot is an open-source IMAP and POP3 server for Unix-like operating systems, written primarily with security in mind.\n\n## License\n\nReleased under the GNU General Public License version 2 (GPLv2).\n\n## Features\n\n- IMAP and POP3 protocols\n- Multiple mailbox formats (Maildir, mbox, dbox, mdbox)\n- Authentication via PAM, passwd, SQL, LDAP, and other backends\n- TLS/SSL support for encrypted connections\n- Mail storage indexing for performance\n- Virtual mailbox support\n- Quota support\n- Full-text search via Solr and Lucene\n\n## Repository\n\nSource code available at https://github.com/dovecot/core\n\n## Pricing\n\nFree and open-source software.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/dovecot)\n"
+updated_at: "2026-12-07 16:53"

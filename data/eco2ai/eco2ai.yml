@@ -1,0 +1,10 @@
+name: "Eco2AI"
+description: "A Python tool for tracking carbon emissions from AI and ML workloads, providing environmental impact measurements for model training."
+source_url: "https://github.com/sb-ai-lab/Eco2AI"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nEco2AI is a Python tool for tracking carbon emissions from AI and ML workloads.\n\n## Features\n\n- Carbon emission tracking\n- AI workload monitoring\n- Environmental impact measurement\n- Model training analysis\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/eco2ai-python)\n"
+updated_at: "2026-12-07 16:53"

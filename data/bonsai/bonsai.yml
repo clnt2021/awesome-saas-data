@@ -1,0 +1,10 @@
+name: "Bonsai"
+description: "Bonsai is a hosted Elasticsearch service. Free 1 GB memory and 1 GB storage. It is a freemium, cloud-hosted search service."
+source_url: "https://bonsai.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/bonsai.io.ico"
+markdown: "## Overview\n\nBonsai is a hosted Elasticsearch service.\n\n## Features\n\n- Hosted Elasticsearch\n- Free: 1 GB memory and 1 GB storage\n\n## Pricing\n\nFreemium. Free tier includes 1 GB memory and 1 GB storage.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/bonsai)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/bonsai)\n"
+updated_at: "2026-12-07 16:53"

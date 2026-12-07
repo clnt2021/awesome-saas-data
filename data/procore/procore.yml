@@ -1,0 +1,11 @@
+name: "Procore"
+description: "Procore is a cloud-based construction management platform for general contractors and specialty trades. It centralizes project documentation, scheduling, budgeting, and field collaboration. Pricing is quote-based and targeted at enterprise customers."
+source_url: "https://www.procore.com/"
+category: "Construction Software"
+tags:
+  - "enterprise"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.procore.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.procore.com/>\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/procore)\n"
+updated_at: "2026-12-07 16:53"

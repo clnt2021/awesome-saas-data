@@ -1,0 +1,10 @@
+name: "Trust-free"
+description: "A Python tool for interpretable models, part of the Interpretable Models subsection in the Responsible AI tools directory."
+source_url: "https://pypi.org/project/trust-free/"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/pypi.org.ico"
+markdown: "## Overview\n\nTrust-free is a Python tool for interpretable models. Part of the Interpretable Models subsection.\n\n## Language\n\nPython\n\n## Package\n\nPyPI: https://pypi.org/project/trust-free/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/trust-free)\n"
+updated_at: "2026-12-07 16:53"

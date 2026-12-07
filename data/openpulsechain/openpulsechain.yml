@@ -1,0 +1,12 @@
+name: "OpenPulsechain"
+description: "PulseChain blockchain analytics API with 28 x402-paid endpoints: token safety scores (0-100), opportunity signals, whale alerts, pair analytics (price impact, volatility), deployer reputation, AML funding tree, smart money feed, gas price, OHLCV history."
+source_url: "https://safety.openpulsechain.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "analytics"
+  - "micropayments"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/safety.openpulsechain.com.ico"
+markdown: "## Overview\n\nOpenPulsechain provides PulseChain blockchain analytics API with 28 x402-paid endpoints.\n\n## Features\n\n- Token safety scores (0-100)\n- Opportunity signals\n- Whale alerts\n- Pair analytics (price impact, volatility)\n- Deployer reputation\n- AML funding tree\n- Smart money feed\n- Gas price\n- OHLCV history\n\n## Deployment\n\nCloud-based on Base mainnet via x402.\n\n## Pricing\n\n$0.001–$0.03 USDC per call. Covers 5,900+ tokens.\n\n## Resources\n\n- x402 Discovery: https://safety.openpulsechain.com/.well-known/x402\n- npm MCP: https://www.npmjs.com/package/@openpulsechain/mcp-server\n- GitHub: https://github.com/openpulsechain/public\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/openpulsechain)\n"
+updated_at: "2026-12-07 16:53"

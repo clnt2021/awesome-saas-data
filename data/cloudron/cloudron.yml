@@ -1,0 +1,13 @@
+name: "Cloudron"
+description: "Cloudron is a self-hosted platform for installing and managing web applications on your own server. It provides an app store, automatic updates, and user management. Pricing is paid for production use with a free tier for personal use."
+source_url: "https://cloudron.io/"
+category: "PaaS"
+tags:
+  - "self-hosted"
+  - "paid"
+  - "free-plan"
+  - "docker"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudron.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://cloudron.io/>\n\n## Listed in\n\n- [Awesome PaaS](https://paas.ever.works/item/cloudron)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "LoginLlama"
+description: "A login security API to detect fraudulent and suspicious logins and notify your customers. Free for 1,000 logins per month."
+source_url: "https://loginllama.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "security"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/loginllama.com.ico"
+markdown: "## Overview\n\nLoginLlama is a login security API to detect fraudulent and suspicious logins.\n\n## Features\n\n- Detect fraudulent and suspicious logins\n- Notify customers\n- Free: 1,000 logins per month\n\n## Pricing\n\nFree for 1,000 logins per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/loginllama)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Sender"
+description: "Sender is a customer feedback tool that helps companies create surveys, forms, and questionnaires to collect customer ideas, suggestions, and complaints. It provides analytics and reporting tools to track customer satisfaction patterns and feedback trends, enabling data-driven product and service improvements."
+source_url: "https://sender.net/"
+category: "Customer Feedback"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/sender.net.ico"
+markdown: "## Overview\n\nSender is a consumer feedback tool designed to help businesses and customers communicate effectively. It enables businesses to create customized surveys, forms, and questionnaires to collect insightful customer data.\n\n## Features\n\n- Customizable surveys and forms\n- Multiple question types\n- Branding options\n- Multichannel distribution\n- Real-time feedback collection\n- Automated follow-ups\n- Data analysis tools\n- Segmentation capabilities\n- Text Analytics\n- Benchmarking\n- Collaborative sharing\n- Real-time notifications\n- Customer satisfaction measurement\n- Actionable insights\n\n## Pricing\n\n- Free Forever: $0\n- Standard: $8.33/month\n\n## Deployment\n\nCloud-based SaaS platform.\n\n## Listed in\n\n- [Awesome Customer Feedback](https://customer-feedback.ever.works/item/sender)\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/sender)\n"
+updated_at: "2026-12-07 16:53"

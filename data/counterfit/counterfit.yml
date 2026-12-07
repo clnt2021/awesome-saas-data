@@ -1,0 +1,9 @@
+name: "Counterfit"
+description: "Azure's tool for assessing ML model security through adversarial attacks."
+source_url: "https://github.com/Azure/counterfit"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCounterfit is Azure's tool for assessing ML model security through adversarial attacks.\n\n## Features\n\n- ML model security assessment\n- Adversarial attacks\n\n## Pricing\n\nOpen source. Repository: https://github.com/Azure/counterfit\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/counterfit)\n"
+updated_at: "2026-12-07 16:53"

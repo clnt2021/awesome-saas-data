@@ -1,0 +1,10 @@
+name: "AgentGrade"
+description: "Free web-based scanner that validates x402 implementations on any URL (HTTP 402 with quoted price headers, payment-required surface, well-known/x402 discovery, agent-readable pricing) alongside ~70 other agent-readiness checks. Per-check remediation hints linked to a Knowledge Base. Also available as a CLI, MCP server, and GitHub Action. Public leaderboard at agentgrade.com/leaderboard/."
+source_url: "https://agentgrade.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/agentgrade.com.ico"
+markdown: "## Overview\n\nAgentGrade is a free web-based scanner that validates x402 implementations and agent-readiness on any URL.\n\n## Features\n\n- Validates x402 implementations on any URL\n- Checks HTTP 402 with quoted price headers\n- Payment-required surface analysis\n- well-known/x402 discovery validation\n- Agent-readable pricing validation\n- ~70 other agent-readiness checks\n- Per-check remediation hints linked to a Knowledge Base\n- CLI available\n- MCP server available\n- GitHub Action available\n- Public leaderboard\n\n## Pricing\n\nFree.\n\n## Deployment\n\nWeb-based scanner at agentgrade.com\n\n## CLI\n\nhttps://github.com/Agentic-Adventures/agentgrade-cli\n\n## MCP Server\n\nhttps://agentgrade.com/mcp\n\n## GitHub Action\n\nhttps://github.com/marketplace/actions/agentgrade-scan\n\n## Leaderboard\n\nhttps://agentgrade.com/leaderboard/\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentgrade)\n"
+updated_at: "2026-12-07 16:53"

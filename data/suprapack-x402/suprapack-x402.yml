@@ -1,0 +1,12 @@
+name: "SupraPack x402"
+description: "Skill discovery over a 531-skill curated bundle. Returns top matching skills with full markdown content, quality score, categories, and source repo. Optional filters: min_quality, categories, limit. Useful for AI agents that need to discover and load specialized skills on-demand without bundling the full 15 MB skill library. $0.01 USDC per call on Base mainnet."
+source_url: "https://suprapack-x402.fly.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/suprapack-x402.fly.dev.ico"
+markdown: "## Overview\n\nSupraPack x402 is a skill discovery API over a 531-skill curated bundle, designed for AI agents that need to discover and load specialized skills on-demand.\n\n## Features\n\n- 531-skill curated bundle\n- Top matching skill results\n- Full markdown content per skill\n- Quality score\n- Categories\n- Source repo references\n- Optional filters: min_quality, categories, limit\n- Avoids bundling full 15 MB skill library\n\n## Pricing\n\n$0.01 USDC per call on Base mainnet.\n\n## Deployment\n\nCloud-hosted API. Source: https://github.com/bshelby88/suprapack-x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/suprapack-x402)\n"
+updated_at: "2026-12-07 16:53"

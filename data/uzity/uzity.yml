@@ -1,0 +1,10 @@
+name: "Uzity"
+description: "Uzity is a cloud-based learning management system for schools, universities, and businesses. It provides course management, assessment, reporting, and mobile learning capabilities. It operates on a paid/subscription model with cloud deployment."
+source_url: "https://www.uzity.com/"
+category: "LMS"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.uzity.com.ico"
+markdown: "## Overview\n\nUzity is a cloud-based learning management system (LMS) designed for educational institutions and businesses to manage online courses and training programs.\n\n## Features\n\n- Course creation and management\n- Student enrollment and management\n- Assessment and quiz tools\n- Gradebook and reporting\n- Discussion forums\n- Mobile learning support\n- Content management\n- User roles and permissions\n- Cloud-hosted deployment\n- API access\n\n## Pricing\n\nPaid subscription model. Pricing varies based on number of users and features. Contact vendor for quotes.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/uzity)\n"
+updated_at: "2026-12-07 16:53"

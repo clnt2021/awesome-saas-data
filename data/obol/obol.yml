@@ -1,0 +1,12 @@
+name: "Obol"
+description: "An AI code generation service via x402 where users pay $5 USDC on Base per call. Obol forks a GitHub repo, generates production-ready code, and opens a PR. It offers 7 endpoints for Next.js site cloning, Farcaster mini apps, OpenAPI + Hono servers, Vitest tests, MDX docs, GitHub Actions CI/CD, and TypeScript refactoring. Includes A2A agent card and OpenAPI discovery built-in."
+source_url: "https://obol.sh"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/obol.sh.ico"
+markdown: "## Overview\n\nObol is an AI code generation service that operates via x402 micropayments on Base. It forks a user's GitHub repository, generates production-ready code, and opens a pull request.\n\n## Pricing\n\n- $5 USDC per call on Base\n\n## Features\n\n- AI code generation via x402\n- Forks GitHub repo and opens PR\n- 7 endpoints: Next.js site cloning, Farcaster mini apps, OpenAPI + Hono servers, Vitest tests, MDX docs, GitHub Actions CI/CD, TypeScript refactoring\n- A2A agent card + OpenAPI discovery built-in\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n- GitHub\n\n## API Endpoint\n\nhttps://api.obol.sh\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/obol)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Growth Engineering"
+description: "Growth Engineering is a UK-based provider of learning management systems and learning experience platforms focused on gamification and engagement. Its flagship product is the Academy LMS. It is a commercial/paid enterprise product with cloud deployment."
+source_url: "https://www.growthengineering.co.uk/"
+category: "LMS"
+tags:
+  - "paid"
+  - "enterprise"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.growthengineering.co.uk.ico"
+markdown: "## Overview\n\nGrowth Engineering is a UK-based learning technology company that provides learning management systems (LMS) and learning experience platforms (LXP) with a focus on gamification, social learning, and learner engagement.\n\n## Features\n\n- Gamification (badges, points, leaderboards)\n- Social learning feeds\n- Learning paths and campaigns\n- Mobile app (OttoLearn)\n- Content authoring tools\n- Analytics and reporting\n- SCORM and xAPI compliance\n- Integration capabilities\n- White-label customization\n- Cloud-hosted deployment\n\n## Pricing\n\nCommercial/paid product. Pricing varies by organization size and feature requirements. Contact vendor for quotes.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/growth-engineering)\n"
+updated_at: "2026-12-07 16:53"

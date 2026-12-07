@@ -1,0 +1,10 @@
+name: "SmartVault"
+description: "SmartVault is a document management system enabling organizations to collect, manage, prepare, and share documents. It provides integrated document management, security, a user-friendly interface, and access control. Pricing is paid, deployed via cloud."
+source_url: "https://www.smartvault.com"
+category: "Document Management"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.smartvault.com.ico"
+markdown: "## Overview\n\nSmartVault is a document management system enabling organizations to collect, manage, prepare, and share documents.\n\n## Features\n\n- Integrated Document Management\n- Security\n- User-Friendly Interface\n- Access Control\n\n## Pricing\n\nPaid. Contact vendor for pricing details.\n\n## Deployment\n\nCloud-based.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/smartvault)\n"
+updated_at: "2026-12-07 16:53"

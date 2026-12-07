@@ -1,0 +1,10 @@
+name: "aTutor"
+description: "aTutor is an open-source learning management system designed for accessibility and online course delivery. It is SCORM-compliant and supports the creation and management of web-based course content without requiring programming knowledge. Released under the GNU General Public License (GPL), it is freely available for self-hosted deployment."
+source_url: "https://atutor.ca/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/atutor.ca.ico"
+markdown: "## Overview\n\naTutor is an open-source web-based learning management system (LMS) used to develop and deliver online courses.\n\n## Features\n\n- Open-source under the GNU General Public License (GPL)\n- SCORM 1.2 and SCORM 2004 compliant\n- Accessibility-focused design (WCAG compliant)\n- Self-hosted deployment\n- Content authoring tools\n- User management and course administration\n- Themes and modules support\n\n## Pricing\n\nFree and open-source under the GPL license. Self-hosted with no licensing fees.\n\n## Repository\n\nSource code available on the official website and version control platforms.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/atutor)\n"
+updated_at: "2026-12-07 16:53"

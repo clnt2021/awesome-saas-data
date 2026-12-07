@@ -1,0 +1,10 @@
+name: "PreFab"
+description: "Offers feature flags, dynamic log levels, and remote config as a service. A managed platform for feature management and remote configuration of applications."
+source_url: "https://prefab.cloud"
+category: "Feature Flags"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/prefab.cloud.ico"
+markdown: "## Overview\n\nPreFab is a managed service offering feature flags, dynamic log levels, and remote configuration. It provides a centralized platform for managing application configuration and feature flags in real time.\n\n## Features\n\n- Feature flag management\n- Dynamic log levels\n- Remote configuration\n- Real-time updates\n- Managed cloud service\n- SDK integrations\n\n## Pricing\n\nPaid platform with tiered pricing plans.\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/prefab)\n"
+updated_at: "2026-12-07 16:53"

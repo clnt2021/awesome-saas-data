@@ -1,0 +1,10 @@
+name: "Nobulex"
+description: "Open-source cryptographic receipt layer for AI agent actions. Ed25519-signed, RFC 8785 canonicalized, content-addressed action_ref with hash-chained audit trails. Cited as third independent issuer in x402 section 5 (14/14 conformance verdicts). Normative implementation guidance in OWASP Agentic Skills Top 10 (AST09). Verifiable offline without operator trust."
+source_url: "https://github.com/arian-gogani/nobulex"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nNobulex is an open-source cryptographic receipt layer for AI agent actions.\n\n## Features\n\n- Ed25519-signed receipts\n- RFC 8785 canonicalized\n- Content-addressed action_ref\n- Hash-chained audit trails\n- Third independent issuer in x402 section 5 (14/14 conformance verdicts)\n- Normative implementation guidance in OWASP Agentic Skills Top 10 (AST09)\n- Verifiable offline without operator trust\n\n## Pricing\n\nOpen source, free to use.\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/arian-gogani/nobulex\n\n## PyPI Package\n\nhttps://pypi.org/project/nobulex/\n\n## npm Package\n\nhttps://www.npmjs.com/package/@nobulex/core\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/nobulex)\n"
+updated_at: "2026-12-07 16:53"

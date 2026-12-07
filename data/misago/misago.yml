@@ -1,0 +1,11 @@
+name: "Misago"
+description: "Fully featured modern forum application that is fast, scalable and responsive. It is an open-source, self-hosted forum platform licensed under GPL-2.0."
+source_url: "https://misago-project.org"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "docker"
+icon_url: "https://icons.duckduckgo.com/ip3/misago-project.org.ico"
+markdown: "## Overview\n\nMisago is a fully featured modern forum application that is fast, scalable and responsive.\n\n## Features\n\n- Modern forum application\n- Fast and scalable\n- Responsive design\n- Self-hosted deployment\n- Docker support\n\n## Pricing\n\nFree and open-source under the GPL-2.0 license.\n\n## Deployment\n\nSelf-hosted via Docker or from source.\n\n## Repository\n\nhttps://github.com/rafalp/Misago\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/misago)\n"
+updated_at: "2026-12-07 16:53"

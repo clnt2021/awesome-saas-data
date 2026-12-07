@@ -1,0 +1,11 @@
+name: "Social Intel"
+description: "Instagram influencer search API for AI agents. Search by niche, country, demographics, or follower count → returns usernames, bios, follower counts, business categories, and public business emails."
+source_url: "https://socialintel.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/socialintel.dev.ico"
+markdown: "## Overview\n\nSocial Intel provides Instagram influencer search API for AI agents via x402 USDC micropayments.\n\n## Features\n\n- Search by niche, country, demographics, or follower count\n- Returns usernames, bios, follower counts, business categories, and public business emails\n- Single-profile lookup at $0.01; full search $0.50–$1.30 (100 leads)\n\n## Deployment\n\nCloud-based on Base, Solana, Polygon, Arbitrum via x402 USDC.\n\n## Pricing\n\nUSDC on multiple chains. No signup required.\n\n## Resources\n\n- OpenAPI: https://socialintel.dev/openapi.json\n- MCP Server: https://socialintel.dev/mcp/\n- Demo: https://socialintel.dev/v1/search?query=fitness&demo=true\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/social-intel)\n"
+updated_at: "2026-12-07 16:53"

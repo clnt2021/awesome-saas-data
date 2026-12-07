@@ -1,0 +1,12 @@
+name: "AskClaude MCP"
+description: "AskClaude MCP is an MCP server for pay-per-query Claude AI. It offers 9 x402 endpoints: Haiku/Sonnet/Opus chat, streaming, summarization, code review, translation, sentiment, and crypto analysis. Priced $0.01–$0.10 USDC on Base. Usage: npx askclaude-mcp."
+source_url: "https://www.npmjs.com/package/askclaude-mcp"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "## Overview\n\nAskClaude MCP is an MCP server for pay-per-query Claude AI access via x402 payments.\n\n## Features\n\n- 9 x402 endpoints\n- Haiku/Sonnet/Opus chat\n- Streaming\n- Summarization\n- Code review\n- Translation\n- Sentiment analysis\n- Crypto analysis\n- Pricing: $0.01–$0.10 USDC on Base\n- Usage: `npx askclaude-mcp`\n\n## Pricing\n\n$0.01–$0.10 USDC per query on Base.\n\n## Deployment\n\nnpm package (MCP server).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/askclaude-mcp)\n"
+updated_at: "2026-12-07 16:53"

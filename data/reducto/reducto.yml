@@ -1,0 +1,12 @@
+name: "Reducto"
+description: "Turn any unstructured documents (PDF, XLSX, JPG, PPTX, etc.) into structured JSON data. Parse, extract data, and edit PDF forms. Free tier with 15k free credits and pay-as-you-go."
+source_url: "https://reducto.ai/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "ai-powered"
+  - "pdf"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/reducto.ai.ico"
+markdown: "## Overview\n\nReducto turns unstructured documents into structured JSON data.\n\n## Features\n\n- Turn unstructured documents into structured JSON\n- Parse and extract data\n- Edit PDF forms\n- Support for PDF, XLSX, JPG, PPTX\n- Free tier: 15k free credits\n- Pay-as-you-go\n\n## Pricing\n\nFree tier with 15k free credits and pay-as-you-go.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/reducto)\n"
+updated_at: "2026-12-07 16:53"

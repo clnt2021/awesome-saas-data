@@ -1,0 +1,11 @@
+name: "StatusCake"
+description: "StatusCake provides website monitoring, unlimited tests free with limitations. It is a freemium, cloud-hosted uptime monitoring service."
+source_url: "https://www.statuscake.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.statuscake.com.ico"
+markdown: "## Overview\n\nStatusCake provides website monitoring.\n\n## Features\n\n- Website monitoring\n- Unlimited tests free with limitations\n\n## Pricing\n\nFreemium. Unlimited free tests with limitations.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/statuscake)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/statuscake)\n"
+updated_at: "2026-12-07 16:53"

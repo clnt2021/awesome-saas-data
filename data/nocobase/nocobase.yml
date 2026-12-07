@@ -1,0 +1,11 @@
+name: "NocoBase"
+description: "Open-source platform for building, running, and evolving business systems with AI. Agents write the code and perform the work, NocoBase provides the governed foundation, and people retain decision-making authority. It is self-hosted and open-source."
+source_url: "https://nocobase.com"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "low-code"
+icon_url: "https://icons.duckduckgo.com/ip3/nocobase.com.ico"
+markdown: "## Overview\n\nNocoBase is an open-source platform for building, running, and evolving business systems with AI. AI agents write code and perform work, NocoBase provides the foundation and governance layer, and people make the decisions.\n\n## Features\n\n- Open-source business system platform\n- AI agent integration with code generation\n- Governance foundation for AI-driven workflows\n- Self-hosted deployment\n- Human-in-the-loop decision authority\n\n## Pricing\n\nOpen-source and self-hosted.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/nocobase)\n- [Awesome ERP](https://erp.ever.works/item/nocobase)\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/nocobase)\n"
+updated_at: "2026-12-07 16:53"

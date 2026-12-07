@@ -1,0 +1,10 @@
+name: "DNSExit"
+description: "DNSExit offers up to 2 email addresses under your domain for free with 100MB of storage space, including IMAP, POP3, SMTP, SPF/DKIM support."
+source_url: "https://dnsexit.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/dnsexit.com.ico"
+markdown: "## Overview\n\nDNSExit provides free email hosting under custom domains.\n\n## Key Features\n\n- Up to 2 email addresses under your domain\n- 100MB of storage space\n- IMAP, POP3, SMTP, SPF/DKIM support\n\n## Pricing\n\nFree tier (2 email addresses, 100MB storage). Paid plans for more.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/dnsexit)\n"
+updated_at: "2026-12-07 16:53"

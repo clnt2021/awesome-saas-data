@@ -1,0 +1,9 @@
+name: "Icedrive"
+description: "Simple cloud storage service offering 10 GB of free storage."
+source_url: "https://icedrive.net"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/icedrive.net.ico"
+markdown: "## Overview\n\nIcedrive is a simple cloud storage service.\n\n## Features\n\n- Cloud storage\n- 10 GB free storage\n\n## Pricing\n\nFree tier includes 10 GB of storage.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/icedrive)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "DistApp"
+description: "DistApp manages and distributes Android, iOS, and Desktop apps, useful for testers or self-distribution. It offers a free tier with 2 apps, 1 org, 100 MB storage, and unlimited downloads, and can also be self-hosted."
+source_url: "https://distapp.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/distapp.io.ico"
+markdown: "## Overview\n\nDistApp manages and distributes Android, iOS, and Desktop apps for testers or self-distribution.\n\n## Features\n\n- Manage and distribute Android, iOS, and Desktop apps\n- Free tier: 2 apps, 1 org, 100 MB storage, unlimited downloads\n- Self-hosting option available\n\n## Pricing\n\nFreemium with a free tier; self-hosted option available.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/distapp)\n"
+updated_at: "2026-12-07 16:53"

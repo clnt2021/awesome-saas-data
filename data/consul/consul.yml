@@ -1,0 +1,10 @@
+name: "Consul"
+description: "Free and open-source collaborative decision making and budgeting software used by many government bodies all around the world. Enables citizen participation in decision-making and participatory budgeting processes."
+source_url: "https://consulproject.org"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/consulproject.org.ico"
+markdown: "## Overview\n\nConsul is free and open-source collaborative decision making and budgeting software used by many government bodies all around the world. It enables citizen participation in decision-making and participatory budgeting processes.\n\n## Key Features\n\n- Participatory budgeting\n- Collaborative decision making\n- Citizen proposals and voting\n- Debate and discussion tools\n- Open source (self-hosted)\n\n## Pricing\n\nFree and open-source.\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/consul/consul\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/consul)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "WebArena"
+description: "Self-hostable web environment for building and evaluating autonomous agents on realistic, multi-site tasks. Open-source project hosted on GitHub under web-arena-x."
+source_url: "https://github.com/web-arena-x/webarena"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "benchmark"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWebArena is an open-source, self-hostable web environment for building and evaluating autonomous agents on realistic, multi-site tasks.\n\n## Features\n\n- Self-hostable web environment\n- Realistic multi-site tasks\n- Designed for autonomous agent evaluation\n- Supports web navigation and interaction tasks\n\n## License\n\nOpen-source (GitHub repository)\n\n## Repository\n\nhttps://github.com/web-arena-x/webarena\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/webarena)\n"
+updated_at: "2026-12-07 16:53"

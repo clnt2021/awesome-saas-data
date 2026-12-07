@@ -1,0 +1,10 @@
+name: "Cloud Cost Analyzer"
+description: "Cloud Cost Analyzer scans AWS and Azure accounts for cost waste using 92 automated checks, including idle NAT gateways, gp2 volumes, and over-provisioned instances. It provides savings estimates through a read-only, developer-first CLI. The free tier covers up to 5,000 resources per scan on one AWS account; paid tiers add resource IDs and exact remediation steps."
+source_url: "https://cloudcostanalyzer.com"
+category: "FinOps"
+tags:
+  - "free-plan"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudcostanalyzer.com.ico"
+markdown: "## Overview\n\nCloud Cost Analyzer is a read-only, developer-first CLI tool that scans AWS and Azure environments for cost waste.\n\n## Features\n\n- 92 automated cost waste checks\n- Detection of idle NAT gateways, gp2 volumes, and over-provisioned instances\n- Savings estimates\n- Read-only access\n- Developer-first CLI\n\n## Pricing\n\n- Free tier: up to 5,000 resources per scan on one AWS account\n- Paid tiers: include resource IDs and exact remediation steps\n\n## Deployment\n\nCloud-based SaaS with CLI access.\n\n## Listed in\n\n- [Awesome FinOps](https://finops.ever.works/item/cloud-cost-analyzer)\n"
+updated_at: "2026-12-07 16:53"

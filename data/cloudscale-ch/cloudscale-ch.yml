@@ -1,0 +1,11 @@
+name: "cloudscale.ch"
+description: "cloudscale.ch offers S3-compatible object storage with regional endpoints under cloudscale.ch. The service supports virtual-hosted addressing style."
+source_url: "https://cloudscale.ch"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudscale.ch.ico"
+markdown: "## Overview\n\ncloudscale.ch provides S3-compatible object storage accessible through regional endpoints.\n\n## Endpoint Format\n\nobjects.<region>.cloudscale.ch\n\n## Addressing Style\n\nVirtual-hosted (bucket in subdomain).\n\n## Pricing Model\n\nPaid service.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/cloudscale-ch)\n"
+updated_at: "2026-12-07 16:53"

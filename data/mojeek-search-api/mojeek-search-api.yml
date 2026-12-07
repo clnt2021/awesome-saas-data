@@ -1,0 +1,10 @@
+name: "Mojeek Search API"
+description: "Mojeek is a crawler-based search engine with its own index and an API for developers. It offers an alternative to big-tech search indexes for LLM grounding. Paid API access."
+source_url: "https://www.mojeek.com/"
+category: "AI Search APIs"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mojeek.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.mojeek.com/>\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/mojeek-search-api)\n"
+updated_at: "2026-12-07 16:53"

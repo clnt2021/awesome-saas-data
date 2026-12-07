@@ -1,0 +1,11 @@
+name: "Odoo"
+description: "Suite of business applications that includes CRM, sales, accounting and inventory. Open-source ERP suite with CRM, self-hostable via GitHub repository."
+source_url: "https://github.com/odoo/odoo"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOdoo is an open-source suite of business applications that includes CRM, sales, accounting, and inventory.\n\n## Features\n\n- CRM\n- Sales management\n- Accounting\n- Inventory management\n- Business applications suite\n- Self-hostable\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted via GitHub repository: https://github.com/odoo/odoo\n\n## Repository\n\nhttps://github.com/odoo/odoo\n"
+updated_at: "2026-12-07 16:53"

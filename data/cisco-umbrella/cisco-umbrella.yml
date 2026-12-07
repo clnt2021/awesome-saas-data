@@ -1,0 +1,11 @@
+name: "Cisco Umbrella"
+description: "Cloud-delivered DNS-layer security and web filtering."
+source_url: "https://umbrella.cisco.com/products/recursive-dns-services"
+category: "RMM"
+tags:
+  - "cloud"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/umbrella.cisco.com.ico"
+markdown: "## Overview\n\nCisco Umbrella is cloud-delivered DNS-layer security and web filtering.\n\n## Features\n\n- DNS-layer security\n- Web filtering\n- Cloud-delivered\n- Threat intelligence\n- Recursive DNS services\n- Content filtering\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/cisco-umbrella)\n"
+updated_at: "2026-12-07 16:53"

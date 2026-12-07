@@ -1,0 +1,10 @@
+name: "Silhouette"
+description: "An R package for computing silhouette width and silhouette plots for cluster validation and evaluation."
+source_url: "https://cran.r-project.org/web/packages/Silhouette/index.html"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cran.r-project.org.ico"
+markdown: "## Overview\n\nSilhouette is an R package for computing silhouette width and silhouette plots for cluster validation.\n\n## Features\n\n- Silhouette width computation\n- Cluster validation\n- Silhouette plots\n\n## Pricing\n\nFree and open-source via CRAN.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/silhouette-r-package)\n"
+updated_at: "2026-12-07 16:53"

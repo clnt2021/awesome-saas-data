@@ -1,0 +1,10 @@
+name: "Infolinx Records Management"
+description: "Infolinx records and information management software enables organizations to track, manage, and audit the complete lifecycle of physical and digital records. It offers comprehensive features, a user-friendly interface, integration capability, and customizable solutions. Pricing is paid, deployed via cloud or on-premises."
+source_url: "https://www.infolinx.com"
+category: "Document Management"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.infolinx.com.ico"
+markdown: "## Overview\n\nInfolinx records and information management software enables organizations to track, manage, and audit the complete lifecycle of physical and digital records.\n\n## Features\n\n- Comprehensive Features\n- User-Friendly Interface\n- Integration Capability\n- Customizable Solutions\n\n## Pricing\n\nPaid. Contact vendor for pricing details.\n\n## Deployment\n\nCloud or on-premises.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/infolinx-records-management)\n"
+updated_at: "2026-12-07 16:53"

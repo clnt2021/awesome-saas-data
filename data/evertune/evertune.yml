@@ -1,0 +1,10 @@
+name: "Evertune"
+description: "AI brand monitoring tool that tracks where and how brands appear in LLM responses. Provides visibility scoring and competitive intelligence. Paid subscription."
+source_url: "https://evertune.ai/"
+category: "GEO Tools"
+tags:
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/evertune.ai.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://evertune.ai/>\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/evertune)\n"
+updated_at: "2026-12-07 16:53"

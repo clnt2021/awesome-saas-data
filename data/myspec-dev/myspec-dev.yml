@@ -1,0 +1,10 @@
+name: "myspec.dev"
+description: "Spec-Driven Development (SDD) architect tool that interviews developers and generates structured 4-file spec bundles with MCP server integration. Free tier covers 20 projects and 100 spec files."
+source_url: "https://myspec.dev"
+category: "RMM"
+tags:
+  - "mcp"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/myspec.dev.ico"
+markdown: "## Overview\n\nmyspec.dev is a Spec-Driven Development architect tool that generates structured spec bundles.\n\n## Features\n\n- Spec-Driven Development (SDD)\n- Developer interviews\n- 4-file spec bundles\n- MCP server integration\n- Free tier: 20 projects, 100 spec files\n\n## Pricing\n\nFree tier available with limits on projects and spec files.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/myspecdev)\n"
+updated_at: "2026-12-07 16:53"

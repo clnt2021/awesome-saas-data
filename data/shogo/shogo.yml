@@ -1,0 +1,12 @@
+name: "Shogo"
+description: "Open-source platform for building AI agents that read from your systems, take actions, and run workflows end to end. TypeScript monorepo, self-hostable; SDK and client libraries MIT-licensed with server components AGPL-3.0."
+source_url: "https://shogo.ai"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/shogo.ai.ico"
+markdown: "## Overview\n\nShogo is an open-source platform for building AI agents that read from your systems, take actions, and run workflows end to end.\n\n## Features\n\n- AI agents that read from systems and take actions\n- End-to-end workflow execution\n- TypeScript monorepo\n- Self-hostable\n- SDK and client libraries MIT-licensed\n- Server components AGPL-3.0\n\n## License\n\nMIT (SDK and client libraries), AGPL-3.0 (server components)\n\n## Deployment\n\nSelf-hosted.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/shogo)\n"
+updated_at: "2026-12-07 16:53"

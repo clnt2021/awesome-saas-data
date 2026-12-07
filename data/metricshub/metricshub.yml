@@ -1,0 +1,12 @@
+name: "MetricsHub"
+description: "MetricsHub is a commercial monitoring platform that natively supports OpenTelemetry via OTLP. It provides infrastructure, application, and log monitoring for hybrid environments. Paid, enterprise-focused."
+source_url: "https://www.metricshub.com/"
+category: "Log Management"
+tags:
+  - "commercial"
+  - "paid"
+  - "enterprise"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.metricshub.com.ico"
+markdown: "# MetricsHub\n\n## Overview\nMetricsHub is a commercial monitoring platform that natively supports OpenTelemetry via OTLP. It provides infrastructure, application, and log monitoring capabilities for hybrid and multi-cloud environments.\n\n## Features\n- Native OpenTelemetry support via OTLP\n- Infrastructure monitoring\n- Application performance monitoring\n- Log monitoring and analysis\n- Hybrid cloud support\n- Alerting and reporting\n\n## Pricing\nPaid commercial product; enterprise licensing.\n\n## Deployment\nSelf-hosted or cloud.\n\n## Documentation\nhttps://www.metricshub.com/\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/metricshub)\n"
+updated_at: "2026-12-07 16:53"

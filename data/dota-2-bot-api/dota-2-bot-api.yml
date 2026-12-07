@@ -1,0 +1,9 @@
+name: "Dota 2 Bot API"
+description: "Complex multi-agent environment for Dota 2, providing a bot scripting API for testing AI agents in a competitive multi-agent game setting."
+source_url: "https://developer.valvesoftware.com/wiki/Dota_Bot_Scripting"
+category: "AI Testing Tools"
+tags:
+  - "benchmark"
+icon_url: "https://icons.duckduckgo.com/ip3/developer.valvesoftware.com.ico"
+markdown: "## Overview\n\nDota 2 Bot API is a complex multi-agent environment for Dota 2, providing a bot scripting API for testing AI agents in a competitive multi-agent game setting.\n\n## Features\n\n- Complex multi-agent environment\n- Bot scripting API\n- Dota 2 AI testing\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/dota-2-bot-api)\n"
+updated_at: "2026-12-07 16:53"

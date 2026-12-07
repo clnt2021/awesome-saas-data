@@ -1,0 +1,10 @@
+name: "Jaeger"
+description: "Open-source distributed tracing for monitoring agent workflows and debugging latency across services."
+source_url: "https://www.jaegertracing.io/"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jaegertracing.io.ico"
+markdown: "## Overview\n\nJaeger is an open-source distributed tracing system for monitoring agent workflows and debugging latency across services.\n\n## Features\n\n- Open-source distributed tracing\n- Monitor agent workflows\n- Debug latency across services\n\n## Pricing\n\nOpen source. Website: https://www.jaegertracing.io/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/jaeger)\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/jaeger)\n- [Awesome Log Management](https://log-management.ever.works/item/jaeger)\n"
+updated_at: "2026-12-07 16:53"

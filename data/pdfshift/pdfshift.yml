@@ -1,0 +1,11 @@
+name: "PDFShift"
+description: "PDFShift is a cloud-based HTML-to-PDF conversion API for developers. It converts web pages and HTML content to PDF with support for custom headers, footers, and JavaScript execution. Pricing is based on usage volume with paid plans."
+source_url: "https://pdfshift.io/"
+category: "PDF Tools"
+tags:
+  - "paid"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/pdfshift.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://pdfshift.io/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome PDF Tools](https://pdf-tools.ever.works/item/pdfshift)\n"
+updated_at: "2026-12-07 16:53"

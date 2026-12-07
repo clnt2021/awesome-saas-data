@@ -1,0 +1,11 @@
+name: "Satoshi Facilitator"
+description: "Independent x402 facilitator for Bitcoin-focused pay-per-call services with Base, Base Sepolia, Solana Mainnet, and Solana Devnet support."
+source_url: "https://bitcoinsapi.com/docs"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "base"
+  - "solana"
+icon_url: "https://icons.duckduckgo.com/ip3/bitcoinsapi.com.ico"
+markdown: "# Satoshi Facilitator\n\n## Overview\nIndependent x402 facilitator for Bitcoin-focused pay-per-call services.\n\n## Features\n- Base, Base Sepolia support\n- Solana Mainnet support\n- Solana Devnet support\n\n## Pricing\nNot specified in source.\n\n## Deployment\nHosted service.\n\n## Integrations\n- Supported networks: https://facilitator.bitcoinsapi.com/supported\n- Website: https://bitcoinsapi.com/docs\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/satoshi-facilitator)\n"
+updated_at: "2026-12-07 16:53"

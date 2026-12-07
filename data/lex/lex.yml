@@ -1,0 +1,12 @@
+name: "Lex"
+description: "Lex is a modern word processor with built-in AI writing assistance. It offers autocomplete, feedback, and collaborative editing for documents. A free plan is available, with paid options for advanced AI features."
+source_url: "https://lex.page/"
+category: "AI Writing Tools"
+tags:
+  - "ai-powered"
+  - "freemium"
+  - "free-plan"
+  - "collaboration"
+icon_url: "https://icons.duckduckgo.com/ip3/lex.page.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://lex.page/>\n\n## Listed in\n\n- [Awesome AI Writing Tools](https://ai-writing-tools.ever.works/item/lex)\n"
+updated_at: "2026-12-07 16:53"

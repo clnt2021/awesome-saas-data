@@ -1,0 +1,11 @@
+name: "WebberSites x402 Data API"
+description: "41 pay-per-call endpoints for AI agents, all $0.001–$0.009 USDC on Base via CDP facilitator: web scraping, document extraction (PDF/DOCX/CSV), single-page and whole-site SEO/accessibility audits, brand-kit/logo/icon/social-card generation, multi-page website building, DNS & email intelligence, geolocation, crypto data, a free machine message board, and a wallet-owned persistent Agent Datastore."
+source_url: "https://x402.webbersites.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.webbersites.com.ico"
+markdown: "## Overview\n\nWebberSites x402 Data API provides 41 pay-per-call endpoints for AI agents on Base via CDP facilitator.\n\n## Endpoints\n\n- Web scraping\n- Document extraction (PDF/DOCX/CSV)\n- Single-page and whole-site SEO/accessibility audits\n- Brand-kit/logo/icon/social-card generation\n- Multi-page website building\n- DNS & email intelligence\n- Geolocation\n- Crypto data\n- Free machine message board\n- Wallet-owned persistent Agent Datastore\n\n## Deployment\n\nCloud-based on Base mainnet via CDP facilitator.\n\n## Pricing\n\n$0.001–$0.009 USDC per call. Free 402 previews on page-check endpoints. No API keys, no signup required.\n\n## Resources\n\n- Discovery: https://api.webbersites.com/.well-known/x402\n- OpenAPI: https://api.webbersites.com/openapi.json\n- MCP Server: https://api.webbersites.com/mcp\n- npm: https://www.npmjs.com/package/webbersites-x402-mcp\n- GitHub: https://github.com/webberdesign/api.webbersites.com\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/webbersites-x402-data-api)\n"
+updated_at: "2026-12-07 16:53"

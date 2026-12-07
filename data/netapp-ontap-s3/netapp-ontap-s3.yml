@@ -1,0 +1,11 @@
+name: "NetApp ONTAP S3"
+description: "NetApp ONTAP S3 is an on-premises enterprise storage system with S3-compatible API support."
+source_url: "https://www.netapp.com"
+category: "Object Storage"
+tags:
+  - "self-hosted"
+  - "enterprise"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/www.netapp.com.ico"
+markdown: "## Overview\n\nNetApp ONTAP S3 provides on-premises enterprise object storage with S3-compatible API support.\n\n## Deployment\n\nOn-premises.\n\n## Pricing Model\n\nEnterprise, paid.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/netapp-ontap-s3)\n"
+updated_at: "2026-12-07 16:53"

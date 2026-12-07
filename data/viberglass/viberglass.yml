@@ -1,0 +1,11 @@
+name: "Viberglass"
+description: "Open-source, self-hosted internal tool builder where coding agents write the apps and Viberglass runs them, with sign-in, backups, previews with a copy of live data, and rollback. Repository: https://github.com/viberglass/viberglass"
+source_url: "https://viberglass.io"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/viberglass.io.ico"
+markdown: "## Overview\n\nViberglass is an open-source, self-hosted internal tool builder where coding agents write the apps and Viberglass runs them.\n\n## Key Features\n\n- Coding agents write the apps\n- Sign-in and authentication\n- Backups\n- Previews with a copy of live data\n- Rollback capabilities\n- Self-hosted deployment\n\n## Pricing\n\nOpen source, free to self-host.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/viberglass)\n"
+updated_at: "2026-12-07 16:53"

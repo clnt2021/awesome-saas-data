@@ -1,0 +1,11 @@
+name: "Katana"
+description: "Manufacturing and inventory management software for small and mid-sized manufacturers, providing real-time stock tracking, production planning, and e-commerce integrations. Paid monthly subscription."
+source_url: "https://katana.io/"
+category: "Inventory Management"
+tags:
+  - "paid"
+  - "api"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/katana.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://katana.io/>\n\n## Listed in\n\n- [Awesome Inventory Management](https://inventory.ever.works/item/katana)\n"
+updated_at: "2026-12-07 16:53"

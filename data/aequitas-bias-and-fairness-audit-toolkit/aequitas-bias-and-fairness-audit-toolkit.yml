@@ -1,0 +1,10 @@
+name: "Aequitas' Bias & Fairness Audit Toolkit"
+description: "A Python toolkit for bias and fairness auditing of machine learning models."
+source_url: "http://aequitas.dssg.io/"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/aequitas.dssg.io.ico"
+markdown: "## Overview\n\nAequitas' Bias & Fairness Audit Toolkit is a Python toolkit for bias and fairness auditing of machine learning models.\n\n## Features\n\n- Bias auditing\n- Fairness assessment\n\n## Language\n\nPython\n\n## Category\n\nFairness\n\n## Website\n\nhttp://aequitas.dssg.io/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/aequitas-bias-fairness-audit-toolkit)\n"
+updated_at: "2026-12-07 16:53"

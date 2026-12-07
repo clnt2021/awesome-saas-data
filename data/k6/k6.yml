@@ -1,0 +1,8 @@
+name: "k6"
+description: "Open-source load testing tool, increasingly paired with AI for scenario generation."
+source_url: "https://github.com/grafana/k6"
+category: "AI Testing Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# k6\n\n## Overview\n\nk6 is an open-source load testing tool, increasingly paired with AI for scenario generation.\n\n## Features\n\n- Load testing\n- Open source\n- AI scenario generation\n\n## Pricing\n\nOpen core (free tier with paid features).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/k6)\n"
+updated_at: "2026-12-07 16:53"

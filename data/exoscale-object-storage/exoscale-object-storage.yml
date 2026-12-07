@@ -1,0 +1,11 @@
+name: "Exoscale Object Storage"
+description: "Exoscale Object Storage is an S3-compatible cloud object storage service offered by Exoscale, a European cloud provider. It provides scalable object storage with S3 API compatibility and is designed for developers and enterprises. The service is a paid cloud storage offering within Exoscale's public cloud portfolio."
+source_url: "https://www.exoscale.com/object-storage/"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.exoscale.com.ico"
+markdown: "## Overview\n\nExoscale Object Storage is an S3-compatible cloud object storage service offered by Exoscale, a European cloud provider.\n\n## Features\n\n- S3 API compatibility\n- Scalable object storage\n- Cloud deployment model\n- European cloud infrastructure\n\n## Pricing\n\nPaid cloud service. Specific pricing details available on the official website.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/exoscale-object-storage)\n"
+updated_at: "2026-12-07 16:53"

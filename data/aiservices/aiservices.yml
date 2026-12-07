@@ -1,0 +1,11 @@
+name: "AIServices"
+description: "16-endpoint crypto and market intelligence API for AI agents. 11 free endpoints (prices, trending, global market cap, gas tracker, predictions, news, social sentiment, swap quotes) plus 4 paid endpoints via x402: search ($0.01), technical indicators ($0.02), DeFi yields ($0.02), and URL metadata ($0.01). USDC on Base via Coinbase CDP facilitator."
+source_url: "https://api.aiservices.to"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/api.aiservices.to.ico"
+markdown: "## Overview\n\nAIServices provides a 16-endpoint crypto and market intelligence API for AI agents via x402 USDC micropayments on Base.\n\n## Free Endpoints\n\n- Prices\n- Trending\n- Global market cap\n- Gas tracker\n- Predictions\n- News\n- Social sentiment\n- Swap quotes\n\n## Paid Endpoints (via x402)\n\n- Search ($0.01)\n- Technical indicators ($0.02)\n- DeFi yields ($0.02)\n- URL metadata ($0.01)\n\n## Deployment\n\nCloud-based on Base mainnet via Coinbase CDP facilitator.\n\n## Pricing\n\nUSDC on Base. No API keys for free endpoints, no signup required.\n\n## Resources\n\n- Discovery: https://api.aiservices.to/.well-known/x402\n- MCP: https://api.aiservices.to/mcp\n- GitHub: https://github.com/vbkotecha/aiservices-api\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/aiservices)\n"
+updated_at: "2026-12-07 16:53"

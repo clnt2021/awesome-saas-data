@@ -1,0 +1,11 @@
+name: "Bugfender"
+description: "Bugfender is a remote logging service. It is free up to 100k log lines/day with 24 hours retention. It is a freemium, cloud-hosted log management service."
+source_url: "https://bugfender.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/bugfender.com.ico"
+markdown: "## Overview\n\nBugfender is a remote logging service.\n\n## Features\n\n- Remote logging\n- Free up to 100k log lines/day with 24 hours retention\n\n## Pricing\n\nFreemium. Free up to 100k log lines/day with 24h retention.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/bugfender)\n- [Awesome Error Tracking](https://error-tracking.ever.works/item/bugfender)\n- [Awesome Log Management](https://log-management.ever.works/item/bugfender)\n"
+updated_at: "2026-12-07 16:53"

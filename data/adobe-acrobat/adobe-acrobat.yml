@@ -1,0 +1,11 @@
+name: "Adobe Acrobat"
+description: "Adobe Acrobat is a desktop and cloud PDF editor for creating, editing, converting, and signing PDFs. It targets individuals and enterprises needing advanced document workflows. Pricing is subscription-based with paid plans."
+source_url: "https://acrobat.adobe.com/"
+category: "PDF Tools"
+tags:
+  - "paid"
+  - "enterprise"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/acrobat.adobe.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://acrobat.adobe.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome PDF Tools](https://pdf-tools.ever.works/item/adobe-acrobat)\n"
+updated_at: "2026-12-07 16:53"

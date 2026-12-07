@@ -1,0 +1,10 @@
+name: "Cedulon"
+description: "Audit layer for agent-to-agent commerce: signed trade manifests, default-deny spend policy, COSE_Sign1 receipts, epoch checkpoints, and a completeness check of receipts against a rail extract. The published MCP server settles on a mock rail and holds no wallet; Cedulon is not a payment rail. Specified in IETF Internet-Drafts (draft-dogru-cedulon). Apache-2.0."
+source_url: "https://github.com/dogrucanemek-alt/cedulon"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCedulon is an audit layer for agent-to-agent commerce that provides signed trade manifests, default-deny spend policy, COSE_Sign1 receipts, epoch checkpoints, and completeness checks.\n\n## Features\n\n- Signed trade manifests\n- Default-deny spend policy\n- COSE_Sign1 receipts\n- Epoch checkpoints\n- Completeness check of receipts against a rail extract\n- MCP server settles on mock rail\n- Not a payment rail\n- Specified in IETF Internet-Drafts\n\n## Pricing\n\nOpen source under the Apache-2.0 license. Repository: https://github.com/dogrucanemek-alt/cedulon\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/cedulon)\n"
+updated_at: "2026-12-07 16:53"

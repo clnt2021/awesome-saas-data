@@ -1,0 +1,11 @@
+name: "IBANforge"
+description: "Compliance API for AI agents focused on European banking: IBAN validation (mod-97 + BBAN), BIC/SWIFT lookup against 121,197 GLEIF entries with LEI enrichment, Swiss BC-Nummer / QR-IID lookup (1,190 SIX BankMaster entries), EMI / vIBAN / neobank classification, SEPA Instant + VoP (EU 2024/886) reachability, OFAC/EU/UN sanctions + FATF risk scoring. Two transports: stdio via npx -y ibanforge-mcp and Streamable HTTP. $0.003–$0.02 USDC per call on Base. Free tier 200 req/month with API key."
+source_url: "https://ibanforge.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "compliance"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/ibanforge.com.ico"
+markdown: "## Overview\n\nIBANforge is a compliance API for AI agents focused on European banking with x402 USDC micropayments.\n\n## Features\n\n- IBAN validation (mod-97 + BBAN)\n- BIC/SWIFT lookup against 121,197 GLEIF entries with LEI enrichment\n- Swiss BC-Nummer / QR-IID lookup (1,190 SIX BankMaster entries)\n- EMI / vIBAN / neobank classification\n- SEPA Instant + VoP (EU 2024/886) reachability\n- OFAC/EU/UN sanctions + FATF risk scoring\n- Two transports: stdio via npx -y ibanforge-mcp and Streamable HTTP at api.ibanforge.com/mcp\n- $0.003–$0.02 USDC per call on Base\n- Free tier: 200 req/month with API key\n\n## Pricing\n\n$0.003–$0.02 USDC per call on Base. Free tier: 200 requests/month with API key.\n\n## Deployment\n\nHTTP API at ibanforge.com; Streamable HTTP MCP at api.ibanforge.com/mcp\n\n## Repository\n\nhttps://github.com/cammac-creator/ibanforge\n\n## npm Package\n\nhttps://www.npmjs.com/package/ibanforge-mcp\n\n## MCP Registry\n\nhttps://registry.modelcontextprotocol.io/v0/servers?search=ibanforge\n\n## x402 Discovery\n\nhttps://api.ibanforge.com/.well-known/x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/ibanforge)\n"
+updated_at: "2026-12-07 16:53"

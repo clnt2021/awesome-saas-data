@@ -1,0 +1,10 @@
+name: "Prime Intellect"
+description: "Decentralized compute exchange aggregating 12+ providers for distributed training and inference, enabling access to aggregated GPU capacity across multiple clouds."
+source_url: "https://www.primeintellect.ai/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.primeintellect.ai.ico"
+markdown: "## Overview\n\nPrime Intellect is a decentralized compute exchange that aggregates GPU capacity from 12+ providers for distributed training and inference workloads.\n\n## Features\n\n- Aggregates 12+ GPU cloud providers\n- Distributed training and inference support\n- Compute exchange marketplace\n- Unified access to multi-provider GPU capacity\n\n## Pricing\n\nPaid. Pricing varies by underlying provider and GPU configuration.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/prime-intellect)\n"
+updated_at: "2026-12-07 16:53"

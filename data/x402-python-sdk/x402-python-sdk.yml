@@ -1,0 +1,11 @@
+name: "x402 Python SDK"
+description: "Official Python client/server, facilitator, and MCP helpers for the x402 protocol. Provides Python package for client, server, facilitator, and framework integrations, available on PyPI."
+source_url: "https://github.com/x402-foundation/x402/tree/main/python/x402"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "python"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOfficial Python SDK for the x402 protocol from the x402 Foundation. Provides client, server, facilitator, and MCP helpers for integrating x402 payments into Python applications.\n\n## Key Features\n\n- Official Python client for x402 payments\n- Server-side payment verification helpers\n- Facilitator integration utilities\n- MCP (Model Context Protocol) helpers\n- Available as PyPI package\n- Part of the x402 Foundation monorepo\n\n## Deployment\n\nPublished as PyPI package, can be self-hosted.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-python-sdk)\n"
+updated_at: "2026-12-07 16:53"

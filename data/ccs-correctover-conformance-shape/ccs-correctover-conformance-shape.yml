@@ -1,0 +1,10 @@
+name: "CCS (Correctover Conformance Shape)"
+description: "Cryptographic runtime-verification receipts for agent tool calls: Ed25519 (RFC 8032) over RFC 8785 JCS canonical JSON, with prev-receipt hash chaining. MIT-licensed, language-neutral conformance vectors let any implementation verify receipt signing and verification without a dependency on the reference implementation."
+source_url: "https://github.com/DSHCorrectover/ccs-conformance-vectors"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCCS provides cryptographic runtime-verification receipts for agent tool calls.\n\n## Features\n\n- Ed25519 (RFC 8032) over RFC 8785 JCS canonical JSON\n- Prev-receipt hash chaining\n- MIT-licensed\n- Language-neutral conformance vectors\n- 10 vectors covering valid, tampered, algorithm-substitution, key-substitution, and chain-linked cases\n\n## Deployment\n\nNot specified (library/specification)\n\n## License\n\nMIT\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ccs-correctover-conformance-shape)\n"
+updated_at: "2026-12-07 16:53"

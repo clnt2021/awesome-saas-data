@@ -1,0 +1,12 @@
+name: "Talkdesk"
+description: "Cloud contact center software for customer service and sales teams. Provides IVR, routing, analytics, and AI-powered virtual agents. Paid subscription with tiered editions."
+source_url: "https://www.talkdesk.com/"
+category: "Contact Center"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.talkdesk.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.talkdesk.com/>\n\n## Listed in\n\n- [Awesome Contact Center](https://contact-center.ever.works/item/talkdesk)\n"
+updated_at: "2026-12-07 16:53"

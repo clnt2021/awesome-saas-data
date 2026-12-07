@@ -1,0 +1,10 @@
+name: "ShopKeep"
+description: "ShopKeep is a restaurant point-of-sale system described as reliable, fast, and easy to use. It helps businesses make decisions, keep customers happy, and support ordering. The system is paid and is suitable for startups, SMBs, mid-market, and enterprise customers. It is deployed as a cloud-based solution."
+source_url: "https://www.shopkeep.com/"
+category: "POS Systems"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.shopkeep.com.ico"
+markdown: "## Overview\n\nShopKeep is a restaurant POS system designed for restaurants and small businesses.\n\n## Features\n\n- Discount Management\n- Multi Store\n- Supplier Management\n- Tip Management\n- Integrated Payments\n- Purchase Orders\n- User Permissions\n- Offline Mode\n\n## Pricing\n\nPricing details are available upon request; starting price is not publicly listed.\n\n## Deployment\n\nCloud-based deployment.\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/shopkeep-pos)\n"
+updated_at: "2026-12-07 16:53"

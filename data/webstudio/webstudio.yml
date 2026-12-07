@@ -1,0 +1,11 @@
+name: "Webstudio"
+description: "Open-source alternative to Webflow. The free plan offers unlimited websites on their domain, five websites with custom domains, ten thousand page views per month, and 2 GB asset storage."
+source_url: "https://webstudio.io/"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/webstudio.io.ico"
+markdown: "## Overview\n\nWebstudio is an open-source alternative to Webflow.\n\n## Features\n\n- Unlimited websites on Webstudio domain\n- Five websites with custom domains\n- Ten thousand page views per month\n- 2 GB asset storage\n- Open-source\n\n## Pricing\n\nFree plan available.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/webstudio)\n"
+updated_at: "2026-12-07 16:53"

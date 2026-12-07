@@ -1,0 +1,11 @@
+name: "edX"
+description: "edX is a massive open online course (MOOC) provider founded by Harvard and MIT. It offers university-level courses, professional certificates, and online degrees from top institutions worldwide. Many courses can be audited for free, with verified certificates available for a fee."
+source_url: "https://www.edx.org"
+category: "LMS"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.edx.org.ico"
+markdown: "## Overview\n\nedX is a global MOOC platform created by Harvard and MIT, offering courses, MicroBachelors, MicroMasters, professional certificates, and full online degrees from leading universities and institutions.\n\n## Features\n\n- Courses from Harvard, MIT, Berkeley, and other top institutions\n- Verified certificates for a fee\n- MicroBachelors and MicroMasters programs\n- Full online degrees\n- Audit most courses for free\n- Open edX open-source platform available for self-hosting\n\n## Pricing\n\nMany courses can be audited free of charge. Verified certificates typically range from $50 to $300. Professional certificates and full degrees cost more.\n\n## Deployment\n\nCloud-hosted (SaaS); open-source Open edX available for self-hosted deployment.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/edx)\n"
+updated_at: "2026-12-07 16:53"

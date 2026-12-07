@@ -1,0 +1,8 @@
+name: "drift-ci"
+description: "CI gate for LLM apps that scores test cases on every pull request against baselines committed to git and blocks the merge when behaviour regresses."
+source_url: "https://github.com/Drift-CI/drift-ci"
+category: "AI Testing Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# drift-ci\n\n## Overview\n\ndrift-ci is a CI gate for LLM apps that scores test cases on every pull request against baselines committed to git and blocks the merge when behaviour regresses.\n\n## Features\n\n- CI gate for LLM apps\n- Test case scoring\n- Pull request integration\n- Git baseline comparison\n- Merge blocking on regression\n\n## Pricing\n\nOpen core (free tier with paid features).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/drift-ci)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "OTRS"
+description: "OTRS is a proprietary IT service management platform developed by OTRS. Launched in 2001, it is implemented in Perl and supports MySQL, PostgreSQL, Oracle, and Microsoft SQL Server back ends."
+source_url: "https://otrs.com/"
+category: "ITSM"
+tags:
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/otrs.com.ico"
+markdown: "## Overview\n\nOTRS is a proprietary IT service management platform developed by OTRS. It was launched in 2001.\n\n## Technical Details\n\n- Implementation language: Perl\n- Back end: MySQL, PostgreSQL, Oracle, Microsoft SQL Server\n- License: Proprietary\n\n## Deployment\n\nAvailable as an enterprise ITSM suite.\n\n## Listed in\n\n- [Awesome ITSM](https://itsm.ever.works/item/otrs)\n"
+updated_at: "2026-12-07 16:53"

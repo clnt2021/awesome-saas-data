@@ -1,0 +1,10 @@
+name: "Alibaba Cloud GPU"
+description: "Alibaba Cloud GPU-accelerated ECS instances including GN7 (A10), GN10e (V100) for AI and rendering workloads in Asia-Pacific regions."
+source_url: "https://www.alibabacloud.com/product/gpu"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.alibabacloud.com.ico"
+markdown: "## Overview\n\nAlibaba Cloud GPU provides GPU-accelerated Elastic Compute Service (ECS) instances for AI, machine learning, and rendering workloads, primarily in Asia-Pacific regions.\n\n## GPU Instance Types\n\n- GN7: NVIDIA A10 GPUs\n- GN10e: NVIDIA V100 GPUs\n\n## Features\n\n- GPU-accelerated ECS instances\n- AI and rendering workloads\n- Asia-Pacific region focus\n\n## Pricing\n\nPaid. Pricing varies by instance type, region, and usage model.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/alibaba-cloud-gpu)\n"
+updated_at: "2026-12-07 16:53"

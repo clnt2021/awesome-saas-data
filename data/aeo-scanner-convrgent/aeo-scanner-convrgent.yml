@@ -1,0 +1,11 @@
+name: "AEO Scanner (Convrgent)"
+description: "AI search visibility audit API for any website with triple scoring: AEO (search findability), GEO (citation readiness), Agent Readiness (agent interaction). 55+ checks across 12 categories. Free scan via SIWX, full audit $1, fix code $5 USDC on Base & Solana."
+source_url: "https://scan.convrgent.ai"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/scan.convrgent.ai.ico"
+markdown: "## Overview\n\nAEO Scanner (Convrgent) is an AI search visibility audit API for any website. It provides triple scoring: AEO (search findability), GEO (citation readiness), and Agent Readiness (agent interaction) with 55+ checks across 12 categories.\n\n## Features\n\n- AI search visibility audit\n- Triple scoring: AEO, GEO, Agent Readiness\n- 55+ checks across 12 categories\n- Free scan via SIWX\n- Full audit: $1 USDC\n- Fix code: $5 USDC\n- x402 payment integration on Base & Solana\n- MCP server available\n- Cursor Directory integration\n\n## Pricing\n\n- Free scan via SIWX\n- Full audit: $1 USDC on Base & Solana\n- Fix code: $5 USDC on Base & Solana\n\n## Deployment\n\nCloud API at scan.convrgent.ai\n\n## Integrations\n\n- x402 payment protocol\n- Base and Solana USDC\n- MCP server: github.com/Convrgent/aeo-scanner-mcp\n- Cursor Directory\n- Discovery: https://scan.convrgent.ai/.well-known/x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/aeo-scanner-convrgent)\n"
+updated_at: "2026-12-07 16:53"

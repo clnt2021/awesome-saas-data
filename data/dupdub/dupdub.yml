@@ -1,0 +1,11 @@
+name: "DupDub"
+description: "DupDub is an AI voice generation platform focused on multilingual phoneme-level control, offering over 750 voices across 1,000 styles and 90 languages. It includes an all-in-one workflow for script generation, voiceover creation, and video editing, with granular timing controls for punctuation, paragraphs, and acronyms. Pricing starts at $15/month for the Personal plan with a pay-as-you-go option available."
+source_url: "https://dupdub.com/"
+category: "Text-to-Speech"
+tags:
+  - "ai-powered"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/dupdub.com.ico"
+markdown: "## Overview\n\nDupDub is an AI voice generation platform that emphasizes phoneme-level pronunciation control, making it suitable for technical jargon, foreign brand names, and industry acronyms.\n\n## Key Features\n\n- Over 750 voices available in 1,000 styles and 90 languages\n- Phoneme-level pronunciation controls via on-screen phonetic keyboard\n- Control over pitch, rhythm, speed (general and section-by-section)\n- Acronym pronunciation options (as word or individual letters)\n- Granular timing controls for punctuation and paragraphs\n- All-in-one content workflow: script generation, voiceover, built-in video editor\n- Web, iOS, and Android apps\n\n## Pricing\n\n- Free 3-day trial with 10 credits\n- Personal plan: $15/month with 150 credits per month\n- Pay-as-you-go plan available\n\n## Deployment\n\nCloud-based (Web, iOS, Android).\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/dupdub)\n"
+updated_at: "2026-12-07 16:53"

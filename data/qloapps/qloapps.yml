@@ -1,0 +1,10 @@
+name: "QloApps"
+description: "QloApps is a customizable and intuitive web-based hotel reservation system and booking engine. It is written in PHP and Node.js, released under the OSL-3.0 license, and designed for hospitality businesses to manage room reservations and bookings."
+source_url: "https://qloapps.com/"
+category: "Appointment Scheduling"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/qloapps.com.ico"
+markdown: "# QloApps\n\n## Overview\n\nQloApps is an open-source web-based hotel reservation system and booking engine for hospitality businesses.\n\n## Features\n\n- Hotel reservation management\n- Booking engine\n- Customizable interface\n- Web-based administration\n\n## Technology\n\n- Languages: PHP, Node.js\n- License: OSL-3.0\n- Repository: https://github.com/Billmind/QloApps\n\n## Deployment\n\nSelf-hosted\n\n## Pricing\n\nFree and open-source under OSL-3.0.\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/qloapps)\n"
+updated_at: "2026-12-07 16:53"

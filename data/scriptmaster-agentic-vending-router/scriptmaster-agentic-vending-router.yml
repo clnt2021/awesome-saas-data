@@ -1,0 +1,11 @@
+name: "scriptmaster-agentic-vending-router"
+description: "x402-gated vending stack for AI agents from Script Master Labs: dynamic-priced payload vending, Ghost Layer decision notarization resale, and a multi-seller marketplace for x402-payable APIs. 6 tools."
+source_url: "https://scriptmaster-vending-router.onrender.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/scriptmaster-vending-router.onrender.com.ico"
+markdown: "## Overview\n\nscriptmaster-agentic-vending-router is an x402-gated vending stack for AI agents from Script Master Labs.\n\n## Features\n\n- Dynamic-priced payload vending\n- Ghost Layer decision notarization resale\n- Multi-seller marketplace for x402-payable APIs\n- 6 tools\n\n## Deployment\n\nCloud-hosted MCP server on Render.\n\n## Links\n\n- MCP: scriptmaster-vending-router.onrender.com/mcp\n- Site: https://www.scriptmasterlabs.com\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/scriptmaster-agentic-vending-router)\n"
+updated_at: "2026-12-07 16:53"

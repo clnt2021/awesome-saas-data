@@ -1,0 +1,11 @@
+name: "FeatureProbe"
+description: "FeatureProbe is an open source feature management service providing feature flags, canary releases, and A/B testing with a visual management interface. It supports self-hosted deployment and offers SDKs for multiple languages. Pricing model: open source, self-hosted."
+source_url: "https://featureprobe.org"
+category: "Feature Flags"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/featureprobe.org.ico"
+markdown: "## Overview\n\nFeatureProbe is an open source feature management service. It is a visual \"feature\" management platform providing feature toggles, canary releases, and A/B testing functionality.\n\n## Features\n\n- Feature flags / toggles\n- Canary releases (gray release)\n- A/B testing\n- Visual management interface\n- Self-hosted deployment\n- Multi-language SDKs\n\n## Pricing\n\nOpen source, self-hosted. License details available in the project repository.\n\n## Integrations\n\nSDKs available for multiple programming languages.\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/featureprobe)\n"
+updated_at: "2026-12-07 16:53"

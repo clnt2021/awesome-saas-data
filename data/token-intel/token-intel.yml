@@ -1,0 +1,10 @@
+name: "Token Intel"
+description: "Solana token due-diligence for AI agents: one call fuses on-chain safety signals (mint/freeze authorities, holder concentration, dev holdings) with market data and rug indicators from three independent sources (Jupiter, DexScreener, RugCheck incl. LP-lock depth), cross-checks the sources for disagreement red flags, and returns a synthesized 0–100 risk verdict. $0.01 USDC per call on Base or Solana via the keyless PayAI facilitator."
+source_url: "https://token-intel-x402.echolonius.deno.net"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "solana"
+icon_url: "https://icons.duckduckgo.com/ip3/token-intel-x402.echolonius.deno.net.ico"
+markdown: "## Overview\n\nToken Intel provides Solana token due-diligence for AI agents.\n\n## Features\n\n- One call fuses on-chain safety signals (mint/freeze authorities, holder concentration, dev holdings)\n- Market data and rug indicators from three independent sources (Jupiter, DexScreener, RugCheck incl. LP-lock depth)\n- Cross-checks sources for disagreement red flags\n- Synthesized 0–100 risk verdict\n\n## Pricing\n\n- $0.01 USDC per call on Base or Solana via the keyless PayAI facilitator\n- No API keys, no signup\n- Free demo route + free MCP demo tool\n- MCP server is stateless (no session header) with in-band x402 payment support\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/token-intel)\n"
+updated_at: "2026-12-07 16:53"

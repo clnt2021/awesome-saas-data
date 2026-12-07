@@ -1,0 +1,11 @@
+name: "Prefect"
+description: "Python framework for building, deploying, and observing workflows with schedules and event triggers. License: Apache-2.0. Hosting: self-hosted server or vendor cloud."
+source_url: "https://github.com/PrefectHQ/prefect"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "apache-2-0"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPrefect is a Python framework for building, deploying, and observing workflows with schedules and event triggers.\n\n## Features\n\n- Workflow building and deployment\n- Workflow observation\n- Scheduling capabilities\n- Event triggers\n- Python framework\n\n## Deployment\n\n- Self-hosted server\n- Vendor cloud\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/prefect)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Typeform"
+description: "Typeform is a versatile user feedback tool that enables businesses to collect insights and opinions through engaging, interactive forms and surveys. It offers a conversational approach to data collection with customizable forms, conditional logic, and seamless integration options."
+source_url: "https://www.typeform.com/"
+category: "Customer Feedback"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.typeform.com.ico"
+markdown: "## Overview\n\nTypeform is a leading user feedback tool that enables businesses to collect valuable insights and opinions from their target audience in an engaging and user-friendly manner. It revolutionizes the survey experience with a visually appealing, conversational approach to data collection.\n\n## Features\n\n- Engaging forms\n- Customization and collaboration\n- Variety of question formats\n- Conditional logic\n- Responsive design\n- Integration options\n- Real-time analytics\n- Reports and dashboards\n- Advanced question branching\n- Payment collection\n- Embedding and sharing\n- Automations and API Access\n\n## Pricing\n\n- Basic: $25/month\n- Plus: $50/month\n- Business: $83/month\n- Enterprise: On Request\n\n## Deployment\n\nCloud-based SaaS platform.\n\n## Listed in\n\n- [Awesome Customer Feedback](https://customer-feedback.ever.works/item/typeform)\n- [Awesome Form Builders](https://form-builders.ever.works/item/typeform)\n- [Awesome Survey Tools](https://survey-tools.ever.works/item/typeform)\n"
+updated_at: "2026-12-07 16:53"

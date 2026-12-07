@@ -1,0 +1,10 @@
+name: "HelpSystems Key Management"
+description: "HelpSystems key management system software designed to manage security in organizations. It offers overdue tracking, key holder management, check-in/check-out, master key management, and automatic access controls in a single place. The product is positioned for startups, SMBs, mid-market, and enterprises."
+source_url: "https://www.helpsystems.com"
+category: "Secrets Management"
+tags:
+  - "self-hosted"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.helpsystems.com.ico"
+markdown: "## Overview\n\nHelpSystems key management system software is designed to manage security in organizations, providing centralized control over physical and logical keys.\n\n## Features\n\n- Overdue tracking\n- Key holder management\n- Check-in/check-out\n- Master key management\n- Automatic access controls\n- Bulk signing\n- Role based access\n- Signature verification\n- Notifications and alerts\n- Mobile access\n- Compliance\n- Encryption\n- Template management\n\n## Target Segments\n\n- Startups\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Pricing\n\nPricing information is not publicly listed on the source page; contact the vendor for a quote.\n\n## Listed in\n\n- [Awesome Secrets Management](https://secrets-management.ever.works/item/helpsystems-key-management)\n"
+updated_at: "2026-12-07 16:53"

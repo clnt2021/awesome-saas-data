@@ -1,0 +1,12 @@
+name: "MoonMaker API"
+description: "An AI-native crypto data API with x402 pay-per-call. It offers 11 endpoints covering signals, market context, DeFi regime, institutions, ETF flows, DeFi yields, and DEX alpha. Priced at $0.02–$0.10 per call USDC on Base. No signup required."
+source_url: "https://api.moonmaker.cc"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/api.moonmaker.cc.ico"
+markdown: "## Overview\n\nMoonMaker API is an AI-native crypto data API with x402 pay-per-call access, offering 11 endpoints for signals, market context, DeFi regime, institutions, ETF flows, DeFi yields, and DEX alpha.\n\n## Pricing\n\n- $0.02–$0.10 per call USDC on Base\n\n## Features\n\n- 11 endpoints: signals, market context, DeFi regime, institutions, ETF flows, DeFi yields, DEX alpha\n- x402 pay-per-call\n- No signup required\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/moonmaker-api)\n"
+updated_at: "2026-12-07 16:53"

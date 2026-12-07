@@ -1,0 +1,10 @@
+name: "PALO Framework"
+description: "PALO Framework is an open-source local-first EU AI Act risk tiering, FRIA, lifecycle controls, and evidence workflows platform for compliance management."
+source_url: "https://github.com/sev7enITA/PALOframework"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPALO Framework is an open-source local-first platform providing EU AI Act risk tiering, Fundamental Rights Impact Assessment (FRIA), lifecycle controls, and evidence workflows.\n\n## Features\n\n- EU AI Act risk tiering\n- FRIA (Fundamental Rights Impact Assessment)\n- Lifecycle controls\n- Evidence workflows\n- Local-first deployment\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/sev7enITA/PALOframework\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/palo-framework)\n"
+updated_at: "2026-12-07 16:53"

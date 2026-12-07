@@ -1,0 +1,10 @@
+name: "Mocklets"
+description: "Mocklets is an HTTP-based mock API simulator used to simulate APIs for faster parallel development and more comprehensive testing. It offers a lifetime free tier and supports mocking REST APIs for frontend and backend development."
+source_url: "https://mocklets.com/"
+category: "AI Testing Tools"
+tags:
+  - "free-tier"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/mocklets.com.ico"
+markdown: "## Overview\n\nMocklets is an HTTP-based mock API simulator that helps simulate APIs for faster parallel development and more comprehensive testing. It enables teams to mock back-end APIs without requiring the actual backend to be available.\n\n## Features\n\n- HTTP-based mock API simulation\n- Simulate APIs for faster parallel development\n- Support comprehensive testing scenarios\n- Lifetime free tier available\n\n## Pricing\n\nLifetime free tier available. Paid plans for advanced usage.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/mocklets)\n"
+updated_at: "2026-12-07 16:53"

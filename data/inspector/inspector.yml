@@ -1,0 +1,10 @@
+name: "Inspector"
+description: "Inspector is a complete Real-Time monitoring dashboard in less than one minute with a free forever tier. It is a freemium, cloud-hosted real-time monitoring service."
+source_url: "https://inspector.dev"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/inspector.dev.ico"
+markdown: "## Overview\n\nInspector is a real-time monitoring dashboard.\n\n## Features\n\n- Real-time monitoring dashboard\n- Setup in less than one minute\n- Free forever tier\n\n## Pricing\n\nFreemium. Free forever tier available.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/inspector)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/inspector)\n"
+updated_at: "2026-12-07 16:53"

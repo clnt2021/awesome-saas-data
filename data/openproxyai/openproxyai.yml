@@ -1,0 +1,10 @@
+name: "OpenProxyAI"
+description: "Open-source LLM gateway that limits every request, fallbacks included, to models cleared for its data class, with policy checks and an audit trail."
+source_url: "https://github.com/Rayyan-Oumlil/OpenProxyAI"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenProxyAI is an open-source LLM gateway with policy enforcement.\n\n## Features\n\n- LLM gateway\n- Request limits including fallbacks\n- Model clearance by data class\n- Policy checks\n- Audit trail\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nOpen-source\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/openproxyai)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "fastshap"
+description: "An R package for fast SHAP value computation, part of the Interpretability/Explicability subsection."
+source_url: "https://github.com/bgreenwell/fastshap"
+category: "AI Governance"
+tags:
+  - "r"
+  - "interpretability"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nfastshap is an R package for fast SHAP value computation. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nR\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/bgreenwell/fastshap\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/fastshap)\n"
+updated_at: "2026-12-07 16:53"

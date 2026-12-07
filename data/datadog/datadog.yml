@@ -1,0 +1,12 @@
+name: "Datadog"
+description: "Datadog is an observability platform. It is free for up to 5 nodes. It is a freemium, cloud-hosted observability platform."
+source_url: "https://www.datadoghq.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "observability"
+  - "cloud"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.datadoghq.com.ico"
+markdown: "## Overview\n\nDatadog is an observability platform.\n\n## Features\n\n- Observability and monitoring\n- Free for up to 5 nodes\n\n## Pricing\n\nFreemium. Free tier supports up to 5 nodes.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/datadog)\n- [Awesome Error Tracking](https://error-tracking.ever.works/item/datadog-error-tracking)\n- [Awesome Incident Management](https://incident-management.ever.works/item/datadog)\n- [Awesome Log Management](https://log-management.ever.works/item/datadog-log-management)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/datadog)\n"
+updated_at: "2026-12-07 16:53"

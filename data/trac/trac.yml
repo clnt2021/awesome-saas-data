@@ -1,0 +1,10 @@
+name: "Trac"
+description: "Trac is an open-source issue tracking and project management system developed by Edgewall Software. Launched in 2004, it is implemented in Python and supports MySQL and PostgreSQL back ends."
+source_url: "https://trac.edgewall.org/"
+category: "ITSM"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/trac.edgewall.org.ico"
+markdown: "## Overview\n\nTrac is an open-source issue tracking and project management system developed by Edgewall Software. It was launched in 2004.\n\n## Technical Details\n\n- Implementation language: Python\n- Back end: MySQL, PostgreSQL\n- License: BSD-3-Clause\n\n## Deployment\n\nSelf-hosted open-source solution.\n\n## Listed in\n\n- [Awesome ITSM](https://itsm.ever.works/item/trac)\n- [Awesome Project Management](https://project-management.ever.works/item/trac)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "FlutterFlow"
+description: "FlutterFlow is a browser-based drag-and-drop interface for building mobile apps using Flutter. It enables visual UI construction and Flutter code generation without requiring a local Flutter SDK installation. The source listing does not specify pricing, deployment options, or integrations."
+source_url: "https://flutterflow.io"
+category: "Internal Tools"
+tags:
+  - "low-code"
+icon_url: "https://icons.duckduckgo.com/ip3/flutterflow.io.ico"
+markdown: "## Overview\n\nFlutterFlow is a browser-based drag-and-drop interface for building mobile apps using Flutter. It allows visual UI construction and Flutter code generation.\n\n## Features\n\n- Browser-based Flutter app builder\n- Drag-and-drop interface design\n- Flutter code generation\n\n## Pricing\n\nPricing information is not specified in the source listing.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/flutterflow)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/flutterflow)\n"
+updated_at: "2026-12-07 16:53"

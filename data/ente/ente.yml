@@ -1,0 +1,10 @@
+name: "Ente"
+description: "End-to-end encrypted cloud for photos, videos, and 2FA secrets. Can also be self-hosted along with a generous forever free tier of 10 GB. For free tier users, only a single replica of data is kept."
+source_url: "https://ente.io"
+category: "Object Storage"
+tags:
+  - "self-hosted"
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/ente.io.ico"
+markdown: "## Overview\n\nEnte is an end-to-end encrypted cloud service for photos, videos, and 2FA secrets. It can also be self-hosted.\n\n## Features\n\n- End-to-end encryption\n- Photo, video, and 2FA secret storage\n- Self-hostable\n- Forever free tier of 10 GB\n- Single replica of data for free tier users\n\n## Pricing\n\nFree tier includes 10 GB of storage forever.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/ente)\n"
+updated_at: "2026-12-07 16:53"

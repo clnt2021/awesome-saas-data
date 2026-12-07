@@ -1,0 +1,11 @@
+name: "Nextcloud"
+description: "Nextcloud is an open-source, self-hosted file sharing and collaboration platform that provides document management, file synchronization, and productivity tools. It is released under the GNU AGPL license and supports apps for document editing, calendar, contacts, and more, with self-hosted deployment on a LAMP stack or Docker."
+source_url: "https://nextcloud.com/"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "collaboration"
+icon_url: "https://icons.duckduckgo.com/ip3/nextcloud.com.ico"
+markdown: "## Overview\n\nNextcloud is an open-source, self-hosted file sharing and collaboration platform providing document management, file synchronization, and productivity capabilities.\n\n## Features\n\n- File synchronization and sharing across devices\n- Document management with versioning and access control\n- Integrated document editors (Collabora Online, ONLYOFFICE)\n- Calendar, contacts, and task management apps\n- User and group management with granular permissions\n- External storage integration (S3, FTP, SFTP, WebDAV)\n- End-to-end encryption option\n- Extensive app ecosystem\n\n## Deployment\n\nSelf-hosted; supports LAMP stack, Docker, and various Linux distributions.\n\n## Pricing\n\nFree and open source under the GNU Affero General Public License (AGPL); enterprise support and additional features available via paid subscriptions.\n\n## Repository\n\nSource code available on GitHub: https://github.com/nextcloud/server\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/nextcloud)\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/nextcloud)\n"
+updated_at: "2026-12-07 16:53"

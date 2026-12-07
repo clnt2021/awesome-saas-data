@@ -1,0 +1,10 @@
+name: "API Status Check"
+description: "Real-time status monitoring for 188+ third-party APIs (OpenAI, Stripe, AWS, GitHub, etc.) with free dashboard and alert tiers."
+source_url: "https://apistatuscheck.com"
+category: "Uptime Monitoring"
+tags:
+  - "status-pages"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/apistatuscheck.com.ico"
+markdown: "## Overview\n\nAPI Status Check provides real-time status monitoring for 188+ third-party APIs.\n\n## Features\n\n- Real-time status monitoring\n- 188+ third-party APIs covered (OpenAI, Stripe, AWS, GitHub, etc.)\n- Free dashboard\n- Alert tiers\n\n## Pricing\n\nFreemium (free dashboard and alert tiers).\n\n## Website\n\nhttps://apistatuscheck.com\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/api-status-check)\n"
+updated_at: "2026-12-07 16:53"

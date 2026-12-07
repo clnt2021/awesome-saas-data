@@ -1,0 +1,9 @@
+name: "Buy Me a Coffee"
+description: "Donation and membership platform for creators to receive one-time tips and recurring support. Creators can share a link, sell digital downloads, and offer membership tiers. Free to start with platform and processing fees on contributions."
+source_url: "https://www.buymeacoffee.com/"
+category: "Creator Tools"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.buymeacoffee.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.buymeacoffee.com/>\n\n## Listed in\n\n- [Awesome Creator Tools](https://creator-tools.ever.works/item/buy-me-a-coffee)\n"
+updated_at: "2026-12-07 16:53"

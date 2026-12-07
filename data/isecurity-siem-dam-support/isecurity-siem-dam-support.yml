@@ -1,0 +1,9 @@
+name: "iSecurity SIEM / DAM Support"
+description: "iSecurity is a robust suite of IBM i compliance, auditing, and security tools. It offers advanced threat protection, real-time monitoring, and comprehensive reporting, ensuring businesses meet regulatory standards like PCI, SOX, GDPR, and HIPAA. Features include event correlation, data analysis, real-time alerts, alert suppression, user management, workflow automation, on-call scheduling, and maintenance windows."
+source_url: "https://www.seagullsecurity.com"
+category: "Incident Management"
+tags:
+  - "compliance"
+icon_url: "https://icons.duckduckgo.com/ip3/www.seagullsecurity.com.ico"
+markdown: "## Overview\n\niSecurity is a robust suite of IBM i compliance, auditing, and security tools offering advanced threat protection, real-time monitoring, and comprehensive reporting for regulatory standards including PCI, SOX, GDPR, and HIPAA.\n\n## Features\n\n- Event Correlation\n- Data Analysis\n- Real Time Alerts\n- Alert Suppression\n- User Management\n- Workflow Automation\n- On Call Scheduling\n- Maintenance Windows\n\n## Target Segments\n\n- StartUps\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Pricing\n\nPricing information not available from the source page.\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/isecurity-siem-dam-support)\n"
+updated_at: "2026-12-07 16:53"

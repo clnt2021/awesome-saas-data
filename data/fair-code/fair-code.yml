@@ -1,0 +1,9 @@
+name: "Fair Code"
+description: "Audits real-world-style AI decision systems (criminal justice, hiring, lending, insurance, welfare, hospital readmission, tenant screening) for algorithmic bias, pairing a biased baseline with a mitigated version and measured before/after fairness metrics."
+source_url: "https://github.com/yakew7/Fair-Code"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFair Code is a toolkit for auditing real-world-style AI decision systems for algorithmic bias.\n\n## Features\n\n- Audits AI decision systems across criminal justice, hiring, lending, insurance, welfare, hospital readmission, and tenant screening\n- Algorithmic bias detection\n- Pairs biased baseline with mitigated version\n- Measured before/after fairness metrics\n\n## Pricing\n\nOpen source. Repository: https://github.com/yakew7/Fair-Code\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/fair-code)\n"
+updated_at: "2026-12-07 16:53"

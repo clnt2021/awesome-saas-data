@@ -1,0 +1,9 @@
+name: "Microsoft Clarity"
+description: "Microsoft Clarity is a free user behavior analytics tool offering session recordings and heatmaps. It is designed for website owners seeking privacy-compliant insights without traffic limits. The service is funded by Microsoft and integrates with common platforms."
+source_url: "https://clarity.microsoft.com/"
+category: "Session Replay"
+tags:
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/clarity.microsoft.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://clarity.microsoft.com/>\n\n## Listed in\n\n- [Awesome Session Replay](https://session-replay.ever.works/item/microsoft-clarity)\n"
+updated_at: "2026-12-07 16:53"

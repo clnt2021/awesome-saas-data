@@ -1,0 +1,12 @@
+name: "Uptrack"
+description: "Uptime monitoring with 30s free checks, consecutive-check alert confirmation, hosted status pages, and a built-in MCP server for AI agents."
+source_url: "https://uptrack.app"
+category: "Uptime Monitoring"
+tags:
+  - "uptime-monitoring"
+  - "status-pages"
+  - "mcp"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/uptrack.app.ico"
+markdown: "## Overview\n\nUptrack provides uptime monitoring with hosted status pages.\n\n## Features\n\n- Uptime monitoring\n- 30s free checks\n- Consecutive-check alert confirmation\n- Hosted status pages\n- Built-in MCP server for AI agents\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://uptrack.app\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/uptrack)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Bencher"
+description: "Suite of continuous benchmarking tools designed to catch performance regressions in CI. Open-source benchmarking platform released under MIT and Apache-2.0 licenses, written in Rust."
+source_url: "https://bencher.dev/"
+category: "Test Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/bencher.dev.ico"
+markdown: "## Overview\n\nBencher is a suite of continuous benchmarking tools designed to catch performance regressions in CI.\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nMIT, Apache-2.0\n\n## Language\n\nRust\n\n## Listed in\n\n- [Awesome Test Management](https://test-management.ever.works/item/bencher)\n"
+updated_at: "2026-12-07 16:53"

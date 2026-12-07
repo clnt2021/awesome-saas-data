@@ -1,0 +1,9 @@
+name: "Google Optimize"
+description: "Google's free A/B testing and personalization tool that integrates with Google Analytics. Allows running experiments on website content, layouts, and experiences with visual editing and targeting capabilities. Discontinued by Google in September 2023."
+source_url: "https://optimize.google.com/optimize/home/"
+category: "A/B Testing"
+tags:
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/optimize.google.com.ico"
+markdown: "## Overview\n\nGoogle Optimize was a free A/B testing and personalization tool from Google that integrated with Google Analytics.\n\n## Features\n\n- A/B testing and multivariate testing\n- Personalization and targeting\n- Visual editor for content changes\n- Integration with Google Analytics\n- Experiment reporting\n\n## Pricing\n\nFree.\n\n## Discontinuation\n\nGoogle Optimize was discontinued on September 30, 2023.\n\n## Listed in\n\n- [Awesome A/B Testing](https://ab-testing.ever.works/item/google-optimize)\n"
+updated_at: "2026-12-07 16:53"

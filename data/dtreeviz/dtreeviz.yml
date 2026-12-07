@@ -1,0 +1,10 @@
+name: "dtreeviz"
+description: "A Python library for decision tree visualization, part of the Interpretability/Explicability subsection in the Responsible AI tools directory."
+source_url: "https://github.com/parrt/dtreeviz"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ndtreeviz is a Python library for decision tree visualization. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/parrt/dtreeviz\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/dtreeviz)\n"
+updated_at: "2026-12-07 16:53"

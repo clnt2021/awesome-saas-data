@@ -1,0 +1,12 @@
+name: "x402engine MCP"
+description: "x402engine MCP is an MCP server exposing 74 pay-per-call API tools: 44 LLMs, image/video generation, crypto data, web search, code execution, TTS, travel, and IPFS. Supports multi-chain payments via USDC on Base, USDm on MegaETH, and USDC on Solana. Usage: npx x402engine-mcp."
+source_url: "https://www.npmjs.com/package/x402engine-mcp"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "pay-per-call"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "## Overview\n\nx402engine MCP is an MCP server exposing 74 pay-per-call API tools for AI agents.\n\n## Features\n\n- 74 pay-per-call API tools\n- 44 LLMs\n- Image/video generation\n- Crypto data\n- Web search\n- Code execution\n- TTS\n- Travel\n- IPFS\n- Multi-chain payments: USDC on Base, USDm on MegaETH, USDC on Solana\n- Usage: `npx x402engine-mcp`\n\n## Pricing\n\nNot specified.\n\n## Deployment\n\nnpm package (MCP server); live at https://x402engine.app.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402engine-mcp)\n"
+updated_at: "2026-12-07 16:53"

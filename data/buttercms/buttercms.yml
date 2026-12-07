@@ -1,0 +1,11 @@
+name: "ButterCMS"
+description: "SaaS headless CMS for adding blogs and pages to websites for developers and marketers. Provides a simple API, CMS dashboard, and SDKs for multiple frameworks. Paid service with a free trial."
+source_url: "https://buttercms.com/"
+category: "Headless CMS"
+tags:
+  - "saas"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/buttercms.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://buttercms.com/>\n\n## Listed in\n\n- [Awesome Headless CMS](https://headless-cms.ever.works/item/buttercms)\n"
+updated_at: "2026-12-07 16:53"

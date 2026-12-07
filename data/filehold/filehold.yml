@@ -1,0 +1,11 @@
+name: "FileHold"
+description: "FileHold is a commercial document management system designed for small to mid-sized organizations. It offers document capture, version control, full-text search, workflow automation, and records management features, with both on-premise (self-hosted) and cloud deployment options."
+source_url: "https://www.filehold.com/"
+category: "Document Management"
+tags:
+  - "paid"
+  - "self-hosted"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.filehold.com.ico"
+markdown: "## Overview\n\nFileHold is a commercial document management system (DMS) for small to mid-sized businesses and organizations.\n\n## Features\n\n- Document capture and scanning\n- Version control and check-in/check-out\n- Full-text search\n- Workflow automation\n- Records management and retention schedules\n- Role-based security and permissions\n- Microsoft Office integration\n- Email management (Outlook integration)\n\n## Deployment\n\nAvailable as on-premise (self-hosted) and cloud-hosted editions.\n\n## Pricing\n\nCommercial, paid software licensed per user or per server.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/filehold)\n"
+updated_at: "2026-12-07 16:53"

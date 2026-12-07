@@ -1,0 +1,9 @@
+name: "LangChain"
+description: "Composable framework with callbacks, tracing, and moderation chains for LLM applications."
+source_url: "https://github.com/langchain-ai/langchain"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLangChain is a composable framework for building LLM applications with callbacks, tracing, and moderation chains.\n\n## Features\n\n- Composable framework architecture\n- Callbacks\n- Tracing\n- Moderation chains\n\n## Pricing\n\nOpen source. Repository: https://github.com/langchain-ai/langchain\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/langchain)\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/langchain)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Plausible Analytics"
+description: "Lightweight, open-source web analytics tool focused on privacy and simplicity. Offers self-hosting and a paid cloud service. Provides basic traffic metrics without cookies or personal data collection."
+source_url: "https://plausible.io/"
+category: "Creator Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/plausible.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://plausible.io/>\n- Repository: <https://github.com/plausible/analytics>\n\nLicense: AGPL-3.0.\n\n## Listed in\n\n- [Awesome Creator Tools](https://creator-tools.ever.works/item/plausible-analytics)\n"
+updated_at: "2026-12-07 16:53"

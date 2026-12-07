@@ -1,0 +1,9 @@
+name: "Jitpack"
+description: "Maven repository for JVM and Android projects on GitHub, free for public projects."
+source_url: "https://jitpack.io/"
+category: "AI Testing Tools"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/jitpack.io.ico"
+markdown: "## Overview\n\nJitpack is a Maven repository for JVM and Android projects on GitHub.\n\n## Features\n\n- Maven repository for JVM and Android projects\n- GitHub integration\n- Free for public projects\n\n## Pricing\n\nFree for public projects.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/jitpack)\n"
+updated_at: "2026-12-07 16:53"

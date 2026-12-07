@@ -1,0 +1,10 @@
+name: "DeepSource"
+description: "DeepSource continuously analyzes source code changes, finding and fixing issues categorized under security, performance, anti-patterns, bug-risks, documentation, and style. Native integration with GitHub, GitLab, and Bitbucket."
+source_url: "https://deepsource.io/"
+category: "AI Testing Tools"
+tags:
+  - "ai-powered"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/deepsource.io.ico"
+markdown: "## Overview\n\nDeepSource continuously analyzes source code changes to find and fix issues across security, performance, anti-patterns, bug-risks, documentation, and style categories.\n\n## Features\n\n- Continuous source code analysis\n- Issue detection and fixing\n- Categories: security, performance, anti-patterns, bug-risks, documentation, style\n- Native integration with GitHub, GitLab, and Bitbucket\n- Automated code review\n\n## Pricing\n\nFree tier available.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/deepsource)\n"
+updated_at: "2026-12-07 16:53"

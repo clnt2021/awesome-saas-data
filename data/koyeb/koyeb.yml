@@ -1,0 +1,10 @@
+name: "Koyeb"
+description: "Serverless cloud platform with global GPU deployment and scale-to-zero capabilities, supporting H100, A100, and Tenstorrent accelerators for AI workloads."
+source_url: "https://www.koyeb.com/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.koyeb.com.ico"
+markdown: "## Overview\n\nKoyeb is a serverless cloud platform offering global GPU deployment with scale-to-zero functionality for AI and machine learning workloads.\n\n## GPU Options\n\n- NVIDIA H100\n- NVIDIA A100\n- Tenstorrent accelerators\n\n## Features\n\n- Serverless GPU deployment\n- Scale-to-zero to minimize costs\n- Global deployment across multiple regions\n- Request-driven and job-based GPU workloads\n\n## Pricing\n\nPaid. A100 approximately $2/hr, H100 approximately $3.30/hr.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/koyeb)\n- [Awesome PaaS](https://paas.ever.works/item/koyeb)\n"
+updated_at: "2026-12-07 16:53"

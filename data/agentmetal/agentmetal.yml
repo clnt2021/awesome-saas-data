@@ -1,0 +1,13 @@
+name: "AgentMetal"
+description: "AgentMetal provides a real Linux VPS for AI agents, accessible via SSH within 60 seconds without signup. Agents pay for compute using USDC (x402 on Base) or credit card, with per-box firewall controls, block storage add-ons, and a self-hosted facilitator (no CDP dependency). It exposes a local npm MCP client (`@agentmetal/mcp`, 13 tools, signs from your wallet) and a read-only remote MCP endpoint at api.agentmetal.dev/mcp."
+source_url: "https://agentmetal.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+  - "usdc"
+  - "self-hosted"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/agentmetal.dev.ico"
+markdown: "## Overview\n\nAgentMetal rents a real Linux VPS to AI agents with HTTP 402 payment integration (x402 on Base). Agents can provision, extend, and destroy VPS instances without creating an account.\n\n## Features\n\n- HTTP 402 → pay USDC (x402 on Base) or card → SSH in under 60s, no signup\n- Provision/extend/destroy VPS instances\n- Root `exec` over SSH\n- Per-box firewall\n- Add-on block storage\n- Pricing from $1.20/day with 20 TB egress included\n- Self-hosted facilitator (no CDP)\n- Local `npx @agentmetal/mcp` (13 tools, signs from your wallet)\n- Read-only remote MCP at https://api.agentmetal.dev/mcp\n\n## Pricing\n\nFrom $1.20/day with 20 TB egress included. USDC (x402 on Base) or credit card accepted.\n\n## Deployment\n\nSelf-hosted facilitator; cloud VPS provisioning.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentmetal)\n"
+updated_at: "2026-12-07 16:53"

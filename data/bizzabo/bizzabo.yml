@@ -1,0 +1,11 @@
+name: "Bizzabo"
+description: "User-friendly event management platform suitable for beginners or small teams. The platform provides event management capabilities with a focus on ease of use, though it lacks some customizability compared to other enterprise options."
+source_url: "https://www.bizzabo.com/"
+category: "Event Management"
+tags:
+  - "paid"
+  - "enterprise"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bizzabo.com.ico"
+markdown: "## Overview\n\nBizzabo is a user-friendly event management platform that can be a great choice for beginners or small teams. It provides core event management capabilities with an emphasis on accessibility and ease of use.\n\n## Features\n\n- User-friendly event management interface\n- Suitable for beginners and small teams\n- Event planning and execution tools\n\n## Pricing\n\nPricing not specified on the source page.\n\n## Deployment\n\nCloud-based\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/bizzabo)\n"
+updated_at: "2026-12-07 16:53"

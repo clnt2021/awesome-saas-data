@@ -1,0 +1,10 @@
+name: "SWE-bench"
+description: "Benchmark for evaluating LLMs on real software engineering tasks, including test fixes. Open-source project hosted on GitHub under the SWE-bench organization."
+source_url: "https://github.com/SWE-bench/SWE-bench"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "benchmark"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSWE-bench is an open-source benchmark for evaluating large language models on real-world software engineering tasks, including resolving GitHub issues and test fixes.\n\n## Features\n\n- Evaluates LLMs on real software engineering tasks\n- Includes test fix evaluation\n- Based on real GitHub issues and pull requests\n- Supports reproducible evaluation\n\n## License\n\nOpen-source (GitHub repository)\n\n## Repository\n\nhttps://github.com/SWE-bench/SWE-bench\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/swe-bench)\n"
+updated_at: "2026-12-07 16:53"

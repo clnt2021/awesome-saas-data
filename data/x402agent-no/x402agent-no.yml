@@ -1,0 +1,12 @@
+name: "x402agent.no"
+description: "Norway's AI agent API gateway — 7 live services, 23 endpoints covering Norwegian company registers (500K+ companies from Brønnøysundregistrene), SEO backlinks with Domain Rating, weather forecasts (MET Norway), 3,785 statistical tables (SSB), property/address data (Kartverket), IP search (Patentstyret), and public transport (Entur). $0.005–$0.10 USDC per query on Base via Coinbase CDP facilitator. No API keys or accounts required."
+source_url: "https://x402agent.no"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/x402agent.no.ico"
+markdown: "## Overview\n\nx402agent.no is Norway's AI agent API gateway with 7 live services and 23 endpoints covering Norwegian public data sources.\n\n## Features\n\n- Norwegian company registers: 500K+ companies from Brønnøysundregistrene\n- SEO backlinks with Domain Rating\n- Weather forecasts from MET Norway\n- 3,785 statistical tables from SSB\n- Property/address data from Kartverket\n- IP search from Patentstyret\n- Public transport data from Entur\n- $0.005–$0.10 USDC per query on Base via Coinbase CDP facilitator\n- No API keys, no accounts\n- services.json catalog\n- llms.txt for agent discovery\n\n## Pricing\n\n- $0.005–$0.10 USDC per query on Base\n\n## Deployment\n\nCloud-hosted on Base mainnet via x402 payment rail.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402agentno)\n"
+updated_at: "2026-12-07 16:53"

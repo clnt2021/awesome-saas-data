@@ -1,0 +1,9 @@
+name: "mailinator.com"
+description: "mailinator.com is a free, public email system where you can use any inbox you want."
+source_url: "https://www.mailinator.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mailinator.com.ico"
+markdown: "## Overview\n\nmailinator.com provides free public email inboxes.\n\n## Key Features\n\n- Free public email system\n- Use any inbox you want\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/mailinator-com)\n"
+updated_at: "2026-12-07 16:53"

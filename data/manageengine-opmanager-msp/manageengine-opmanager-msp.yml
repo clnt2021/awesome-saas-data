@@ -1,0 +1,8 @@
+name: "ManageEngine OpManager MSP"
+description: "ManageEngine OpManager MSP is a network monitoring and management platform for managed service providers, featuring network monitoring, bandwidth monitoring, server monitoring, and configuration management. Pricing starts from $245 for up to 1000 devices, with a free trial available for startups, SMBs, mid-market, and enterprise customers."
+source_url: "https://www.manageengine.com/opmanager-msp/"
+category: "RMM"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.manageengine.com.ico"
+markdown: "## Overview\n\nManageEngine OpManager MSP is a remote monitoring and management tool built for MSPs to monitor and manage multi-client network infrastructure. It provides centralized visibility into network devices, servers, and bandwidth usage.\n\n## Key Features\n\n- Network Monitoring\n- Bandwidth Monitoring\n- Server Monitoring\n- Configuration Management\n- Multi-tenancy support\n- Reporting and Analytics\n- Free trial available\n\n## Pricing\n\nStarts from $245 for up to 1000 devices. A free trial is offered.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/manageengine-opmanager-msp)\n"
+updated_at: "2026-12-07 16:53"

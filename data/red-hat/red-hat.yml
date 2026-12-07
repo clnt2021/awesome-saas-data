@@ -1,0 +1,12 @@
+name: "Red Hat"
+description: "Red Hat is a commercial enterprise software company whose OpenShift and OpenTelemetry Operator natively support OpenTelemetry via OTLP. It provides enterprise-grade observability for hybrid cloud environments. Paid, enterprise-focused."
+source_url: "https://docs.redhat.com/"
+category: "Log Management"
+tags:
+  - "commercial"
+  - "paid"
+  - "enterprise"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.redhat.com.ico"
+markdown: "# Red Hat\n\n## Overview\nRed Hat provides enterprise observability solutions through OpenShift and the OpenTelemetry Operator, with native OpenTelemetry support via OTLP. It targets hybrid cloud and Kubernetes environments with enterprise-grade support.\n\n## Features\n- Native OpenTelemetry support via OTLP\n- OpenTelemetry Operator for Kubernetes\n- Hybrid cloud observability\n- Enterprise support and lifecycle management\n- Integration with OpenShift\n\n## Pricing\nPaid commercial product with enterprise subscriptions.\n\n## Deployment\nSelf-hosted (OpenShift/Kubernetes) or cloud-managed.\n\n## Documentation\nhttps://docs.redhat.com/\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/red-hat)\n"
+updated_at: "2026-12-07 16:53"

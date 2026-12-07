@@ -1,0 +1,11 @@
+name: "Demostack"
+description: "Demostack is an interactive demo platform for creating sandboxed product replicas and guided sales demos. It is aimed at sales and revenue teams needing controlled demo environments. The product is sold through enterprise agreements."
+source_url: "https://demostack.com/"
+category: "Product Tours"
+tags:
+  - "enterprise"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/demostack.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://demostack.com/>\n\n## Listed in\n\n- [Awesome Product Tours](https://product-tours.ever.works/item/demostack)\n"
+updated_at: "2026-12-07 16:53"

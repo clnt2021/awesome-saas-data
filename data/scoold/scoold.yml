@@ -1,0 +1,12 @@
+name: "Scoold"
+description: "Stack Overflow in a JAR. An enterprise-ready Q&A platform with full-text search, SAML, LDAP integration and social login support. It is an open-source, self-hosted platform written in Java, licensed under Apache-2.0."
+source_url: "https://scoold.com"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+  - "docker"
+icon_url: "https://icons.duckduckgo.com/ip3/scoold.com.ico"
+markdown: "## Overview\n\nScoold is Stack Overflow in a JAR, an enterprise-ready Q&A platform with full-text search, SAML, LDAP integration and social login support.\n\n## Features\n\n- Q&A platform\n- Full-text search\n- SAML integration\n- LDAP integration\n- Social login support\n- Enterprise-ready\n- Self-hosted deployment\n- Java-based backend\n- Docker support\n- Kubernetes support\n\n## Pricing\n\nFree and open-source under the Apache-2.0 license.\n\n## Deployment\n\nSelf-hosted via Docker, Kubernetes, or from source.\n\n## Repository\n\nhttps://github.com/lexicalunit/scoold\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/scoold)\n"
+updated_at: "2026-12-07 16:53"

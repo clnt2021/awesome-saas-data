@@ -1,0 +1,9 @@
+name: "WireMock"
+description: "Industry standard HTTP mocking with a native MCP server in the cloud version for AI coding assistants."
+source_url: "https://github.com/wiremock/wiremock"
+category: "AI Testing Tools"
+tags:
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# WireMock\n\n## Overview\n\nWireMock is an industry standard HTTP mocking tool with a native MCP server in the cloud version for AI coding assistants.\n\n## Features\n\n- HTTP mocking\n- Industry standard\n- MCP server (cloud version)\n- AI coding assistant support\n\n## Pricing\n\nOpen core (free tier with paid features).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/wiremock)\n"
+updated_at: "2026-12-07 16:53"

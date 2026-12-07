@@ -1,0 +1,10 @@
+name: "OmniXAI"
+description: "A Python library for explainable AI, created by Salesforce."
+source_url: "https://github.com/salesforce/OmniXAI"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOmniXAI is a Python library for explainable AI. Part of the Interpretability/Explicability subsection.\n\n## Features\n\n- Explainable AI\n- Model interpretability\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Creator\n\nSalesforce\n\n## Repository\n\nhttps://github.com/salesforce/OmniXAI\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/omnixai)\n"
+updated_at: "2026-12-07 16:53"

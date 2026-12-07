@@ -1,0 +1,9 @@
+name: "x402-next"
+description: "App Router middleware for Next.js x402 integration."
+source_url: "https://www.npmjs.com/package/x402-next"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "# x402-next\n\n## Overview\nApp Router middleware for Next.js x402 integration.\n\n## Pricing\nFree and open source.\n\n## Deployment\nServer-side middleware for Next.js.\n\n## Integrations\n- npm package: `x402-next`\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-next)\n"
+updated_at: "2026-12-07 16:53"

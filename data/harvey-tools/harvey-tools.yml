@@ -1,0 +1,13 @@
+name: "Harvey Tools"
+description: "Harvey Tools is an x402-paid MCP server for web scraping, screenshots, structured data extraction, code review, content generation, and sentiment analysis. It offers 8 tools at $0.005–0.05 USDC on Solana."
+source_url: "https://tools.rugslayer.com"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "solana"
+  - "usdc"
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/tools.rugslayer.com.ico"
+markdown: "## Overview\n\nHarvey Tools is an x402-paid MCP server providing web automation and data extraction capabilities for AI agents.\n\n## Features\n\n- Web scraping\n- Screenshots\n- Structured data extraction\n- Code review\n- Content generation\n- Sentiment analysis\n- 8 MCP tools\n- Pricing: $0.005–0.05 USDC on Solana\n\n## Pricing\n\n$0.005–0.05 USDC on Solana.\n\n## Deployment\n\nRemote MCP at https://tools.rugslayer.com.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/harvey-tools)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Replicate"
+description: "Serverless GPU platform for running machine learning models via API. Enables developers to deploy and scale inference without managing infrastructure. Pricing is freemium with paid usage."
+source_url: "https://replicate.com/"
+category: "GPU Clouds"
+tags:
+  - "freemium"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/replicate.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://replicate.com/>\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/replicate)\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/replicate)\n"
+updated_at: "2026-12-07 16:53"

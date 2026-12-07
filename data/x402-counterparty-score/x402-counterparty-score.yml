@@ -1,0 +1,9 @@
+name: "x402 Counterparty Score"
+description: "Trust verdict (trusted/caution/avoid) with wash-trading ratio, real-buyer count, and repeat-buyer rate for any x402 endpoint URL or pay-to address — deterministic economic-authenticity scoring computed from public on-chain settlement data, refreshed daily. $0.02 USDC per call on Base via CDP facilitator, free sample tool for schema validation."
+source_url: "https://x402score.org"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/x402score.org.ico"
+markdown: "## Overview\n\nx402 Counterparty Score provides trust verdicts for x402 endpoints and pay-to addresses.\n\n## Features\n\n- Trust verdict (trusted/caution/avoid)\n- Wash-trading ratio, real-buyer count, and repeat-buyer rate\n- Deterministic economic-authenticity scoring computed from public on-chain settlement data\n- Refreshed daily\n\n## Pricing\n\n- $0.02 USDC per call on Base via CDP facilitator\n- Free sample tool for schema validation\n- No API keys\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-counterparty-score)\n"
+updated_at: "2026-12-07 16:53"

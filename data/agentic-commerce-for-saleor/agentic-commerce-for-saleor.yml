@@ -1,0 +1,9 @@
+name: "Agentic Commerce for Saleor"
+description: "xpaysh reference Saleor app implementing ACP, UCP, and AP2 protocols. Composes with Saleor's MCP server. Supports x402 and cards rails."
+source_url: "https://github.com/xpaysh/agentic-commerce-for-saleor"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nxpaysh reference Saleor app implementing ACP, UCP, and AP2 protocols. Composes with Saleor's MCP server. Reference implementation, not production-hardened first-party path.\n\n## Features\n\n- Protocols: ACP, UCP, AP2\n- Rails: x402, cards\n- Type: Saleor app; composes with Saleor's MCP server\n- Maintainer: xpaysh (reference implementation)\n\n## Pricing\n\nOpen source. License declared in the linked repo.\n\n## Deployment\n\nSelf-hosted or cloud (Saleor).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentic-commerce-for-saleor)\n"
+updated_at: "2026-12-07 16:53"

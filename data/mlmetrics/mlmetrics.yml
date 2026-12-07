@@ -1,0 +1,10 @@
+name: "MLmetrics"
+description: "An R package providing machine learning evaluation metrics and tools for assessing model performance."
+source_url: "https://github.com/yanyachen/MLmetrics"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMLmetrics is an R package for machine learning evaluation metrics and model performance assessment.\n\n## Features\n\n- Evaluation metrics\n- Model performance assessment\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/mlmetrics-r-package)\n"
+updated_at: "2026-12-07 16:53"

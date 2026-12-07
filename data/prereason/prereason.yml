@@ -1,0 +1,11 @@
+name: "PreReason"
+description: "Financial context API with x402 pay-per-call ($0.01-$0.03 USDC on Base). Provides 17 pre-analyzed market briefings covering BTC, macro, and cross-asset regime signals. Dual facilitator (Coinbase CDP + Dexter). Also available via MCP server and REST API. Open source on GitHub with npm package."
+source_url: "https://www.prereason.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.prereason.com.ico"
+markdown: "## Overview\n\nPreReason is a financial context API that provides pre-analyzed market briefings for AI agents via x402 micropayments. It covers BTC, macro, and cross-asset regime signals with dual facilitator support.\n\n## Features\n\n- 17 pre-analyzed market briefings\n- Covers BTC, macro, and cross-asset regime signals\n- x402 pay-per-call: $0.01-$0.03 USDC on Base\n- Dual facilitator: Coinbase CDP + Dexter\n- Available via MCP server and REST API\n- Open source on GitHub\n- npm package: @prereason/mcp\n\n## Pricing\n\n- $0.01-$0.03 USDC per call on Base\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted at prereason.com\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- Coinbase CDP facilitator\n- Dexter facilitator\n- MCP server\n- REST API\n- npm package\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/prereason)\n"
+updated_at: "2026-12-07 16:53"

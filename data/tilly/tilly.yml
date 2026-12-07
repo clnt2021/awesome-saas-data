@@ -1,0 +1,11 @@
+name: "Tilly"
+description: "Relationship journal built as an offline-capable web app with client-side sync. Open-source personal CRM for journaling relationships and tracking interactions."
+source_url: "https://github.com/carlassmann/tilly"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTilly is an open-source relationship journal built as an offline-capable web application with client-side sync. It allows users to journal relationships and track interactions without requiring constant internet connectivity.\n\n## Features\n\n- Offline-capable web app\n- Client-side sync\n- Relationship journaling\n- Interaction tracking\n- Self-hostable\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted via GitHub repository: https://github.com/carlassmann/tilly\n\n## Repository\n\nhttps://github.com/carlassmann/tilly\n"
+updated_at: "2026-12-07 16:53"

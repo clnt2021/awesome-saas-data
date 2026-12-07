@@ -1,0 +1,13 @@
+name: "x402station"
+description: "Independent risk-signal layer for x402 agentic commerce: probes x402 endpoints (decoy / zombie / price-trap / never-paid) and returns endpoint evidence before an agent authorizes payment. MCP + REST + open x402-signals spec."
+source_url: "https://x402station.io"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "security"
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/x402station.io.ico"
+markdown: "## Overview\n\nx402station.io is an independent risk-signal layer for x402 agentic commerce.\n\n## Features\n\n- Probes x402 endpoints (decoy / zombie / price-trap / never-paid)\n- Returns endpoint evidence before an agent authorizes payment\n- MCP + REST interfaces\n- Open x402-signals specification\n\n## Integrations\n\n- GitHub: https://github.com/sF1nX/x402station-mcp\n- npm: https://www.npmjs.com/package/x402station-mcp\n- x402-signals spec: https://github.com/sF1nX/x402-signals\n\n## Pricing\n\nOpen source specification; MCP and REST endpoints available.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402station)\n"
+updated_at: "2026-12-07 16:53"

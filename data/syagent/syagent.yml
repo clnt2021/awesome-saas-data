@@ -1,0 +1,10 @@
+name: "Syagent"
+description: "Syagent is a noncommercial free server monitoring service, alerts and metrics. It is a free, cloud-hosted server monitoring service."
+source_url: "https://syagent.com"
+category: "AI Testing Tools"
+tags:
+  - "free"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/syagent.com.ico"
+markdown: "## Overview\n\nSyagent is a noncommercial free server monitoring service.\n\n## Features\n\n- Server monitoring\n- Alerts and metrics\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/syagent)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/syagent)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Dotcom-Monitor"
+description: "Synthetic monitoring platform for websites, web applications, and APIs. Offers load testing, performance monitoring, and multi-step transaction checks from global locations. Paid enterprise service."
+source_url: "https://www.dotcom-monitor.com/"
+category: "Uptime Monitoring"
+tags:
+  - "enterprise"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.dotcom-monitor.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.dotcom-monitor.com/>\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/dotcom-monitor)\n"
+updated_at: "2026-12-07 16:53"

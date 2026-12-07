@@ -1,0 +1,11 @@
+name: "Group-Office"
+description: "Group-Office is an open-source groupware and CRM platform by Intermesh BV, first released in 2003. It is released under AGPLv3 license with SaaS and proprietary options, implemented in PHP/JavaScript, and uses MySQL database."
+source_url: "https://www.group-office.com"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/www.group-office.com.ico"
+markdown: "## Overview\n\nGroup-Office is an open-source groupware and CRM platform first released in 2003. It provides email, calendar, contacts, file management, and CRM functionality for teams and organizations.\n\n## Features\n\n- Customer relationship management\n- Email and groupware\n- Calendar and scheduling\n- Contacts and address book\n- File management and document sharing\n- Project management\n- Multi-language support (over 20 languages)\n- Web-based interface\n- Office integration\n- Time tracking\n\n## Pricing\n\nAGPLv3 open-source edition available free; SaaS and proprietary editions available commercially.\n\n## Deployment\n\nSelf-hosted (cross-platform) or SaaS/cloud deployment.\n\n## Integrations\n\n- Email systems\n- Calendar systems\n- LDAP directory services\n\n## Repository\n\nSource code available under AGPLv3 license from Group-Office project.\n"
+updated_at: "2026-12-07 16:53"

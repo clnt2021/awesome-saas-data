@@ -1,0 +1,11 @@
+name: "WalletTriage"
+description: "Real-time wallet risk check for AI agents: one x402-paid GET cross-references an address's active ERC20 approvals with a live exploit threat feed and returns a risk score (0-100), risk level, and revoke-first findings before the agent acts. $0.01 USDC on Base mainnet, stateless, no signup or API key. Also available as an MCP server and an ElizaOS plugin."
+source_url: "https://wallettriage.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/wallettriage.com.ico"
+markdown: "## Overview\n\nWalletTriage is a real-time wallet risk check service for AI agents using x402 payments.\n\n## Features\n\n- One x402-paid GET request\n- Cross-references address's active ERC20 approvals with live exploit threat feed\n- Returns risk score (0-100)\n- Returns risk level\n- Returns revoke-first findings before agent acts\n- $0.01 USDC on Base mainnet\n- Stateless, no signup or API key\n- MCP server available (npx wallettriage-mcp)\n- ElizaOS plugin available (plugin-wallettriage)\n\n## Pricing\n\n$0.01 USDC per check on Base mainnet.\n\n## Deployment\n\nWeb service at wallettriage.com\n\n## OpenAPI\n\nhttps://api.wallettriage.com/openapi.yaml\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/wallettriage)\n"
+updated_at: "2026-12-07 16:53"

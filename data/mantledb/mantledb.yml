@@ -1,0 +1,9 @@
+name: "MantleDB"
+description: "MantleDB is an anonymous JSON storage service for scripts and tiny applications that requires no signup. It uses a Master AID for updates and a Read-Only RID for public fetching, with a free tier limited to one 1 MB bucket subject to a 72-hour inactivity scavenger policy."
+source_url: "https://mantledb.com"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/mantledb.com.ico"
+markdown: "## Overview\n\nMantleDB is an anonymous JSON storage service for scripts and tiny applications. It requires no signup and uses a Master AID for updates and a Read-Only RID for public fetching.\n\n## Features\n\n- Anonymous JSON storage with no signup required\n- Master AID for updates, Read-Only RID for public fetching\n- Free tier includes 1 bucket with a 1 MB limit\n- 72-hour inactivity scavenger policy\n\n## Pricing\n\nFree tier includes 1 bucket (1 MB limit).\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/mantledb)\n"
+updated_at: "2026-12-07 16:53"

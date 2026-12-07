@@ -1,0 +1,10 @@
+name: "Paychex"
+description: "Paychex offers payroll processing, HR services, and employee benefits for small and medium-sized businesses. It includes payroll tax administration, time tracking, and retirement services. Pricing is subscription-based and varies by company size and services selected."
+source_url: "https://www.paychex.com/"
+category: "Payroll"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.paychex.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.paychex.com/>\n\n## Listed in\n\n- [Awesome Payroll](https://payroll.ever.works/item/paychex)\n"
+updated_at: "2026-12-07 16:53"

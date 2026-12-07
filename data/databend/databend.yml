@@ -1,0 +1,9 @@
+name: "Databend"
+description: "Databend is an open-source, elastic cloud data warehouse built for high-performance analytics and seamless integration with popular data tools. It provides lightning-fast analytics with compute-storage separation. Pricing: open source (Apache-2.0), with managed cloud options."
+source_url: "https://databend.com"
+category: "Managed Databases"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/databend.com.ico"
+markdown: "## Overview\n\nDatabend is an open-source, elastic cloud data warehouse built for high-performance analytics.\n\n## Features\n\n- Open-source, elastic cloud data warehouse\n- High-performance analytics with compute-storage separation\n- Seamless integration with popular data tools\n- Cloud-native and elastic scaling\n- SQL-compatible analytics\n\n## Pricing\n\nOpen source under the Apache-2.0 license. Managed cloud options available via Databend Cloud.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/databend)\n"
+updated_at: "2026-12-07 16:53"

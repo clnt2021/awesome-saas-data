@@ -1,0 +1,11 @@
+name: "Zero"
+description: "MCP connector (mcp.zero.xyz) that lets an AI discover and pay for thousands of external tools, APIs and services at runtime via x402/MPP: find a capability, inspect it, call it, and pay per use - no API keys, no signup. Free to use ($5 of credit to start; paid calls are usually pennies). Also ships a CLI and a Claude Code plugin."
+source_url: "https://zero.xyz"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/zero.xyz.ico"
+markdown: "## Overview\n\nZero is an MCP connector that lets an AI discover and pay for thousands of external tools, APIs and services at runtime via x402/MPP.\n\n## Features\n\n- Discover a capability, inspect it, call it, and pay per use\n- No API keys, no signup\n- Free to use ($5 of credit to start)\n- Paid calls are usually pennies\n- Ships a CLI\n- Ships a Claude Code plugin\n\n## Pricing\n\n- Free to use ($5 of credit to start)\n- Paid calls usually pennies\n- Pay per use via x402/MPP\n\n## Deployment\n\nCloud-hosted MCP connector.\n\n## Links\n\n- MCP: https://mcp.zero.xyz\n- CLI: https://www.npmjs.com/package/@zeroxyz/cli\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/zero)\n"
+updated_at: "2026-12-07 16:53"

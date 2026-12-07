@@ -1,0 +1,8 @@
+name: "Textla"
+description: "Textla is an SMS marketing platform focused on low per-text pricing, offering an intuitive web app with pay-as-you-go pricing and strong onboarding to help users get started quickly."
+source_url: "https://textla.com/"
+category: "SMS APIs"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/textla.com.ico"
+markdown: "## Overview\n\nTextla is an SMS marketing service that emphasizes low per-text pricing with an intuitive web interface designed for easy campaign setup.\n\n## Pricing\n\n- From $19/month plus $0.01/text\n- Pay-as-you-go pricing model\n\n## Features\n\n- Low per-text SMS pricing\n- Intuitive web app\n- Strong onboarding for quick setup\n- SMS marketing campaign management\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/textla)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "x402-kit (TypeScript)"
+description: "MIT-licensed Express middleware + slug-routed multi-tenant data plane that powers x402-saas. Includes 38 tests with real x402.rs facilitator wired in."
+source_url: "https://github.com/kite-builds-erik/x402-kit"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "typescript"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nx402-kit is a MIT-licensed Express middleware and slug-routed multi-tenant data plane that powers x402-saas. It includes 38 tests with a real x402.rs facilitator wired in.\n\n## Key Features\n\n- MIT-licensed Express middleware\n- Slug-routed multi-tenant data plane\n- Powers x402-saas hosted onboarding proxy\n- 38 tests with real x402.rs facilitator wired in\n\n## Deployment\n\nSelf-hostable from GitHub repository.\n\n## License\n\nMIT license.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-kit-typescript)\n"
+updated_at: "2026-12-07 16:53"

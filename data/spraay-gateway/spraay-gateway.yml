@@ -1,0 +1,11 @@
+name: "Spraay Gateway"
+description: "Multi-chain batch payment protocol and x402 gateway with 76+ paid endpoints across 16 categories and 13 chains. Supports batch payments, payroll, token swaps, bridge, escrow, AI inference (43+ models), Robot Task Protocol (RTP), and agent wallets."
+source_url: "https://gateway.spraay.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/gateway.spraay.app.ico"
+markdown: "## Overview\n\nSpraay Gateway is a multi-chain batch payment protocol and x402 gateway. It offers 76+ paid endpoints across 16 categories and 13 chains.\n\n## Features\n\n- Multi-chain batch payment protocol\n- x402 gateway\n- 76+ paid endpoints across 16 categories and 13 chains\n- Batch payments, payroll, token swaps, bridge, escrow\n- AI inference (43+ models)\n- Robot Task Protocol (RTP)\n- Agent wallets\n- MCP server with 60+ tools available\n\n## Pricing\n\nUSDC micropayments via x402.\n\n## Deployment\n\nCloud gateway at gateway.spraay.app\n\n## Integrations\n\n- x402 payment protocol\n- MCP server: smithery.ai/server/@plagtech/spraay-x402-mcp\n- Docs: docs.spraay.app\n- Stripe hybrid example: github.com/plagtech/spraay-stripe-machine-payments\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/spraay-gateway)\n"
+updated_at: "2026-12-07 16:53"

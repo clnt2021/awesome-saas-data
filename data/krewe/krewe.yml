@@ -1,0 +1,12 @@
+name: "krewe"
+description: "Decentralized AI inference network on Base where each /v2/predict call is fanned out to 3 independent miner nodes and 2-of-3 byte-equal consensus is required before the result settles. Offers 4 pay-per-call endpoints: text.structure, text.embed, web.scrape, and text.complete. Settlement via EIP-3009 transferWithAuthorization, gas paid by the orchestrator and recovered from the payment. No API keys or signup required."
+source_url: "https://www.krewe.world"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.krewe.world.ico"
+markdown: "## Overview\n\nkrewe is a decentralized AI inference network on Base that uses 2-of-3 byte-equal consensus across 3 independent miner nodes before results settle.\n\n## Features\n\n- /v2/predict endpoint fanned out to 3 independent miner nodes\n- 2-of-3 byte-equal consensus required before settlement\n- 4 pay-per-call endpoints:\n  - text.structure ($0.005): entity/email/date extraction\n  - text.embed ($0.01): sentence embeddings\n  - web.scrape ($0.02): fetch + clean URL payload\n  - text.complete ($0.05): quantized SLM completion via Qwen2.5-0.5B-Instruct\n- Settlement via EIP-3009 transferWithAuthorization\n- Gas paid by the orchestrator (~$0.001 on Base) and recovered from the payment\n- No API keys, no signup\n- Live consensus events stream at /v2/live WebSocket\n\n## Pricing\n\n- text.structure: $0.005 per call\n- text.embed: $0.01 per call\n- web.scrape: $0.02 per call\n- text.complete: $0.05 per call\n\n## Deployment\n\nCloud-hosted on Base mainnet via x402 payment rail. SDK, orchestrator, and miner repositories available on GitHub.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/krewe)\n"
+updated_at: "2026-12-07 16:53"

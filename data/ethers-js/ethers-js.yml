@@ -1,0 +1,8 @@
+name: "ethers.js"
+description: "Alternative Ethereum library used for signing payments in x402 integrations."
+source_url: "https://docs.ethers.org/"
+category: "Agentic Payments"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/docs.ethers.org.ico"
+markdown: "# ethers.js\n\n## Overview\nAlternative Ethereum library used for signing payments in x402 integrations.\n\n## Pricing\nFree and open source.\n\n## Deployment\nClient-side library.\n\n## Integrations\n- Website: https://docs.ethers.org/\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/ethersjs)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "localhost.run"
+description: "Expose locally running servers over a tunnel to a public URL. Simple command-line tool for sharing local development environments."
+source_url: "https://localhost.run"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/localhost.run.ico"
+markdown: "## Overview\n\nlocalhost.run is a service that exposes locally running servers over a tunnel to a public URL.\n\n## Features\n\n- Expose localhost servers over public tunnel\n- Simple command-line usage\n- Public URL for local development\n\n## Pricing\n\nFree tier available.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/localhostrun)\n"
+updated_at: "2026-12-07 16:53"

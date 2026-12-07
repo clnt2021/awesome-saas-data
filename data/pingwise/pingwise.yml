@@ -1,0 +1,11 @@
+name: "PingWise"
+description: "PingWise provides quorum-based uptime monitoring, using 15 probes in 6 different continents. Pricing is credit based, offering 650,000 free checks per month (translates to 75 free monitors at 5-minute checks). No credit card, unlimited users. It is a freemium, cloud-hosted uptime monitoring service."
+source_url: "https://pingwise.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/pingwise.com.ico"
+markdown: "## Overview\n\nPingWise provides quorum-based uptime monitoring using 15 probes in 6 continents.\n\n## Features\n\n- Quorum-based monitoring\n- 15 probes, 6 continents\n- 650,000 free checks/month (~75 monitors at 5-min checks)\n- No credit card, unlimited users\n\n## Pricing\n\nFreemium. Credit-based pricing with 650,000 free checks/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pingwise)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/pingwise)\n"
+updated_at: "2026-12-07 16:53"

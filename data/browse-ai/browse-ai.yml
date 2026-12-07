@@ -1,0 +1,10 @@
+name: "Browse AI"
+description: "Extracting and monitoring data on the web. 1k credits per month for free, equals 1k concurrent requests."
+source_url: "https://www.browse.ai/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.browse.ai.ico"
+markdown: "## Overview\n\nBrowse AI is a tool for extracting and monitoring data on the web.\n\n## Features\n\n- Web data extraction\n- Web monitoring\n- 1k credits per month for free\n- 1k concurrent requests\n\n## Pricing\n\nFree tier: 1k credits per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/browse-ai)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/browse-ai)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "AI Act Conformity Tool"
+description: "Interactive tool from the European DIGITAL SME Alliance for SMEs to assess AI system risk level and receive a conformity report under the EU AI Act."
+source_url: "https://www.digitalsme.eu/ai-act-conformity-tool/"
+category: "AI Governance"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.digitalsme.eu.ico"
+markdown: "## Overview\n\nThe AI Act Conformity Tool is an interactive web tool from the European DIGITAL SME Alliance designed to help small and medium-sized enterprises assess the risk level of their AI systems and obtain a conformity report aligned with the EU AI Act.\n\n## Features\n\n- Interactive risk level assessment for AI systems\n- Conformity report generation\n- Tailored for SMEs\n- EU AI Act compliance guidance\n- Web-based tool, no installation required\n\n## Pricing\n\nFree to use.\n\n## Deployment\n\nCloud-based (web application).\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ai-act-conformity-tool)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Pomerium MCP Gateway"
+description: "Pomerium's zero-trust access platform extended with MCP (Model Context Protocol) gateway capabilities for secure AI agent access to enterprise resources. Provides identity-aware proxying and access governance."
+source_url: "https://pomerium.com"
+category: "LLM Gateways"
+tags:
+  - "mcp"
+  - "security"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/pomerium.com.ico"
+markdown: "## Overview\n\nPomerium MCP Gateway extends Pomerium's zero-trust access platform with Model Context Protocol gateway capabilities, enabling secure AI agent access to enterprise resources. It provides identity-aware proxying and access governance for AI workloads.\n\n## Features\n\n- Zero-trust access platform\n- MCP protocol gateway\n- Identity-aware proxying\n- Access governance and policies\n- Secure AI agent resource access\n- Self-hosted and cloud options\n\n## Pricing\n\nOpen-source core available free; paid enterprise and cloud tiers with additional features.\n\n## Deployment\n\nSelf-hosted and cloud-hosted\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/pomerium-mcp-gateway)\n"
+updated_at: "2026-12-07 16:53"

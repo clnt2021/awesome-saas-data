@@ -1,0 +1,11 @@
+name: "Groundmail"
+description: "Groundmail is a transactional email API and SMTP relay offering 3,000 emails per month free (100/day), three domains, three agent mailboxes, and inbound email included."
+source_url: "https://groundmail.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "smtp"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/groundmail.com.ico"
+markdown: "## Overview\n\nGroundmail is a transactional email API and SMTP relay.\n\n## Key Features\n\n- 3,000 emails per month free (100/day)\n- Three domains\n- Three agent mailboxes\n- Inbound email included\n\n## Pricing\n\nFree tier (3,000 emails/month). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/groundmail)\n"
+updated_at: "2026-12-07 16:53"

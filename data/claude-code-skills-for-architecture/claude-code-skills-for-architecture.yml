@@ -1,0 +1,9 @@
+name: "Claude Code Skills for Architecture"
+description: "Claude Code skills for architecture, real estate, and workplace strategy. Type /skill-name and go."
+source_url: "https://github.com/claude-code-skills/architecture-skills"
+category: "Construction Software"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nClaude Code skills for architecture, real estate, and workplace strategy. Users can type /skill-name to activate specific skills for architectural and real estate workflows.\n\n## Features\n\n- Claude Code skills\n- Architecture focused\n- Real estate workflows\n- Workplace strategy\n- Skill-based commands (/skill-name)\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nPython, self-hosted.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/claude-code-skills-for-architecture)\n"
+updated_at: "2026-12-07 16:53"

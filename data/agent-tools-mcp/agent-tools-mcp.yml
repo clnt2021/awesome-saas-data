@@ -1,0 +1,11 @@
+name: "agent-tools-mcp"
+description: "agent-tools-mcp discovers and calls x402 paid services — search by intent, filter by price/chain. Indexes 2,300+ services with quality signals (confidence + 30-day tx volume). Free streamable-http MCP at https://agent-tools.cloud/mcp-discovery/."
+source_url: "https://github.com/AgentTools-Cloud/AgentToolsCollection"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nagent-tools-mcp is an MCP server for discovering and calling x402 paid services.\n\n## Features\n\n- Discover and call x402 paid services\n- Search by intent\n- Filter by price/chain\n- Indexes 2,300+ services\n- Quality signals: confidence + 30-day tx volume\n- Free streamable-http MCP at https://agent-tools.cloud/mcp-discovery/\n\n## Pricing\n\nFree streamable-http MCP discovery.\n\n## Deployment\n\nFree remote MCP at https://agent-tools.cloud/mcp-discovery/; PyPI and MCP Registry available.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agent-tools-mcp)\n"
+updated_at: "2026-12-07 16:53"

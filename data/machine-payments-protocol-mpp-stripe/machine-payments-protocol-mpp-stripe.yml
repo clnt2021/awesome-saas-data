@@ -1,0 +1,9 @@
+name: "Machine Payments Protocol (MPP) - Stripe"
+description: "Machine Payments Protocol is a payment-method agnostic rail sponsored by Tempo and Stripe. Supports cards, stablecoin, and fiat acceptance via standard PSP plumbing with settlement varying by method. Best fit for cards, stablecoin, and fiat acceptance."
+source_url: "https://mpp.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/mpp.dev.ico"
+markdown: "## Overview\n\nMachine Payments Protocol (MPP) is a payment-method agnostic payment rail sponsored by Tempo and Stripe. It sits beneath commerce protocols (ACP, UCP, AP2) and supports any rail.\n\n## Features\n\n- Payment-method agnostic\n- Supports cards, stablecoin, fiat acceptance via standard PSP plumbing\n- Settlement: varies by method\n- Best fit: cards, stablecoin, fiat acceptance\n\n## Specification\n\n- Spec: https://mpp.dev\n- Sponsor: Tempo + Stripe\n\n## Pricing\n\nVaries by payment method and Stripe pricing.\n\n## Deployment\n\nCloud (Stripe-hosted PSP).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/machine-payments-protocol-mpp-stripe)\n"
+updated_at: "2026-12-07 16:53"

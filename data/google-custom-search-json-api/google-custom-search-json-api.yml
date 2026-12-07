@@ -1,0 +1,12 @@
+name: "Google Custom Search JSON API"
+description: "Google Custom Search JSON API lets developers retrieve search results from Google's index in JSON format. It is a commercial service for site search and web search applications. Paid after a free daily quota."
+source_url: "https://developers.google.com/custom-search"
+category: "AI Search APIs"
+tags:
+  - "api"
+  - "paid"
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.google.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://developers.google.com/custom-search>\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/google-custom-search-json-api)\n"
+updated_at: "2026-12-07 16:53"

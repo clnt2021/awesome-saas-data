@@ -1,0 +1,11 @@
+name: "fmm-fairness-eval"
+description: "A Python CLI tool for fairness evaluation, part of the Fairness subsection in the Responsible AI tools directory."
+source_url: "https://github.com/Ces107/fmm-fairness-eval-cli"
+category: "AI Governance"
+tags:
+  - "python"
+  - "cli"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nfmm-fairness-eval is a Python CLI tool for fairness evaluation. Part of the Fairness subsection.\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/Ces107/fmm-fairness-eval-cli\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/fmm-fairness-eval)\n"
+updated_at: "2026-12-07 16:53"

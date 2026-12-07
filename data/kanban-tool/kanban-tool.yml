@@ -1,0 +1,9 @@
+name: "Kanban Tool"
+description: "Kanban board-based project management. The free plan has two boards and two users, without attachments or files."
+source_url: "https://kanbantool.com"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/kanbantool.com.ico"
+markdown: "## Overview\n\nKanban Tool is a Kanban board-based project management application.\n\n## Features\n\n- Kanban board-based project management\n- Free plan: 2 boards, 2 users\n- No attachments or files on free plan\n\n## Pricing\n\nFree plan limited to 2 boards and 2 users without attachments. Paid plans available.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/kanban-tool)\n"
+updated_at: "2026-12-07 16:53"

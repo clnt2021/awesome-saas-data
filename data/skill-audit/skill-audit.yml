@@ -1,0 +1,12 @@
+name: "skill-audit"
+description: "Scans MCP servers and AI-agent skills/plugins for 68 malicious patterns including prompt injection, data exfiltration, and unsafe execution. Priced at $0.01 USDC per call on Base. The project is open source and available on GitHub."
+source_url: "https://eltociear-skill-audit.hf.space/audit"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/eltociear-skill-audit.hf.space.ico"
+markdown: "## Overview\n\nskill-audit scans MCP servers and AI-agent skills/plugins for 68 malicious patterns such as prompt injection, data exfiltration, and unsafe execution.\n\n## Pricing\n\n- $0.01 USDC per call on Base\n\n## License\n\nOpen source. Repository available on GitHub.\n\n## Repository\n\nhttps://github.com/eltociear/skill-audit-mcp\n\n## Features\n\n- Scans for 68 malicious patterns including prompt injection and data exfiltration\n- x402-gated access on Base\n- No signup required; wallet is auth\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/skill-audit)\n"
+updated_at: "2026-12-07 16:53"

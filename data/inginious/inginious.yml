@@ -1,0 +1,11 @@
+name: "INGInious"
+description: "INGInious is an open-source intelligent grader that allows secured and automated testing of code made by students. It is released under the AGPL-3.0 license and written in Python with Docker support."
+source_url: "https://www.inginious.org/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.inginious.org.ico"
+markdown: "## Overview\n\nINGInious is an open-source intelligent grader for secured and automated testing of code written by students.\n\n## Features\n\n- Intelligent grader for student code\n- Secured and automated testing\n- Supports multiple programming languages\n- Self-hosted deployment\n- Web-based interface\n\n## Deployment\n\nSelf-hosted (Docker)\n\n## License\n\nAGPL-3.0\n\n## Technology\n\nPython, Docker\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/inginious)\n"
+updated_at: "2026-12-07 16:53"

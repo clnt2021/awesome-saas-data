@@ -1,0 +1,11 @@
+name: "LeoFS"
+description: "LeoFS is an open-source distributed object store with an S3-compatible interface. It is designed for distributed object storage deployments and uses path-style addressing. The gateway endpoint and credentials are taken from the LeoFS configuration."
+source_url: "https://leo-project.net/leofs/"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/leo-project.net.ico"
+markdown: "## Overview\n\nLeoFS is an open-source distributed object store with an S3-compatible interface. It is designed for distributed object storage deployments.\n\n## Features\n\n- Open-source distributed object store\n- S3-compatible interface\n- Distributed architecture\n- Self-hosted deployment\n\n## Deployment\n\nSelf-hosted. Endpoint format: your LeoFS gateway address (your own deployment). Addressing: path-style.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/leofs)\n"
+updated_at: "2026-12-07 16:53"

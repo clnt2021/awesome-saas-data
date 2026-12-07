@@ -1,0 +1,11 @@
+name: "Sentinel Payment Preflights"
+description: "Free local MCP server that deterministically checks decoded x402 v2 PaymentRequired JSON against a scoped exact-EVM EIP-3009 safety profile; the preflight makes no network requests and performs no wallet access, signing, or settlement."
+source_url: "https://github.com/TerminallyLazy/sentinel-recovery-support"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "mcp"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSentinel Payment Preflights is a free local MCP server that deterministically checks decoded x402 v2 PaymentRequired JSON against a scoped exact-EVM EIP-3009 safety profile.\n\n## Features\n\n- Deterministic x402 v2 PaymentRequired JSON validation\n- Scoped exact-EVM EIP-3009 safety profile\n- No network requests\n- No wallet access, signing, or settlement\n- Local MCP server\n\n## Pricing\n\nFree.\n\n## Deployment\n\nLocal MCP server\n\n## Links\n\n- [GitHub](https://github.com/TerminallyLazy/sentinel-recovery-support)\n- [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.TerminallyLazy%2Fsentinel-recovery-services/versions/0.3.0)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/sentinel-payment-preflights)\n"
+updated_at: "2026-12-07 16:53"

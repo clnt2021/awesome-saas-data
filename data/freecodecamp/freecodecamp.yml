@@ -1,0 +1,10 @@
+name: "freeCodeCamp"
+description: "freeCodeCamp is a non-profit community that helps people learn to code by building projects for nonprofits. It offers a comprehensive curriculum with project-based learning and community support. The platform is completely free and open source."
+source_url: "https://www.freecodecamp.org"
+category: "LMS"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.freecodecamp.org.ico"
+markdown: "## Overview\n\nfreeCodeCamp is a non-profit community that helps people learn to code for free by completing coding challenges and building projects.\n\n## Features\n\n- Comprehensive curriculum covering web development, data science, and more\n- Project-based learning\n- Community support and study groups\n- Real-world non-profit projects\n- Free certifications\n- Open source codebase\n\n## Pricing\n\nCompletely free.\n\n## License\n\nOpen source. Repository: https://github.com/freeCodeCamp/freeCodeCamp\n\n## Deployment\n\nCloud-hosted (SaaS); open-source repository available for self-hosting.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/freecodecamp)\n"
+updated_at: "2026-12-07 16:53"

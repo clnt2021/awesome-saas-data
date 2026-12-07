@@ -1,0 +1,10 @@
+name: "Dolibarr"
+description: "Dolibarr is open-source ERP and accounting software for small businesses, foundations, and freelancers, with modular features."
+source_url: "https://www.dolibarr.org/"
+category: "Accounting Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.dolibarr.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.dolibarr.org/>\n- Repository: <https://github.com/Dolibarr/dolibarr>\n\nLicense: GPLv3.\n\n## Listed in\n\n- [Awesome Accounting Software](https://accounting.ever.works/item/dolibarr)\n- [Awesome Affiliate Marketing](https://affiliate-marketing.ever.works/item/dolibarr)\n- [Awesome Document Management](https://document-management.ever.works/item/dolibarr)\n- [Awesome ERP](https://erp.ever.works/item/dolibarr)\n- [Awesome Expense Management](https://expense-management.ever.works/item/dolibarr)\n- [Awesome Field Service](https://field-service.ever.works/item/dolibarr)\n- [Awesome Inventory Management](https://inventory.ever.works/item/dolibarr)\n- [Awesome Invoicing](https://invoicing.ever.works/item/dolibarr)\n"
+updated_at: "2026-12-07 16:53"

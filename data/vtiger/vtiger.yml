@@ -1,0 +1,10 @@
+name: "Vtiger"
+description: "Vtiger is an all-in-one CRM with sales, marketing, help desk, and project management tools, focused on follow-up automation and closing deals. The free plan supports up to 10 users and 3,000 records. Paid plans start at $15/user/month."
+source_url: "https://www.vtiger.com"
+category: "CRM"
+tags:
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.vtiger.com.ico"
+markdown: "## Overview\n\nVtiger is a feature-rich CRM platform designed for sales teams that need strong follow-up automation, combined with marketing, help desk, and project management capabilities.\n\n## Key Features\n\n- **Sales Pipeline**: Visual pipeline management, deal tracking\n- **Follow-up Automation**: Email sequences, appointment scheduling, idle deal alerts\n- **Email Marketing**: Campaigns, templates, automation\n- **Help Desk**: Ticketing, customer support portal\n- **Project Management**: Tasks, milestones, project tracking\n- **Social Media Integration**: Connect social channels to CRM\n- **Calendars**: Appointment booking, availability sharing\n- **Notifications**: In-app and email alerts for deal activities\n- **Mobile**: iOS and Android apps\n- **Integrations**: Native integrations plus Zapier connectivity\n\n## Pricing\n\n- **Free Plan**: Up to 10 users, 3,000 records\n- **Paid Plans**: Start at $15/user/month\n- **Tiered Pricing**: Full-access users and limited-access users at different rates\n\n## Deployment\n\nCloud-based (SaaS) with mobile apps for iOS and Android.\n"
+updated_at: "2026-12-07 16:53"

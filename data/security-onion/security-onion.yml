@@ -1,0 +1,10 @@
+name: "Security Onion"
+description: "Security Onion is a Linux distribution for threat hunting, enterprise security monitoring, and log management. It bundles open-source security tools for network security monitoring and log analysis. Pricing: free and open source (GPLv2). Deployment: self-hosted. Repository: https://github.com/Security-Onion-Solutions/securityonion"
+source_url: "https://securityonion.net/"
+category: "Log Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/securityonion.net.ico"
+markdown: "## Overview\n\nSecurity Onion is a Linux distribution for threat hunting, enterprise security monitoring, and log management. It bundles a suite of open-source security tools for network security monitoring (NSM) and log analysis.\n\n## Features\n\n- Threat hunting and enterprise security monitoring\n- Centralized log collection and analysis\n- Network security monitoring\n- Bundled open-source security toolset\n\n## Pricing\n\nFree and open source under the GPLv2 license.\n\n## Deployment\n\nSelf-hosted (Linux distribution / virtual appliance).\n\n## Repository\n\nhttps://github.com/Security-Onion-Solutions/securityonion\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/security-onion)\n"
+updated_at: "2026-12-07 16:53"

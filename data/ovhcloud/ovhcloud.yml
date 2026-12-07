@@ -1,0 +1,11 @@
+name: "OVHcloud"
+description: "European cloud provider specializing in dedicated servers, VPS, and public cloud. Offers anti-DDoS protection and a wide range of data center locations. Paid enterprise-grade services."
+source_url: "https://www.ovhcloud.com/"
+category: "VPS Hosting"
+tags:
+  - "paid"
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ovhcloud.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.ovhcloud.com/>\n\n## Listed in\n\n- [Awesome VPS Hosting](https://vps-hosting.ever.works/item/ovhcloud)\n"
+updated_at: "2026-12-07 16:53"

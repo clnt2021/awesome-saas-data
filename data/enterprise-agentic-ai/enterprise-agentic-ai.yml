@@ -1,0 +1,11 @@
+name: "Enterprise Agentic AI"
+description: "Runnable Python reference for bounded agent actions: separates requester and approver roles, binds approval to an action digest, enforces expiry, revocation, tenant and batch limits, and reconciles a committed CRM write after response loss."
+source_url: "https://github.com/Poochaman/enterprise-agentic-ai"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nEnterprise Agentic AI is a runnable Python reference for bounded agent actions.\n\n## Features\n\n- Requester and approver role separation\n- Approval bound to action digest\n- Expiry enforcement\n- Revocation\n- Tenant and batch limits\n- CRM write reconciliation after response loss\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nNot specified\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/enterprise-agentic-ai)\n"
+updated_at: "2026-12-07 16:53"

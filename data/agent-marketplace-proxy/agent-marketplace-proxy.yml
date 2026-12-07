@@ -1,0 +1,12 @@
+name: "agent-marketplace-proxy"
+description: "x402-gated Google SERP API. POST /search returns top organic results from DataForSEO; agents pay $0.001 USDC per call on Base — no API key, no signup, no credit card. Single-route reference implementation showing how to wrap any commodity REST API with x402-express middleware."
+source_url: "https://agent-marketplace-proxy.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/agent-marketplace-proxy.vercel.app.ico"
+markdown: "## Overview\n\nagent-marketplace-proxy is an x402-gated Google SERP API that proxies DataForSEO search results. It serves as a reference implementation for wrapping commodity REST APIs with x402-express middleware.\n\n## Features\n\n- POST /search endpoint\n- Returns top organic results from DataForSEO\n- No API key, no signup, no credit card required\n- ~80 lines reference implementation\n- x402-express middleware example\n\n## Pricing\n\n$0.001 USDC per call on Base.\n\n## License\n\nOpen source. Repository: https://github.com/yayashuxue/agent-marketplace-proxy\n\n## Deployment\n\nCloud-hosted on Vercel.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agent-marketplace-proxy)\n"
+updated_at: "2026-12-07 16:53"

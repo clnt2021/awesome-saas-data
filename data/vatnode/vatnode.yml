@@ -1,0 +1,10 @@
+name: "vatnode"
+description: "EU VAT number validation REST API with VIES and national tax-registry fallback, returning the official VIES consultation number for audit records. Free tier of 100 validations/month, no credit card."
+source_url: "https://vatnode.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/vatnode.com.ico"
+markdown: "## Overview\n\nvatnode is an EU VAT number validation REST API.\n\n## Features\n\n- EU VAT number validation\n- VIES and national tax-registry fallback\n- Official VIES consultation number for audit records\n- Free tier: 100 validations/month\n- No credit card\n\n## Pricing\n\nFree tier of 100 validations/month, no credit card.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/vatnode)\n"
+updated_at: "2026-12-07 16:53"

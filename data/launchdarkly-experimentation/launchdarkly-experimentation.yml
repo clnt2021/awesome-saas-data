@@ -1,0 +1,11 @@
+name: "LaunchDarkly Experimentation"
+description: "Feature flag management platform with built-in experimentation for software teams. It enables progressive delivery, A/B testing, and metric tracking on feature rollouts. Pricing is tiered with free and paid enterprise plans."
+source_url: "https://launchdarkly.com/"
+category: "A/B Testing"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/launchdarkly.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://launchdarkly.com/>\n\n## Listed in\n\n- [Awesome A/B Testing](https://ab-testing.ever.works/item/launchdarkly-experimentation)\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/launchdarkly)\n"
+updated_at: "2026-12-07 16:53"

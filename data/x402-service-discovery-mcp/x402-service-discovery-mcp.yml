@@ -1,0 +1,11 @@
+name: "x402 Service Discovery MCP"
+description: "x402 Service Discovery MCP is an MCP server for discovering 251+ x402-payable services at runtime with quality signals (uptime, latency, trust scores). It provides 6 tools: x402_discover, x402_health_check, x402_trust, x402_register, x402_facilitator_check, x402_route. Available as a Docker image."
+source_url: "https://github.com/rplryan/x402-discovery-mcp"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "docker"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nx402 Service Discovery MCP helps AI agents discover and evaluate x402-payable services at runtime.\n\n## Features\n\n- Discover 251+ x402-payable services\n- Quality signals: uptime, latency, trust scores\n- 6 MCP tools: x402_discover, x402_health_check, x402_trust, x402_register, x402_facilitator_check, x402_route\n- Smithery score: 100/100\n- Docker: ghcr.io/rplryan/x402-discovery-mcp:latest\n\n## Pricing\n\nNot specified.\n\n## Deployment\n\nDocker container; MCP server.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-service-discovery-mcp)\n"
+updated_at: "2026-12-07 16:53"

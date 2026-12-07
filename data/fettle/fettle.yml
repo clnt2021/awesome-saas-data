@@ -1,0 +1,11 @@
+name: "Fettle"
+description: "Open-source, GitHub-powered status page project utilizing GitHub Pages, Actions, and Issues for real-time updates and incident management."
+source_url: "https://github.com/mehatab/fettle"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFettle is an open-source, GitHub-powered status page project.\n\n## Features\n\n- GitHub Pages, Actions, and Issues integration\n- Real-time updates\n- Incident management\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/mehatab/fettle\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/fettle)\n"
+updated_at: "2026-12-07 16:53"

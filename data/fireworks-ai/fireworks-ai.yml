@@ -1,0 +1,12 @@
+name: "Fireworks AI"
+description: "Fireworks AI provides a managed inference platform with a unified API for open-source and custom models. It features compound AI systems, function calling, JSON mode, and optimized serving engines for low-latency production deployments."
+source_url: "https://fireworks.ai/"
+category: "LLM Gateways"
+tags:
+  - "freemium"
+  - "managed"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/fireworks.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://fireworks.ai/>\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/fireworks-ai)\n"
+updated_at: "2026-12-07 16:53"

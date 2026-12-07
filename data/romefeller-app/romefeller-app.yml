@@ -1,0 +1,12 @@
+name: "Romefeller.app"
+description: "Document intelligence API that scrubs PII (email, CPF, CNPJ, phones, API keys), verifies document completeness, assesses risk, and extracts structured fields from invoices, NF-e, contracts, and receipts using a regex + Claude AI hybrid. Offers 4 paid endpoints at $0.005–$0.15 USDC per call on Base mainnet via Coinbase CDP facilitator, with a free regex preview at /preview. No API keys or signup required."
+source_url: "https://romefeller.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/romefeller.app.ico"
+markdown: "## Overview\n\nRomefeller.app is a document intelligence API for AI agents that processes invoices, NF-e, contracts, and receipts using a hybrid of regex pattern matching and Claude AI.\n\n## Features\n\n- PII scrubbing: email, CPF, CNPJ, phones, API keys\n- Document completeness verification\n- Risk assessment\n- Structured field extraction from invoices, NF-e, contracts, and receipts\n- 4 paid endpoints on Base mainnet\n- Free regex preview at /preview (no payment required)\n- No API keys, no signup\n- x402 discovery via /.well-known/x402.json\n- OpenAPI specification available\n- llms.txt for agent discovery\n\n## Pricing\n\n- $0.005–$0.15 USDC per call on Base mainnet via Coinbase CDP facilitator\n- Free regex preview at /preview\n\n## Deployment\n\nCloud-hosted via Base mainnet x402 payment rail.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/romefellerapp)\n"
+updated_at: "2026-12-07 16:53"

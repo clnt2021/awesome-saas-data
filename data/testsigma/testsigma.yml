@@ -1,0 +1,11 @@
+name: "Testsigma"
+description: "Testsigma is a cloud-based test automation platform that uses AI to create and maintain end-to-end tests in plain English. It supports web, mobile, and API testing with CI/CD integrations."
+source_url: "https://testsigma.com/"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "ai-powered"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/testsigma.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://testsigma.com/>\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/testsigma)\n"
+updated_at: "2026-12-07 16:53"

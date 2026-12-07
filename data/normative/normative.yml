@@ -1,0 +1,11 @@
+name: "Normative"
+description: "Carbon accounting software for businesses to measure emissions across scopes 1, 2, and 3 using activity and spend-based data. Provides science-based targets support and ESG reporting. Paid subscription with tiered plans."
+source_url: "https://normative.io/"
+category: "Carbon Accounting"
+tags:
+  - "paid"
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/normative.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://normative.io/>\n\n## Listed in\n\n- [Awesome Carbon Accounting](https://carbon-accounting.ever.works/item/normative)\n"
+updated_at: "2026-12-07 16:53"

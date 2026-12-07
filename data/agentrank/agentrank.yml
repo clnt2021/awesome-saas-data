@@ -1,0 +1,11 @@
+name: "AgentRank"
+description: "Settlement-grounded reputation for x402 agents: a 0-1000 score derived from real on-chain USDC settlement, weighted by payer standing and sybil-resistant. Verify any counterparty free before paying via REST, A2A, or MCP, or drop verify-before-pay into the x402 paymentRequirementsSelector to check in-path."
+source_url: "https://agentrank.info"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/agentrank.info.ico"
+markdown: "## Overview\n\nAgentRank is a settlement-grounded reputation system for x402 agents.\n\n## Features\n\n- 0-1000 score derived from real on-chain USDC settlement\n- Weighted by payer standing\n- Sybil-resistant\n- Endorsements and circular vouching count for nothing\n- Verify any counterparty free before paying via REST\n- A2A and MCP interfaces\n- Drop verify-before-pay into x402 paymentRequirementsSelector for in-path checking\n- Backed by a preregistered, DOI-published study\n\n## Pricing\n\nFree verification before paying.\n\n## Deployment\n\nWeb service at agentrank.info\n\n## npm Package\n\nhttps://www.npmjs.com/package/verify-before-pay\n\n## Repository\n\nhttps://github.com/andysalvo/agentrank\n\n## Agent Card\n\nhttps://agentrank.info/.well-known/agent-card.json\n\n## MCP\n\nhttps://api.agentrank.info/mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentrank)\n"
+updated_at: "2026-12-07 16:53"

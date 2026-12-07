@@ -1,0 +1,10 @@
+name: "Pangolin"
+description: "Identity-aware tunneled reverse proxy with dashboard UI, access control, and WireGuard-based tunnels. Open-source alternative to Cloudflare Tunnel and Tailscale, released under the AGPL-3.0 license, with Docker support."
+source_url: "https://github.com/pangolin-io/pangolin"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPangolin is an identity-aware tunneled reverse proxy with a dashboard UI, access control, and WireGuard-based tunnels, serving as an alternative to Cloudflare Tunnel and Tailscale.\n\n## Features\n\n- Identity-aware tunneled reverse proxy\n- Dashboard UI\n- Access control\n- WireGuard-based tunnels\n- Alternative to Cloudflare Tunnel and Tailscale\n- Docker support\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted via Docker.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/pangolin)\n"
+updated_at: "2026-12-07 16:53"

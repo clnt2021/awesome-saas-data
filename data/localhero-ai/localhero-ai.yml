@@ -1,0 +1,11 @@
+name: "Localhero.ai"
+description: "Localhero.ai provides automatic on-brand translations on every pull request, with glossary and translation memory. It is free for 1 project, 250 translation credits/month (~4,000 words). It is a freemium, cloud-hosted AI localization platform."
+source_url: "https://localhero.ai"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "ai-powered"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/localhero.ai.ico"
+markdown: "## Overview\n\nLocalhero.ai provides automatic on-brand translations on every pull request, with glossary and translation memory.\n\n## Features\n\n- Automatic on-brand translations on every pull request\n- Glossary and translation memory\n- Free for 1 project, 250 translation credits/month (~4,000 words)\n\n## Pricing\n\nFreemium. Free tier includes 1 project, 250 translation credits/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/localheroai)\n"
+updated_at: "2026-12-07 16:53"

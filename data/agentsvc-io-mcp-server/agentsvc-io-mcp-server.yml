@@ -1,0 +1,12 @@
+name: "agentsvc.io MCP Server"
+description: "20 pay-per-call utility tools via MCP + x402: screenshots (Playwright), OCR (Tesseract), PDF generation, webpage reader, web/news search, weather, forex/crypto/stock prices, DNS, IP geolocation, geocoding, translation, QR codes, email/phone/SSL validation, WHOIS. $0.001–$0.008 USDC per call on Base."
+source_url: "https://agentsvc.io/mcp-server.mjs"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+  - "api"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/agentsvc.io.ico"
+markdown: "## Overview\n\nagentsvc.io MCP Server provides 20 pay-per-call utility tools via MCP + x402 for AI agents.\n\n## Features\n\n- Screenshots (Playwright)\n- OCR (Tesseract)\n- PDF generation\n- Webpage reader\n- Web/news search\n- Weather\n- Forex/crypto/stock prices\n- DNS\n- IP geolocation\n- Geocoding\n- Translation\n- QR codes\n- Email/phone/SSL validation\n- WHOIS\n- 20 total tools\n- $0.001–$0.008 USDC per call on Base\n- Download via curl and npm\n\n## Pricing\n\n$0.001–$0.008 USDC per call on Base.\n\n## Installation\n\n```bash\ncurl -O https://agentsvc.io/mcp-server.mjs && npm install viem x402\n```\n\n## Repository\n\nhttps://github.com/jakobautomation/agentsvc-mcp\n\n## Catalog\n\nhttps://agentsvc.io/api/v1/services\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentsvc-io-mcp-server)\n"
+updated_at: "2026-12-07 16:53"

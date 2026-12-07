@@ -1,0 +1,10 @@
+name: "Unlayer"
+description: "Drag-and-drop email builder and design tool for teams. Integrates with ESPs and offers exportable HTML templates. Free tier and paid plans."
+source_url: "https://unlayer.com/"
+category: "Email Marketing"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/unlayer.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://unlayer.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Email Marketing](https://email-marketing.ever.works/item/unlayer)\n"
+updated_at: "2026-12-07 16:53"

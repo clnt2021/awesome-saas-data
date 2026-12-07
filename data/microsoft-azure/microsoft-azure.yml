@@ -1,0 +1,11 @@
+name: "Microsoft Azure"
+description: "Hyperscaler offering ND- and NC-series GPU virtual machines for AI training and inference. Integrates with Azure Machine Learning and AI services. Pricing is paid."
+source_url: "https://azure.microsoft.com/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/azure.microsoft.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://azure.microsoft.com/>\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/microsoft-azure)\n- [Awesome VPS Hosting](https://vps-hosting.ever.works/item/microsoft-azure)\n"
+updated_at: "2026-12-07 16:53"

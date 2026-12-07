@@ -1,0 +1,10 @@
+name: "Solana AI Agent API"
+description: "OFAC-sanctions AML screening, program safety heuristics, rug-pull risk scan (free), plus wallet credit score and AI-powered wallet/smart-money/spending analysis (paid) for Solana. $0.001-$0.005 USDC on Base via PayAI facilitator, no API keys, no signup."
+source_url: "https://solana-agent-api-production.up.railway.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "solana"
+icon_url: "https://icons.duckduckgo.com/ip3/solana-agent-api-production.up.railway.app.ico"
+markdown: "## Overview\n\nSolana AI Agent API provides AML screening, safety heuristics, rug-pull risk scans, and wallet analysis for Solana.\n\n## Features\n\n- OFAC-sanctions AML screening\n- Program safety heuristics\n- Rug-pull risk scan (free)\n- Wallet credit score\n- AI-powered wallet/smart-money/spending analysis (paid)\n\n## Pricing\n\n- $0.001–$0.005 USDC on Base via PayAI facilitator\n- No API keys, no signup\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/solana-ai-agent-api)\n"
+updated_at: "2026-12-07 16:53"

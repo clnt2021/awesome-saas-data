@@ -1,0 +1,11 @@
+name: "lenso.ai"
+description: "AI-powered reverse image search engine that uses computer vision and generative AI to find images across the web, including face matches for public figures. Free plan available with unlimited queries; paid plans start at $19.99/month for source information and $69.99/month for Professional features including DMCA takedown requests."
+source_url: "https://lenso.ai/"
+category: "AI Search APIs"
+tags:
+  - "ai-powered"
+  - "free-plan"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/lenso.ai.ico"
+markdown: "## Overview\n\nlenso.ai is an AI-powered reverse image search engine that uses a combination of proprietary generative AI and computer vision models to search images across the web. It identifies each subject in an uploaded picture and shows results for all of them.\n\n## Features\n\n- Reverse image search across various subjects including paintings, book covers, and places\n- Face matching for public figures (limited to public figures due to social site indexing restrictions)\n- Claims not to use uploaded images for AI training\n- Free plan allows unlimited queries but hides sources\n- Paid plans unlock source information\n- Professional plan supports DMCA takedown requests\n\n## Pricing\n\n- Free plan: unlimited queries, sources hidden\n- Starter plan: $19.99/month, unlocks source information\n- Professional plan: $69.99/month, includes DMCA takedown requests\n\n## Deployment\n\nCloud-hosted web application with Chrome extension available.\n\n## Integrations\n\nWeb-based platform and Chrome extension.\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/lensoai)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Taskade Genesis"
+description: "AI-powered no-code app builder documentation. Build full-stack applications from natural language with integrated automation, AI agents, and workflow execution. Includes workspace DNA architecture and examples."
+source_url: "https://docs.taskade.com/genesis-living-system-builder/genesis/"
+category: "Internal Tools"
+tags:
+  - "ai-powered"
+  - "no-code"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.taskade.com.ico"
+markdown: "## Overview\n\nTaskade Genesis is an AI-powered no-code app builder for building full-stack applications from natural language.\n\n## Features\n\n- Build full-stack applications from natural language\n- Integrated automation\n- AI agents\n- Workflow execution\n- Workspace DNA architecture\n- Examples included\n\n## Category\n\nAI App Builders for Internal Tools\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/taskade-genesis)\n"
+updated_at: "2026-12-07 16:53"

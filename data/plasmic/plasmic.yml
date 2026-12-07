@@ -1,0 +1,9 @@
+name: "Plasmic"
+description: "A fast, easy-to-use, robust web design tool and page builder that integrates into your codebase. Build responsive pages or complex components, optionally extend with code, and publish to production sites and apps."
+source_url: "https://plasmic.app/"
+category: "Internal Tools"
+tags:
+  - "low-code"
+icon_url: "https://icons.duckduckgo.com/ip3/plasmic.app.ico"
+markdown: "## Overview\n\nPlasmic is a fast, easy-to-use, robust web design tool and page builder that integrates into your codebase.\n\n## Features\n\n- Build responsive pages or complex components\n- Integrates into your codebase\n- Optionally extend with code\n- Publish to production sites and apps\n\n## Pricing\n\nPricing available on the official website.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/plasmic)\n"
+updated_at: "2026-12-07 16:53"

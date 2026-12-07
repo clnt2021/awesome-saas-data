@@ -1,0 +1,10 @@
+name: "StatusList"
+description: "Hosted status pages, uptime monitoring and debug tools in one dashboard."
+source_url: "https://statuslist.app"
+category: "Uptime Monitoring"
+tags:
+  - "status-pages"
+  - "uptime-monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/statuslist.app.ico"
+markdown: "## Overview\n\nStatusList provides hosted status pages, uptime monitoring and debug tools in one dashboard.\n\n## Features\n\n- Hosted status pages\n- Uptime monitoring\n- Debug tools\n- Dashboard\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://statuslist.app\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/statuslist)\n"
+updated_at: "2026-12-07 16:53"

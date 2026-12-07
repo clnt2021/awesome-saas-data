@@ -1,0 +1,11 @@
+name: "OpenOLAT"
+description: "OpenOLAT is an open-source learning management system developed by the University of Zurich and other partners. It is used by universities, schools, and enterprises for online teaching and learning. Released under the Apache License 2.0, it supports self-hosted deployment and is SCORM-compliant."
+source_url: "https://openolat.com/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/openolat.com.ico"
+markdown: "## Overview\n\nOpenOLAT is an open-source web-based learning management system (LMS) developed primarily by the University of Zurich. It is used by educational institutions and enterprises for online courses, assessments, and collaboration.\n\n## Features\n\n- Open-source under the Apache License 2.0\n- Course authoring and management\n- Assessment and testing tools\n- SCORM-compliant content import/export\n- Collaborative tools (forums, wikis, groups)\n- User and role management\n- Learning paths and curricula\n- Calendar and appointment scheduling\n- Mobile-responsive interface\n- Self-hosted deployment\n- Multi-language support\n\n## Pricing\n\nFree and open-source under Apache License 2.0. Self-hosted deployment with no licensing fees.\n\n## Repository\n\nSource code available on GitHub.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/openolat)\n"
+updated_at: "2026-12-07 16:53"

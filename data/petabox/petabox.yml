@@ -1,0 +1,11 @@
+name: "Petabox"
+description: "Petabox offers S3-compatible object storage with regional endpoints under petabox.io."
+source_url: "https://petabox.io"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/petabox.io.ico"
+markdown: "## Overview\n\nPetabox provides S3-compatible object storage accessible through regional endpoints.\n\n## Endpoint Format\n\ns3.<region>.petabox.io\n\n## Addressing Style\n\nVirtual-hosted (bucket in subdomain).\n\n## Pricing Model\n\nPaid service.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/petabox)\n"
+updated_at: "2026-12-07 16:53"

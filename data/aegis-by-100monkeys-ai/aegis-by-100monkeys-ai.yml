@@ -1,0 +1,11 @@
+name: "AEGIS by 100monkeys.ai"
+description: "Self-hosted, AGPL-3.0 agent orchestrator in beta that enforces manifest-declared network and filesystem policy, runs agents in isolated runtimes, and verifies tool calls end to end with the SEAL protocol."
+source_url: "https://github.com/100monkeys-ai/aegis-orchestrator"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "agpl-3-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAEGIS by 100monkeys.ai is a self-hosted agent orchestrator currently in beta. It is licensed under AGPL-3.0.\n\n## Features\n\n- Manifest-declared network and filesystem policy enforcement in the orchestrator\n- Isolated runtimes for agent execution\n- End-to-end tool call verification using the SEAL protocol\n- Self-hosted deployment\n\n## Pricing\n\nOpen source under the AGPL-3.0 license. Repository: https://github.com/100monkeys-ai/aegis-orchestrator\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/aegis-by-100monkeysai)\n"
+updated_at: "2026-12-07 16:53"

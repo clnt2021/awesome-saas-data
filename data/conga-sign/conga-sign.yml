@@ -1,0 +1,10 @@
+name: "Conga Sign"
+description: "Conga Sign is an electronic signature tool within the Conga revenue operations platform. It automates contract generation and signing for sales and finance teams. Paid enterprise licensing."
+source_url: "https://www.conga.com/"
+category: "E-Signature"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.conga.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.conga.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/conga-sign)\n"
+updated_at: "2026-12-07 16:53"

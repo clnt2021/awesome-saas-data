@@ -1,0 +1,11 @@
+name: "DX"
+description: "Developer experience platform that combines quantitative engineering data with qualitative developer surveys to measure productivity, satisfaction, and workflow friction."
+source_url: "https://dx.com/"
+category: "Engineering Metrics"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/dx.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://dx.com/>\n\n## Listed in\n\n- [Awesome Engineering Metrics](https://engineering-metrics.ever.works/item/dx)\n"
+updated_at: "2026-12-07 16:53"

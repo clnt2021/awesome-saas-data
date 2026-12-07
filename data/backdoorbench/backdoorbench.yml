@@ -1,0 +1,10 @@
+name: "BackdoorBench"
+description: "A Python benchmark for evaluating backdoor attacks and defenses in machine learning models, providing standardized tests for model security."
+source_url: "https://github.com/SCLBD/BackdoorBench"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBackdoorBench is a Python benchmark for evaluating backdoor attacks and defenses in ML models.\n\n## Features\n\n- Backdoor attack evaluation\n- Defense benchmarking\n- Model security testing\n- Standardized tests\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/backdoorbench-python)\n"
+updated_at: "2026-12-07 16:53"

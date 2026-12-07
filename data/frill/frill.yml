@@ -1,0 +1,11 @@
+name: "Frill"
+description: "Frill is a changelog, feedback, and roadmap tool for product teams. It provides an in-app widget, public changelog page, and email notifications. A free plan and paid subscriptions are available."
+source_url: "https://frill.co/"
+category: "Changelog Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/frill.co.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://frill.co/>\n\n## Listed in\n\n- [Awesome Changelog Tools](https://changelog-tools.ever.works/item/frill)\n- [Awesome Customer Feedback](https://customer-feedback.ever.works/item/frill)\n"
+updated_at: "2026-12-07 16:53"

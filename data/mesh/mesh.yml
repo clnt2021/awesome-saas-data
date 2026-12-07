@@ -1,0 +1,9 @@
+name: "Mesh"
+description: "Email security platform built for MSPs, with multi-tenant management, owned by Bitdefender since 2025."
+source_url: "https://www.meshsecurity.io/"
+category: "RMM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.meshsecurity.io.ico"
+markdown: "## Overview\n\nMesh is an email security platform built for MSPs, with multi-tenant management, owned by Bitdefender since 2025.\n\n## Features\n\n- Email security\n- Multi-tenant management\n- MSP-focused\n- Phishing protection\n- Spam filtering\n- Bitdefender integration\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/mesh)\n"
+updated_at: "2026-12-07 16:53"

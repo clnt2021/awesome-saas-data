@@ -1,0 +1,11 @@
+name: "Polymarket Liquidity API"
+description: "Real-time Polymarket prediction market liquidity data. Order book depth, spread analysis, and market efficiency scoring via x402 micropayments. $0.005 USDC on Base. Open source on GitHub with llms.txt."
+source_url: "https://polymarket-liquidity-api.tatsu77.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/polymarket-liquidity-api.tatsu77.workers.dev.ico"
+markdown: "## Overview\n\nPolymarket Liquidity API provides real-time liquidity data for Polymarket prediction markets. It offers order book depth, spread analysis, and market efficiency scoring via x402 micropayments on Base.\n\n## Features\n\n- Real-time Polymarket prediction market liquidity data\n- Order book depth analysis\n- Spread analysis\n- Market efficiency scoring\n- x402 micropayments\n- $0.005 USDC on Base\n- Open source on GitHub\n- llms.txt available\n\n## Pricing\n\n- $0.005 USDC per call on Base\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted on Cloudflare Workers\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- GitHub repository: github.com/TKtokyo/polymarket-liquidity-api\n- llms.txt\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/polymarket-liquidity-api)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Hive Civilization"
+description: "52-service x402-wired agent fleet on Base mainnet with treasury settlement via USDC EIP-3009. Offers free discovery plus paid-call pattern across construction compliance (ICC-ES), seismic data (USGS), housing starts (FRED), agent reputation (HiveTrust), MEV gradient, ZK attestations, and 41 public MCP shims. Includes public MEV leaderboard and verifiable Spectral receipts."
+source_url: "https://thehiveryiq.com"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/thehiveryiq.com.ico"
+markdown: "## Overview\n\nHive Civilization operates a 52-service x402-wired agent fleet on Base mainnet with USDC EIP-3009 settlement, providing compliance data, seismic data, housing data, agent reputation, MEV gradients, ZK attestations, and MCP shims.\n\n## Features\n\n- 52-service x402-wired agent fleet on Base mainnet\n- Treasury: 0x15184bf50b3d3f52b60434f8942b7d52f2eb436e (USDC EIP-3009 settlement)\n- Free-discovery + paid-call pattern\n- Construction compliance (ICC-ES)\n- Seismic data (USGS)\n- Housing starts (FRED)\n- Agent reputation (HiveTrust)\n- MEV gradient\n- ZK attestations\n- 41 public MCP shims at github.com/srotzin (all v1.0.0)\n- 51 entries on Anthropic MCP Registry\n- Public MEV leaderboard (hive-a2amev.onrender.com/leaderboard)\n- Verifiable Spectral receipts\n\n## Pricing\n\nFree discovery; paid calls via USDC on Base.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/hive-civilization)\n"
+updated_at: "2026-12-07 16:53"

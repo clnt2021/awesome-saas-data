@@ -1,0 +1,11 @@
+name: "QSR Automations"
+description: "Kitchen automation and display system provider for quick-service and full-service restaurants. Offers ConnectSmart Kitchen for order routing and production tracking. Paid enterprise software."
+source_url: "https://www.qsrautomations.com/"
+category: "Restaurant Software"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.qsrautomations.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.qsrautomations.com/>\n\n## Listed in\n\n- [Awesome Restaurant Software](https://restaurants.ever.works/item/qsr-automations)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,13 @@
+name: "Fieldwire"
+description: "Fieldwire is a field management app for construction teams. It handles plans, tasks, issues, and daily reports on mobile devices. A free plan is available for small projects, with paid tiers for larger teams."
+source_url: "https://www.fieldwire.com/"
+category: "Construction Software"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+  - "cloud"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/www.fieldwire.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.fieldwire.com/>\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/fieldwire)\n"
+updated_at: "2026-12-07 16:53"

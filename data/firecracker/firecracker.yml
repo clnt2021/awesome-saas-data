@@ -1,0 +1,10 @@
+name: "Firecracker"
+description: "Open-source microvirtual machine monitor for creating secure, multi-tenant container and function services. Used by AWS Lambda and Fargate for lightweight virtualization."
+source_url: "https://firecracker-microvm.github.io/"
+category: "Agent Sandboxes"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/firecracker-microvm.github.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://firecracker-microvm.github.io/>\n- Repository: <https://github.com/firecracker-microvm/firecracker>\n\nLicense: Apache 2.0.\n\n## Listed in\n\n- [Awesome Agent Sandboxes](https://agent-sandboxes.ever.works/item/firecracker)\n"
+updated_at: "2026-12-07 16:53"

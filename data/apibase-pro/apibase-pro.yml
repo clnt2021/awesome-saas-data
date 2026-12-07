@@ -1,0 +1,11 @@
+name: "APIbase.pro"
+description: "MCP gateway with 263+ tools from 74 providers, x402 USDC micropayments on Base. Open source."
+source_url: "https://apibase.pro"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/apibase.pro.ico"
+markdown: "## Overview\n\nAPIbase.pro is an MCP gateway with 263+ tools from 74 providers. It supports x402 USDC micropayments on Base and is open source.\n\n## Features\n\n- 263+ tools from 74 providers\n- MCP gateway\n- x402 USDC micropayments on Base\n- Open source\n\n## Pricing\n\nx402 USDC micropayments on Base.\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/whiteknightonhorse/APIbase\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/apibase-pro)\n"
+updated_at: "2026-12-07 16:53"

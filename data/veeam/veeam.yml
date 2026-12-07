@@ -1,0 +1,9 @@
+name: "Veeam"
+description: "Backup and replication with instant VM recovery and Microsoft 365 backup."
+source_url: "https://www.veeam.com/"
+category: "RMM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.veeam.com.ico"
+markdown: "## Overview\n\nVeeam is backup and replication with instant VM recovery and Microsoft 365 backup.\n\n## Features\n\n- Backup\n- Replication\n- Instant VM recovery\n- Microsoft 365 backup\n- Cloud backup\n- Ransomware protection\n- Instant recovery\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/veeam)\n"
+updated_at: "2026-12-07 16:53"

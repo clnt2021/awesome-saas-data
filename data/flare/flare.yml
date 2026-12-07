@@ -1,0 +1,11 @@
+name: "Flare"
+description: "Nonbloated, modern, and highly configurable file/screenshot vault server with support for ShareX, Flameshot, and Spectacle. Offers OCR search and more. Self-hosted, open-source project licensed under MIT."
+source_url: "https://flare.sh/"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/flare.sh.ico"
+markdown: "## Overview\n\nFlare is a nonbloated, modern, and highly configurable file/screenshot vault server. It supports ShareX, Flameshot, and Spectacle clients, and offers OCR search functionality.\n\n## Deployment\n\nSelf-hosted via Docker. Built with Node.js.\n\n## License\n\nMIT License. Source code available on GitHub.\n\n## Features\n\n- File and screenshot vault server\n- ShareX, Flameshot, and Spectacle support\n- OCR search\n- Highly configurable\n- Docker deployment\n\n## Pricing\n\nFree and open-source under the MIT license.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/flare)\n"
+updated_at: "2026-12-07 16:53"

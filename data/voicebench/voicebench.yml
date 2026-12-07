@@ -1,0 +1,10 @@
+name: "VoiceBench"
+description: "Open-source evaluation suite for voice assistants with multi-accent and noise condition testing, real and synthetic speech evaluation, and comprehensive metrics for voice agents. Licensed under MIT."
+source_url: "https://github.com/apple/ml-voicebench"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nVoiceBench is an open-source evaluation suite for voice assistants with multi-accent and noise condition testing.\n\n## Features\n\n- Multi-accent and noise condition testing\n- Real and synthetic speech evaluation\n- Comprehensive metrics for voice agents\n- Voice command evaluation\n- Speech recognition testing\n\n## Pricing\n\nFree and open-source under the MIT license. Repository: https://github.com/apple/ml-voicebench\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/voicebench)\n"
+updated_at: "2026-12-07 16:53"

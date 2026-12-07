@@ -1,0 +1,8 @@
+name: "Duckist"
+description: "An online message encryption service that enables secure, self-destructing communication for remote teams. Messages are encrypted, sent via a link, and can be configured to expire after a set number of views or a specific time period (1 day, 1 week, 1 month)."
+source_url: "https://duckist.com"
+category: "Remote Team Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/duckist.com.ico"
+markdown: "## Overview\n\nDuckist is an encrypted messaging service designed for secure team communication. It allows team members to send messages that self-destruct after a predefined number of views or time interval, protecting sensitive information from unauthorized access.\n\n## Features\n\n- End-to-end encryption of messages\n- Link-based delivery: messages are shared via a unique URL\n- Configurable expiration: set message to expire after 1 day, 1 week, or 1 month\n- View limit: specify allowed number of views before the message is destroyed\n- No account required for recipients\n- Protection against hacks, siphoning, and phishing\n\n## Pricing\n\nPricing information is not publicly disclosed on the website.\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "VAST Data"
+description: "VAST Data is a unified data platform offering seamless integration of storage, databases, and compute resources. It delivers high performance, simplified operations, and cost savings for AI and analytics workloads. Pricing model is not publicly listed; contact VAST Data for pricing."
+source_url: "https://vastdata.com/"
+category: "Object Storage"
+tags:
+  - "ai-powered"
+  - "enterprise"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/vastdata.com.ico"
+markdown: "## Overview\n\nVAST Data is revolutionizing data management with its unified platform, offering seamless integration of storage, databases, and compute resources. Experience unparalleled performance, simplified operations, and significant cost savings, empowering your AI and analytics initiatives like never before.\n\n## Target Segments\n\n- StartUps\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Key Features\n\n- Ai And Ml Optimization\n- Data Reduction\n\n## Pricing\n\nStarting Price: Not publicly listed. Contact VAST Data for pricing details.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/vast-data)\n"
+updated_at: "2026-12-07 16:53"

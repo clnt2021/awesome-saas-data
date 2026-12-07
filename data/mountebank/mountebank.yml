@@ -1,0 +1,10 @@
+name: "Mountebank"
+description: "Mature open source service virtualization for HTTP, HTTPS, TCP, and SMTP protocols. Supports stubbing, mock verification, and record-playback."
+source_url: "https://github.com/mountebank-testing/mountebank"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Mountebank\n\n## Overview\n\nMountebank is a mature open source service virtualization tool for HTTP, HTTPS, TCP, and SMTP protocols. Supports stubbing, mock verification, and record-playback.\n\n## Features\n\n- Service virtualization\n- HTTP, HTTPS, TCP, SMTP support\n- Stubbing\n- Mock verification\n- Record-playback\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/mountebank)\n"
+updated_at: "2026-12-07 16:53"

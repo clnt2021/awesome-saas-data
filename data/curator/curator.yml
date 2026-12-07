@@ -1,0 +1,10 @@
+name: "Curator"
+description: "A Python tool for synthetic data generation and curation, used for creating training datasets for AI models."
+source_url: "https://github.com/bespokelabsai/curator"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCurator is a Python tool for synthetic data generation and curation.\n\n## Features\n\n- Synthetic data generation\n- Data curation\n- Training dataset creation\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/curator-bespokelabs)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,8 @@
+name: "Squid Alerts"
+description: "Squid Alerts is a comprehensive incident management tool offering on-call scheduling, escalation chains, and rule-based routing without per-user fees. It ensures efficient alert handling, allowing IT teams to manage incidents seamlessly. Features include webhook integration, multi-channel alerts, API access, integration with monitoring tools, user management, Microsoft Teams integration, SMS alerts, and alert prioritization."
+source_url: "https://www.squidalerts.com"
+category: "Incident Management"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.squidalerts.com.ico"
+markdown: "## Overview\n\nSquid Alerts is a comprehensive incident management tool offering on-call scheduling, escalation chains, and rule-based routing without per-user fees.\n\n## Features\n\n- Webhook Integration\n- Multi Channel Alerts\n- Api Access\n- Integration With Monitoring Tools\n- User Management\n- Integration With Microsoft Teams\n- Sms Alerts\n- Alert Prioritization\n\n## Target Segments\n\n- StartUps\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Pricing\n\nNo per-user fees. Pricing details not available from the source page.\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/squid-alerts)\n"
+updated_at: "2026-12-07 16:53"

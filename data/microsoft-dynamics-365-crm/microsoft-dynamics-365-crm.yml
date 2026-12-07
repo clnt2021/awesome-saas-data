@@ -1,0 +1,12 @@
+name: "Microsoft Dynamics 365 CRM"
+description: "Microsoft Dynamics CRM is a proprietary enterprise CRM platform first released in 2003, now part of Dynamics 365. It is implemented in .NET and ASP.NET, uses MS SQL database, and runs on Windows with cloud deployment options."
+source_url: "https://dynamics.microsoft.com"
+category: "CRM"
+tags:
+  - "proprietary"
+  - "enterprise"
+  - "saas"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/dynamics.microsoft.com.ico"
+markdown: "## Overview\n\nMicrosoft Dynamics CRM, now part of Microsoft Dynamics 365, is an enterprise customer relationship management platform first released in 2003. It provides sales, customer service, field service, and marketing automation capabilities for organizations of various sizes.\n\n## Features\n\n- Sales force automation\n- Customer service and case management\n- Marketing automation\n- Field service management\n- Project service automation\n- Web-based interface\n- Multi-language support (over 40 languages)\n- Office integration\n- Email attachment to business objects\n- Global search\n- Time tracking\n- LDAP support with ADFS\n\n## Pricing\n\nProprietary or SaaS licensing model. Pricing varies by module and user count.\n\n## Deployment\n\nCloud-based (SaaS) or on-premise deployment on Windows.\n\n## Integrations\n\n- Microsoft Office\n- Outlook\n- SharePoint\n- Azure Active Directory / LDAP\n- Power Platform\n- Microsoft Teams\n\n## Repository\n\nProprietary software; no public repository.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/microsoft-dynamics-365)\n"
+updated_at: "2026-12-07 16:53"

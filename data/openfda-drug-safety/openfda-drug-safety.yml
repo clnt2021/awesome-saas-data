@@ -1,0 +1,9 @@
+name: "openFDA Drug Safety"
+description: "Pay-per-call FDA drug safety profiles for AI agents: label highlights (boxed warning, contraindications, interactions), pregnancy/pediatric/geriatric flags, top adverse-event signals, recent recalls, and shortage & marketing/discontinued status — all in one call. RxNorm-normalized drug-name resolution with a match confidence score. $0.04 USDC on Base via Coinbase CDP facilitator. Data: openFDA (CC0)."
+source_url: "https://openfda-drug-safety.xplowdiaka.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/openfda-drug-safety.xplowdiaka.workers.dev.ico"
+markdown: "## Overview\n\nopenFDA Drug Safety provides pay-per-call FDA drug safety profiles for AI agents.\n\n## Features\n\n- Label highlights (boxed warning, contraindications, interactions)\n- Pregnancy/pediatric/geriatric flags\n- Top adverse-event signals\n- Recent recalls\n- Shortage & marketing/discontinued status\n- RxNorm-normalized drug-name resolution with match confidence score\n\n## Pricing\n\n- $0.04 USDC on Base via Coinbase CDP facilitator\n- No API key, no account\n- Data: openFDA (CC0)\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/openfda-drug-safety)\n"
+updated_at: "2026-12-07 16:53"

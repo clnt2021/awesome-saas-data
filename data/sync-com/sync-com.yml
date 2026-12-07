@@ -1,0 +1,9 @@
+name: "Sync.com"
+description: "End-to-end cloud storage service offering 5 GB of free storage."
+source_url: "https://sync.com"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/sync.com.ico"
+markdown: "## Overview\n\nSync.com is an end-to-end encrypted cloud storage service.\n\n## Features\n\n- End-to-end encryption\n- Cloud storage\n- 5 GB free storage\n\n## Pricing\n\nFree tier includes 5 GB of storage.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/synccom)\n"
+updated_at: "2026-12-07 16:53"

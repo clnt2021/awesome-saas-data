@@ -1,0 +1,13 @@
+name: "IteraTools MCP"
+description: "IteraTools MCP is an 80+ tool MCP server with x402 micropayments covering image generation (Flux), web scraping, TTS, OCR, QR codes, browser automation, sandboxed code execution, DNS, WHOIS, weather, crypto, charts, email validation, URL shortening, and more. Priced $0.001–$0.01 USDC per call on Base."
+source_url: "https://api.iteratools.com"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+  - "pay-per-call"
+icon_url: "https://icons.duckduckgo.com/ip3/api.iteratools.com.ico"
+markdown: "## Overview\n\nIteraTools MCP provides 80+ MCP tools with x402 micropayment support for a wide range of utility functions.\n\n## Features\n\n- 80+ MCP tools\n- Image generation (Flux)\n- Web scraping\n- TTS (text-to-speech)\n- OCR\n- QR codes\n- Browser automation\n- Sandboxed code execution\n- DNS, WHOIS\n- Weather\n- Crypto data\n- Charts\n- Email validation\n- URL shortening\n- x402 micropayments on Base\n- Pricing: $0.001–$0.01 USDC per call\n\n## Pricing\n\n$0.001–$0.01 USDC per call on Base.\n\n## Deployment\n\nRemote MCP at https://api.iteratools.com.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/iteratools-mcp)\n"
+updated_at: "2026-12-07 16:53"

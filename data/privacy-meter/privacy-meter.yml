@@ -1,0 +1,10 @@
+name: "Privacy Meter"
+description: "A Python tool from the National University of Singapore for measuring privacy leakage in machine learning models, providing privacy risk assessment capabilities."
+source_url: "https://github.com/privacytrustlab/ml_privacy_meter"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPrivacy Meter is a Python tool from NUS for measuring privacy leakage in machine learning models.\n\n## Features\n\n- Privacy leakage measurement\n- Privacy risk assessment\n- Model privacy evaluation\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/privacy-meter-nus)\n"
+updated_at: "2026-12-07 16:53"

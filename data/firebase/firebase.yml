@@ -1,0 +1,13 @@
+name: "Firebase"
+description: "Google's managed backend platform offering Firestore, Realtime Database, Authentication, Cloud Storage, Hosting, and Cloud Functions. Designed for mobile and web apps with tight integration into Google Cloud ecosystem."
+source_url: "https://firebase.google.com/"
+category: "Backend-as-a-Service"
+tags:
+  - "managed"
+  - "free-plan"
+  - "api"
+  - "mobile"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/firebase.google.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://firebase.google.com/>\n\n## Listed in\n\n- [Awesome Backend-as-a-Service](https://baas.ever.works/item/firebase)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/firebase)\n"
+updated_at: "2026-12-07 16:53"

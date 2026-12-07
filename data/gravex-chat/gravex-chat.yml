@@ -1,0 +1,10 @@
+name: "GravEx Chat"
+description: "GravEx Chat is a free chat SDK that works for any client (web, Android, iOS, or whatever). You create an API key and hand it over to your own Agent (Claude, Codex...) with llms.txt, then you get your messenger to your service. It is a free, cloud-hosted chat SDK."
+source_url: "https://grex.chat"
+category: "AI Testing Tools"
+tags:
+  - "free"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/grex.chat.ico"
+markdown: "## Overview\n\nGravEx Chat is a free chat SDK that works for any client.\n\n## Features\n\n- Free chat SDK for web, Android, iOS, or any client\n- Create API key and hand it over to your own Agent (Claude, Codex...) with llms.txt\n- Get your messenger to your service\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/gravex-chat)\n"
+updated_at: "2026-12-07 16:53"

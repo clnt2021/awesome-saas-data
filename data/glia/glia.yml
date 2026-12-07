@@ -1,0 +1,11 @@
+name: "Glia"
+description: "Glia is a digital customer service platform that provides co-browsing, video chat, and live chat for financial institutions and enterprises. It allows agents to securely view and interact with a customer's browser in real time. Glia is a paid enterprise solution."
+source_url: "https://www.glia.com/"
+category: "Live Chat"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.glia.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.glia.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Live Chat](https://live-chat.ever.works/item/glia)\n"
+updated_at: "2026-12-07 16:53"

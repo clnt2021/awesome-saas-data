@@ -1,0 +1,10 @@
+name: "2Checkout (Verifone)"
+description: "Verifone's online payment and merchant of record solution for global SaaS and digital commerce. Supports global tax, subscriptions, and multiple payment methods. Pricing is quote-based and geared toward established businesses."
+source_url: "https://www.verifone.com/"
+category: "Merchant of Record"
+tags:
+  - "enterprise"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.verifone.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.verifone.com/>\n\n## Listed in\n\n- [Awesome Merchant of Record](https://merchant-of-record.ever.works/item/2checkout-verifone)\n- [Awesome POS Systems](https://pos-systems.ever.works/item/verifone-terminal)\n"
+updated_at: "2026-12-07 16:53"

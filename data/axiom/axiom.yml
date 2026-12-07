@@ -1,0 +1,11 @@
+name: "Axiom"
+description: "Axiom stores up to 0.5 TB of logs with 30-day retention. Includes integrations with platforms like Vercel and advanced data querying with email/Discord notifiers. It is a freemium, cloud-hosted log management and observability platform."
+source_url: "https://axiom.co"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+  - "observability"
+icon_url: "https://icons.duckduckgo.com/ip3/axiom.co.ico"
+markdown: "## Overview\n\nAxiom is a log management and observability platform.\n\n## Features\n\n- Store up to 0.5 TB of logs with 30-day retention\n- Integrations with platforms like Vercel\n- Advanced data querying\n- Email and Discord notifiers\n\n## Pricing\n\nFreemium. Free tier includes 0.5 TB storage with 30-day retention.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/axiom)\n- [Awesome Log Management](https://log-management.ever.works/item/axiom)\n"
+updated_at: "2026-12-07 16:53"

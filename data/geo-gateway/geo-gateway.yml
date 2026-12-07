@@ -1,0 +1,12 @@
+name: "geo-gateway"
+description: "A pay-per-call Mapbox geospatial proxy API for AI agents. It offers 6 endpoints: directions (walking/cycling/driving), isochrones (reachable area polygons), geocoding (forward + reverse), map matching (snap GPS traces to roads), route optimization (multi-stop TSP), and distance matrices. Pre-payment validation ensures bad requests are never charged. Priced at $0.002–$0.0635 USDC per call on Base. Open source at GitHub."
+source_url: "https://nj4epne560.execute-api.us-west-2.amazonaws.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/nj4epne560.execute-api.us-west-2.amazonaws.com.ico"
+markdown: "## Overview\n\ngeo-gateway is a pay-per-call Mapbox geospatial proxy API for AI agents, offering directions, isochrones, geocoding, map matching, route optimization, and distance matrices.\n\n## Pricing\n\n- $0.002–$0.0635 USDC per call on Base\n\n## Features\n\n- Directions (walking/cycling/driving)\n- Isochrones (reachable area polygons)\n- Geocoding (forward + reverse)\n- Map matching (snap GPS traces to roads)\n- Route optimization (multi-stop TSP)\n- Distance matrices\n- Pre-payment validation (bad requests never charged)\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n- Mapbox\n\n## License\n\nOpen source. Repository available on GitHub.\n\n## Repository\n\nhttps://github.com/sun-jay-ea/geo-gateway\n\n## Documentation\n\nhttps://nj4epne560.execute-api.us-west-2.amazonaws.com/openapi.json\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/geo-gateway)\n"
+updated_at: "2026-12-07 16:53"

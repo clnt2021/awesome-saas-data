@@ -1,0 +1,11 @@
+name: "Relaydance"
+description: "A mixed-type AI API relay operator focused on xAI Grok and ByteDance Doubao models. Built on 新-API (Calcium-Ion fork). Provides public /api/pricing returning ratio-based pricing (model_ratio × $2 / 1M tokens). Supports Alipay, WeChat, and Card payment."
+source_url: "https://relaydance.com"
+category: "LLM Gateways"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/relaydance.com.ico"
+markdown: "## Overview\n\nRelaydance is a mixed-type AI API relay operator focused on xAI Grok and ByteDance Doubao models. It is built on 新-API (Calcium-Ion fork).\n\n## Features\n\n- Mixed-type relay station\n- Focused on xAI Grok + ByteDance Doubao models\n- Built on 新-API (Calcium-Ion fork)\n- Public /api/pricing returning ratio-based pricing (model_ratio × $2 / 1M tokens)\n- Alipay, WeChat, and Card payment support\n\n## Pricing\n\nPaid service with ratio-based pricing model (model_ratio × $2 / 1M tokens). Prices change frequently; verify on-site.\n\n## Deployment\n\nCloud-hosted relay service.\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/relaydance)\n"
+updated_at: "2026-12-07 16:53"

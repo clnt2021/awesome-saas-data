@@ -1,0 +1,11 @@
+name: "Codacy"
+description: "Automated code review tool for PHP, Python, Ruby, Java, JavaScript, Scala, CSS, and CoffeeScript. Offers a free plan for unlimited public and private repositories. Helps teams maintain code quality through automated reviews and static analysis."
+source_url: "https://www.codacy.com/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.codacy.com.ico"
+markdown: "## Overview\n\nCodacy is an automated code review tool that supports multiple programming languages including PHP, Python, Ruby, Java, JavaScript, Scala, CSS, and CoffeeScript.\n\n## Features\n\n- Automated code reviews for multiple languages\n- Free for unlimited public and private repositories\n- Static code analysis\n- Code quality metrics and tracking\n- Integration with GitHub, GitLab, and Bitbucket\n\n## Pricing\n\nFree for unlimited public and private repositories. Paid plans available for additional features.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/codacy)\n"
+updated_at: "2026-12-07 16:53"

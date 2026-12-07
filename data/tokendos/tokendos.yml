@@ -1,0 +1,11 @@
+name: "TokenDos"
+description: "A China/Asia AI API relay station of aggregator type. A token-sharing marketplace routing across multiple supplier nodes with OpenAI /v1 and Anthropic endpoints. Offers public pricing and availability page. Unverified status with operator-self flag."
+source_url: "https://www.tokendos.com"
+category: "LLM Gateways"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tokendos.com.ico"
+markdown: "## Overview\n\nTokenDos is an aggregator-type AI API relay station operating as a token-sharing marketplace that routes across multiple supplier nodes. It offers OpenAI /v1 and Anthropic endpoints with a public pricing and availability page.\n\n## Features\n\n- Aggregator-type relay station\n- Token-sharing marketplace routing across multiple supplier nodes\n- OpenAI /v1 and Anthropic endpoints\n- Public pricing and availability page\n\n## Pricing\n\nPaid service with public pricing page. Prices change frequently; verify on-site.\n\n## Deployment\n\nCloud-hosted relay service.\n\n## Trust Notes\n\nStatus: unverified · ⚠ operator-self. Listing does not constitute endorsement.\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/tokendos)\n"
+updated_at: "2026-12-07 16:53"

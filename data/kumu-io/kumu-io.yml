@@ -1,0 +1,9 @@
+name: "Kumu.io"
+description: "Relationship maps with animation, decorations, filters, clustering, spreadsheet imports. The free tier allows unlimited public projects. Graph size unlimited. Free private projects for students."
+source_url: "https://kumu.io"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/kumu.io.ico"
+markdown: "## Overview\n\nKumu.io is a relationship mapping and network visualization tool.\n\n## Features\n\n- Relationship maps\n- Animation, decorations, filters, clustering\n- Spreadsheet imports\n- Free tier: unlimited public projects, unlimited graph size\n- Free private projects for students\n\n## Pricing\n\nFree tier available. Paid plans for private projects (non-students).\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/kumuio)\n"
+updated_at: "2026-12-07 16:53"

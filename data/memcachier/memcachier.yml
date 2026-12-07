@@ -1,0 +1,10 @@
+name: "MemCachier"
+description: "MemCachier is a managed Memcache service. The free tier supports up to 25MB, 1 Proxy Server, and basic analytics."
+source_url: "https://www.memcachier.com"
+category: "Managed Databases"
+tags:
+  - "managed"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.memcachier.com.ico"
+markdown: "## Overview\n\nMemCachier is a managed Memcache service.\n\n## Features\n\n- Managed Memcache\n- Proxy server\n- Basic analytics\n\n## Pricing\n\nFree tier supports up to 25MB, 1 Proxy Server, and basic analytics.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/memcachier)\n"
+updated_at: "2026-12-07 16:53"

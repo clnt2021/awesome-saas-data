@@ -1,0 +1,11 @@
+name: "Checkmate"
+description: "Open-source, self-hosted monitoring tool built with React.js, Node.js, and MongoDB, designed to track server uptime, response times, and incidents in real-time, featuring a modern UI. Supports E-mail, Webhook, Discord and Slack notifications and has a multi-language frontend."
+source_url: "https://github.com/bluewave-labs/Checkmate"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCheckmate is an open-source, self-hosted monitoring tool built with React.js, Node.js, and MongoDB.\n\n## Features\n\n- Track server uptime, response times, and incidents in real-time\n- Modern UI\n- E-mail, Webhook, Discord and Slack notifications\n- Multi-language frontend\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/bluewave-labs/Checkmate\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/checkmate)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Brevo"
+description: "Brevo is a multichannel CRM platform with email marketing, CRM, eCommerce, and marketing automation features. The free plan includes 300 email sends per day and core CRM features. Paid plans are available for higher sending limits and advanced features."
+source_url: "https://www.brevo.com"
+category: "CRM"
+tags:
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.brevo.com.ico"
+markdown: "## Overview\n\nBrevo is a multichannel marketing and CRM platform that combines email marketing, CRM, SMS, WhatsApp, chat, and eCommerce capabilities in a single system.\n\n## Key Features\n\n- **CRM**: Contact management, deal tracking, sales pipeline\n- **Email Marketing**: Campaigns, templates, automation, 300 free emails/day\n- **SMS & WhatsApp**: Multichannel messaging\n- **Chat**: Live chat and chatbot\n- **eCommerce**: Online store integration, abandoned cart emails\n- **Marketing Automation**: Workflow automation\n- **Landing Pages**: Page builder and forms\n- **Reporting**: Campaign analytics and dashboards\n- **Integrations**: Native integrations plus Zapier connectivity\n\n## Pricing\n\n- **Free Plan**: 300 email sends/day, core CRM and email marketing features\n- **Paid Plans**: Higher sending limits, advanced automation, and premium features\n\n## Deployment\n\nCloud-based (SaaS).\n\n## Listed in\n\n- [Awesome Email Marketing](https://email-marketing.ever.works/item/brevo)\n- [Awesome Live Chat](https://live-chat.ever.works/item/brevo)\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/brevo)\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/brevo)\n"
+updated_at: "2026-12-07 16:53"

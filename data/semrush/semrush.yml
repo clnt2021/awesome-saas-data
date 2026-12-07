@@ -1,0 +1,13 @@
+name: "Semrush"
+description: "All-in-one SEO platform with AI Toolkit for content optimization, position tracking, and AI search visibility. Suitable for agencies and enterprises. Freemium with paid plans."
+source_url: "https://www.semrush.com/"
+category: "GEO Tools"
+tags:
+  - "freemium"
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.semrush.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.semrush.com/>\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/semrush)\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/semrush-ai-visibility-toolkit)\n"
+updated_at: "2026-12-07 16:53"

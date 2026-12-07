@@ -1,0 +1,11 @@
+name: "Waxum"
+description: "Waxum is an MIT-licensed WhatsApp gateway written in Rust, shipped as a single binary with a REST API and webhooks. It enables WhatsApp messaging and automation without relying on WhatsApp Business API. Open source and self-hosted."
+source_url: "https://github.com/imtaqin/waxum"
+category: "WhatsApp Business"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWaxum is an MIT-licensed WhatsApp gateway written in Rust, distributed as a single binary with a REST API and webhooks for WhatsApp messaging and automation.\n\n## Features\n\n- WhatsApp gateway functionality\n- REST API for message sending and receiving\n- Webhooks for event notifications\n- Single binary distribution\n- WhatsApp messaging without WhatsApp Business API dependency\n\n## Pricing\n\nFree and open source.\n\n## License\n\nMIT License.\n\n## Deployment\n\nSelf-hosted.\n\n## Repository\n\nhttps://github.com/imtaqin/waxum\n\n## Listed in\n\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/waxum)\n"
+updated_at: "2026-12-07 16:53"

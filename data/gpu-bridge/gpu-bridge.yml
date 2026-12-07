@@ -1,0 +1,10 @@
+name: "GPU-Bridge"
+description: "30-service GPU inference API with native x402 payments (USDC on Base L2). LLM, image generation, embeddings, STT, TTS, PDF processing — all in one API. Agents pay per call with no human intervention."
+source_url: "https://gpubridge.xyz"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/gpubridge.xyz.ico"
+markdown: "## Overview\n\nGPU-Bridge is a 30-service GPU inference API with native x402 payments on Base L2.\n\n## Features\n\n- 30 GPU inference services\n- Native x402 payments (USDC on Base L2)\n- LLM inference\n- Image generation\n- Embeddings\n- STT (speech-to-text)\n- TTS (text-to-speech)\n- PDF processing\n- All in one API\n- Agents pay per call with no human intervention\n\n## Pricing\n\nPer-call via x402 on Base L2.\n\n## Deployment\n\nAPI hosted at gpubridge.xyz\n\n## Documentation\n\nhttps://docs.gpubridge.xyz\n\n## Repository\n\nhttps://github.com/fjnunezp75/gpu-bridge\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/gpu-bridge)\n"
+updated_at: "2026-12-07 16:53"

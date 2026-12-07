@@ -1,0 +1,9 @@
+name: "BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs"
+description: "A Python benchmark for sycophancy in theorem proving with LLMs, created by INSAIT, SRILAB, and ETH Zürich."
+source_url: "https://www.sycophanticmath.ai"
+category: "AI Governance"
+tags:
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sycophanticmath.ai.ico"
+markdown: "## Overview\n\nBrokenMath is a Python benchmark for sycophancy in theorem proving with LLMs. Part of the LLM Evaluations and Benchmarks section.\n\n## Language\n\nPython\n\n## Creators\n\nINSAIT, SRILAB, ETH Zürich\n\n## Category\n\nLLM Evaluations and Benchmarks\n\n## Website\n\nhttps://www.sycophanticmath.ai\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/brokenmath-a-benchmark-for-sycophancy-in-theorem-proving-with-llms)\n"
+updated_at: "2026-12-07 16:53"

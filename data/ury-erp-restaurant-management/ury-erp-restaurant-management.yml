@@ -1,0 +1,11 @@
+name: "URY ERP Restaurant Management"
+description: "URY is a free and open-source (FOSS) restaurant management system built on top of ERPNext. It provides restaurant-specific operations on an ERPNext foundation, with TypeScript as the primary development language. The project is actively maintained, with its most recent update in November 2026."
+source_url: "https://github.com/ury-erp/ury"
+category: "POS Systems"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nURY is a FOSS restaurant management system super powered by ERPNext. It extends ERPNext with restaurant-focused capabilities for order management, table handling, and restaurant operations.\n\n## Deployment\n\nSelf-hosted, built on the ERPNext platform (Frappe framework).\n\n## Technology\n\nTypeScript is the primary language used in this repository.\n\n## License\n\nOpen source (FOSS).\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/ury-erp-restaurant-management)\n"
+updated_at: "2026-12-07 16:53"

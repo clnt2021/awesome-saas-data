@@ -1,0 +1,10 @@
+name: "OpenLearning"
+description: "OpenLearning is an online course platform and learning management system designed for educators, institutions, and businesses. It supports social learning, course creation, and credentialing. Available in both free and paid plans with cloud deployment."
+source_url: "https://www.openlearning.com/"
+category: "LMS"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.openlearning.com.ico"
+markdown: "## Overview\n\nOpenLearning is an online course platform and learning management system (LMS) that enables educators, institutions, and organizations to create and deliver online courses with a focus on social and community-driven learning.\n\n## Features\n\n- Course creation and authoring tools\n- Social learning activities and community features\n- Student progress tracking\n- Certificates and badges\n- Mobile app support\n- White-label options for institutions\n- Payment integration for selling courses\n- Analytics and insights\n- Cloud-hosted deployment\n- Integrations with third-party tools\n\n## Pricing\n\nFreemium model. Free plan available for individual educators. Paid plans for institutions and businesses with advanced features and white-labeling.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/openlearning)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "_done"
+description: "Suite of x402 micropayment-gated utility APIs for AI agents (Web lookups, site analysis, data and more). Pay-per-call, no API keys or subscriptions — agents discover and pay per request via x402. Base + Solana mainnet payment support."
+source_url: "https://underscoredone.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/underscoredone.com.ico"
+markdown: "## Overview\n\n_done is a suite of x402 micropayment-gated utility APIs for AI agents.\n\n## Features\n\n- Web lookups\n- Site analysis\n- Data APIs\n- Pay-per-call, no API keys or subscriptions\n- Agents discover and pay per request via x402\n- Base + Solana mainnet payment support\n\n## Pricing\n\nPay-per-call via x402 micropayments.\n\n## Deployment\n\nCloud-hosted at underscoredone.com\n\n## Payment Networks\n\n- Base mainnet\n- Solana mainnet\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/_done)\n"
+updated_at: "2026-12-07 16:53"

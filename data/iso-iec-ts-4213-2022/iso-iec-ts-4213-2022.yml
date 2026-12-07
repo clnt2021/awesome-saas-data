@@ -1,0 +1,8 @@
+name: "ISO/IEC TS 4213:2022"
+description: "International standard for Assessment of machine learning classification performance, published by ISO/IEC. It provides methods for assessing ML classification performance."
+source_url: "https://www.iso.org/standard/79799.html"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.iso.org.ico"
+markdown: "## Overview\n\nISO/IEC TS 4213:2022 is an international standard on Information technology — Artificial intelligence — Assessment of machine learning classification performance, published by ISO/IEC.\n\n## Status\n\nPublished\n\n## Scope\n\nAI Performance — assessment of machine learning classification performance.\n\n## Availability\n\nAvailable through the ISO standards catalog.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/iso-iec-ts-4213-2022)\n"
+updated_at: "2026-12-07 16:53"

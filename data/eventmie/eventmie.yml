@@ -1,0 +1,11 @@
+name: "Eventmie"
+description: "Eventmie is an open-source self-hosted Eventbrite alternative for running your own events business on your own hosting and domain. It can be used as an event ticket selling website or event management platform."
+source_url: "https://github.com/Classiebit/eventmie"
+category: "Event Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nEventmie is an open-source self-hosted Eventbrite alternative. It allows users to run their own events business on their own hosting and domain, functioning as both an event ticket selling website and an event management platform.\n\n## Features\n\n- Open-source self-hosted event management\n- Event ticket selling capabilities\n- Eventbrite alternative\n- Runs on your own hosting and domain\n- PHP-based platform\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nOpen-source (GitHub repository)\n\n## Source Code\n\nhttps://github.com/Classiebit/eventmie\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/eventmie)\n"
+updated_at: "2026-12-07 16:53"

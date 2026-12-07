@@ -1,0 +1,11 @@
+name: "GreptimeDB"
+description: "GreptimeDB is an open-source and commercial distributed time-series database that natively supports OpenTelemetry via OTLP. It is designed for metrics, events, and log storage in cloud-native environments. Mixed OSS/commercial model."
+source_url: "https://docs.greptime.com/"
+category: "Log Management"
+tags:
+  - "open-source"
+  - "commercial"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.greptime.com.ico"
+markdown: "# GreptimeDB\n\n## Overview\nGreptimeDB is a distributed time-series database that natively supports OpenTelemetry via OTLP. It is built for cloud-native environments and handles metrics, events, and log data with high efficiency.\n\n## Features\n- Native OpenTelemetry support via OTLP\n- Distributed time-series storage\n- Metrics, events, and log storage\n- Cloud-native architecture\n- SQL and PromQL query support\n- Horizontal scalability\n\n## Pricing\nMixed open-source and commercial.\n\n## Deployment\nSelf-hosted or cloud.\n\n## Documentation\nhttps://docs.greptime.com/\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/greptimedb)\n"
+updated_at: "2026-12-07 16:53"

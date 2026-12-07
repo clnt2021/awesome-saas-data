@@ -1,0 +1,10 @@
+name: "Uptimeify"
+description: "Uptimeify provides permanent free status pages including custom domain, subscribers (mail, slack, teams, webhook and rss) and maintenance with postmortems. Fully hosted inside the EU. It is a free, cloud-hosted status page and uptime monitoring service."
+source_url: "https://uptimeify.com"
+category: "AI Testing Tools"
+tags:
+  - "free"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/uptimeify.com.ico"
+markdown: "## Overview\n\nUptimeify provides permanent free status pages.\n\n## Features\n\n- Custom domain\n- Subscribers (mail, slack, teams, webhook and rss)\n- Maintenance with postmortems\n- Fully hosted inside the EU\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/uptimeify)\n"
+updated_at: "2026-12-07 16:53"

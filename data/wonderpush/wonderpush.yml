@@ -1,0 +1,11 @@
+name: "WonderPush"
+description: "Web push and mobile push notification service focused on e-commerce and media websites. Offers segmentation, automation, and a free tier for small websites."
+source_url: "https://wonderpush.com/"
+category: "Notification Infrastructure"
+tags:
+  - "api"
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/wonderpush.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://wonderpush.com/>\n\n## Listed in\n\n- [Awesome Notification Infrastructure](https://notifications.ever.works/item/wonderpush)\n"
+updated_at: "2026-12-07 16:53"

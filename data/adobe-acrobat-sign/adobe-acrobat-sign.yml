@@ -1,0 +1,11 @@
+name: "Adobe Acrobat Sign"
+description: "Adobe Acrobat Sign is an enterprise e-signature solution integrated with Adobe Document Cloud and Microsoft 365. It supports automated workflows and compliance with global regulations. Paid plans for individuals and enterprises."
+source_url: "https://acrobat.adobe.com/us/en/sign.html"
+category: "E-Signature"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/acrobat.adobe.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://acrobat.adobe.com/us/en/sign.html>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/adobe-acrobat-sign)\n"
+updated_at: "2026-12-07 16:53"

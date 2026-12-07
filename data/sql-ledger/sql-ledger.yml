@@ -1,0 +1,9 @@
+name: "SQL-Ledger"
+description: "SQL-Ledger is a Perl and PostgreSQL-based GPL-licensed double entry accounting and ERP system originating from Canada. Its last stable release was in 2020-01 (version 3.2.9)."
+source_url: "https://www.sql-ledger.com/"
+category: "ERP"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sql-ledger.com.ico"
+markdown: "## Overview\n\nSQL-Ledger is an open-source double entry accounting and ERP system from Canada.\n\n## License and Platform\n\n- Platform: Perl, PostgreSQL\n- License: GPL\n- Origin: Canada\n- Last stable release: 2020-01 (3.2.9)\n\n## Pricing\n\nFree and open-source under the GPL license.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/sql-ledger)\n"
+updated_at: "2026-12-07 16:53"

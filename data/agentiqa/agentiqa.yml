@@ -1,0 +1,8 @@
+name: "Agentiqa"
+description: "AI Quality System for production AI agents: AI Quality Manager runs critical user flows in a real browser and checks the results in the systems the agent wrote to, with a free Community Edition (20 runs/month) for web apps."
+source_url: "https://agentiqa.com/"
+category: "AI Testing Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/agentiqa.com.ico"
+markdown: "# Agentiqa\n\n## Overview\n\nAgentiqa is an AI Quality System for production AI agents. The AI Quality Manager runs critical user flows in a real browser and checks the results in the systems the agent wrote to, with a free Community Edition (20 runs/month) for web apps.\n\n## Features\n\n- AI Quality System for production AI agents\n- AI Quality Manager\n- Real browser user flow testing\n- System result verification\n- Free Community Edition (20 runs/month)\n\n## Pricing\n\nOpen core: free Community Edition (20 runs/month) with paid features.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/agentiqa)\n"
+updated_at: "2026-12-07 16:53"

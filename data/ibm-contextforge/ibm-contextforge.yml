@@ -1,0 +1,10 @@
+name: "IBM ContextForge"
+description: "IBM's MCP (Model Context Protocol) gateway for connecting AI agents and assistants to enterprise data sources and tools. Provides secure context sharing and tool orchestration for AI workloads."
+source_url: "https://www.ibm.com"
+category: "LLM Gateways"
+tags:
+  - "mcp"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ibm.com.ico"
+markdown: "## Overview\n\nIBM ContextForge is IBM's MCP (Model Context Protocol) gateway for connecting AI agents and assistants to enterprise data sources and tools. It provides secure context sharing and tool orchestration for AI workloads in enterprise environments.\n\n## Features\n\n- MCP protocol implementation\n- Enterprise data source connectivity\n- Secure context sharing\n- Tool orchestration for AI agents\n- Enterprise security and compliance\n- IBM ecosystem integration\n\n## Pricing\n\nPart of IBM's enterprise AI portfolio; paid enterprise licensing.\n\n## Deployment\n\nCloud-hosted and self-hosted (enterprise)\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/ibm-contextforge)\n"
+updated_at: "2026-12-07 16:53"

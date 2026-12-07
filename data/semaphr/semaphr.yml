@@ -1,0 +1,11 @@
+name: "Semaphr"
+description: "Semaphr provides a free all-in-one kill switch for your mobile apps. It is a freemium, cloud-hosted mobile kill switch service."
+source_url: "https://semaphr.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "mobile"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/semaphr.com.ico"
+markdown: "## Overview\n\nSemaphr provides an all-in-one kill switch for mobile apps.\n\n## Features\n\n- Mobile app kill switch\n- Free tier available\n\n## Pricing\n\nFreemium. Free tier available.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/semaphr)\n"
+updated_at: "2026-12-07 16:53"

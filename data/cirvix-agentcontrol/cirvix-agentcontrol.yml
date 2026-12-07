@@ -1,0 +1,12 @@
+name: "CIRVIX AgentControl"
+description: "Apache-2.0 local runtime authorization for tool calls explicitly routed through its MCP gateway or returned SDK wrappers."
+source_url: "https://github.com/CIRVIX/agent-control"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "apache-2-0"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCIRVIX AgentControl is a local runtime authorization tool for tool calls.\n\n## Features\n\n- Local runtime authorization\n- MCP gateway routing\n- SDK wrappers\n- Apache-2.0 licensed\n\n## Deployment\n\nSelf-hosted (local)\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/cirvix-agentcontrol)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "LogMeIn Resolve"
+description: "LogMeIn Resolve is a remote support and remote access solution from LogMeIn for IT teams and managed service providers. It enables remote troubleshooting, unattended access, and support for Windows, macOS, Linux, iOS, and Android devices. The platform includes features for session management, diagnostics, and remote control."
+source_url: "https://www.logmein.com/products/resolve"
+category: "RMM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.logmein.com.ico"
+markdown: "## Overview\n\nLogMeIn Resolve is a remote support and remote access solution designed for IT support teams and managed service providers to troubleshoot and manage endpoints remotely.\n\n## Features\n\n- Unattended remote access\n- On-demand remote support\n- Multi-platform support (Windows, macOS, Linux, iOS, Android)\n- Session diagnostics and management\n- File transfer\n- Remote reboot and reconnect\n- Screen sharing and remote control\n\n## Pricing\n\nPaid subscription service with tiered pricing based on number of technicians and devices.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/logmein-resolve)\n"
+updated_at: "2026-12-07 16:53"

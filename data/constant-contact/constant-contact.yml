@@ -1,0 +1,11 @@
+name: "Constant Contact"
+description: "Email marketing platform for small businesses and nonprofits. Provides templates, list management, and event marketing tools. Paid plans with a free trial."
+source_url: "https://constantcontact.com/"
+category: "Email Marketing"
+tags:
+  - "paid"
+  - "api"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/constantcontact.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://constantcontact.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Email Marketing](https://email-marketing.ever.works/item/constant-contact)\n"
+updated_at: "2026-12-07 16:53"

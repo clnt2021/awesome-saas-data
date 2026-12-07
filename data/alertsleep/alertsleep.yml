@@ -1,0 +1,8 @@
+name: "AlertSleep"
+description: "Modern SaaS uptime monitoring platform that monitors websites, APIs, SSL certificates, and domains every 60 seconds from multiple global locations. Delivers multi-channel alert escalation including phone calls, SMS, email, push notifications, and webhooks."
+source_url: "https://alertsleep.com"
+category: "Uptime Monitoring"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/alertsleep.com.ico"
+markdown: "## Overview\n\nAlertSleep is a modern SaaS uptime monitoring platform designed for developers, founders, and businesses that can't afford silent failures. Built with simplicity and reliability in mind, AlertSleep monitors your websites, APIs, SSL certificates, and domains every 60 seconds from multiple global locations.\n\n## Key Features\n\n- 60-second health checks from global monitoring locations\n- Multi-region monitoring to detect regional outages\n- SSL certificate expiration tracking to prevent security lapses\n- Domain expiration alerts to avoid losing your domain\n- Status pages to keep your users informed\n- Zero maintenance — fully managed infrastructure\n- Multi-channel alert escalation: phone calls, SMS, email, push notifications, webhooks\n\n## Pricing\n\nTransparent pricing with no hidden costs.\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/alertsleep)\n"
+updated_at: "2026-12-07 16:53"

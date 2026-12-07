@@ -1,0 +1,10 @@
+name: "Mobile Text Alerts"
+description: "Mobile Text Alerts is a business texting software providing a platform and API for SMS marketing and 2-way texting. It offers automated responses, link tracking, contact management, message personalization, drip campaigns, mobile access, MMS support, and shortcodes. Pricing starts at $20 for 500 messages with a full license."
+source_url: "https://mobiletextalerts.com/"
+category: "SMS APIs"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/mobiletextalerts.com.ico"
+markdown: "## Overview\n\nMobile Text Alerts is a business texting software that provides a fully featured platform and API for SMS marketing and 2-way texting to help businesses engage with their audiences.\n\n## Key Features\n\n- Automated responses\n- Link tracking\n- Contact management\n- Message personalization\n- Drip campaigns\n- Mobile access\n- MMS support\n- Shortcodes\n\n## Pricing\n\n- 500 Messages: $20 Full License\n\n## Deployment\n\nCloud-based SaaS platform.\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/mobile-text-alerts)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Oracle Cloud Database"
+description: "Oracle Cloud offers managed database services with a free tier that includes 2 databases with 20GB of storage each. It is part of Oracle Cloud's always-free offerings for developers."
+source_url: "https://www.oracle.com/database/"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.oracle.com.ico"
+markdown: "## Overview\n\nOracle Cloud offers managed database services with a free tier that includes 2 databases with 20GB of storage each. It is part of Oracle Cloud's always-free offerings for developers.\n\n## Features\n\n- Managed database service\n- 2 databases on free tier\n- 20GB storage per database on free tier\n- Part of Oracle Cloud\n\n## Pricing\n\nFreemium model. Free tier includes 2 databases with 20GB storage each. Paid tiers available beyond free tier limits.\n\n## Deployment\n\nCloud (Oracle Cloud)\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/oracle-cloud-database)\n"
+updated_at: "2026-12-07 16:53"

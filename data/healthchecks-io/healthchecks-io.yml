@@ -1,0 +1,11 @@
+name: "Healthchecks.io"
+description: "Healthchecks.io monitors your cron jobs and background tasks. Free for up to 20 checks. It is a freemium, cloud-hosted cron monitoring service."
+source_url: "https://healthchecks.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "monitoring"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/healthchecks.io.ico"
+markdown: "## Overview\n\nHealthchecks.io monitors cron jobs and background tasks.\n\n## Features\n\n- Cron job monitoring\n- Background task monitoring\n- Free for up to 20 checks\n\n## Pricing\n\nFreemium. Free tier supports up to 20 checks.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/healthchecksio)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/healthchecks-io)\n"
+updated_at: "2026-12-07 16:53"

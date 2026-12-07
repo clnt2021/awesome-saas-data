@@ -1,0 +1,12 @@
+name: "Halon"
+description: "Halon is a commercial SMTP server and email infrastructure platform designed for high-volume email sending. It provides a programmable scripting engine for custom email processing, routing, and filtering. Halon is developed by Halon Security AB and targets enterprise and service provider use cases."
+source_url: "https://halon.io/"
+category: "Transactional Email"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/halon.io.ico"
+markdown: "## Overview\n\nHalon is a commercial SMTP server and email infrastructure platform designed for high-volume email sending.\n\n## Features\n\n- Programmable scripting engine for email processing\n- Custom routing and filtering\n- DANE support for encrypted SMTP connections\n- DKIM signing and verification\n- Spam filtering integration\n- High-performance email delivery\n\n## Pricing\n\nCommercial product with paid licensing. Contact vendor for pricing details.\n\n## Deployment\n\nSelf-hosted software.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/halon)\n"
+updated_at: "2026-12-07 16:53"

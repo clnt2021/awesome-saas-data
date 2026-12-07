@@ -1,0 +1,10 @@
+name: "OpenClaw Discovery Index"
+description: "x402-gated search engine for 13,000+ x402-enabled APIs indexed from CDP Bazaar. Search by capability, category, and network. $0.01 USDC per search on Base mainnet (eip155:8453). No account needed."
+source_url: "https://x402search.xyz"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/x402search.xyz.ico"
+markdown: "## Overview\n\nOpenClaw Discovery Index is an x402-gated search engine that indexes 13,000+ x402-enabled APIs from CDP Bazaar. Agents can search by capability, category, and network without needing an account.\n\n## Features\n\n- x402-gated search engine\n- 13,000+ x402-enabled APIs indexed from CDP Bazaar\n- Search by capability, category, and network\n- $0.01 USDC per search on Base mainnet (eip155:8453)\n- No account needed\n\n## Pricing\n\n- $0.01 USDC per search on Base mainnet\n\n## Deployment\n\nCloud-hosted at x402search.xyz\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- CDP Bazaar\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/openclaw-discovery-index)\n"
+updated_at: "2026-12-07 16:53"

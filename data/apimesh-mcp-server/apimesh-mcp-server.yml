@@ -1,0 +1,12 @@
+name: "APIMesh MCP Server"
+description: "APIMesh MCP Server is a 16-tool MCP server for web analysis including SEO, security headers, Core Web Vitals, domain availability, email security, email verify, tech stack detection, wallet spend tracking, and more. Uses x402 micropayments on Base. Usage: npx @mbeato/apimesh-mcp-server."
+source_url: "https://www.npmjs.com/package/@mbeato/apimesh-mcp-server"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "## Overview\n\nAPIMesh MCP Server is an MCP server for web analysis and SEO tools with x402 micropayment support.\n\n## Features\n\n- 16 MCP tools\n- SEO analysis\n- Security headers\n- Core Web Vitals\n- Domain availability\n- Email security\n- Email verify\n- Tech stack detection\n- Wallet spend tracking\n- x402 micropayments on Base\n- Usage: `npx @mbeato/apimesh-mcp-server`\n\n## Pricing\n\nNot specified.\n\n## Deployment\n\nnpm package (MCP server).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/apimesh-mcp-server)\n"
+updated_at: "2026-12-07 16:53"

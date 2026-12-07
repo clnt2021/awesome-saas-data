@@ -1,0 +1,9 @@
+name: "Common Corpus"
+description: "Common Corpus is a dataset collection on Hugging Face for AI training and research purposes."
+source_url: "https://huggingface.co/collections/PleIAs/common-corpus-65d46e3ea3980fdcd66a5613"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nCommon Corpus is a dataset collection on Hugging Face for AI training and research purposes.\n\n## Features\n\n- AI training dataset collection\n- Research dataset resource\n- Hugging Face hosted\n\n## Pricing\n\nFree access.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/common-corpus)\n"
+updated_at: "2026-12-07 16:53"

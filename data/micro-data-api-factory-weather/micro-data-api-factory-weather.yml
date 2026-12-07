@@ -1,0 +1,11 @@
+name: "Micro Data API Factory — Weather"
+description: "Cloudflare Workers edge weather API for AI agents with instant data by city name, no API keys or geocoding setup. Provides current conditions plus 1-7 day forecasts worldwide. The 402 body ships a live upstream peek, a free preview URL, and an MCP gateway handle in one response. $0.001 USDC per call on Base using Open-Meteo data (CC BY 4.0)."
+source_url: "https://weather-data-api.kasanegi123.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/weather-data-api.kasanegi123.workers.dev.ico"
+markdown: "## Overview\n\nMicro Data API Factory — Weather is a Cloudflare Workers edge weather API for AI agents, delivering instant weather data by city name without API keys or geocoding setup.\n\n## Pricing\n\n- $0.001 USDC per call on Base\n\n## Features\n\n- Instant data by city name\n- No API keys, no geocoding setup, no rate limits\n- Current conditions + 1-7 day forecasts worldwide\n- 402 body includes live upstream peek, free preview URL, and MCP gateway handle\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n- Open-Meteo (CC BY 4.0)\n- Cloudflare Workers\n- MCP gateway\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/micro-data-api-factory-weather)\n"
+updated_at: "2026-12-07 16:53"

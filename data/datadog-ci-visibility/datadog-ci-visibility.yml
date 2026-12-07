@@ -1,0 +1,9 @@
+name: "Datadog CI Visibility"
+description: "Test analytics with flaky test detection across CI pipelines."
+source_url: "https://www.datadoghq.com/product/ci-cd-monitoring/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/www.datadoghq.com.ico"
+markdown: "# Datadog CI Visibility\n\n## Overview\n\nDatadog CI Visibility provides test analytics with flaky test detection across CI pipelines.\n\n## Features\n\n- Test analytics\n- Flaky test detection\n- CI pipeline monitoring\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/datadog-ci-visibility)\n"
+updated_at: "2026-12-07 16:53"

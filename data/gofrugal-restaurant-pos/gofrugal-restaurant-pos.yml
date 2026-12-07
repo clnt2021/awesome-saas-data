@@ -1,0 +1,10 @@
+name: "GOFRUGAL Restaurant POS"
+description: "GOFRUGAL Restaurant POS is a restaurant billing software with inventory and kitchen order-taking solution for restaurants, bars, and fine dining. It is a simple restaurant management system to manage all transactions, recipe management, table layout and guest seating, and supports online food ordering systems. Pricing model: paid, with plans starting at $6 per store per month. Deployment: cloud."
+source_url: "https://www.gofrugal.com/"
+category: "POS Systems"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.gofrugal.com.ico"
+markdown: "## Overview\n\nGOFRUGAL Restaurant POS is a restaurant billing software with inventory and kitchen order-taking solution for restaurants, bars, and fine dining. It is a simple restaurant management system to manage all transactions, recipe management, table layout and guest seating, and supports online food ordering systems.\n\n## Key Features\n\n- Order Management\n- Table Management\n- Loyalty Programs\n- Kitchen Display System\n- Multi-store management\n- Mobile POS\n- Inventory Management\n- Reservations Management\n- Recipe management\n- Transaction management\n\n## Pricing\n\n- Basic: $6 per store per month\n- Elite: $12 per store per month\n\n## Deployment\n\nCloud-based (SaaS).\n\n## Target Segments\n\nStartups, SMBs, mid-market, and enterprises including restaurants, bars, and fine dining establishments.\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/gofrugal-restaurant-pos)\n"
+updated_at: "2026-12-07 16:53"

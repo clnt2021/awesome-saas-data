@@ -1,0 +1,10 @@
+name: "UCP Conformance Suite"
+description: "Official UCP conformance suite from the UCP Tech Standards Council. Mixed-language conformance testing for Universal Commerce Protocol implementations."
+source_url: "https://github.com/Universal-Commerce-Protocol/conformance"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "testing"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOfficial UCP conformance suite from the UCP Tech Standards Council. Mixed-language conformance testing for Universal Commerce Protocol implementations.\n\n## Features\n\n- UCP conformance testing\n- Mixed-language implementation\n- Official UCP TSC project\n\n## Specification\n\n- Type: Conformance suite\n- Protocols: UCP\n- Language: mixed\n- Maintainer: UCP TSC (official)\n\n## Pricing\n\nOpen source.\n\n## Deployment\n\nSelf-hosted or cloud, depending on integration.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/ucp-conformance-suite)\n"
+updated_at: "2026-12-07 16:53"

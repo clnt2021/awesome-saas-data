@@ -1,0 +1,11 @@
+name: "Twenty"
+description: "Twenty is an open-source, self-hostable CRM platform for building custom sales workflows. It is completely free when self-hosted on your own infrastructure, with cloud plans starting at $12/user/month. The source code is available on GitHub under an open-source license."
+source_url: "https://twenty.com"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/twenty.com.ico"
+markdown: "## Overview\n\nTwenty is an open-source, self-hostable CRM platform designed for companies that want full control over their data and software, with strong sales workflow automation capabilities.\n\n## Key Features\n\n- **Open Source**: Full source code available on GitHub\n- **Self-Hosted**: Deploy on your own infrastructure, pay only for compute\n- **Sales Pipeline**: Customizable sales workflow and deal tracking\n- **Automation**: Strong sales workflow automation tools\n- **Modular**: Can be combined with other open-source tools (Mautic for marketing, Zammad/Chatwoot for support)\n- **Extensible**: Build custom features and integrations\n- **API**: REST API for custom integrations\n\n## Pricing\n\n- **Self-Hosted**: Completely free (you pay for your own server infrastructure)\n- **Cloud Plans**: Hosted by Twenty developers, starting at $12/user/month\n\n## License\n\nOpen source (license available on GitHub repository)\n\n## Deployment\n\nSelf-hosted on your own infrastructure (Docker, Kubernetes, or manual deployment). Cloud hosting available as a paid option.\n"
+updated_at: "2026-12-07 16:53"

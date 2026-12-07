@@ -1,0 +1,10 @@
+name: "Syndie"
+description: "Syndie is an open-source Internet forum software package developed by Anonymous (related to I2P). It is written in Java and released under multiple open source licenses."
+source_url: "https://syndie.i2p2.de/"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/syndie.i2p2.de.ico"
+markdown: "## Overview\n\nSyndie is an open-source Internet forum software package related to the I2P anonymous network, written in Java.\n\n## Technical Details\n\n- Programming language: Java\n- License: Open source, multiple licenses\n- Creator: Anonymous (related to I2P)\n- Latest release: 1.107b (2016-08-14)\n\n## Deployment\n\nSelf-hosted.\n\n## Pricing\n\nFree and open-source under multiple open source licenses.\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/syndie)\n"
+updated_at: "2026-12-07 16:53"

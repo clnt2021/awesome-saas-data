@@ -1,0 +1,11 @@
+name: "EP AgentIAM"
+description: "5-pillar agent identity and access layer with 9 x402-payable verification endpoints: NoLeak (execution integrity), MemGuard (memory state verification), RiskOracle (pre-action risk scoring), SecureExec (tool execution security), and FlowCore (full orchestration pipeline). Priced at $0.01-$0.02 USDC per call on Base. All 9 endpoints verified healthy on 402index.io. Agent discovery via .well-known/agent.json and .well-known/mcp.json."
+source_url: "https://achillesalpha.onrender.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/achillesalpha.onrender.com.ico"
+markdown: "## Overview\n\nEP AgentIAM is an agent identity and access management layer built on x402 payment rails. It provides 9 verification endpoints across 5 pillars for securing AI agent operations, with on-chain settlement on Base.\n\n## Features\n\n- 5-pillar agent identity and access layer\n- 9 x402-payable verification endpoints\n- NoLeak: execution integrity verification\n- MemGuard: memory state verification\n- RiskOracle: pre-action risk scoring\n- SecureExec: tool execution security\n- FlowCore: full orchestration pipeline\n- All 9 endpoints verified healthy on 402index.io\n- Agent discovery via /.well-known/agent.json and /.well-known/mcp.json\n- Documentation and quickstart available\n\n## Pricing\n\n- $0.01-$0.02 USDC per call on Base\n\n## Deployment\n\nCloud-hosted on Render\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- .well-known/agent.json discovery\n- .well-known/mcp.json discovery\n- 402index.io health verification\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/ep-agent-iam)\n"
+updated_at: "2026-12-07 16:53"

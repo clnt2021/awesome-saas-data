@@ -1,0 +1,12 @@
+name: "Registry & Sanctions Data"
+description: "KYB and compliance primitives for AI agents, offering GLEIF company resolution, OFAC/EU/UN sanctions screening with ownership-chain traversal, OSV vulnerability checks, and FDA recalls. Available as HTTP API and paid MCP server with pay-per-call USDC settlement on Base; no API keys required."
+source_url: "https://data.japanagent.dev"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/data.japanagent.dev.ico"
+markdown: "## Overview\n\nRegistry & Sanctions Data provides KYB and compliance primitives for AI agents, enabling company resolution, sanctions screening, vulnerability checks, and recall data.\n\n## Features\n\n- GLEIF company resolution\n- OFAC/EU/UN sanctions screening with ownership-chain traversal\n- OSV vulnerability checks\n- FDA recalls\n- HTTP API and paid MCP server\n- Pay-per-call USDC on Base\n- No API keys required\n\n## Pricing\n\nPay-per-call USDC on Base.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/registry-sanctions-data)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "SelfHeal"
+description: "Self-healing API proxy for AI agents with x402 outcome-based pricing. Agents route HTTP calls through the proxy — successes pass through free, failures trigger x402 payment for LLM-powered error diagnosis + response normalization. $0.001-$0.005 USDC on Base, charged only on successful heal."
+source_url: "https://selfheal.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/selfheal.dev.ico"
+markdown: "## Overview\n\nSelfHeal is a self-healing API proxy for AI agents with x402 outcome-based pricing.\n\n## Features\n\n- Agents route HTTP calls through the proxy\n- Successes pass through free\n- Failures trigger x402 payment for LLM-powered error diagnosis + response normalization\n- $0.001-$0.005 USDC on Base\n- Charged only on successful heal\n- Published SDKs on npm and PyPI with native x402 support\n\n## Pricing\n\n$0.001-$0.005 USDC on Base, charged only on successful heal.\n\n## Deployment\n\nCloud-hosted API proxy at selfheal.dev\n\n## Repository\n\nhttps://github.com/carsonlabs/graceful-fail\n\n## npm Package\n\nhttps://www.npmjs.com/package/graceful-fail\n\n## PyPI Package\n\nhttps://pypi.org/project/graceful-fail/\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/selfheal)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Softr"
+description: "No-code platform for building client portals and internal tools from Airtable, Google Sheets, and other data sources. It offers pre-built blocks, user permissions, and published web apps."
+source_url: "https://www.softr.io/"
+category: "Internal Tools"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+  - "no-code"
+icon_url: "https://icons.duckduckgo.com/ip3/www.softr.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.softr.io/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/softr)\n- [Awesome Website Builders](https://website-builders.ever.works/item/softr)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "TruthfulQA"
+description: "Benchmark dataset of 817 questions testing agent truthfulness across domains, designed to measure the tendency of language models to produce false or misleading answers."
+source_url: "https://github.com/sylinrl/TruthfulQA"
+category: "AI Testing Tools"
+tags:
+  - "benchmark"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTruthfulQA is a benchmark dataset of 817 questions designed to test agent truthfulness across domains, measuring the tendency of language models to produce false or misleading answers.\n\n## Features\n\n- 817 questions across multiple domains\n- Truthfulness evaluation for language models\n- Open source on GitHub\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/truthfulqa)\n"
+updated_at: "2026-12-07 16:53"

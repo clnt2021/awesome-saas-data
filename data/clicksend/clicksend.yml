@@ -1,0 +1,11 @@
+name: "ClickSend"
+description: "ClickSend offers SMS, email, fax, and postcard APIs for business communications and marketing. It provides a web platform and developer APIs with prepaid pricing."
+source_url: "https://clicksend.com/"
+category: "SMS APIs"
+tags:
+  - "api"
+  - "freemium"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/clicksend.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://clicksend.com/>\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/clicksend)\n"
+updated_at: "2026-12-07 16:53"

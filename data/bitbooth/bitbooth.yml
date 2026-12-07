@@ -1,0 +1,10 @@
+name: "BitBooth"
+description: "6 utility, content, and security endpoints for AI agents on Base mainnet, settling via Coinbase CDP Facilitator. Tools: echo (x402 reference impl), json-repair (LLM tool-output cleanup with optional JSON Schema validation), faker (synthetic test data via @faker-js/faker), render-pro (full Playwright JS rendering + Mozilla Readability extraction for SPAs), web-diff (rendered URL change detection vs caller-supplied previous markdown), approval-safety (ERC-20 approve(spender, amount) pre-flight risk check)."
+source_url: "https://app.heinrichstech.com/bazaar.json"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+icon_url: "https://icons.duckduckgo.com/ip3/app.heinrichstech.com.ico"
+markdown: "## Overview\n\nBitBooth provides 6 utility, content, and security endpoints for AI agents on Base mainnet via Coinbase CDP Facilitator.\n\n## Tools\n\n- echo — x402 reference implementation\n- json-repair — LLM tool-output cleanup with optional JSON Schema validation\n- faker — synthetic test data via @faker-js/faker\n- render-pro — full Playwright JS rendering + Mozilla Readability extraction for SPAs\n- web-diff — rendered URL change detection vs caller-supplied previous markdown\n- approval-safety — ERC-20 approve(spender, amount) pre-flight risk check — flags unlimited approvals to fresh contracts, EOA spenders, copycat tokens\n\n## Deployment\n\nCloud-based on Base mainnet via Coinbase CDP Facilitator.\n\n## Pricing\n\n$0.001 USDC per call for utility tier, $0.05 for premium tier. No API keys, no subscriptions.\n\n## Resources\n\n- Self-hosted discovery at bazaar.json: https://app.heinrichstech.com/bazaar.json\n- GitHub: https://github.com/Drock91/bitbooth-gateway\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/bitbooth)\n"
+updated_at: "2026-12-07 16:53"

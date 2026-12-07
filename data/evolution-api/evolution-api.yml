@@ -1,0 +1,12 @@
+name: "Evolution API"
+description: "Evolution API is an open-source WhatsApp integration API written in TypeScript. It provides a self-hosted gateway for sending and receiving WhatsApp messages, managing sessions, and integrating WhatsApp into custom applications without relying on the official WhatsApp Business API. Free and open source under the MIT license."
+source_url: "https://github.com/EvolutionAPI/evolution-api"
+category: "WhatsApp Business"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "typescript"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nEvolution API is an open-source WhatsApp integration API written in TypeScript. It enables self-hosted WhatsApp messaging and automation through a REST API.\n\n## Features\n\n- WhatsApp integration via REST API\n- Session management\n- Message sending and receiving\n- Self-hosted deployment\n- TypeScript-based\n\n## Pricing\n\nFree and open source.\n\n## License\n\nMIT License.\n\n## Deployment\n\nSelf-hosted.\n\n## Repository\n\nhttps://github.com/EvolutionAPI/evolution-api\n\n## Listed in\n\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/evolution-api)\n"
+updated_at: "2026-12-07 16:53"

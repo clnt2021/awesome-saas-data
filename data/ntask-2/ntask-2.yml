@@ -1,0 +1,10 @@
+name: "nTask"
+description: "Project management software that enables teams to collaborate, plan, analyze, and manage everyday tasks. The essential plan is free forever with 100 MB storage and five users/teams. Unlimited workspaces, meetings, assignments, timesheets, and issue tracking."
+source_url: "https://www.nTask.com"
+category: "RMM"
+tags:
+  - "project-management"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ntask.com.ico"
+markdown: "## Overview\n\nnTask is project management software for team collaboration, planning, and task management.\n\n## Features\n\n- Project management\n- Task management\n- Essential plan free forever: 100 MB storage, 5 users/teams\n- Unlimited workspaces, meetings, assignments, timesheets, issue tracking\n\n## Pricing\n\nEssential plan free forever. Paid plans for additional features.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/ntask)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "GMI Cloud"
+description: "GPU cloud with H100, H200, B200, and GB200 clusters and managed Kubernetes for large-scale AI training and inference workloads."
+source_url: "https://www.gmicloud.ai/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/www.gmicloud.ai.ico"
+markdown: "## Overview\n\nGMI Cloud is a GPU cloud provider offering H100, H200, B200, and GB200 clusters with managed Kubernetes for AI workloads.\n\n## Features\n\n- NVIDIA H100, H200, B200, and GB200 clusters\n- Managed Kubernetes for GPU workloads\n- Large-scale AI training and inference\n- GPU cluster deployment\n\n## Pricing\n\nPaid. Pricing varies by GPU type, cluster configuration, and usage duration.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/gmi-cloud)\n"
+updated_at: "2026-12-07 16:53"

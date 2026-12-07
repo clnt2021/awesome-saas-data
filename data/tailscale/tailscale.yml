@@ -1,0 +1,10 @@
+name: "Tailscale"
+description: "Zero-config VPN using the open-source WireGuard protocol. Installs on macOS, iOS, Windows, Linux, and Android devices. Free plan for personal use with 100 devices and three users."
+source_url: "https://tailscale.com"
+category: "RMM"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/tailscale.com.ico"
+markdown: "## Overview\n\nTailscale is a zero-config VPN that uses the open-source WireGuard protocol to create secure private networks between devices.\n\n## Features\n\n- Zero-configuration setup\n- WireGuard protocol\n- Cross-platform support: macOS, iOS, Windows, Linux, Android\n- Free plan for personal use\n- 100 devices and 3 users on free plan\n\n## Pricing\n\nFree for personal use (up to 100 devices, 3 users). Paid plans available for teams and commercial use.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/tailscale)\n"
+updated_at: "2026-12-07 16:53"

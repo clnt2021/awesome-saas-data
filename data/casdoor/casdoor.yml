@@ -1,0 +1,11 @@
+name: "Casdoor"
+description: "Open-source UI-first identity access management platform supporting authentication, authorization, and user management. Provides self-hosted deployment and integrates with multiple social and enterprise identity providers. Licensed under Apache 2.0."
+source_url: "https://casdoor.com/"
+category: "Identity Verification"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/casdoor.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://casdoor.com/>\n- Repository: <https://github.com/casdoor/casdoor>\n\nLicense: Apache-2.0.\n\n## Listed in\n\n- [Awesome Identity Verification](https://identity-verification.ever.works/item/casdoor)\n"
+updated_at: "2026-12-07 16:53"

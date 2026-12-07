@@ -1,0 +1,11 @@
+name: "Oyster"
+description: "Oyster is a global employment platform that provides employer-of-record services and payroll for distributed teams. It enables hiring in over 180 countries with localized contracts and benefits administration. Pricing is based on headcount and country of employment."
+source_url: "https://oysterhr.com/"
+category: "Payroll"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/oysterhr.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://oysterhr.com/>\n\n## Listed in\n\n- [Awesome Payroll](https://payroll.ever.works/item/oyster)\n"
+updated_at: "2026-12-07 16:53"

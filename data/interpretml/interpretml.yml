@@ -1,0 +1,12 @@
+name: "interpretML"
+description: "A Python tool for machine learning interpretability, created by Microsoft, with R package available on CRAN."
+source_url: "https://github.com/interpretml/interpret"
+category: "AI Governance"
+tags:
+  - "python"
+  - "r"
+  - "interpretability"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ninterpretML is a Python tool for machine learning interpretability, created by Microsoft, with an R package available on CRAN. Part of the Interpretable Models subsection.\n\n## Languages\n\nPython, R\n\n## License\n\nOpen source\n\n## Creator\n\nMicrosoft\n\n## Repository\n\nhttps://github.com/interpretml/interpret\n\n## R Package\n\nhttps://cran.r-project.org/web/packages/interpret/index.html\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/interpretml)\n"
+updated_at: "2026-12-07 16:53"

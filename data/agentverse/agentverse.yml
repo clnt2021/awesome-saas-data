@@ -1,0 +1,10 @@
+name: "AgentVerse"
+description: "Open-source framework for building and testing multi-agent systems with simulation-based testing, agent interaction analysis, scalability testing tools, and visualization of agent behaviors. Licensed under MIT."
+source_url: "https://github.com/OpenAgentX/AgentVerse"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgentVerse is an open-source framework for building and testing multi-agent systems with simulation and visualization capabilities.\n\n## Features\n\n- Simulation-based testing\n- Agent interaction analysis\n- Scalability testing tools\n- Visualization of agent behaviors\n- Multi-agent orchestration\n\n## Pricing\n\nFree and open-source under the MIT license. Repository: https://github.com/OpenAgentX/AgentVerse\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/agentverse)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Alibi Explain"
+description: "A Python library for model explainability and interpretability, created by SeldonIO."
+source_url: "https://github.com/SeldonIO/alibi"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "python"
+  - "interpretability"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAlibi Explain is a Python library for model explainability and interpretability. Part of the Interpretability/Explicability subsection.\n\n## Features\n\n- Model explainability\n- Interpretability algorithms\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Creator\n\nSeldonIO\n\n## Repository\n\nhttps://github.com/SeldonIO/alibi\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/alibi-explain)\n"
+updated_at: "2026-12-07 16:53"

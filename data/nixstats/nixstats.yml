@@ -1,0 +1,8 @@
+name: "NixStats"
+description: "Service for servers, web, log and blacklists monitoring."
+source_url: "https://nixstats.com/"
+category: "Uptime Monitoring"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/nixstats.com.ico"
+markdown: "## Overview\n\nNixStats is a service for servers, web, log and blacklists monitoring.\n\n## Features\n\n- Server monitoring\n- Web monitoring\n- Log monitoring\n- Blacklist monitoring\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://nixstats.com/\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/nixstats)\n"
+updated_at: "2026-12-07 16:53"

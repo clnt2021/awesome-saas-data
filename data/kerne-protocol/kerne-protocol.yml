@@ -1,0 +1,9 @@
+name: "Kerne Protocol"
+description: "Proof-of-reserves and signed ERC-20 reads for AI agents. GET /reserves ($0.25) returns Kerne's hourly EOA-signed proof-of-reserves attestation for its kUSD synthetic dollar (PSM backing ratio, aggregate USD solvency, all bound to an EIP-191 signature). POST /instant-read ($29) returns an EIP-191 signed factual read of any ERC-20. USDC on Base via the Coinbase CDP facilitator, x402 v2 with Bazaar discovery on every 402."
+source_url: "https://kerne.fi"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/kerne.fi.ico"
+markdown: "## Overview\n\nKerne Protocol provides proof-of-reserves and signed ERC-20 reads for AI agents.\n\n## Features\n\n- GET /reserves ($0.25): hourly EOA-signed proof-of-reserves attestation for kUSD synthetic dollar (PSM backing ratio, aggregate USD solvency, bound to EIP-191 signature)\n- POST /instant-read ($29): EIP-191 signed factual read of any ERC-20\n- USDC on Base via Coinbase CDP facilitator\n- x402 v2 with Bazaar discovery on every 402\n- Same signed reserves blob served free to humans at https://kerne.fi/api/por/signed\n- Every response independently verifiable (EIP-191)\n\n## Pricing\n\n- $0.25 per reserves call\n- $29 per instant-read call\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/kerne-protocol)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "LiveCodeBench"
+description: "Contamination-free holistic benchmark for evaluating LLM coding abilities that continuously collects problems from LeetCode, AtCoder, and CodeForces, covering code generation, execution, and test output prediction. Open-source project hosted on GitHub."
+source_url: "https://github.com/LiveCodeBench/LiveCodeBench"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "benchmark"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLiveCodeBench is an open-source, contamination-free holistic benchmark for evaluating large language model coding abilities.\n\n## Features\n\n- Continuously collects problems from LeetCode, AtCoder, and CodeForces\n- Covers code generation, execution, and test output prediction\n- Designed to be contamination-free\n- Holistic evaluation of LLM coding abilities\n\n## License\n\nOpen-source (GitHub repository)\n\n## Repository\n\nhttps://github.com/LiveCodeBench/LiveCodeBench\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/livecodebench)\n"
+updated_at: "2026-12-07 16:53"

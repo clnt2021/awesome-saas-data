@@ -1,0 +1,9 @@
+name: "E-z.bio"
+description: "A closed-source link-in-bio service for creating bio link pages. It operates as a cloud-based SaaS with free and paid options."
+source_url: "https://e-z.bio/"
+category: "Link in Bio"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/e-z.bio.ico"
+markdown: "## Overview\n\nE-z.bio is a closed-source link-in-bio SaaS for creating bio link pages.\n\n## Pricing Model\n\nFreemium with free and paid tiers.\n\n## Deployment\n\nCloud-hosted SaaS.\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/e-z-bio)\n"
+updated_at: "2026-12-07 16:53"

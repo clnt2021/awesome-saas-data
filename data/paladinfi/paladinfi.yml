@@ -1,0 +1,11 @@
+name: "PaladinFi"
+description: "Pre-trade trust verification + swap router for AI agents on Base (8453). POST /v1/trust-check is x402-paid at $0.001 USDC/call: live OFAC SDN screening, GoPlus token security, Etherscan source verification, and anomaly heuristics. Bundled with /v1/quote — MCP-native swap router via 0x Settler, 10bps integrated fee, non-custodial."
+source_url: "https://paladinfi.com"
+category: "Agentic Payments"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/paladinfi.com.ico"
+markdown: "## Overview\n\nPaladinFi provides pre-trade trust verification and swap router services for AI agents on Base (8453).\n\n## Features\n\n- Pre-trade trust verification via POST /v1/trust-check\n- Live OFAC SDN screening (refreshed daily from U.S. Treasury XML)\n- GoPlus token security\n- Etherscan source verification\n- Anomaly heuristics\n- Free /v1/trust-check/preview returns sample fixtures for client testing\n- Swap router via /v1/quote\n- MCP-native swap router via 0x Settler\n- 10bps integrated fee\n- Non-custodial\n\n## Pricing\n\n$0.001 USDC per call for trust-check on Base mainnet.\n\n## Integrations\n\n- Swap MCP: https://swap.paladinfi.com/mcp\n- GitHub: https://github.com/paladinfi/paladin-swap-mcp\n- Health: https://swap.paladinfi.com/health\n- x402 payment protocol on Base (eip155:8453)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/paladinfi)\n"
+updated_at: "2026-12-07 16:53"

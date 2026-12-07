@@ -1,0 +1,8 @@
+name: "reSmush.it"
+description: "Free API for image optimization, implemented on common CMS platforms like WordPress, Drupal, and Magento. Over seven billion images have been treated, and the service remains free of charge."
+source_url: "https://resmush.it"
+category: "Object Storage"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/resmush.it.ico"
+markdown: "## Overview\n\nreSmush.it is a free API that provides image optimization.\n\n## Features\n\n- Free image optimization API\n- CMS implementations for WordPress, Drupal, Magento\n- Over seven billion images treated\n\n## Pricing\n\nFree of charge.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/resmushit)\n"
+updated_at: "2026-12-07 16:53"

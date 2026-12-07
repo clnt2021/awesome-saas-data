@@ -1,0 +1,10 @@
+name: "SpiceDB"
+description: "Google Zanzibar-inspired database for fine-grained, relationship-based authorization. Useful for cross-agent and multi-tenant permission modeling."
+source_url: "https://github.com/authzed/spicedb"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSpiceDB is a Google Zanzibar-inspired database for fine-grained, relationship-based authorization.\n\n## Features\n\n- Fine-grained, relationship-based authorization\n- Cross-agent permission modeling\n- Multi-tenant permission modeling\n- Google Zanzibar-inspired\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nNot specified\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/spicedb)\n"
+updated_at: "2026-12-07 16:53"

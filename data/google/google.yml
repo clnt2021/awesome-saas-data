@@ -1,0 +1,10 @@
+name: "Google"
+description: "Google's AI search features including AI Overviews and AI Mode, providing conversational AI answers with citations integrated into search results, with deep integration with Maps, Shopping, and YouTube. Free to use."
+source_url: "https://google.com/"
+category: "AI Search APIs"
+tags:
+  - "ai-powered"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/google.com.ico"
+markdown: "## Overview\n\nGoogle is the world's most widely used search engine and now offers AI search features including AI Overviews and AI Mode. AI Overviews appear at the top of regular search results, while AI Mode provides a conversational, Perplexity-style interface in a separate tab powered by a custom version of Gemini.\n\n## Features\n\n- AI Overviews: AI-generated summaries at the top of search results with source citations\n- AI Mode: Conversational AI search interface with follow-up questions and cited answers\n- Deep integration with Maps, Shopping, and YouTube\n- Instant translation of summaries into regional languages\n- Follow-up question support in AI Mode\n\n## Pricing\n\nFree.\n\n## Deployment\n\nCloud-hosted web and mobile applications (Web, iOS, Android).\n\n## Integrations\n\nIntegrated with Google Maps, Google Shopping, YouTube, and the broader Google ecosystem.\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/google)\n"
+updated_at: "2026-12-07 16:53"

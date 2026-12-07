@@ -1,0 +1,9 @@
+name: "JADE Test Suite"
+description: "Open-source testing framework for JADE (Java Agent DEvelopment Framework) multi-agent systems, providing testing capabilities for agent-based distributed systems. Licensed under LGPL."
+source_url: "https://jade.tilab.com/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/jade.tilab.com.ico"
+markdown: "## Overview\n\nJADE Test Suite is an open-source testing framework for JADE multi-agent systems built in Java.\n\n## Features\n\n- Testing framework for JADE multi-agent systems\n- Agent communication testing\n- Distributed agent testing\n- FIPA-compliant agent testing\n\n## Pricing\n\nFree and open-source under the LGPL license.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/jade-test-suite)\n"
+updated_at: "2026-12-07 16:53"

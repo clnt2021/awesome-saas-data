@@ -1,0 +1,11 @@
+name: "Siebel CRM"
+description: "Siebel CRM is a proprietary enterprise customer relationship management platform, now part of Oracle. It provides sales, marketing, and service functionality for large organizations."
+source_url: "https://www.oracle.com/applications/siebel-crm"
+category: "CRM"
+tags:
+  - "proprietary"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.oracle.com.ico"
+markdown: "## Overview\n\nSiebel CRM is an enterprise customer relationship management platform originally developed by Siebel Systems, now part of Oracle. It provides comprehensive CRM functionality for large organizations across sales, marketing, and service.\n\n## Features\n\n- Sales force automation\n- Marketing automation\n- Customer service and support\n- Partner relationship management\n- Mobile access\n- Multi-language support\n- Web-based interface\n- Office integration\n- Email attachment to business objects\n- Global search\n- LDAP support\n\n## Pricing\n\nProprietary licensing model. Enterprise pricing available from Oracle sales.\n\n## Deployment\n\nOn-premise and cloud deployment options.\n\n## Integrations\n\n- Oracle Database\n- Oracle Fusion Middleware\n- LDAP directory services\n- Various enterprise systems via API\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

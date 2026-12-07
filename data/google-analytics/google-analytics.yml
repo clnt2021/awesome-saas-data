@@ -1,0 +1,9 @@
+name: "Google Analytics"
+description: "Free web analytics service by Google for tracking website and app traffic. Provides audience, acquisition, and conversion reports for creators. Integrates with Google Ads and other marketing platforms."
+source_url: "https://analytics.google.com/"
+category: "Creator Tools"
+tags:
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/analytics.google.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://analytics.google.com/>\n\n## Listed in\n\n- [Awesome Creator Tools](https://creator-tools.ever.works/item/google-analytics)\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/google-analytics)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/google-analytics)\n"
+updated_at: "2026-12-07 16:53"

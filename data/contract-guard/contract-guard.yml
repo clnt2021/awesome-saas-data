@@ -1,0 +1,11 @@
+name: "contract-guard"
+description: "A risk check service for any EVM contract or token address across Base, Ethereum, Arbitrum, Optimism, Polygon, and BSC. It flags proxy/upgradeability issues, ERC-20 traps, and ownership flags. Priced at $0.005 USDC per call on Base; no signup required."
+source_url: "https://eltociear-contract-guard.hf.space/check"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/eltociear-contract-guard.hf.space.ico"
+markdown: "## Overview\n\ncontract-guard provides risk checks for EVM contracts and token addresses, identifying proxy/upgradeability issues, ERC-20 traps, and ownership flags across multiple chains.\n\n## Pricing\n\n- $0.005 USDC per call on Base\n\n## Features\n\n- Proxy and upgradeability detection\n- ERC-20 trap detection\n- Ownership flag detection\n- Supports Base, Ethereum, Arbitrum, Optimism, Polygon, and BSC\n- No signup required\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/contract-guard)\n"
+updated_at: "2026-12-07 16:53"

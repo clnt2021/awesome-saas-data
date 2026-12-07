@@ -1,0 +1,9 @@
+name: "Alias Email"
+description: "Alias Email provides free email alias addresses, offering 10 Bump email addresses and one custom domain."
+source_url: "https://aliasemail.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/aliasemail.com.ico"
+markdown: "## Overview\n\nAlias Email offers free email alias addresses for privacy and forwarding.\n\n## Key Features\n\n- Free 10 Bump email addresses\n- One custom domain included\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/alias-email)\n"
+updated_at: "2026-12-07 16:53"

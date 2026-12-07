@@ -1,0 +1,10 @@
+name: "Netdata"
+description: "Netdata is an open-source tool to collect real-time metrics. It's a growing product and can also be found on GitHub! It is open-source and self-hostable."
+source_url: "https://netdata.cloud"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/netdata.cloud.ico"
+markdown: "## Overview\n\nNetdata is an open-source tool to collect real-time metrics.\n\n## Features\n\n- Real-time metrics collection\n- Open-source\n- Available on GitHub\n\n## Pricing\n\nOpen-source; self-hostable.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/netdata)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/netdata)\n"
+updated_at: "2026-12-07 16:53"

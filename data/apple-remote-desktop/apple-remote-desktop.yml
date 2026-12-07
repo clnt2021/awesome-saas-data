@@ -1,0 +1,9 @@
+name: "Apple Remote Desktop"
+description: "Apple Remote Desktop is a remote desktop management application for macOS, distributed through the Mac App Store. It allows administrators to remotely control, observe, and manage Mac computers on a network, including software distribution, system monitoring, and automated task execution. The software is developed by Apple Inc."
+source_url: "https://apps.apple.com/us/app/apple-remote-desktop/id403690840"
+category: "RMM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/apps.apple.com.ico"
+markdown: "## Overview\n\nApple Remote Desktop is a remote desktop management tool for macOS that allows IT administrators to remotely control and manage Mac computers across a network.\n\n## Features\n\n- Remote control and observation of Mac systems\n- Software distribution and installation\n- System and user activity reporting\n- Automated task execution via Automator and AppleScript\n- Remote software updates and configuration\n- Inventory and software license tracking\n\n## Pricing\n\nPaid application available through the Mac App Store.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/apple-remote-desktop)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Thinkific"
+description: "Platform for creating, marketing, and selling online courses and memberships. Includes course builder, quizzes, certificates, and drip content. Offers a free plan and paid plans with no transaction fees on higher tiers."
+source_url: "https://www.thinkific.com/"
+category: "Creator Tools"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.thinkific.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.thinkific.com/>\n\n## Listed in\n\n- [Awesome Creator Tools](https://creator-tools.ever.works/item/thinkific)\n- [Awesome LMS](https://lms.ever.works/item/thinkific)\n"
+updated_at: "2026-12-07 16:53"

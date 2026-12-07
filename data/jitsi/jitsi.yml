@@ -1,0 +1,10 @@
+name: "Jitsi"
+description: "Jitsi is a set of open-source projects that allows you to easily build and deploy secure videoconferencing solutions. Provides encrypted video conferencing with screen sharing and meeting recording capabilities."
+source_url: "https://jitsi.org/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/jitsi.org.ico"
+markdown: "## Overview\n\nJitsi is a set of open-source projects that allows teams to easily build and deploy secure videoconferencing solutions. It provides encrypted video conferencing, screen sharing, meeting recording, and streaming capabilities.\n\n## Key Features\n\n- Secure video conferencing\n- Screen sharing\n- Meeting recording\n- Live streaming\n- End-to-end encryption\n- Open source (self-hosted)\n\n## Pricing\n\nFree and open-source under the Apache License 2.0.\n\n## License\n\nApache License 2.0\n\n## Repository\n\nhttps://github.com/jitsi\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/jitsi)\n"
+updated_at: "2026-12-07 16:53"

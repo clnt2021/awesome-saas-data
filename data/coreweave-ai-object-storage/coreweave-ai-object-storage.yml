@@ -1,0 +1,12 @@
+name: "CoreWeave AI Object Storage"
+description: "CoreWeave AI Object Storage is an S3-compatible object storage service offered by CoreWeave, specialized for AI and machine learning workloads. It provides scalable object storage with S3 API compatibility optimized for GPU-accelerated computing environments. The service is a paid cloud storage offering within CoreWeave's AI infrastructure platform."
+source_url: "https://coreweave.com/products/object-storage"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/coreweave.com.ico"
+markdown: "## Overview\n\nCoreWeave AI Object Storage is an S3-compatible object storage service offered by CoreWeave, specialized for AI and machine learning workloads.\n\n## Features\n\n- S3 API compatibility\n- Scalable object storage\n- Optimized for AI/ML workloads\n- GPU-accelerated computing environment integration\n- Cloud deployment model\n\n## Pricing\n\nPaid cloud service. Specific pricing details available on the official website.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/coreweave-ai-object-storage)\n"
+updated_at: "2026-12-07 16:53"

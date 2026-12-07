@@ -1,0 +1,10 @@
+name: "EisenVault"
+description: "EisenVault is a document management system with a robust encryption algorithm for securing documents. It offers high storage capacity for large files, easy-to-use interface after initial setup, and audit trail for compliance and security purposes. Pricing is custom."
+source_url: "https://www.eisenvault.com/"
+category: "Document Management"
+tags:
+  - "security"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.eisenvault.com.ico"
+markdown: "## Overview\n\nEisenVault is a document management platform with an extra focus on security. It features a robust encryption algorithm to keep documents safe and provides audit trail capabilities for compliance and security purposes.\n\n## Features\n\n- Robust encryption algorithm for document security\n- High storage capacity for storing and sharing large files\n- Easy to use after initial setup\n- Audit trail for compliance and security\n- Access control for restricting access to sensitive documents\n- View, edit, and approve document permissions\n\n## Pricing\n\nCustom pricing (contact vendor for quote)\n\n## Deployment\n\nCloud-based platform.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/eisenvault)\n"
+updated_at: "2026-12-07 16:53"

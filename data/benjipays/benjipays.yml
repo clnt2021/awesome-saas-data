@@ -1,0 +1,10 @@
+name: "BenjiPays"
+description: "Invoice payment portal with autopay and reconciliation between the accounting system and clients."
+source_url: "https://benjipays.com/"
+category: "RMM"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/benjipays.com.ico"
+markdown: "## Overview\n\nBenjiPays is an invoice payment portal with autopay and reconciliation between the accounting system and clients.\n\n## Features\n\n- Invoice payment portal\n- Autopay\n- Accounting system reconciliation\n- Client payment portal\n- Payment processing\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/benjipays)\n"
+updated_at: "2026-12-07 16:53"

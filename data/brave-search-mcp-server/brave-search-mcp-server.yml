@@ -1,0 +1,12 @@
+name: "Brave Search MCP Server"
+description: "Brave's official open-source MCP (Model Context Protocol) server that lets agent frameworks call the Brave Search API without custom HTTP code. It exposes Brave's independent web index to agents and chatbots, grounding them in fresh web data. Usage is billed through the Brave Search API, which includes a free tier with $5 in monthly credits."
+source_url: "https://github.com/brave/brave-search-mcp-server"
+category: "AI Search APIs"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThe Brave Search MCP Server is Brave Software's official open-source Model Context Protocol (MCP) server. It enables agent frameworks to call the Brave Search API without writing custom HTTP code, exposing Brave's independent web index to agents and chatbots.\n\n## Key Features\n\n- MCP server implementation for the Brave Search API\n- Enables agent frameworks to invoke web search via a standardized protocol\n- Avoids custom HTTP integration code for search calls\n- Grounds LLMs and agents in fresh web data from Brave's independent index\n\n## Pricing\n\nThe MCP server itself is open source and free to self-host. Search usage is billed through the Brave Search API, which offers a free tier with $5 in monthly credits and paid plans beyond that.\n\n## Deployment\n\nSelf-hosted (open source).\n\n## Integrations\n\n- Brave Search API\n- Agent frameworks supporting the Model Context Protocol (MCP)\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/brave-search-mcp-server)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "ConnectWise ScreenConnect"
+description: "Remote support and access tool, formerly ConnectWise Control."
+source_url: "https://www.screenconnect.com/"
+category: "RMM"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.screenconnect.com.ico"
+markdown: "## Overview\n\nConnectWise ScreenConnect is a remote support and access tool, formerly known as ConnectWise Control.\n\n## Features\n\n- Remote support and access\n- Remote control\n- Unattended access\n- Session management\n- Cross-platform support\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/connectwise-screenconnect)\n"
+updated_at: "2026-12-07 16:53"

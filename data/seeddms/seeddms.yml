@@ -1,0 +1,10 @@
+name: "SeedDMS"
+description: "Document Management System with workflows, access rights, fulltext search, and more. Licensed under GPL-2.0."
+source_url: "https://www.seeddms.org/"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.seeddms.org.ico"
+markdown: "## Overview\n\nSeedDMS is a Document Management System with workflows, access rights, fulltext search, and more.\n\n## Features\n\n- Document management\n- Workflows\n- Access rights management\n- Fulltext search\n\n## Deployment\n\nSelf-hosted via PHP\n\n## License\n\nGPL-2.0\n\n## Repository\n\nhttps://github.com/seed-dms/seed-dms\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/seeddms)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Guns.lol"
+description: "A minimalist link-in-bio service offering a simple bio link page. It is a closed-source cloud-based SaaS with a free tier."
+source_url: "https://guns.lol/"
+category: "Link in Bio"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/guns.lol.ico"
+markdown: "## Overview\n\nGuns.lol is a closed-source link-in-bio SaaS providing a minimalist bio link page.\n\n## Pricing Model\n\nFree plan available.\n\n## Deployment\n\nCloud-hosted SaaS.\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/guns-lol)\n"
+updated_at: "2026-12-07 16:53"

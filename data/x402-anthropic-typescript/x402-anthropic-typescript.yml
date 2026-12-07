@@ -1,0 +1,11 @@
+name: "x402-anthropic-typescript"
+description: "TypeScript equivalent of x402-anthropic-python. Custom fetch wrapper passed to @anthropic-ai/sdk for transparent x402 HTTP 402 pay-and-retry; ESM, fully typed, streaming-compatible."
+source_url: "https://github.com/kinance/x402-anthropic-typescript"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "typescript"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nx402-anthropic-typescript is a TypeScript wrapper for transparent x402 HTTP 402 pay-and-retry with the Anthropic SDK. It uses a custom fetch wrapper passed to @anthropic-ai/sdk.\n\n## Key Features\n\n- TypeScript wrapper for Anthropic SDK\n- Custom fetch wrapper passed to @anthropic-ai/sdk\n- Transparent x402 HTTP 402 pay-and-retry\n- ESM, fully typed\n- Streaming-compatible\n\n## Deployment\n\nSelf-hostable from GitHub repository.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-anthropic-typescript)\n"
+updated_at: "2026-12-07 16:53"

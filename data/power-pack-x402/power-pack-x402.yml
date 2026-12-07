@@ -1,0 +1,12 @@
+name: "Power Pack x402"
+description: "Outreach email scorer. Scores subject quality, body quality, predicted open rate, spam risk, tone, length, personalization, and CTA clarity. Returns top 3 specific improvement suggestions and a stronger rewritten subject. Powered by Claude Haiku 4.5. $0.01 USDC per call on Base mainnet."
+source_url: "https://power-pack-x402.fly.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/power-pack-x402.fly.dev.ico"
+markdown: "## Overview\n\nPower Pack x402 is an outreach email scoring API that evaluates email quality across multiple dimensions and provides improvement suggestions.\n\n## Features\n\n- Subject quality scoring\n- Body quality scoring\n- Predicted open rate\n- Spam risk assessment\n- Tone analysis\n- Length analysis\n- Personalization scoring\n- CTA clarity scoring\n- Top 3 improvement suggestions\n- Stronger rewritten subject\n- Powered by Claude Haiku 4.5\n\n## Pricing\n\n$0.01 USDC per call on Base mainnet.\n\n## Deployment\n\nCloud-hosted API. Source: https://github.com/bshelby88/power-pack-x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/power-pack-x402)\n"
+updated_at: "2026-12-07 16:53"

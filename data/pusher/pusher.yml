@@ -1,0 +1,11 @@
+name: "Pusher"
+description: "Pusher is a realtime messaging service. It is free for up to 100 simultaneous connections and 200,000 messages per day. It is a freemium, cloud-hosted realtime messaging platform."
+source_url: "https://pusher.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/pusher.com.ico"
+markdown: "## Overview\n\nPusher is a realtime messaging service.\n\n## Features\n\n- Realtime messaging\n- Free for up to 100 simultaneous connections\n- 200,000 messages/day\n\n## Pricing\n\nFreemium. Free for up to 100 simultaneous connections and 200,000 messages/day.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pusher)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/pusher)\n"
+updated_at: "2026-12-07 16:53"

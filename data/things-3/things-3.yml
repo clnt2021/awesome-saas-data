@@ -1,0 +1,9 @@
+name: "Things 3"
+description: "A task manager for Apple devices focusing on simplicity and GTD-style organization. It uses areas, projects, and checklists with a native macOS and iOS interface. Purchased as a one-time paid app per platform."
+source_url: "https://culturedcode.com/things"
+category: "To-Do Apps"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/culturedcode.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://culturedcode.com/things>\n\n## Listed in\n\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/things-3)\n"
+updated_at: "2026-12-07 16:53"

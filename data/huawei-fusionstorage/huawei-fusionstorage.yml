@@ -1,0 +1,11 @@
+name: "Huawei FusionStorage"
+description: "Huawei FusionStorage is a scalable, high-performance software-defined storage solution offering S3 compatibility, high availability, access control, tiered storage, data protection, RESTful API, and audit logging. It is designed for startups, SMBs, mid-market, and enterprises. Pricing model is not publicly listed; contact Huawei for pricing."
+source_url: "https://www.huaweicloud.com/product/fusionstorage.html"
+category: "Object Storage"
+tags:
+  - "self-hosted"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.huaweicloud.com.ico"
+markdown: "## Overview\n\nHuawei FusionStorage is a cutting-edge software solution offering scalable, high-performance storage with seamless data management. It enhances efficiency, ensures data reliability, and supports diverse workloads, empowering businesses to optimize their storage infrastructure effortlessly.\n\n## Target Segments\n\n- StartUps\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Key Features\n\n- High Availability\n- S3 Compatibility\n- Access Control\n- Tiered Storage\n- Scalability\n- Data Protection\n- Restful Api\n- Audit Logging\n\n## Pricing\n\nStarting Price: Not publicly listed. Contact Huawei for pricing details.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/huawei-fusionstorage)\n"
+updated_at: "2026-12-07 16:53"

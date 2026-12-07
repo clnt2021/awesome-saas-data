@@ -1,0 +1,11 @@
+name: "Ideon"
+description: "A project workspace built around an infinite canvas that allows embedding GitHub, GitLab, Gitea, and Forgejo repositories alongside notes, links, and tasks with real-time collaboration. Licensed under AGPL-3.0."
+source_url: "https://ideon.app/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "collaboration"
+icon_url: "https://icons.duckduckgo.com/ip3/ideon.app.ico"
+markdown: "## Overview\n\nIdeon is a project workspace built around an infinite canvas. It enables teams to embed repositories from GitHub, GitLab, Gitea, and Forgejo alongside notes, links, and tasks with real-time collaboration.\n\n## Features\n\n- Infinite canvas workspace\n- Repository embedding (GitHub, GitLab, Gitea, Forgejo)\n- Notes and links\n- Task management\n- Real-time collaboration\n\n## License\n\nAGPL-3.0\n\n## Deployment\n\nSelf-hosted, Docker\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/ideon)\n"
+updated_at: "2026-12-07 16:53"

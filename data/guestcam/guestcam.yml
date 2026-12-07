@@ -1,0 +1,9 @@
+name: "GuestCam"
+description: "An event photo-sharing platform that simplifies collecting and sharing photos and videos from guests. It generates a unique QR code for events so guests can upload media without downloading any app."
+source_url: "https://guestcam.co/"
+category: "Event Management"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/guestcam.co.ico"
+markdown: "## Overview\n\nGuestCam is an event photo-sharing platform that simplifies collecting and sharing photos and videos from guests via a unique QR code, with no app download required.\n\n## Features\n\n- Unique QR code for guest uploads\n- No app download required\n- Photo and video collection\n\n## Pricing\n\nFree Trial available; $25 / One-off.\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/guestcam)\n"
+updated_at: "2026-12-07 16:53"

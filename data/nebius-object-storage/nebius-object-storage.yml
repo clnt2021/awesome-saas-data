@@ -1,0 +1,11 @@
+name: "Nebius Object Storage"
+description: "Nebius Object Storage is an EU-based S3-compatible object storage service from the Yandex Cloud spinoff. Storage costs $0.0164/GB/mo with egress at $0.01/GB after free internal transfer. Supports object lock and versioning, EU-only regions."
+source_url: "https://nebius.com/services/storage"
+category: "Object Storage"
+tags:
+  - "paid"
+  - "api"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/nebius.com.ico"
+markdown: "## Overview\n\nNebius Object Storage is an EU-based object storage service offered by Nebius, a Yandex Cloud spinoff. It provides full S3 compatibility with object lock and versioning support. Storage is priced at $0.0164/GB/mo with free internal transfer.\n\n## Pricing\n\nPaid. Storage at $0.0164/GB/mo. Egress at $0.01/GB after free internal transfer.\n\n## Features\n\n- Full S3 compatibility\n- Object lock\n- Versioning\n- Free internal transfer\n- EU-only regions\n- Max object size: 5 TB\n\n## Links\n\n- Website: <https://nebius.com/services/storage>\n- Docs: <https://docs.nebius.com/storage/s3/>\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/nebius-object-storage)\n"
+updated_at: "2026-12-07 16:53"

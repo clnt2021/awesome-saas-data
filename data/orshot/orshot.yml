@@ -1,0 +1,12 @@
+name: "Orshot"
+description: "Automate Videos, PDFs and Images from templates via API, n8n, Zapier and AI Agents. Design templates in a visual editor (or import from Canva or Figma), then automate bulk generation from your data source. The free plan includes 100 render credits every month."
+source_url: "https://orshot.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "pdf"
+  - "automation"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/orshot.com.ico"
+markdown: "## Overview\n\nOrshot automates Videos, PDFs and Images from templates via API.\n\n## Features\n\n- Automate videos, PDFs, and images from templates\n- API, n8n, Zapier, and AI Agents integration\n- Visual template editor\n- Import from Canva or Figma\n- Bulk generation from data source\n- Free plan: 100 render credits every month\n\n## Pricing\n\nFree plan includes 100 render credits every month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/orshot)\n"
+updated_at: "2026-12-07 16:53"

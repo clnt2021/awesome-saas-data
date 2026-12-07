@@ -1,0 +1,10 @@
+name: "Loco"
+description: "Loco is a translation management platform. It is free up to 2000 translations, unlimited translators, ten languages/project, 1000 translatable assets/project. It is a freemium, cloud-hosted translation management platform."
+source_url: "https://localise.biz"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/localise.biz.ico"
+markdown: "## Overview\n\nLoco is a translation management platform.\n\n## Features\n\n- Free up to 2000 translations\n- Unlimited translators\n- Ten languages/project, 1000 translatable assets/project\n\n## Pricing\n\nFreemium. Free tier allows up to 2000 translations with unlimited translators.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/loco)\n"
+updated_at: "2026-12-07 16:53"

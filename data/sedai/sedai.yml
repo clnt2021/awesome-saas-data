@@ -1,0 +1,11 @@
+name: "Sedai"
+description: "Sedai is an AI-powered self-driving cloud platform that helps teams manage cloud infrastructure with less manual work and more automation. It continually learns infrastructure patterns, provides savings recommendations, reserved instance management, budget management, detailed reporting, and automated cost policies."
+source_url: "https://sedai.io"
+category: "FinOps"
+tags:
+  - "ai-powered"
+  - "automation"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/sedai.io.ico"
+markdown: "## Overview\n\nSedai is billed as the world's first self-driving cloud platform — an AI-powered system that helps teams manage their cloud infrastructure with less manual work and more automation. Instead of tuning resource settings, chasing performance issues, or juggling cost vs. speed by hand, Sedai continually learns how infrastructure is used and optimizes accordingly.\n\n## Features\n\n- Customizable Dashboards\n- Resource Optimization\n- Savings Recommendations\n- Reserved Instance Management\n- Budget Management\n- Detailed Reporting\n- Automated Cost Policies\n- Access Controls\n\n## Listed in\n\n- [Awesome FinOps](https://finops.ever.works/item/sedai)\n"
+updated_at: "2026-12-07 16:53"

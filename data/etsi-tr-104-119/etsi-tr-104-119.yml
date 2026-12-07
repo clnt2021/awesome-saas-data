@@ -1,0 +1,8 @@
+name: "ETSI TR 104 119"
+description: "ETSI Technical Report on Methods for Testing & Specification - AI Testing; Guidelines for Documentation of AI-enabled Systems, published by the European Telecommunications Standards Institute."
+source_url: "https://www.etsi.org/deliver/etsi_tr/104100_104199/104119/01.01.01_60/tr_104119v010101p.pdf"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.etsi.org.ico"
+markdown: "## Overview\n\nETSI TR 104 119 V1.1.1 (2025-09) is a Technical Report on Methods for Testing & Specification - AI Testing; Guidelines for Documentation of AI-enabled Systems, published by ETSI.\n\n## Status\n\nPublished\n\n## Scope\n\nMethods for Testing & Specification (MTS); AI Testing; Guidelines for Documentation of AI-enabled Systems.\n\n## Availability\n\nAvailable as PDF from the ETSI deliverables portal.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/etsi-tr-104-119)\n"
+updated_at: "2026-12-07 16:53"

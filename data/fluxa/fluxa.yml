@@ -1,0 +1,9 @@
+name: "FluxA"
+description: "Hosted x402 facilitator for AI agent payments. Extends x402 with AEP2 protocol for deferred settlement, agent co-wallets with spend controls, and one-line MCP server monetization."
+source_url: "https://fluxapay.xyz"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/fluxapay.xyz.ico"
+markdown: "# FluxA\n\n## Overview\nHosted x402 facilitator for AI agent payments.\n\n## Features\n- Extends x402 with AEP2 protocol for deferred settlement\n- Agent co-wallets with spend controls\n- One-line MCP server monetization\n\n## Pricing\nNot specified in source.\n\n## Deployment\nHosted service.\n\n## Integrations\n- Website: https://fluxapay.xyz\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/fluxa)\n"
+updated_at: "2026-12-07 16:53"

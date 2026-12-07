@@ -1,0 +1,10 @@
+name: "JSONPlaceholder"
+description: "JSONPlaceholder provides free REST API endpoints that return fake JSON data, useful for prototyping and testing front-end applications. The source code is available for running the server locally."
+source_url: "https://jsonplaceholder.typicode.com/"
+category: "AI Testing Tools"
+tags:
+  - "testing"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/jsonplaceholder.typicode.com.ico"
+markdown: "## Overview\n\nJSONPlaceholder is a free online REST API service that returns fake JSON data. It is commonly used for prototyping, testing front-end applications, and learning REST API consumption without needing a real backend.\n\n## Features\n\n- Free REST API endpoints returning fake JSON data\n- Useful for prototyping and front-end testing\n- Source code available to run the server locally\n- No authentication required\n\n## Pricing\n\nFree to use.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/jsonplaceholder)\n"
+updated_at: "2026-12-07 16:53"

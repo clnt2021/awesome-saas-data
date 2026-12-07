@@ -1,0 +1,11 @@
+name: "Unacademy"
+description: "Unacademy is an ed-tech platform offering live classes, recorded lectures, quizzes, and notes for a wide range of competitive exams. It serves StartUps, SMBs, Mid-Market, and Enterprises with features including offline access, interactive quizzes, leaderboards, multiple educators, structured courses, live polls, interactive whiteboard, and customizable study plans. Pricing includes a free tier at $0/month, Plus at $6/month, and Iconic at $11/month."
+source_url: "https://unacademy.com/"
+category: "LMS"
+tags:
+  - "free-plan"
+  - "paid"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/unacademy.com.ico"
+markdown: "## Overview\n\nUnacademy is a learning platform providing live classes, recorded lectures, quizzes, and study notes across competitive exam subjects. It is designed for learners ranging from individuals to enterprise customers.\n\n## Features\n\n- Offline Access\n- Interactive Quizzes\n- Leaderboards\n- Multiple Educators\n- Structured Courses\n- Live Polls\n- Interactive Whiteboard\n- Customizable Study Plans\n\n## Pricing\n\n- Free: $0 per month\n- Plus: $6 per month\n- Iconic: $11 per month\n\n## Target Segments\n\n- StartUps\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/unacademy)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Vend"
+description: "Vend is a model-agnostic API launched in September 2026 that returns structured results to any LLM. It provides JSON endpoints for /web-search (DuckDuckGo), /extract (URL-to-markdown), /domain-info, /links, and /table, with an MCP server and no API keys required. Pricing is 0.0001 XNO per call, feeless via x402 (Nano)."
+source_url: "https://extract.paypercall.dev"
+category: "AI Search APIs"
+tags:
+  - "api"
+  - "pay-per-call"
+icon_url: "https://icons.duckduckgo.com/ip3/extract.paypercall.dev.ico"
+markdown: "## Overview\n\nVend is a model-agnostic API service that provides structured web search and extraction results to any LLM, with no API keys required.\n\n## Features\n\n- Model-agnostic (returns structured results to any LLM)\n- JSON endpoints: /web-search (DuckDuckGo), /extract (URL-to-markdown), /domain-info, /links, /table\n- MCP server\n- No API keys required\n\n## Pricing\n\n- 0.0001 XNO per call\n- Feeless via x402 (Nano)\n\n## Launch Date\n\nSeptember 24, 2026\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/vend)\n"
+updated_at: "2026-12-07 16:53"

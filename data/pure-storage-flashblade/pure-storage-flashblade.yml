@@ -1,0 +1,11 @@
+name: "Pure Storage FlashBlade"
+description: "FlashBlade is a scale-out all-flash storage platform built for modern workloads including AI, analytics, and data lakes. It delivers S3-compatible object and file access with multi-protocol support, replication, and cloud-like agility on-premises."
+source_url: "https://www.purestorage.com/products/flashblade/flashblade-object-storage.html"
+category: "Object Storage"
+tags:
+  - "self-hosted"
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.purestorage.com.ico"
+markdown: "## Overview\n\nFlashBlade is a modern data storage platform from Pure Storage designed to accelerate AI workloads, secure data, and streamline application development with cloud-like agility on-premises.\n\n## Key Features\n\n- Cloud Integration\n- Metadata Search\n- Audit Logging\n- Replication\n- Multi Protocol Access\n- Policy Based Retention\n- S3 Compatibility\n- Global Namespace\n\n## Deployment\n\nFlashBlade is deployed on-premises as an all-flash scale-out storage system.\n\n## Pricing\n\nPricing information is not publicly listed; contact Pure Storage for details.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/pure-storage-flashblade)\n"
+updated_at: "2026-12-07 16:53"

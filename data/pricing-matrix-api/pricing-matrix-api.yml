@@ -1,0 +1,11 @@
+name: "pricing-matrix-api"
+description: "SaaS pricing page extractor. POST /compare returns a normalized tier-by-feature matrix as JSON (tier name, monthly, annual, seats, quotas, feature flags). 24h KV cache per URL. $0.10 USDC per call on Base."
+source_url: "https://pricing-matrix-api.lewis-6d8.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/pricing-matrix-api.lewis-6d8.workers.dev.ico"
+markdown: "## Overview\n\npricing-matrix-api is a SaaS pricing page extractor that returns normalized tier-by-feature matrices as JSON.\n\n## Features\n\n- POST /compare endpoint\n- Normalized tier-by-feature matrix\n- Tier name, monthly, annual, seats, quotas, feature flags\n- 24h KV cache per URL\n- JSON output\n\n## Pricing\n\n$0.10 USDC per call on Base.\n\n## Deployment\n\nCloud-hosted on Cloudflare Workers.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/pricing-matrix-api)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "AhaSend"
+description: "AhaSend is a transactional email service offering a free plan of 1,000 emails per month with unlimited domains, team members, webhooks, and message routes."
+source_url: "https://ahasend.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/ahasend.com.ico"
+markdown: "## Overview\n\nAhaSend is a transactional email service for developers sending application-generated email.\n\n## Key Features\n\n- Free plan: 1,000 emails per month\n- Unlimited domains, team members, webhooks, and message routes in the free plan\n- Transactional email sending via API\n\n## Pricing\n\nFree tier available (1,000 emails/month). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/ahasend)\n"
+updated_at: "2026-12-07 16:53"

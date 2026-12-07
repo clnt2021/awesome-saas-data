@@ -1,0 +1,11 @@
+name: "mailchannels.com"
+description: "mailchannels.com provides an email API with REST API and SMTP integrations, free for up to 3,000 emails per month."
+source_url: "https://www.mailchannels.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "api"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mailchannels.com.ico"
+markdown: "## Overview\n\nMailChannels provides email API and SMTP relay services.\n\n## Key Features\n\n- Email API with REST API and SMTP integrations\n- Free for up to 3,000 emails per month\n\n## Pricing\n\nFree tier (3,000 emails/month). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/mailchannels)\n"
+updated_at: "2026-12-07 16:53"

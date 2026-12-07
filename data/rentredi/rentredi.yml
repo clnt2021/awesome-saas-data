@@ -1,0 +1,10 @@
+name: "RentRedi"
+description: "Landlord and tenant app for managing rental properties. It includes rent collection, tenant screening, and maintenance requests. Pricing is paid per unit."
+source_url: "https://www.rentredi.com/"
+category: "Property Management"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.rentredi.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.rentredi.com/>\n\n## Listed in\n\n- [Awesome Property Management](https://property-management.ever.works/item/rentredi)\n"
+updated_at: "2026-12-07 16:53"

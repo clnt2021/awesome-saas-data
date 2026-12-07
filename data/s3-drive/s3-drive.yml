@@ -1,0 +1,12 @@
+name: "S3 Drive"
+description: "S3 Drive mounts S3-compatible storage as a local drive, allowing users to access, edit, and collaborate on cloud files in real-time as if they were on their device. It connects seamlessly with Amazon S3, Wasabi, Azure, B2, and more across Windows, MacOS, and Linux, with features including access management, data encryption, logging and monitoring, intelligent tiering, and cross-region replication."
+source_url: "https://s3drive.io"
+category: "Object Storage"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "s3-compatible"
+  - "cross-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/s3drive.io.ico"
+markdown: "## Overview\n\nS3 Drive mounts S3-compatible storage as a local drive on Windows, MacOS, and Linux, enabling real-time access and collaboration on cloud files.\n\n## Supported Storage Backends\n\n- Amazon S3\n- Wasabi\n- Microsoft Azure\n- Backblaze B2\n- Other S3-compatible storage\n\n## Key Features\n\n- Access Management\n- Data Encryption\n- Logging And Monitoring\n- Intelligent Tiering\n- Scalability\n- Cross Region Replication\n- Integration With AWS Services\n- Versioning\n\n## Pricing\n\n| Edition | Price |\n|---------|-------|\n| Personal Edition | $0 per month |\n| Professional Edition | $79 per month |\n| Server Edition | $399 per month |\n\n## Platforms\n\nWindows, MacOS, Linux\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/s3-drive)\n"
+updated_at: "2026-12-07 16:53"

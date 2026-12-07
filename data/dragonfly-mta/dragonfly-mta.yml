@@ -1,0 +1,11 @@
+name: "DragonFly MTA"
+description: "DragonFly MTA is a small mail transfer agent for home and office use. It works on Linux and FreeBSD and is written in C under the BSD-3-Clause license."
+source_url: "https://dragonfly-mta.org/"
+category: "Transactional Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/dragonfly-mta.org.ico"
+markdown: "## Overview\n\nDragonFly MTA is a small MTA for home and office use. It works on Linux and FreeBSD.\n\n## Deployment\n\nSelf-hosted.\n\n## License\n\nBSD-3-Clause\n\n## Source Code\n\nSource code repository available from the project website.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/dragonfly-mta)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "gleek.io"
+description: "Free description-to-diagrams tool for developers. Create informal UML class, object, or entity-relationship diagrams using keyword-based text input."
+source_url: "https://gleek.io"
+category: "RMM"
+tags:
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/gleek.io.ico"
+markdown: "## Overview\n\ngleek.io is a description-to-diagrams tool for developers using text-based input.\n\n## Features\n\n- Description-to-diagrams\n- UML class, object, entity-relationship diagrams\n- Keyword-based text input\n- For developers\n- Free\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/gleekio)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Verifalia"
+description: "Verifalia is a real-time email verification API with mailbox confirmation and disposable email address detection, offering 25 free email verifications per day."
+source_url: "https://verifalia.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/verifalia.com.ico"
+markdown: "## Overview\n\nVerifalia provides real-time email verification via API.\n\n## Key Features\n\n- Real-time email verification\n- Mailbox confirmation\n- Disposable email address detector\n- 25 free email verifications per day\n\n## Pricing\n\nFree tier (25 verifications/day). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/verifalia)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Fast PDF Parser"
+description: "Pay-per-parse PDF text extraction for AI agents, served from Cloudflare Workers edge (LiteParse WASM). POST raw PDF bytes, get structured JSON text back — born-digital PDFs, no OCR, 10MB cap, sub-100ms parse. SHA-256-bound payment proofs with replay protection, x402 Bazaar discovery metadata, settlement via Coinbase CDP facilitator. $0.002 USDC per document on Base. No API keys, no signup."
+source_url: "https://x402-parser-edge-mainnet.epicblubber.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-parser-edge-mainnet.epicblubber.workers.dev.ico"
+markdown: "## Overview\n\nFast PDF Parser is a pay-per-parse PDF text extraction API for AI agents, served from Cloudflare Workers edge using LiteParse WASM.\n\n## Features\n\n- POST raw PDF bytes\n- Structured JSON text output\n- Born-digital PDFs (no OCR)\n- 10MB file cap\n- Sub-100ms parse time\n- SHA-256-bound payment proofs with replay protection\n- x402 Bazaar discovery metadata\n- Settlement via Coinbase CDP facilitator\n- No API keys, no signup\n\n## Pricing\n\n$0.002 USDC per document on Base.\n\n## License\n\nOpen source. Repository: https://github.com/epicblubber1-alt/x402-parser\n\n## Deployment\n\nCloud-hosted on Cloudflare Workers edge.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/fast-pdf-parser)\n"
+updated_at: "2026-12-07 16:53"

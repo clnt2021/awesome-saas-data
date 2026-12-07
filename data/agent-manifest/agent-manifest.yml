@@ -1,0 +1,11 @@
+name: "Agent Manifest"
+description: "Signs all 10 parts of an agent deployment (system prompt, policy bundle, model identity, tool schemas, RAG corpus, memory baseline, decision trace, A2A delegation chain, build provenance, HITL approvals) into one record, so any later change to any part shows up. Can include a signed hardware report (attestation) from a TPM, AMD SEV-SNP or Intel TDX chip. Four conformance levels, with compliance mappings for the EU AI Act, DORA, GDPR, and HIPAA. 197 conformance tests. Python. Developer preview."
+source_url: "https://github.com/agentrust-io/agent-manifest"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgent Manifest signs all 10 parts of an agent deployment into one record.\n\n## Features\n\n- Signs 10 parts: system prompt, policy bundle, model identity, tool schemas, RAG corpus, memory baseline, decision trace, A2A delegation chain, build provenance, HITL approvals\n- Detects any later change to any part\n- Signed hardware report (attestation) from TPM, AMD SEV-SNP or Intel TDX\n- Four conformance levels\n- Compliance mappings: EU AI Act, DORA, GDPR, HIPAA\n- 197 conformance tests\n- Python\n- Developer preview\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nNot specified\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/agent-manifest)\n"
+updated_at: "2026-12-07 16:53"

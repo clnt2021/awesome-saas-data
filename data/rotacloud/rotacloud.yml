@@ -1,0 +1,12 @@
+name: "RotaCloud"
+description: "RotaCloud is a UK-based cloud employee scheduling software for small to medium businesses, offering shift planning, time off management, and payroll integrations with a simple interface."
+source_url: "https://rotacloud.com/"
+category: "Employee Scheduling"
+tags:
+  - "cloud"
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/rotacloud.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://rotacloud.com/>\n\n## Listed in\n\n- [Awesome Employee Scheduling](https://shift-scheduling.ever.works/item/rotacloud)\n"
+updated_at: "2026-12-07 16:53"

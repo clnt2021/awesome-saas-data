@@ -1,0 +1,11 @@
+name: "KORONA POS"
+description: "KORONA POS is a cloud-based retail point-of-sale system for small and midsize merchants. It includes inventory, reporting, and API integrations with a paid subscription model."
+source_url: "https://www.koronapos.com/"
+category: "POS Systems"
+tags:
+  - "paid"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.koronapos.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.koronapos.com/>\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/korona-pos)\n"
+updated_at: "2026-12-07 16:53"

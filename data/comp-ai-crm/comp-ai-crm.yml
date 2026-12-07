@@ -1,0 +1,12 @@
+name: "Comp AI CRM"
+description: "CRM operated by an AI agent that researches contacts, schedules its own follow-ups and records only sourced facts. Open-source AI-native business CRM, self-hostable via GitHub repository."
+source_url: "https://github.com/trycompai/crm"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nComp AI CRM is an open-source CRM operated by an AI agent. The agent researches contacts, schedules its own follow-ups, and records only sourced facts, reducing manual data entry.\n\n## Features\n\n- AI agent operation\n- Contact research\n- Automated follow-up scheduling\n- Sourced fact recording\n- Self-hostable\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted via GitHub repository: https://github.com/trycompai/crm\n\n## Repository\n\nhttps://github.com/trycompai/crm\n"
+updated_at: "2026-12-07 16:53"

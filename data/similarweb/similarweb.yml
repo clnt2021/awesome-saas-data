@@ -1,0 +1,12 @@
+name: "Similarweb"
+description: "Digital intelligence platform providing website traffic analytics, including AI referral and chatbot traffic sources. Used by marketers to track GEO-driven visits. Freemium with paid plans."
+source_url: "https://www.similarweb.com/"
+category: "GEO Tools"
+tags:
+  - "freemium"
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.similarweb.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.similarweb.com/>\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/similarweb)\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/similarweb-ai-visibility)\n"
+updated_at: "2026-12-07 16:53"

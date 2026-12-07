@@ -1,0 +1,10 @@
+name: "Cloudcraft"
+description: "Design professional architecture diagrams optimized for AWS with intelligent components that show live data. Free plan has unlimited private diagrams for single user."
+source_url: "https://cloudcraft.co"
+category: "RMM"
+tags:
+  - "cloud"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudcraft.co.ico"
+markdown: "## Overview\n\nCloudcraft is an architecture diagramming tool optimized for AWS with live data integration.\n\n## Features\n\n- Professional architecture diagrams\n- AWS optimized with intelligent components\n- Live data integration\n- Free plan: unlimited private diagrams for single user\n\n## Pricing\n\nFree plan available for single user with unlimited private diagrams. Paid plans for teams.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/cloudcraft)\n"
+updated_at: "2026-12-07 16:53"

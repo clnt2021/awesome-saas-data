@@ -1,0 +1,9 @@
+name: "AI Incident Tracker"
+description: "The AI Incident Tracker by MIT tracks AI incidents and provides data for AI safety research and risk analysis."
+source_url: "https://airisk.mit.edu/ai-incident-tracker"
+category: "AI Governance"
+tags:
+  - "database"
+icon_url: "https://icons.duckduckgo.com/ip3/airisk.mit.edu.ico"
+markdown: "## Overview\n\nThe AI Incident Tracker by MIT tracks AI incidents and provides data for AI safety research and risk analysis.\n\n## Features\n\n- AI incident tracking\n- Safety research data\n- Risk analysis support\n\n## Pricing\n\nFree access.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ai-incident-tracker)\n"
+updated_at: "2026-12-07 16:53"

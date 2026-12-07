@@ -1,0 +1,8 @@
+name: "Mem"
+description: "AI-powered knowledge management workspace that automatically tags and connects notes, eliminating manual organization and enabling intelligent search across your second brain."
+source_url: "https://get.mem.ai"
+category: "Remote Team Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/get.mem.ai.ico"
+markdown: "## Overview\n\nMem uses AI to automatically tag and connect notes, allowing users to gather information without spending time organizing it manually. The AI keeps everything connected and organized for easy retrieval.\n\n## Features\n\n- AI-powered automatic tagging of notes\n- Semantic search across all stored content\n- Topic-based browsing through automatic tags\n- Ability to gather bits of information and trust the AI to organize them\n- Integration capabilities with Zapier for workflow automation\n- Email-to-mem conversion with automatic tagging\n- Team summary sharing via Slack\n\n## Pricing\n\nFree and paid tiers available.\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "TrackJS"
+description: "TrackJS is a frontend error monitoring tool focused on JavaScript errors in web applications. It records user, network, and application context around each error. It is a paid SaaS with a free trial."
+source_url: "https://trackjs.com/"
+category: "Error Tracking"
+tags:
+  - "paid"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/trackjs.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://trackjs.com/>\n\n## Listed in\n\n- [Awesome Error Tracking](https://error-tracking.ever.works/item/trackjs)\n"
+updated_at: "2026-12-07 16:53"

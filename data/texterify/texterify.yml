@@ -1,0 +1,10 @@
+name: "Texterify"
+description: "Texterify is a translation management platform. It is free for a single user. It is a freemium, cloud-hosted translation management platform."
+source_url: "https://texterify.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/texterify.com.ico"
+markdown: "## Overview\n\nTexterify is a translation management platform.\n\n## Features\n\n- Free for a single user\n\n## Pricing\n\nFreemium. Free tier for a single user.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/texterify)\n"
+updated_at: "2026-12-07 16:53"

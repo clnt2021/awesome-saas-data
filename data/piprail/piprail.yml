@@ -1,0 +1,10 @@
+name: "PipRail"
+description: "Backendless, no-fee x402 SDK for AI agents across 28 chains in 10 families (every major EVM chain plus Solana, TON, Tron, NEAR, Sui, Aptos, Algorand, Stellar & XRPL). Self-custodial — the payer broadcasts their own transfer and the merchant verifies locally against their own RPC, no facilitator. Take payments (`requirePayment`) or make them (`PipRailClient`), with per-call/lifetime spend budgets and a `planPayment()` affordability + recipient-readiness preflight."
+source_url: "https://github.com/piprail/piprail"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# PipRail\n\n## Overview\nBackendless, no-fee x402 SDK for AI agents.\n\n## Features\n- 28 chains in 10 families (every major EVM chain plus Solana, TON, Tron, NEAR, Sui, Aptos, Algorand, Stellar & XRPL)\n- Self-custodial — payer broadcasts their own transfer\n- Merchant verifies locally against their own RPC, no facilitator\n- `requirePayment()` to take payments\n- `PipRailClient` to make payments\n- Per-call and lifetime spend budgets\n- `planPayment()` affordability + recipient-readiness preflight\n\n## Pricing\nFree (no fees).\n\n## Deployment\nClient-side SDK, no server deployment required.\n\n## Integrations\n- npm package: `@piprail/sdk`\n- GitHub: https://github.com/piprail/piprail\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/piprail)\n"
+updated_at: "2026-12-07 16:53"

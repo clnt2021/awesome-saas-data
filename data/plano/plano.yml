@@ -1,0 +1,11 @@
+name: "Plano"
+description: "An open-source self-hosted LLM gateway for routing and managing LLM traffic across multiple model providers, with observability and cost controls. Community-maintained and deployable on-premises."
+source_url: "https://github.com/plano-ai/plano"
+category: "LLM Gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPlano is an open-source self-hosted LLM gateway for routing and managing LLM traffic across multiple model providers. It offers observability features and cost controls for teams running their own AI infrastructure.\n\n## Features\n\n- Self-hosted LLM gateway\n- Multi-provider model routing\n- Traffic management and load balancing\n- Observability and logging\n- Cost controls\n- On-premises deployment\n\n## Pricing\n\nFree and open-source. Self-hosted; infrastructure costs borne by the operator.\n\n## Deployment\n\nSelf-hosted\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/plano)\n"
+updated_at: "2026-12-07 16:53"

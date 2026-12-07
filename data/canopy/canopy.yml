@@ -1,0 +1,10 @@
+name: "Canopy"
+description: "GraphQL API for Amazon.com product, search, and category data. The free plan includes 100 calls per month."
+source_url: "https://canopyapi.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/canopyapi.com.ico"
+markdown: "## Overview\n\nCanopy is a GraphQL API for Amazon.com product data.\n\n## Features\n\n- GraphQL API for Amazon.com product, search, and category data\n- Free plan: 100 calls per month\n\n## Pricing\n\nFree plan includes 100 calls per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/canopy)\n"
+updated_at: "2026-12-07 16:53"

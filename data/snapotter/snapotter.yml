@@ -1,0 +1,11 @@
+name: "SnapOtter"
+description: "Suite of 200+ web tools for converting and editing images, videos, audio and PDFs, including a layer-based image editor, OCR, transcription, background removal and batch processing pipelines. Licensed under AGPL-3.0."
+source_url: "https://github.com/SnapOtter/SnapOtter"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "pdf"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSnapOtter is a suite of 200+ web tools for converting and editing images, videos, audio and PDFs, including a layer-based image editor, OCR, transcription, background removal and batch processing pipelines.\n\n## Features\n\n- 200+ web tools\n- Image conversion and editing\n- Video conversion\n- Audio conversion\n- PDF conversion and editing\n- Layer-based image editor\n- OCR\n- Transcription\n- Background removal\n- Batch processing pipelines\n\n## Deployment\n\nSelf-hosted via Docker\n\n## License\n\nAGPL-3.0\n\n## Repository\n\nhttps://github.com/SnapOtter/SnapOtter\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/snapotter)\n"
+updated_at: "2026-12-07 16:53"

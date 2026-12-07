@@ -1,0 +1,12 @@
+name: "Routeweiler"
+description: "Python micropayment client for autonomous agents that auto-handles HTTP 402 across x402, L402, MPP-Tempo, and Stripe SPT. Enforces policy & budget, and produces payment traces for auditing."
+source_url: "https://github.com/nikoSchoinas/routeweiler-python-sdk"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "micropayments"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Routeweiler\n\n## Overview\nPython micropayment client for autonomous agents.\n\n## Features\n- Auto-handles HTTP 402 across x402, L402, MPP-Tempo, and Stripe SPT\n- Enforces policy & budget\n- Produces payment traces for auditing\n\n## Pricing\nFree and open source.\n\n## Deployment\nClient-side Python SDK.\n\n## Integrations\n- PyPI: https://pypi.org/project/routeweiler/\n- GitHub: https://github.com/nikoSchoinas/routeweiler-python-sdk\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/routeweiler)\n"
+updated_at: "2026-12-07 16:53"

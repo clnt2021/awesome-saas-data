@@ -1,0 +1,9 @@
+name: "OntarioNet.ca CN Test"
+description: "OntarioNet.ca CN Test checks if a website is blocked in China by the Great Firewall. It identifies DNS pollution by comparing DNS results and ASN information detected by servers in China versus servers in the United States. It is a free, web-based testing tool."
+source_url: "https://ontarionet.ca"
+category: "AI Testing Tools"
+tags:
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/ontarionet.ca.ico"
+markdown: "## Overview\n\nOntarioNet.ca CN Test checks if a website is blocked in China.\n\n## Features\n\n- Great Firewall blocking check\n- DNS pollution detection\n- Compares DNS results from China vs US servers\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/ontarionetca-cn-test)\n"
+updated_at: "2026-12-07 16:53"

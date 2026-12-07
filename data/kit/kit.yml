@@ -1,0 +1,11 @@
+name: "Kit"
+description: "Creator-focused email marketing and automation platform, formerly ConvertKit. Helps creators grow audiences and sell digital products. Offers free and paid plans."
+source_url: "https://kit.com/"
+category: "Email Marketing"
+tags:
+  - "freemium"
+  - "api"
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/kit.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://kit.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Email Marketing](https://email-marketing.ever.works/item/kit)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "GivingDNA"
+description: "GivingDNA is a wealth screening tool that nonprofits can use to gain deeper insights about their donors. The platform includes analytics, data visualization, and a powerful wealth screening tool."
+source_url: "https://givingdna.com/"
+category: "Nonprofit Software"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/givingdna.com.ico"
+markdown: "## Overview\n\nGivingDNA is a wealth screening tool that nonprofits can use to gain deeper insights about their donors.\n\n## Features\n\n- Wealth screening\n- Moves management\n- Portfolio optimization\n- Reporting\n- Analytics\n- Data visualization\n\n## Pricing\n\nGivingDNA's pricing is based on the number of records you have, but the price isn't listed publicly online.\n\n## Integrations\n\n- Salesforce\n- Blackbaud NXT\n- Virtuous\n\n## Deployment\n\nCloud-based SaaS platform.\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/givingdna)\n"
+updated_at: "2026-12-07 16:53"

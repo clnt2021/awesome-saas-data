@@ -1,0 +1,10 @@
+name: "Cube"
+description: "Cube helps data engineers and application developers access data from modern data stores, organize it into consistent definitions, and deliver it to every application. The fastest way to use Cube is with Cube Cloud, which has a free tier limited to 1,000 queries per day."
+source_url: "https://cube.dev/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/cube.dev.ico"
+markdown: "## Overview\n\nCube helps data engineers and application developers access data from modern data stores.\n\n## Features\n\n- Access data from modern data stores\n- Organize data into consistent definitions\n- Deliver data to every application\n- Cube Cloud free tier: 1,000 queries per day\n\n## Pricing\n\nCube Cloud free tier limited to 1,000 queries per day.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/cube)\n"
+updated_at: "2026-12-07 16:53"

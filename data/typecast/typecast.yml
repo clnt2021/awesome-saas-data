@@ -1,0 +1,10 @@
+name: "Typecast"
+description: "Typecast is an AI voice generator platform by Neosapience, first released in 2019 with the latest version from September 2025. It is a proprietary platform for AI voice generation and dubbing applications."
+source_url: "https://typecast.ai/"
+category: "Text-to-Speech"
+tags:
+  - "proprietary"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/typecast.ai.ico"
+markdown: "## Overview\n\nTypecast is an AI voice generator platform developed by Neosapience.\n\n## Technical Details\n\n- **First public release date**: 2019\n- **Latest stable version**: 2025, September\n- **License**: Proprietary\n\n## Category\n\nDubbing & Voiceover Apps - AI voice generation platform for content creation and dubbing\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/typecast)\n"
+updated_at: "2026-12-07 16:53"

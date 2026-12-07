@@ -1,0 +1,11 @@
+name: "Serper"
+description: "Serper is a low-cost Google search API returning SERP results in JSON. It targets developers and LLM agents needing search snippets, links, and related data. Offers a free tier and paid usage plans."
+source_url: "https://serper.dev/"
+category: "AI Search APIs"
+tags:
+  - "api"
+  - "freemium"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/serper.dev.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://serper.dev/>\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/serper)\n"
+updated_at: "2026-12-07 16:53"

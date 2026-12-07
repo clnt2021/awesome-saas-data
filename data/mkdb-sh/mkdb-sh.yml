@@ -1,0 +1,10 @@
+name: "mkdb.sh"
+description: "mkdb.sh provides free-tier PostgreSQL as a Service with 10 × 20 MB storage. It includes no backups, no pause policy, and supports registration via GitHub. Available in US, Europe, and Asia regions."
+source_url: "https://mkdb.sh"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/mkdb.sh.ico"
+markdown: "## Overview\n\nmkdb.sh offers a free-tier PostgreSQL database service suitable for hobby projects and experiments.\n\n## Core Specifications\n\n| Specification | Value |\n|---|---|\n| Storage | 10 × 20 MB |\n| CPU | N/A |\n| RAM | N/A |\n| Backups | Not included |\n\n## Limits\n\n| Limit | Value |\n|---|---|\n| Network | Not specified |\n| Other Limits | Not specified |\n| Pause Policy | No pause |\n\n## Registration\n\n- GitHub\n\n## Locations\n\nUS, Europe, Asia\n\n## Pricing Model\n\nFree tier available with no credit card required.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/mkdbsh)\n"
+updated_at: "2026-12-07 16:53"

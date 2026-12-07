@@ -1,0 +1,10 @@
+name: "filess.io"
+description: "filess.io is a free platform where you can create two databases with up to 10 MB per database for supported DBMS including MySQL, MariaDB, MongoDB, and PostgreSQL."
+source_url: "https://filess.io"
+category: "Internal Tools"
+tags:
+  - "free"
+  - "database"
+icon_url: "https://icons.duckduckgo.com/ip3/filess.io.ico"
+markdown: "## Overview\n\nfiless.io is a platform that lets you create two databases with up to 10 MB per database for free.\n\n## Supported DBMS\n\n- MySQL\n- MariaDB\n- MongoDB\n- PostgreSQL\n\n## Pricing\n\nFree: two databases with up to 10 MB per database.\n\n## Deployment\n\nCloud-hosted.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/filess-io)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/filessio)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "云雾 API (YUNWU)"
+description: "A China/Asia AI API relay station offering mixed-type relay services with Alipay and WeChat payment. Marketed on speed and stability, widely cited as a top-tier relay station in the region. Active status verified as of 2026-05-26."
+source_url: "https://yunwu.ai"
+category: "LLM Gateways"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/yunwu.ai.ico"
+markdown: "## Overview\n\n云雾 API (YUNWU) is a mixed-type AI API relay station serving the China/Asia region. It forwards requests to official LLM APIs including OpenAI, Anthropic, and Google Gemini, providing local payment options via Alipay and WeChat.\n\n## Features\n\n- Mixed-type relay station supporting multiple model providers\n- Alipay and WeChat payment support\n- Marketed on speed and stability\n- Full OpenAI API compatibility\n\n## Pricing\n\nPaid service with local payment methods (Alipay/WeChat). Prices change frequently; verify on-site.\n\n## Deployment\n\nCloud-hosted relay service. Users point their `base_url` at the relay endpoint.\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/yunwu-api)\n"
+updated_at: "2026-12-07 16:53"

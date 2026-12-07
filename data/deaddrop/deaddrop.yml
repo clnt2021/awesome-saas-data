@@ -1,0 +1,13 @@
+name: "DeadDrop"
+description: "One-time secret relay for humans and AI agents built on x402. Users POST a secret ($0.01 USDC on Base via x402) and receive a link that self-destructs after one read. Client-side AES-GCM encryption is used; the server stores only ciphertext and requires no accounts. Reading is free. Includes an MCP server for agent integration."
+source_url: "https://deaddrop.jerrywrongalot.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/deaddrop.jerrywrongalot.workers.dev.ico"
+markdown: "## Overview\n\nDeadDrop is a one-time secret relay for humans and AI agents built on the x402 payment protocol. It enables paid, ephemeral secret sharing with client-side encryption.\n\n## Features\n\n- One-time secret sharing: POST a secret, get a self-destructing link\n- Payment: $0.01 USDC on Base via x402\n- Client-side AES-GCM encryption; server stores only ciphertext\n- No accounts required\n- Reading is free\n- MCP Server available for AI agent integration\n\n## Pricing\n\n- Secret submission: $0.01 USDC on Base via x402\n- Reading: Free\n\n## Deployment\n\nSelf-hosted via MCP server repository.\n\n## Integrations\n\n- MCP Server: https://github.com/jerrywrongalot-byte/deaddrop-mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/deaddrop)\n"
+updated_at: "2026-12-07 16:53"

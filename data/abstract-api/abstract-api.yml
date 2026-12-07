@@ -1,0 +1,10 @@
+name: "Abstract API"
+description: "API suite for various use cases, including IP geolocation, phone number validation, or email validation."
+source_url: "https://www.abstractapi.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.abstractapi.com.ico"
+markdown: "## Overview\n\nAbstract API is an API suite for various use cases.\n\n## Features\n\n- IP geolocation API\n- Phone number validation API\n- Email validation API\n- Various other API services\n\n## Pricing\n\nFree tier available.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/abstract-api)\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/abstract-api)\n"
+updated_at: "2026-12-07 16:53"

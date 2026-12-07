@@ -1,0 +1,11 @@
+name: "Salesforce Sales Cloud"
+description: "Enterprise CRM platform with extensive extensibility through add-ons and custom-built extensions, featuring Einstein AI for lead scoring, forecasting, activity capture, and Agentforce AI agent builder. Pricing starts from $25/user/month."
+source_url: "https://www.salesforce.com/products/sales-cloud/overview/"
+category: "CRM"
+tags:
+  - "enterprise"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.salesforce.com.ico"
+markdown: "# Salesforce Sales Cloud\n\n## Overview\nSalesforce Sales Cloud is an enterprise CRM platform known for its extensibility through add-ons and custom-built extensions. It holds a massive share of the CRM market and is used by hundreds of thousands of companies to run sales operations.\n\n## Key Features\n- **Einstein AI**: lead and opportunity scoring, forecasting, activity capture, email generation, call transcription and analysis, deal insights, and pipeline monitoring\n- **Einstein Copilot**: AI side tab offering chat experience with suggestions, action plans, and task automation; fully configurable with prompt, skills, and model builder\n- **Einstein Trust Layer**: privacy, security, trust, and observability features\n- **Agentforce**: AI agent builder grounded on your data, capable of taking action across internal and external systems\n- **MCP server**: integrates the Salesforce platform with AI chatbots\n- **Data Cloud**: digital infrastructure to host sales data alongside other business data\n- **Tableau integration**: generate detailed reports from CRM data\n- **Starter Suite**: basic CRM features with email templates and nurture sequences\n- **Marketing and customer service features**: track signals as leads interact with pages and sales reps\n- **Data field labels**: guide newer sales reps through deals (e.g., discount approval workflows)\n\n## Pricing\nFrom $25/user/month.\n\n## Deployment\nCloud (SaaS), with mobile apps for iOS and Android.\n\n## Integrations\n- Zapier integration for workflow automation\n- AI assistant access to CRM data\n- Tableau for reporting\n- Agentforce for AI workflow automation\n"
+updated_at: "2026-12-07 16:53"

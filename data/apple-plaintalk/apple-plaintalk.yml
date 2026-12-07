@@ -1,0 +1,9 @@
+name: "Apple PlainTalk"
+description: "Apple PlainTalk is a speech synthesis system bundled with Mac OS X, first released in 1984. It provides text-to-speech capabilities for Macintosh systems with support for English (United States) and 15+ voices. Latest stable version released in 2018."
+source_url: "https://www.apple.com/"
+category: "Text-to-Speech"
+tags:
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.apple.com.ico"
+markdown: "## Overview\n\nApple PlainTalk is Apple's speech synthesis technology, first introduced in 1984 and bundled with Mac OS X.\n\n## Technical Details\n\n- **Latest stable version**: 2018\n- **License**: Bundled with Mac OS X (Proprietary)\n- **Available languages**: English (United States), ...\n- **Available voices**: 15+\n- **Operating system(s)**: Macintosh\n- **Programming language**: Not specified\n\n## Features\n\n- System-level speech synthesis for macOS\n- Bundled with the operating system at no additional cost\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/apple-plaintalk)\n"
+updated_at: "2026-12-07 16:53"

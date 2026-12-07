@@ -1,0 +1,12 @@
+name: "Appwrite"
+description: "Self-hosted backend server offering databases, authentication, storage, functions, and messaging via REST APIs. Provides SDKs for web, mobile, and Flutter with focus on developer experience and data ownership."
+source_url: "https://appwrite.io/"
+category: "Backend-as-a-Service"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/appwrite.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://appwrite.io/>\n- Repository: <https://github.com/appwrite/appwrite>\n\nLicense: BSD-3-Clause.\n\n## Listed in\n\n- [Awesome Backend-as-a-Service](https://baas.ever.works/item/appwrite)\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/appwrite)\n"
+updated_at: "2026-12-07 16:53"

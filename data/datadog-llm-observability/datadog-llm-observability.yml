@@ -1,0 +1,9 @@
+name: "Datadog LLM Observability"
+description: "Enterprise monitoring with trace clustering, cost attribution, and quality scoring."
+source_url: "https://www.datadoghq.com/product/llm-observability/"
+category: "AI Governance"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/www.datadoghq.com.ico"
+markdown: "## Overview\n\nDatadog LLM Observability is an enterprise monitoring solution that provides trace clustering, cost attribution, and quality scoring for LLM applications.\n\n## Features\n\n- Enterprise monitoring\n- Trace clustering\n- Cost attribution\n- Quality scoring\n\n## Pricing\n\nCommercial. Website: https://www.datadoghq.com/product/llm-observability/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/datadog-llm-observability)\n"
+updated_at: "2026-12-07 16:53"

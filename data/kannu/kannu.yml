@@ -1,0 +1,10 @@
+name: "Kannu"
+description: "Kannu is a cloud-based learning management system and course platform created by Kadenze, Inc. It is designed for institutions and educators to create and deliver online courses with media-rich content. It is a commercial/paid product."
+source_url: "https://www.kadenze.com/"
+category: "LMS"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.kadenze.com.ico"
+markdown: "## Overview\n\nKannu is a cloud-based learning management system (LMS) developed by Kadenze, Inc. It enables institutions and educators to create and deliver online courses with a focus on media-rich and creative education.\n\n## Features\n\n- Course creation and management\n- Media-rich content support (video, audio, images)\n- Student enrollment and management\n- Assignment and grading tools\n- Discussion forums\n- Mobile-responsive interface\n- Analytics and insights\n- Cloud-hosted deployment\n- Branding and customization options\n\n## Pricing\n\nCommercial/paid product. Pricing varies by institution and usage. Contact vendor for pricing details.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/kannu)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Drama-3-Japanese-speech-cpp-gguf"
+description: "Drama-3-Japanese-speech-cpp-gguf is an open-source text-to-speech model by StudioYebisu-ship-it, hosted on Hugging Face. It is a 36B parameter GGUF-quantized Japanese speech synthesis model."
+source_url: "https://huggingface.co/StudioYebisu-ship-it/Drama-3-Japanese-speech-cpp-gguf"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "model-weights"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nDrama-3-Japanese-speech-cpp-gguf is an open-source text-to-speech model developed by StudioYebisu-ship-it and hosted on Hugging Face.\n\n## Details\n\n- Task: Text-to-Speech\n- Parameters: 36B\n- Format: GGUF\n- Platform: Hugging Face Hub\n- Updated: 2 days ago\n- Downloads: 35.9k\n- Likes: 93\n\n## License\n\nLicense information is available on the Hugging Face model page.\n\n## Repository\n\nhttps://huggingface.co/StudioYebisu-ship-it/Drama-3-Japanese-speech-cpp-gguf\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/drama-3-japanese-speech-cpp-gguf)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "ngrok"
+description: "Expose locally running servers over a tunnel to a public URL. Widely used for webhook development, testing, and sharing local development environments."
+source_url: "https://ngrok.com"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/ngrok.com.ico"
+markdown: "## Overview\n\nngrok is a service that exposes locally running servers over a tunnel to a public URL, commonly used for webhook development, testing APIs, and sharing local development environments.\n\n## Features\n\n- Expose localhost servers over public tunnel\n- Public URL for local development\n- Webhook testing and debugging\n- API development and testing\n\n## Pricing\n\nFree tier available. Paid plans for custom domains, more concurrent connections, and advanced features.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/ngrok)\n- [Awesome Webhooks](https://webhooks.ever.works/item/ngrok)\n"
+updated_at: "2026-12-07 16:53"

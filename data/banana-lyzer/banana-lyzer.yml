@@ -1,0 +1,11 @@
+name: "Banana-lyzer"
+description: "A Python benchmark tool, part of the LLM Evaluations and Benchmarks section."
+source_url: "https://github.com/reworkd/bananalyzer"
+category: "AI Governance"
+tags:
+  - "python"
+  - "benchmark"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBanana-lyzer is a Python benchmark tool. Part of the LLM Evaluations and Benchmarks section.\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/reworkd/bananalyzer\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/banana-lyzer)\n"
+updated_at: "2026-12-07 16:53"

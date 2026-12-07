@@ -1,0 +1,10 @@
+name: "x402-receipts"
+description: "Signed proof-of-delivery receipts for x402 sellers: verify settlement on-chain, merkle-batch and anchor receipt roots via EAS on Base, plus a notify layer that renders every sale as a human-readable alert (email HTML / Slack / Discord / Telegram / webhook). Zero deps beyond viem, 178 tests, Apache-2.0, running in production."
+source_url: "https://github.com/StelarDigital/x402-receipts"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# x402-receipts\n\n## Overview\nSigned proof-of-delivery receipts for x402 sellers.\n\n## Features\n- Verify settlement on-chain\n- Merkle-batch receipt roots\n- Anchor receipt roots via EAS on Base\n- Notify layer for human-readable alerts\n- Alert channels: email HTML, Slack, Discord, Telegram, webhook\n- Zero deps beyond viem\n- 178 tests\n- Apache-2.0 license\n- Running in production\n\n## Pricing\nFree and open source (Apache-2.0).\n\n## Deployment\nServer-side library.\n\n## Integrations\n- GitHub: https://github.com/StelarDigital/x402-receipts\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-receipts)\n"
+updated_at: "2026-12-07 16:53"

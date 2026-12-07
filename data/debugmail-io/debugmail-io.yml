@@ -1,0 +1,10 @@
+name: "debugmail.io"
+description: "debugmail.io is an easy-to-use testing mail server for developers to test email functionality during development."
+source_url: "https://debugmail.io/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "testing"
+icon_url: "https://icons.duckduckgo.com/ip3/debugmail.io.ico"
+markdown: "## Overview\n\ndebugmail.io is a testing mail server for developers.\n\n## Key Features\n\n- Easy-to-use testing mail server\n- For developers testing email functionality\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/debugmail-io)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Microsoft Dynamics 365 Field Service"
+description: "Cloud-based field service management for enterprises. Includes work order management, resource scheduling, and IoT integration. Licensed per user per month."
+source_url: "https://dynamics.microsoft.com/field-service"
+category: "Field Service"
+tags:
+  - "enterprise"
+  - "paid"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/dynamics.microsoft.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://dynamics.microsoft.com/field-service>\n\n## Listed in\n\n- [Awesome Field Service](https://field-service.ever.works/item/microsoft-dynamics-365-field-service)\n"
+updated_at: "2026-12-07 16:53"

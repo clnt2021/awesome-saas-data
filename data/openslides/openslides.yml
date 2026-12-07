@@ -1,0 +1,11 @@
+name: "OpenSlides"
+description: "OpenSlides is a presentation and assembly system for managing and projecting agenda, motions, and elections of an assembly. It supports conference management and booking and scheduling workflows, released under the MIT license with Docker support."
+source_url: "https://www.openslides.com/"
+category: "Appointment Scheduling"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/www.openslides.com.ico"
+markdown: "# OpenSlides\n\n## Overview\n\nOpenSlides is an open-source presentation and assembly system designed for managing and projecting agenda items, motions, and elections during assemblies and conferences.\n\n## Features\n\n- Agenda management\n- Motion and election management\n- Projection system for assemblies\n- Conference management support\n- Booking and scheduling capabilities\n\n## Technology\n\n- Container: Docker\n- License: MIT\n- Repository: https://github.com/OpenSlides/OpenSlides\n\n## Deployment\n\nSelf-hosted\n\n## Pricing\n\nFree and open-source under MIT license.\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/openslides)\n"
+updated_at: "2026-12-07 16:53"

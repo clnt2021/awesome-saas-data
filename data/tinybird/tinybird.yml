@@ -1,0 +1,9 @@
+name: "Tinybird"
+description: "Tinybird is a serverless managed ClickHouse with connection-less data ingest over HTTP, allowing users to publish SQL queries as managed HTTP APIs. The free tier has no time limit, with 10GB storage and 1,000 API requests per day."
+source_url: "https://tinybird.co"
+category: "Managed Databases"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/tinybird.co.ico"
+markdown: "## Overview\n\nTinybird is a serverless managed ClickHouse database service.\n\n## Features\n\n- Serverless managed ClickHouse\n- Connection-less data ingest over HTTP\n- Publish SQL queries as managed HTTP APIs\n- No time limit on free tier\n\n## Pricing\n\nFree tier has no time limit, with 10GB storage and 1,000 API requests per day.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/tinybird)\n"
+updated_at: "2026-12-07 16:53"

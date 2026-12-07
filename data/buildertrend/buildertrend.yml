@@ -1,0 +1,11 @@
+name: "Buildertrend"
+description: "Buildertrend is a cloud-based construction management system for home builders and remodelers. It offers scheduling, customer management, invoicing, and selection tools. Access is via paid monthly subscription."
+source_url: "https://www.buildertrend.com/"
+category: "Construction Software"
+tags:
+  - "paid"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.buildertrend.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.buildertrend.com/>\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/buildertrend)\n"
+updated_at: "2026-12-07 16:53"

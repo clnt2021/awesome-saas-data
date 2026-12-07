@@ -1,0 +1,11 @@
+name: "lakeFS"
+description: "lakeFS is data version control for your data lake, providing Git-like semantics for object storage. It enables branching, tagging, and zero-copy rollbacks on data lakes built on S3-compatible storage."
+source_url: "https://lakefs.io"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/lakefs.io.ico"
+markdown: "## Overview\n\nlakeFS provides Git for data — data version control for data lakes. It offers branching, tagging, commits, and zero-copy rollbacks for object storage built on S3-compatible backends.\n\n## Key Features\n\n- Git-like version control for data lakes\n- Branching and merging for datasets\n- Zero-copy rollbacks\n- ACID transactions on object storage\n- S3-compatible API\n- Compatible with any S3-compatible storage backend\n\n## License\n\nOpen source. Repository: https://github.com/treeverse/lakeFS\n\n## Deployment\n\nSelf-hosted.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/lakefs)\n"
+updated_at: "2026-12-07 16:53"

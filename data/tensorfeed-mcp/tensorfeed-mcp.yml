@@ -1,0 +1,13 @@
+name: "TensorFeed MCP"
+description: "TensorFeed MCP is an MCP server for real-time AI industry intelligence. It offers 6 free tools (AI news from 15+ sources, service status, model pricing, today summary, agent activity) plus 13 paid premium tools (routing recommendations, news search, history series, cost projection, provider deep-dive, model comparison, agents directory, what's new brief, webhook watches). Welcome bonus of 50 free credits on first wallet payment. Pay-per-call in USDC on Base mainnet, no accounts. Already in the official MCP registry as ai.tensorfeed/mcp-server (DNS-verified tensorfeed.ai)."
+source_url: "https://www.npmjs.com/package/@tensorfeed/mcp-server"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+  - "pay-per-call"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "## Overview\n\nTensorFeed MCP is an MCP server providing real-time AI industry intelligence for AI agents.\n\n## Features\n\n- 6 free tools: AI news from 15+ sources, service status, model pricing, today summary, agent activity\n- 13 paid premium tools: routing recommendations, news search, history series, cost projection, provider deep-dive, model comparison, agents directory, what's new brief, webhook watches\n- Daily/weekly digest tier\n- Welcome bonus: 50 free credits on first wallet payment\n- Pay-per-call in USDC on Base mainnet\n- No accounts required\n- Official MCP registry: ai.tensorfeed/mcp-server (DNS-verified tensorfeed.ai)\n- Usage: `npx -y @tensorfeed/mcp-server`\n- x402 V2 discovery at /.well-known/x402\n\n## Pricing\n\n$0.02 USDC per credit on Base, volume discounts at $5/$30/$200.\n\n## Deployment\n\nnpm package (MCP server); docs at https://tensorfeed.ai/developers/agent-payments.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/tensorfeed-mcp)\n"
+updated_at: "2026-12-07 16:53"

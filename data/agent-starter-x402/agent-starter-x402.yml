@@ -1,0 +1,11 @@
+name: "agent-starter-x402"
+description: "Minimal starter kit for building an x402-paying crypto-monitoring agent in approximately 10 minutes. Features a free preview tier with pay-per-call settlement on Base."
+source_url: "https://github.com/Nikoble1926/agent-starter-x402"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nagent-starter-x402 is an open-source starter repository for quickly building AI agents that make x402 payments. It is designed to get a crypto-monitoring agent up and running in about 10 minutes.\n\n## Features\n\n- Minimal starter template for x402-paying agents\n- Crypto-monitoring agent example\n- Free preview tier available\n- Pay-per-call settlement on Base\n- x402 payment integration\n\n## Pricing\n\nFree and open-source; pay-per-call usage costs apply when deployed.\n\n## License\n\nOpen source (license not specified in source).\n\n## Deployment\n\nSelf-hosted or cloud-deployable starter project.\n\n## Integrations\n\n- x402 payment protocol\n- Base network for settlement\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agent-starter-x402)\n"
+updated_at: "2026-12-07 16:53"

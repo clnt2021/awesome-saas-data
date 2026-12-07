@@ -1,0 +1,10 @@
+name: "UpCloud"
+description: "Cloud infrastructure provider known for MaxIOPS storage and fast deployment. Offers VPS, dedicated servers, and managed databases. Paid plans with API and CLI support."
+source_url: "https://upcloud.com/"
+category: "VPS Hosting"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/upcloud.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://upcloud.com/>\n\n## Listed in\n\n- [Awesome VPS Hosting](https://vps-hosting.ever.works/item/upcloud)\n"
+updated_at: "2026-12-07 16:53"

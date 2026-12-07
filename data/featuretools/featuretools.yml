@@ -1,0 +1,10 @@
+name: "Featuretools"
+description: "A Python library for automated feature engineering, enabling the creation of features from relational and temporal data for machine learning pipelines."
+source_url: "https://www.featuretools.com"
+category: "AI Governance"
+tags:
+  - "python"
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/www.featuretools.com.ico"
+markdown: "## Overview\n\nFeaturetools is a Python library for automated feature engineering from relational and temporal data.\n\n## Features\n\n- Automated feature engineering\n- Relational data support\n- Temporal data support\n- Machine learning pipeline integration\n\n## Pricing\n\nCommercial product with pricing available on the official website.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/featuretools-feature-engineering)\n"
+updated_at: "2026-12-07 16:53"

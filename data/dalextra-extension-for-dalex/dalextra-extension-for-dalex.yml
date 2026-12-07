@@ -1,0 +1,11 @@
+name: "DALEXtra: extension for DALEX"
+description: "A Python and R extension for DALEX, part of the Interpretability/Explicability subsection in the Responsible AI tools directory."
+source_url: "https://modeloriented.github.io/DALEXtra"
+category: "AI Governance"
+tags:
+  - "python"
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/modeloriented.github.io.ico"
+markdown: "## Overview\n\nDALEXtra: extension for DALEX is a Python and R package. Part of the Interpretability/Explicability subsection.\n\n## Languages\n\nPython, R\n\n## Category\n\nInterpretability/Explicability\n\n## Website\n\nhttps://modeloriented.github.io/DALEXtra\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/dalextra-extension-for-dalex)\n"
+updated_at: "2026-12-07 16:53"

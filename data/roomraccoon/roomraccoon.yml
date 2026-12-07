@@ -1,0 +1,9 @@
+name: "RoomRaccoon"
+description: "RoomRaccoon is an all-in-one hotel management system for small independent hotels. It combines property management, channel manager, and booking engine with payment processing."
+source_url: "https://www.roomraccoon.com/"
+category: "Hotel Software"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.roomraccoon.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.roomraccoon.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Hotel Software](https://hotel-software.ever.works/item/roomraccoon)\n"
+updated_at: "2026-12-07 16:53"

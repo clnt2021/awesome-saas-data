@@ -1,0 +1,11 @@
+name: "PortsideLabs Places API"
+description: "A Google Places API v1 proxy with x402 pay-per-request access. It exposes place detail lookup and full-text search via USDC micropayments on Base mainnet and Solana mainnet. Priced at $0.001 USDC per call."
+source_url: "https://portsidelabs-x402-places-536698811508.us-west1.run.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/portsidelabs-x402-places-536698811508.us-west1.run.app.ico"
+markdown: "## Overview\n\nPortsideLabs Places API is a Google Places API v1 proxy that provides place detail lookup and full-text search via x402 pay-per-request access.\n\n## Pricing\n\n- $0.001 USDC per call\n\n## Features\n\n- Place detail lookup\n- Full-text search\n- Google Places API v1 proxy\n\n## Integrations\n\n- USDC on Base mainnet and Solana mainnet for micropayments\n- x402 payment enforcement\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/portsidelabs-places-api)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "ClassroomIO"
+description: "ClassroomIO is an Intelligent Customer Training Platform that helps SaaS companies use education to grow their business. It is an open source project built with TypeScript, designed for customer training and education use cases."
+source_url: "https://classroom.io/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/classroom.io.ico"
+markdown: "## Overview\n\nClassroomIO is an Intelligent Customer Training Platform that helps SaaS companies use education to grow their business.\n\n## Deployment\n\nSelf-hosted open source solution.\n\n## Technology\n\nBuilt with TypeScript.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/classroomio)\n"
+updated_at: "2026-12-07 16:53"

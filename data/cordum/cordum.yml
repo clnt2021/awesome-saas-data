@@ -1,0 +1,10 @@
+name: "Cordum"
+description: "Agent control plane providing governance, lifecycle management, and policy enforcement for autonomous agents."
+source_url: "https://github.com/cordum-io/cordum"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCordum is an agent control plane for governance, lifecycle management, and policy enforcement.\n\n## Features\n\n- Governance for autonomous agents\n- Lifecycle management\n- Policy enforcement\n- Control plane\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nNot specified\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/cordum)\n"
+updated_at: "2026-12-07 16:53"

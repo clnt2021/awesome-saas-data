@@ -1,0 +1,13 @@
+name: "Vikunja"
+description: "An open-source to-do list and task manager with self-hosting options. It supports lists, tasks, reminders, and sharing. Available as a hosted service or self-hosted Docker deployment."
+source_url: "https://vikunja.io/"
+category: "To-Do Apps"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+  - "docker"
+icon_url: "https://icons.duckduckgo.com/ip3/vikunja.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://vikunja.io/>\n- Repository: <https://github.com/vikunja/api>\n\nLicense: AGPL-3.0.\n\n## Listed in\n\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/vikunja)\n"
+updated_at: "2026-12-07 16:53"

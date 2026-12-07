@@ -1,0 +1,10 @@
+name: "Text Request"
+description: "Text Request is a fully-featured SMS Marketing Software designed to serve enterprises and SMEs. It provides end-to-end solutions for web apps, including contact management, mobile coupons, mass texting, mobile keywords, and polls/voting. The platform is a paid cloud-based service with monthly subscription tiers."
+source_url: "https://www.textrequest.com"
+category: "SMS APIs"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.textrequest.com.ico"
+markdown: "## Overview\n\nText Request is a fully-featured SMS Marketing Software designed to serve enterprises and SMEs. It provides end-to-end solutions designed for web apps. This online bulk SMS system offers contact management, mobile coupons, mass texting, mobile keywords, and polls/voting in one place.\n\n## Features\n\n- API Integration\n- Group Messaging\n- Message Templates\n- Contact Management\n- Opt Out Management\n- Drip Campaigns\n- Delivery Receipts\n- Longcodes\n\n## Pricing\n\nPaid cloud-based service with monthly subscription tiers:\n- Starter: $49/month\n- Basic: $99/month\n- Corporate: $199/month\n- Enterprise: $450/month\n\n## Target Segments\n\n- StartUps\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/text-request)\n"
+updated_at: "2026-12-07 16:53"

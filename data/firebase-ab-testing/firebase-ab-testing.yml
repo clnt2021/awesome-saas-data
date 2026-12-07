@@ -1,0 +1,11 @@
+name: "Firebase AB Testing"
+description: "Firebase A/B Testing is part of Google's Firebase platform, enabling app developers to run experiments on Android, iOS, and web apps. Integrates with Firebase Remote Config and Google Analytics for Firebase to test UI, features, and engagement changes."
+source_url: "https://firebase.google.com/docs/ab-testing"
+category: "A/B Testing"
+tags:
+  - "free"
+  - "mobile"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/firebase.google.com.ico"
+markdown: "## Overview\n\nFirebase A/B Testing is a free experimentation service within Google's Firebase mobile and web application development platform.\n\n## Features\n\n- A/B testing for Android, iOS, and web apps\n- Integration with Firebase Remote Config\n- Integration with Google Analytics for Firebase\n- Experiment goal and variant configuration\n- Statistical significance reporting\n- Experiment scheduling\n\n## Pricing\n\nFree as part of the Firebase Spark (no-cost) plan.\n\n## Listed in\n\n- [Awesome A/B Testing](https://ab-testing.ever.works/item/firebase-ab-testing)\n"
+updated_at: "2026-12-07 16:53"

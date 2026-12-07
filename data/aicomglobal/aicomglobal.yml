@@ -1,0 +1,12 @@
+name: "aicomglobal"
+description: "Tri-protocol (MCP + A2A + x402) trust + clearing layer for AI agents on Base mainnet. Offers aicom_verdict ($0.05 USDC) for wallet-free, plain-HTTP-verifiable, Ed25519-signed trust verdicts; aicom_x402_route ($0.002) sub-cent x402 router; and aicom_clear signed clearing oracle for agent escrow. Discovery plus 78 deterministic agent tools free."
+source_url: "https://aicomglobal.com"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/aicomglobal.com.ico"
+markdown: "## Overview\n\naicomglobal is a tri-protocol (MCP + A2A + x402) trust and clearing layer for AI agents on Base mainnet.\n\n## Features\n\n- aicom_verdict ($0.05 USDC): wallet-free, plain-HTTP-verifiable, Ed25519-signed, independently-recomputable trust + reliability verdict\n- ERC-8004 responseHash/feedbackHash shape; verify offline at /.well-known/aicom-pubkey\n- aicom_x402_route ($0.002): sub-cent x402 router, best live service for a need\n- aicom_clear: signed clearing oracle for agent escrow\n- Discovery + 78 deterministic agent tools free\n- x402 manifest and agent-card available\n\n## Pricing\n\n- $0.05 per aicom_verdict\n- $0.002 per aicom_x402_route\n- Discovery and 78 deterministic agent tools: Free\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/aicomglobal)\n"
+updated_at: "2026-12-07 16:53"

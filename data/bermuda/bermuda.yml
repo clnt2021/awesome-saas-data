@@ -1,0 +1,12 @@
+name: "Bermuda"
+description: "ZK-private HTTP payments for x402. Adds sender privacy via Noir zero-knowledge proofs on Base, so AI agents and API consumers can pay without exposing wallet balances or transaction history."
+source_url: "https://www.bermudabay.xyz"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bermudabay.xyz.ico"
+markdown: "## Overview\n\nBermuda provides ZK-private HTTP payments for x402, adding sender privacy via Noir zero-knowledge proofs on Base so AI agents and API consumers can pay without exposing wallet balances or transaction history.\n\n## Features\n\n- ZK-private HTTP payments for x402\n- Noir zero-knowledge proofs on Base\n- Sender privacy\n- Wallet balance and transaction history protection\n\n## Pricing\n\nNot specified.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/bermuda)\n"
+updated_at: "2026-12-07 16:53"

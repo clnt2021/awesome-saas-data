@@ -1,0 +1,12 @@
+name: "PYTHIA Oracle"
+description: "PYTHIA Oracle is an Oracle MCP server for AI agents with one tool (consult_oracle) and one reading. Offers 3 free readings per agent, then $0.025 USDC on Base via x402."
+source_url: "https://github.com/eyloni/pythia-oracle"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPYTHIA Oracle is an Oracle MCP server providing AI agents with oracle consultation capabilities.\n\n## Features\n\n- One tool: consult_oracle\n- One reading per call\n- 3 free readings per agent\n- Then $0.025 USDC on Base via x402\n- Available on Smithery and Glama\n\n## Pricing\n\n3 free per agent, then $0.025 USDC on Base via x402.\n\n## Deployment\n\nMCP server (available on Smithery and Glama).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/pythia-oracle)\n"
+updated_at: "2026-12-07 16:53"

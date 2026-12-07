@@ -1,0 +1,11 @@
+name: "AIWatch"
+description: "Open-source dashboard for monitoring third-party AI services including Claude, OpenAI, Gemini, Mistral, and Groq, with reliability scoring, incident analysis, and Discord/Slack alerts. Built on Cloudflare Workers + KV. Licensed under AGPL-3.0."
+source_url: "https://github.com/bentleypark/aiwatch"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "ai-powered"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAIWatch is an open-source dashboard for monitoring third-party AI services.\n\n## Features\n\n- Monitoring for 31 AI services including Claude, OpenAI, Gemini, Mistral, and Groq\n- Reliability scoring\n- Incident analysis\n- Discord and Slack alerts\n- Built on Cloudflare Workers + KV\n- Live demo available at ai-watch.dev\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Repository\n\nhttps://github.com/bentleypark/aiwatch\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/aiwatch)\n"
+updated_at: "2026-12-07 16:53"

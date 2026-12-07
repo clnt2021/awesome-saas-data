@@ -1,0 +1,11 @@
+name: "AgileHero"
+description: "All-in-one project management tool. Free plan includes kanban board, backlog, epics, estimation poker, MCP server, REST API and webhooks for 2 users."
+source_url: "https://agilehero.io"
+category: "RMM"
+tags:
+  - "project-management"
+  - "mcp"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/agilehero.io.ico"
+markdown: "## Overview\n\nAgileHero is an all-in-one project management tool with agile features.\n\n## Features\n\n- Kanban board\n- Backlog management\n- Epics\n- Estimation poker\n- MCP server\n- REST API and webhooks\n- Free plan for 2 users\n\n## Pricing\n\nFree plan available for 2 users. Paid plans for larger teams.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/agilehero)\n"
+updated_at: "2026-12-07 16:53"

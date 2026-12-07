@@ -1,0 +1,13 @@
+name: "HubSpot CRM Free"
+description: "HubSpot CRM Free is a SaaS-based customer relationship management platform by HubSpot, first released in 2014. It is implemented in Java, uses HBase database, and offers cloud-based deployment with web access."
+source_url: "https://www.hubspot.com/products/crm"
+category: "CRM"
+tags:
+  - "saas"
+  - "free-plan"
+  - "freemium"
+  - "api"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hubspot.com.ico"
+markdown: "## Overview\n\nHubSpot CRM Free is a customer relationship management platform first released in 2014. It provides core CRM functionality including contact management, deal tracking, email integration, and task management at no cost, with paid upgrades for advanced features.\n\n## Features\n\n- Contact and company management\n- Deal and task tracking\n- Email integration (Gmail, G Suite, Outlook, Office 365)\n- Web-based interface\n- Multi-language support (en, fr, jp, de, pt, es)\n- Email attachment to business objects\n- Global search\n- Office integration\n\n## Pricing\n\nFree plan available; freemium model with paid Marketing, Sales, Service, and CMS Hubs for advanced features.\n\n## Deployment\n\nCloud-based (SaaS) deployment.\n\n## Integrations\n\n- Gmail and G Suite\n- Outlook and Office 365\n- HubSpot Marketing, Sales, and Service Hubs\n- Various third-party integrations via App Marketplace\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

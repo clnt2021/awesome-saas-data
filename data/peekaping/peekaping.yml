@@ -1,0 +1,11 @@
+name: "Peekaping"
+description: "Self-hosted uptime monitoring with real-time dashboard, multi-channel notifications, status pages, and analytics."
+source_url: "https://github.com/0xfurai/peekaping"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "uptime-monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPeekaping is a self-hosted uptime monitoring solution.\n\n## Features\n\n- Real-time dashboard\n- Multi-channel notifications\n- Status pages\n- Analytics\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/0xfurai/peekaping\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/peekaping)\n"
+updated_at: "2026-12-07 16:53"

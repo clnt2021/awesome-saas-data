@@ -1,0 +1,9 @@
+name: "MetaGPT"
+description: "Python multi-agent framework that models software and business roles as coordinated agent workflows. License: MIT. Hosting: library for self-managed applications."
+source_url: "https://github.com/geekan/MetaGPT"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMetaGPT is a Python multi-agent framework that models software and business roles as coordinated agent workflows.\n\n## Features\n\n- Multi-agent framework\n- Software role modeling\n- Business role modeling\n- Coordinated agent workflows\n\n## Deployment\n\n- Library for self-managed applications\n\n## License\n\nMIT License\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/metagpt)\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/metagpt)\n"
+updated_at: "2026-12-07 16:53"

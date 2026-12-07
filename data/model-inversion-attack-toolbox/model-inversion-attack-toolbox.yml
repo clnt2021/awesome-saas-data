@@ -1,0 +1,10 @@
+name: "Model Inversion Attack ToolBox"
+description: "A Python tool for performing model inversion attacks on machine learning models, used for testing privacy vulnerabilities and data leakage."
+source_url: "https://github.com/ffhibnese/Model-Inversion-Attack-ToolBox"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nModel Inversion Attack ToolBox is a Python tool for performing model inversion attacks.\n\n## Features\n\n- Model inversion attacks\n- Privacy vulnerability testing\n- Data leakage assessment\n- ML model security testing\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/model-inversion-attack-toolbox)\n"
+updated_at: "2026-12-07 16:53"

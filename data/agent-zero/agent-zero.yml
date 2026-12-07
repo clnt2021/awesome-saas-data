@@ -1,0 +1,10 @@
+name: "Agent Zero"
+description: "Personal agent with a Linux desktop, browser, files, skills, and plugins. Self-hosted with Docker; desktop launcher available. License: MIT."
+source_url: "https://github.com/frdel/agent-zero"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgent Zero is a personal AI agent that provides a Linux desktop environment, browser access, file management, skills, and plugins for autonomous task execution.\n\n## Features\n\n- Linux desktop environment for agent operations\n- Web browser control and automation\n- File system access and management\n- Skills and plugin system for extensibility\n- Personal agent for delegating tasks\n\n## Deployment\n\n- Self-hosted with Docker\n- Desktop launcher available\n\n## License\n\nMIT License\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/agent-zero)\n"
+updated_at: "2026-12-07 16:53"

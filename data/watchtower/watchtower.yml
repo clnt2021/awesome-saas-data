@@ -1,0 +1,9 @@
+name: "Watchtower"
+description: "Deterministic sanctions & export-control name screening for AI agents. Screens people, companies, vessels, and crypto addresses against OFAC (SDN + Consolidated), UN, EU, UK OFSI, Canada (SEMA), Australia (DFAT), and US export-control lists (BIS Entity List, Denied Persons, State ITAR-Debarred/Nonproliferation) — ~48,000 parties, refreshed daily. Typo/alias/non-Latin-tolerant matching; every response carries a snapshot hash + reproducible receipt for audit."
+source_url: "https://watchtower-api.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/watchtower-api.com.ico"
+markdown: "## Overview\n\nWatchtower provides deterministic sanctions & export-control name screening for AI agents.\n\n## Features\n\n- Screens people, companies, vessels, and crypto addresses\n- Against OFAC (SDN + Consolidated), UN, EU, UK OFSI, Canada (SEMA), Australia (DFAT)\n- US export-control lists (BIS Entity List, Denied Persons, State ITAR-Debarred/Nonproliferation)\n- ~48,000 parties, refreshed daily\n- Typo/alias/non-Latin-tolerant matching\n- Every response carries snapshot hash + reproducible receipt for audit\n\n## Pricing\n\n- $0.02/name via x402 (USDC on Base), MCP, or API key\n- No signup\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/watchtower)\n"
+updated_at: "2026-12-07 16:53"

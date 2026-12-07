@@ -1,0 +1,12 @@
+name: "MasterControl"
+description: "MasterControl is a document management system for regulated industries such as medical, pharmaceutical, and food and beverage. It is 21 CFR Part 11 Compliant with time-stamp audit trails, reporting, and eSignature functionality. Pricing is custom."
+source_url: "https://www.mastercontrol.com/"
+category: "Document Management"
+tags:
+  - "compliance"
+  - "security"
+  - "enterprise"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mastercontrol.com.ico"
+markdown: "## Overview\n\nMasterControl is a document management system designed for regulated industries. It helps organizations stay compliant with federal regulations including 21 CFR Part 11 requirements for medical, pharmaceutical, and food and beverage sectors.\n\n## Features\n\n- 21 CFR Part 11 compliance\n- Time-stamp audit trail\n- Reporting capabilities\n- eSignature functionality\n- Access control\n- Versioning\n- Training modules for compliance\n- Security features for protecting sensitive information\n\n## Pricing\n\nCustom pricing (contact vendor for quote)\n\n## Deployment\n\nCloud-based platform.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/mastercontrol)\n"
+updated_at: "2026-12-07 16:53"

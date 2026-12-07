@@ -1,0 +1,13 @@
+name: "Lindy"
+description: "Lindy is a no-code platform for building AI agents that automate business workflows. Users can create agents to handle tasks such as email, scheduling, and CRM updates. It offers a free plan and paid tiers."
+source_url: "https://lindy.ai/"
+category: "AI Agent Builders"
+tags:
+  - "no-code"
+  - "ai-powered"
+  - "api"
+  - "freemium"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/lindy.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://lindy.ai/>\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/lindy)\n"
+updated_at: "2026-12-07 16:53"

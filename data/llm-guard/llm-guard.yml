@@ -1,0 +1,10 @@
+name: "LLM Guard"
+description: "Input and output scanners covering toxicity, PII, prompt injection, invisible text, and code detection."
+source_url: "https://github.com/protectai/llm-guard"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLLM Guard is input and output scanners for LLM security.\n\n## Features\n\n- Toxicity detection\n- PII detection\n- Prompt injection detection\n- Invisible text detection\n- Code detection\n- Input and output scanners\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nNot specified\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/llm-guard)\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/llm-guard)\n"
+updated_at: "2026-12-07 16:53"

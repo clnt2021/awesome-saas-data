@@ -1,0 +1,10 @@
+name: "Tekla Structures"
+description: "Tekla Structures is BIM software for structural engineering and construction detailing. It enables 3D modeling of steel and concrete with fabrication data. Licensing is enterprise paid with API access."
+source_url: "https://www.tekla.com/"
+category: "Construction Software"
+tags:
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tekla.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.tekla.com/>\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/tekla-structures)\n"
+updated_at: "2026-12-07 16:53"

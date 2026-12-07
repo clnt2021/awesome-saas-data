@@ -1,0 +1,11 @@
+name: "Clever Cloud"
+description: "Clever Cloud is a European PaaS that automatically scales applications and manages infrastructure. It supports multiple languages and frameworks with Git-based deployment. Pricing is paid with usage-based plans."
+source_url: "https://www.clever-cloud.com/"
+category: "PaaS"
+tags:
+  - "paid"
+  - "api"
+  - "git"
+icon_url: "https://icons.duckduckgo.com/ip3/www.clever-cloud.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.clever-cloud.com/>\n\n## Listed in\n\n- [Awesome PaaS](https://paas.ever.works/item/clever-cloud)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Eventbrite"
+description: "Ticketing and event management platform for creating, promoting, and managing events of all sizes. Organizers can sell tickets online and collect payments. Offers a free plan for free events and paid pricing for ticketed events."
+source_url: "https://www.eventbrite.com/"
+category: "Event Management"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.eventbrite.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.eventbrite.com/>\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/eventbrite)\n"
+updated_at: "2026-12-07 16:53"

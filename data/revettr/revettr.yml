@@ -1,0 +1,11 @@
+name: "Revettr"
+description: "Counterparty risk scoring API for x402 agentic commerce. Scores wallet addresses, domains, IPs, and companies on a 0-100 scale for agent-to-agent payment safety."
+source_url: "https://revettr.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/revettr.com.ico"
+markdown: "## Overview\n\nRevettr provides counterparty risk scoring for x402 agentic commerce, evaluating wallet addresses, domains, IPs, and companies on a 0-100 scale to assess payment safety for agent-to-agent transactions.\n\n## Features\n\n- Counterparty risk scoring (0-100 scale)\n- Wallet address scoring\n- Domain scoring\n- IP address scoring\n- Company scoring\n- Agent-to-agent payment safety assessment\n- x402 agentic commerce focused\n\n## Pricing\n\nPricing details available on the official website.\n\n## Deployment\n\nCloud-hosted API service.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/revettr)\n"
+updated_at: "2026-12-07 16:53"

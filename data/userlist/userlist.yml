@@ -1,0 +1,10 @@
+name: "Userlist"
+description: "Userlist is an email and in-app messaging platform for SaaS product updates. It supports behavior-based campaigns, release announcements, and user segmentation. Pricing is paid with a free trial."
+source_url: "https://userlist.com/"
+category: "Changelog Tools"
+tags:
+  - "paid"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/userlist.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://userlist.com/>\n\n## Listed in\n\n- [Awesome Changelog Tools](https://changelog-tools.ever.works/item/userlist)\n"
+updated_at: "2026-12-07 16:53"

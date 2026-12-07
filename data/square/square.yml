@@ -1,0 +1,11 @@
+name: "Square"
+description: "Square is a point-of-sale and payment processing platform for small and midsize businesses. The POS app is free; users pay per-transaction processing fees and optional hardware or software upgrade costs."
+source_url: "https://squareup.com/"
+category: "POS Systems"
+tags:
+  - "freemium"
+  - "api"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/squareup.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://squareup.com/>\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/square)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Nativeland 3D Engine"
+description: "A free and open-source 3D engine based on Vue3 + THREE.JS with an accompanying editor. It features BIM lightweighting, CAD parsing preview, particle system, and plugin system. A JavaScript-based open-source project."
+source_url: "https://github.com/nativeland/nativeland"
+category: "Construction Software"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA free and open-source 3D engine based on Vue3 + THREE.JS with its accompanying editor. It features functions such as BIM lightweighting, CAD parsing preview, particle system, and plugin system.\n\n## Features\n\n- BIM lightweighting\n- CAD parsing preview\n- Particle system\n- Plugin system\n- Vue3 + THREE.JS based\n- Accompanying editor\n\n## Pricing\n\nFree and open-source. Repository: https://github.com/nativeland/nativeland\n\n## Deployment\n\nWeb-based.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/nativeland-3d-engine)\n"
+updated_at: "2026-12-07 16:53"

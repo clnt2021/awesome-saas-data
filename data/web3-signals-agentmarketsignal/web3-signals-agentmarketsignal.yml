@@ -1,0 +1,12 @@
+name: "Web3 Signals — AgentMarketSignal"
+description: "AI-powered crypto signal intelligence for 20 assets with 6 scoring dimensions (whale, technical, derivatives, narrative, sentiment, market). Market regime detection, portfolio optimization, and accuracy tracking. $0.001 USDC per call on Base. 9 MCP tools (free) + REST API (x402 paid). Open source on GitHub."
+source_url: "https://web3-signals-api-production.up.railway.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/web3-signals-api-production.up.railway.app.ico"
+markdown: "## Overview\n\nWeb3 Signals provides AI-powered crypto signal intelligence for 20 assets across 6 scoring dimensions. It offers market regime detection, portfolio optimization, and accuracy tracking via x402 micropayments on Base.\n\n## Features\n\n- AI-powered crypto signal intelligence for 20 assets\n- 6 scoring dimensions: whale, technical, derivatives, narrative, sentiment, market\n- Market regime detection\n- Portfolio optimization\n- Accuracy tracking\n- $0.001 USDC per call on Base\n- 9 MCP tools (free)\n- REST API (x402 paid)\n- Open source on GitHub\n\n## Pricing\n\n- $0.001 USDC per call on Base (REST API)\n- 9 MCP tools: free\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted on Railway\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- MCP server\n- REST API\n- GitHub repository: github.com/manavaga/web3-signals-mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/web3-signals-agentmarketsignal)\n"
+updated_at: "2026-12-07 16:53"

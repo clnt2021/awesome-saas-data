@@ -1,0 +1,12 @@
+name: "SpotMe"
+description: "Enterprise event management platform with robust security and compliance features including weekly vulnerability assessments and annual pentest reports. Offers branded secure event apps, personalized agendas, interactive polling, livestreaming, and post-event recordings. Custom pricing with no free plan available."
+source_url: "https://www.spotme.com/"
+category: "Event Management"
+tags:
+  - "paid"
+  - "enterprise"
+  - "security"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.spotme.com.ico"
+markdown: "## Overview\n\nSpotMe is an enterprise-focused event management platform emphasizing security, compliance, and customer relationship management at scale. The platform provides control over event and attendee data hosting, with regular security assessments and deep CRM integrations.\n\n## Features\n\n- Robust security and compliance features\n- Weekly vulnerability assessments and annual pentest reports\n- Control over where event and attendee data is hosted\n- Branded and secure event apps\n- Personalized agendas, interactive polling, livestreaming, and post-event recordings\n- Deep data insights flowing into CRM systems\n- Support for simple webinars to complex, high-production events\n- Zapier integration for connecting with organizational tools\n\n## Pricing\n\nCustom pricing (no free plan available).\n\n## Deployment\n\nCloud-based (Web, iOS, Android)\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/spotme)\n"
+updated_at: "2026-12-07 16:53"

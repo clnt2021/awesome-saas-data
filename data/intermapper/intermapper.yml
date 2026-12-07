@@ -1,0 +1,9 @@
+name: "InterMapper"
+description: "InterMapper is a network monitoring and mapping software by HelpSystems that runs on Windows, Linux, and macOS. It uses PostgreSQL for data storage, offers auto-discovery, SNMP, syslog, plugins, triggers, a viewing web app, distributed monitoring, and inventory under a limited free / commercial license model."
+source_url: "https://intermapper.com"
+category: "Uptime Monitoring"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/intermapper.com.ico"
+markdown: "## Overview\n\nInterMapper is a network monitoring and network mapping tool that automatically discovers network devices and monitors their status. It is developed by HelpSystems and runs on Windows, Linux, and macOS.\n\n## Features\n\n- Auto-discovery of hosts and network devices\n- Agentless monitoring\n- SNMP, Syslog, and plugin support\n- Trending\n- Threshold triggers and alerts\n- Viewing web application\n- Distributed monitoring and inventory\n- Access control and IPv6 support\n- Network maps\n- PostgreSQL data storage\n\n## Pricing\n\nLimited free edition available; commercial licensing for full features.\n\n## Platform\n\nWindows, Linux, macOS\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/intermapper)\n"
+updated_at: "2026-12-07 16:53"

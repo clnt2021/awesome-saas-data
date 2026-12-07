@@ -1,0 +1,11 @@
+name: "Contrack"
+description: "Contact manager that imports, deduplicates and enriches contacts, with follow-up reminders and private address books for each family or team member. Open-source personal CRM licensed under MIT, self-hostable via GitHub repository."
+source_url: "https://github.com/arvarik/contrack"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nContrack is an open-source contact manager designed for personal relationship management. It helps users import, deduplicate, and enrich contacts while providing follow-up reminders and private address books for each family or team member.\n\n## Features\n\n- Contact import and deduplication\n- Contact enrichment\n- Follow-up reminders\n- Private address books for family or team members\n- Self-hostable\n\n## Pricing\n\nFree and open-source under the MIT license.\n\n## Deployment\n\nSelf-hosted via GitHub repository: https://github.com/arvarik/contrack\n\n## Repository\n\nhttps://github.com/arvarik/contrack\n"
+updated_at: "2026-12-07 16:53"

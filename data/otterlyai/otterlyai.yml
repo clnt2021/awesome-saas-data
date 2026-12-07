@@ -1,0 +1,11 @@
+name: "OtterlyAI"
+description: "An affordable generative engine optimization (GEO) platform that tracks brand visibility across AI search engines including Google AI Overviews, ChatGPT, Perplexity, Microsoft Copilot, Claude, Google AI Mode, and Gemini. It turns target keywords into related LLM prompts, provides GEO content audits to optimize content for LLM visibility, and suggests prompts based on SEO keywords. Pricing starts at $29/month for the Lite plan tracking 15 prompts daily."
+source_url: "https://otterly.ai/"
+category: "GEO Tools"
+tags:
+  - "freemium"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/otterly.ai.ico"
+markdown: "## Overview\n\nOtterlyAI is an AI visibility tracking platform designed for small teams and freelancers getting started with generative engine optimization (GEO). It monitors how brands appear in AI search engine responses and provides actionable recommendations to improve positioning.\n\n## Features\n\n- Daily tracking of LLM prompts across multiple AI search engines\n- GEO and content audits to optimize content for better LLM visibility\n- Turns target SEO keywords into related LLM prompts\n- Tracks Google AI Overviews, ChatGPT, Perplexity, and Microsoft Copilot on the base plan\n- Claude, Google AI Mode, and Gemini available as add-ons\n- Crawler traffic analysis available on Standard plan ($189/month) or above\n- Unlimited optimization recommendations available on Standard plan or above\n\n## Pricing\n\n- **Lite plan**: From $29/month — daily tracking of 15 prompts, tracks Google AI Overviews, ChatGPT, Perplexity, and Microsoft Copilot\n- **Standard plan**: $189/month — includes crawler traffic analysis and unlimited optimization recommendations\n- Free trial available\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/otterlyai)\n"
+updated_at: "2026-12-07 16:53"

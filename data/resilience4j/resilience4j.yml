@@ -1,0 +1,10 @@
+name: "Resilience4j"
+description: "Open-source fault tolerance library with circuit breaker patterns, rate limiting, retry mechanisms, and bulkhead isolation. Licensed under Apache 2.0."
+source_url: "https://resilience4j.github.io/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/resilience4j.github.io.ico"
+markdown: "## Overview\n\nResilience4j is an open-source fault tolerance library designed for Java 8 and functional programming.\n\n## Features\n\n- Circuit breaker patterns\n- Rate limiting\n- Retry mechanisms\n- Bulkhead isolation\n- Time limiter\n\n## Pricing\n\nFree and open-source under the Apache 2.0 license.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/resilience4j)\n"
+updated_at: "2026-12-07 16:53"

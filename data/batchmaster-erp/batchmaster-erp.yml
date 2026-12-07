@@ -1,0 +1,9 @@
+name: "BatchMaster ERP"
+description: "BatchMaster ERP is a proprietary ERP system from BatchMaster Software, designed for process manufacturing industries including food, beverage, pharmaceutical, and chemical. It is a paid commercial ERP with formula and batch processing functionality."
+source_url: "https://batchmaster.com/"
+category: "ERP"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/batchmaster.com.ico"
+markdown: "## Overview\n\nBatchMaster ERP is a proprietary ERP system from BatchMaster Software, designed for process manufacturing industries including food, beverage, pharmaceutical, and chemical.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/batchmaster-erp)\n"
+updated_at: "2026-12-07 16:53"

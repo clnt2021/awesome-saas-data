@@ -1,0 +1,11 @@
+name: "s1-mini (Fishaudio)"
+description: "s1-mini is an open-source text-to-speech model by fishaudio, hosted on Hugging Face. It is a lightweight TTS model for speech synthesis."
+source_url: "https://huggingface.co/fishaudio/s1-mini"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "model-weights"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\ns1-mini is an open-source text-to-speech model developed by fishaudio and hosted on Hugging Face.\n\n## Details\n\n- Task: Text-to-Speech\n- Platform: Hugging Face Hub\n- Updated: Feb 6\n- Downloads: 2.27k\n- Likes: 820\n\n## License\n\nLicense information is available on the Hugging Face model page.\n\n## Repository\n\nhttps://huggingface.co/fishaudio/s1-mini\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/s1-mini-fishaudio)\n"
+updated_at: "2026-12-07 16:53"

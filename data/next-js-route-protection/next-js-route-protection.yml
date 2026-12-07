@@ -1,0 +1,9 @@
+name: "Next.js route protection"
+description: "Complete app example for Next.js route protection with x402. Base mainnet ready."
+source_url: "https://github.com/coinbase/x402/tree/main/examples/typescript/fullstack/next"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Next.js route protection\n\n## Overview\nComplete app example for Next.js route protection with x402.\n\n## Features\n- Base mainnet ready\n- Full-stack TypeScript example\n\n## Pricing\nFree and open source.\n\n## Deployment\nServer-side Next.js example.\n\n## Integrations\n- GitHub: https://github.com/coinbase/x402/tree/main/examples/typescript/fullstack/next\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/nextjs-route-protection)\n"
+updated_at: "2026-12-07 16:53"

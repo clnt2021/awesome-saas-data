@@ -1,0 +1,10 @@
+name: "CheckList"
+description: "Open-source behavioral testing methodology and tool for NLP models with systematic test generation for capabilities, robustness, and edge cases, Python toolkit for creating test suites, automated test suite execution, LLM-as-a-judge grading, and adversarial prompt generation. Licensed under MIT."
+source_url: "https://github.com/marcotcr/checklist"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCheckList is an open-source behavioral testing methodology and tool for NLP models with systematic test generation capabilities.\n\n## Features\n\n- Systematic test generation for capabilities, robustness, and edge cases\n- Python toolkit for creating test suites\n- Automated test suite execution\n- LLM-as-a-judge grading\n- Adversarial prompt generation\n- Beyond-accuracy testing\n\n## Pricing\n\nFree and open-source under the MIT license. Repository: https://github.com/marcotcr/checklist\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/checklist)\n"
+updated_at: "2026-12-07 16:53"

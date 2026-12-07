@@ -1,0 +1,9 @@
+name: "Flipper"
+description: "Feature flags and controls for Ruby apps and their client-side code. A Ruby library that enables Ruby on Rails and other Ruby applications to manage feature toggles."
+source_url: "https://www.flippercloud.io/"
+category: "Feature Flags"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.flippercloud.io.ico"
+markdown: "## Overview\n\nFlipper is a feature flag library for Ruby applications. It enables Ruby on Rails and other Ruby applications to manage feature toggles and controls for both server-side and client-side code.\n\n## Features\n\n- Feature flag management for Ruby\n- Ruby on Rails integration\n- Client-side flag controls\n- Multiple adapter support\n- Dashboard UI\n- Open-source (MIT license)\n\n## Pricing\n\nOpen-source library (free); hosted cloud service available.\n\n## Repository\n\nhttps://github.com/jnunemaker/flipper\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/flipper)\n"
+updated_at: "2026-12-07 16:53"

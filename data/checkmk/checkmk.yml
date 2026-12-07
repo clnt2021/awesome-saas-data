@@ -1,0 +1,10 @@
+name: "Checkmk"
+description: "Checkmk is an open-source infrastructure and application monitoring platform written in C and Python. It uses RRDtool for data storage, offers auto-discovery, SNMP, syslog, plugins, threshold triggers, and a full-control web interface under the GNU GPL license."
+source_url: "https://checkmk.com"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/checkmk.com.ico"
+markdown: "## Overview\n\nCheckmk is an open-source monitoring platform for infrastructure, applications, and networks. It is written in C and Python and uses RRDtool for storing performance data.\n\n## Features\n\n- Auto-discovery of hosts and network devices\n- Agentless and agent-based monitoring\n- SNMP, Syslog, and plugin support\n- Trending and trend prediction\n- Threshold triggers and alerts\n- Full-control web application\n- Distributed monitoring and inventory\n- Access control and IPv6 support\n- Network maps\n\n## License\n\nReleased under the GNU General Public License (GPL).\n\n## Repository\n\nhttps://github.com/tribe29/checkmk\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/checkmk)\n"
+updated_at: "2026-12-07 16:53"

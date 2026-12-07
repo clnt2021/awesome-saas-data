@@ -1,0 +1,11 @@
+name: "Tuleap"
+description: "A libre suite to plan, track, code, and collaborate on software projects. Provides agile project management, issue tracking, Git/SVN hosting, and continuous integration. Licensed under GPL-2.0."
+source_url: "https://tuleap.org/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/tuleap.org.ico"
+markdown: "## Overview\n\nTuleap is a libre suite to plan, track, code, and collaborate on software projects.\n\n## Features\n\n- Agile project management\n- Issue tracking\n- Git and SVN hosting\n- Continuous integration\n- Test management\n- Document management\n- Planning and tracking\n\n## License\n\nGPL-2.0\n\n## Deployment\n\nSelf-hosted, PHP\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/tuleap)\n"
+updated_at: "2026-12-07 16:53"

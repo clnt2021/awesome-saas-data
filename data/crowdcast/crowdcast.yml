@@ -1,0 +1,9 @@
+name: "Crowdcast"
+description: "Crowdcast is an affordable, scalable webinar platform supporting up to 1,000 live attendees. It offers livestreaming to multiple services (Facebook Live, YouTube, RTMP destinations), paid webinars via Stripe or Patreon, chat, polls, Q&A, hand raising, and in-depth event analytics including conversion rates, funnels, referrals, UTM tracking, and CTA analytics. Pricing starts at $49/month for the Lite plan with up to 100 attendees and 10 hours of streaming per month."
+source_url: "https://crowdcast.io/"
+category: "Event Management"
+tags:
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/crowdcast.io.ico"
+markdown: "## Overview\n\nCrowdcast is a webinar platform designed for affordability and scalability, supporting live events with up to 1,000 attendees. It is positioned as a cost-effective alternative to higher-priced webinar tools.\n\n## Key Features\n\n- Livestreaming to multiple services simultaneously (Facebook Live, YouTube, and any RTMP-supported destination including Twitch and LinkedIn Live)\n- RTMP Mode for connecting to live streaming software like OBS, Wirecast, or Ecamm Live\n- Paid webinars via Stripe or Patreon integration\n- Accepting contributions during webinars\n- Chat, polls, Q&A, and hand raising\n- Clickable buttons for links and calls-to-action\n- In-depth reporting with analytics on attendees, traffic, conversion rates, funnels, referrals, UTM tracking, and CTA analytics\n- Zapier integration for connecting with other apps\n\n## Pricing\n\n- Lite plan: From $49/month for up to 100 live attendees and 10 hours of streaming per month\n- Plans scale to up to 1,000 live attendees starting at $195/month\n\n## Deployment\n\nCloud-based (SaaS)\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/crowdcast)\n"
+updated_at: "2026-12-07 16:53"

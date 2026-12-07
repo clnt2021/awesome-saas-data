@@ -1,0 +1,9 @@
+name: "Conduit"
+description: "Conduit turns incoming emails into webhooks to trigger your API from emails. The service is completely free."
+source_url: "https://conduit.run/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/conduit.run.ico"
+markdown: "## Overview\n\nConduit converts incoming emails into webhooks to trigger APIs.\n\n## Key Features\n\n- Turn incoming emails into webhooks\n- Trigger APIs from emails\n- Completely free service\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/conduit)\n"
+updated_at: "2026-12-07 16:53"

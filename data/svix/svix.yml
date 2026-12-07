@@ -1,0 +1,10 @@
+name: "Svix"
+description: "Webhooks as a Service. Send up to 50,000 messages/month for free."
+source_url: "https://svix.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/svix.com.ico"
+markdown: "## Overview\n\nSvix is a Webhooks as a Service platform for sending webhook messages.\n\n## Features\n\n- Webhooks as a Service\n- Send up to 50,000 messages/month for free\n- Reliable webhook delivery\n\n## Pricing\n\nFree tier: up to 50,000 messages/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/svix)\n- [Awesome Webhooks](https://webhooks.ever.works/item/svix)\n"
+updated_at: "2026-12-07 16:53"

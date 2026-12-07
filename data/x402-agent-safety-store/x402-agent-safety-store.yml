@@ -1,0 +1,13 @@
+name: "x402 Agent Safety Store"
+description: "Deterministic pre-transaction safety tools + a live malicious-address feed (address-poisoning blocklist) for AI agents on Base. Signature decode, poisoning check, approval audit, recipient preflight. USDC via x402."
+source_url: "https://x402.dailyelo.com"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "security"
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.dailyelo.com.ico"
+markdown: "## Overview\n\nx402 Agent Safety Store provides deterministic pre-transaction safety tools for AI agents on Base.\n\n## Features\n\n- Deterministic pre-transaction safety tools\n- Live malicious-address feed (address-poisoning blocklist)\n- Signature decode\n- Poisoning check\n- Approval audit\n- Recipient preflight\n- USDC via x402\n\n## Integrations\n\n- MCP: https://x402-safety-mcp.dgdb.workers.dev/mcp\n\n## Pricing\n\nPay-per-call via x402 USDC on Base.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-agent-safety-store)\n"
+updated_at: "2026-12-07 16:53"

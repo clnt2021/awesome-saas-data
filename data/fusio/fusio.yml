@@ -1,0 +1,10 @@
+name: "Fusio"
+description: "API management platform which helps to build and manage REST APIs. Released under AGPL-3.0 license with Docker support for self-hosted deployment."
+source_url: "https://github.com/apioo/fusio"
+category: "API Gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFusio is an API management platform which helps to build and manage REST APIs.\n\n## License\n\nAGPL-3.0\n\n## Deployment\n\nSelf-hosted via Docker.\n\n## Repository\n\nGitHub: https://github.com/apioo/fusio (2,132 stars)\n\n## Listed in\n\n- [Awesome API Gateways](https://api-gateways.ever.works/item/fusio)\n"
+updated_at: "2026-12-07 16:53"

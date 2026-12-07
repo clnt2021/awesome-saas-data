@@ -1,0 +1,9 @@
+name: "NotiLens"
+description: "NotiLens monitors your business in real time — alerting your team when critical events fail, spike, anomaly, or go unexpectedly silent. Built for founders and dev teams running Stripe, servers, cron jobs, automation and AI agents."
+source_url: "https://notilens.com"
+category: "Incident Management"
+tags:
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/notilens.com.ico"
+markdown: "## Overview\n\nNotiLens is a real-time business monitoring tool that alerts teams when critical events fail, spike, anomaly, or go unexpectedly silent. Built for founders and dev teams running Stripe, servers, cron jobs, automation and AI agents.\n\n## Features\n\n- Real-time business monitoring\n- Critical event failure alerts\n- Spike detection\n- Anomaly detection\n- Silence detection (unexpectedly silent events)\n\n## Target Segments\n\n- StartUps\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Pricing\n\nPricing information not available from the source page.\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/notilens)\n"
+updated_at: "2026-12-07 16:53"

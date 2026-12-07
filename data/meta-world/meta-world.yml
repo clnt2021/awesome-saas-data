@@ -1,0 +1,10 @@
+name: "Meta-World"
+description: "Benchmark for multi-task and meta reinforcement learning, providing a suite of manipulation tasks for testing RL agents."
+source_url: "https://meta-world.github.io/"
+category: "AI Testing Tools"
+tags:
+  - "benchmark"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/meta-world.github.io.ico"
+markdown: "## Overview\n\nMeta-World is a benchmark for multi-task and meta reinforcement learning, providing a suite of manipulation tasks for testing RL agents.\n\n## Features\n\n- Multi-task RL benchmark\n- Manipulation task suite\n- Meta reinforcement learning testing\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/meta-world)\n"
+updated_at: "2026-12-07 16:53"

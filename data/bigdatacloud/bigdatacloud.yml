@@ -1,0 +1,10 @@
+name: "BigDataCloud"
+description: "Provides fast, accurate, and free (Unlimited or up to 10K-50K/month) APIs for modern web like IP Geolocation, Reverse Geocoding, Networking Insights, Email and Phone Validation, Client Info and more."
+source_url: "https://bigdatacloud.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/bigdatacloud.com.ico"
+markdown: "## Overview\n\nBigDataCloud provides fast, accurate APIs for modern web applications.\n\n## Features\n\n- IP Geolocation API\n- Reverse Geocoding API\n- Networking Insights API\n- Email and Phone Validation API\n- Client Info API\n- Free tier: Unlimited or up to 10K-50K/month\n\n## Pricing\n\nFree tier available (Unlimited or up to 10K-50K/month depending on API).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/bigdatacloud)\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/bigdatacloud)\n"
+updated_at: "2026-12-07 16:53"

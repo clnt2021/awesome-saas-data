@@ -1,0 +1,11 @@
+name: "Mercury402"
+description: "Pay-per-call U.S. Treasury and macro data API using x402. Agents access FRED indicators, yield curves, and GDP data with USDC micropayments on Base."
+source_url: "https://mercury402.uk"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/mercury402.uk.ico"
+markdown: "## Overview\n\nMercury402 is a pay-per-call U.S. Treasury and macro data API that uses x402 for USDC micropayments on Base.\n\n## Features\n\n- FRED indicators\n- Yield curves\n- GDP data\n- U.S. Treasury data\n- Macro economic data\n\n## Pricing\n\nUSDC micropayments per call on Base.\n\n## Deployment\n\nCloud-hosted, pay-per-call via x402.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/mercury402)\n"
+updated_at: "2026-12-07 16:53"

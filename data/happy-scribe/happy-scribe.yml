@@ -1,0 +1,10 @@
+name: "Happy Scribe"
+description: "Happy Scribe automatically transcribes interviews and other audio content into text. It supports multiple languages, offers high accuracy, a user-friendly interface, and collaboration features for teams working with transcripts."
+source_url: "https://www.happyscribe.com/"
+category: "AI Meeting Assistants"
+tags:
+  - "ai-powered"
+  - "collaboration"
+icon_url: "https://icons.duckduckgo.com/ip3/www.happyscribe.com.ico"
+markdown: "## Overview\n\nHappy Scribe is a transcription service that automatically converts audio and video into editable, searchable text. It is designed for journalists, researchers, and teams conducting interviews.\n\n## Key Features\n\n- High Accuracy transcription\n- Multiple Language Support\n- User-Friendly Interface\n- Collaboration Features for team workflows\n\n## Pricing Model\n\nPaid service with transcription plans based on usage.\n\n## Listed in\n\n- [Awesome AI Meeting Assistants](https://meeting-assistants.ever.works/item/happy-scribe)\n"
+updated_at: "2026-12-07 16:53"

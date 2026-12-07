@@ -1,0 +1,11 @@
+name: "Primer"
+description: "Free x402 facilitator supporting Base and SKALE Base networks, with full ERC-20 support. v1 and v2 x402 both accepted. Batch settlement enabled."
+source_url: "https://x402.primer.systems"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "free"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.primer.systems.ico"
+markdown: "# Primer\n\n## Overview\nFree x402 facilitator.\n\n## Features\n- Base and SKALE Base networks\n- Full ERC-20 support\n- v1 and v2 x402 both accepted\n- Batch settlement enabled\n\n## Pricing\nFree.\n\n## Deployment\nHosted service.\n\n## Integrations\n- Documentation: https://docs.primer.systems\n- Website: https://x402.primer.systems\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/primer)\n"
+updated_at: "2026-12-07 16:53"

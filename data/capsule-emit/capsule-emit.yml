@@ -1,0 +1,11 @@
+name: "capsule-emit"
+description: "The reference implementation of Agent Action Capsule: a one-call emit() producer that seals an action into a capsule, anchors it by default, and ships a ledger-view CLI with thin framework adapters. Apache-2.0."
+source_url: "https://github.com/action-state-group/capsule-emit"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ncapsule-emit is the reference implementation of Agent Action Capsule. It provides a one-call emit() producer that seals an action into a capsule, anchors it by default, and ships a ledger-view CLI with thin framework adapters.\n\n## Features\n\n- One-call emit() producer\n- Seals actions into capsules\n- Anchors by default\n- Ledger-view CLI\n- Thin framework adapters\n\n## Pricing\n\nOpen source under the Apache-2.0 license. Repository: https://github.com/action-state-group/capsule-emit\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/capsule-emit)\n"
+updated_at: "2026-12-07 16:53"

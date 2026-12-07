@@ -1,0 +1,10 @@
+name: "LittleLink"
+description: "An open-source link-in-bio project hosted on GitHub by sethcottle. It provides a self-hostable landing page for social media links as an alternative to Linktree."
+source_url: "https://github.com/sethcottle/littlelink"
+category: "Link in Bio"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLittleLink is an open-source link-in-bio project available on GitHub. It offers a self-hosted, lightweight landing page for aggregating social media and personal links.\n\n## Deployment\n\nSelf-hosted via GitHub repository.\n\n## License\n\nOpen source (license specified in the GitHub repository).\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/littlelink)\n"
+updated_at: "2026-12-07 16:53"

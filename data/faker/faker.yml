@@ -1,0 +1,10 @@
+name: "Faker"
+description: "A Python library for generating fake data, useful for testing, privacy preservation, and synthetic dataset creation."
+source_url: "https://pypi.org/project/Faker/"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/pypi.org.ico"
+markdown: "## Overview\n\nFaker is a Python library for generating fake data.\n\n## Features\n\n- Fake data generation\n- Testing data creation\n- Privacy preservation\n- Synthetic datasets\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/faker-python)\n"
+updated_at: "2026-12-07 16:53"

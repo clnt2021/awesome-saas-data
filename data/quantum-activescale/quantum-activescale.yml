@@ -1,0 +1,10 @@
+name: "Quantum ActiveScale"
+description: "Quantum ActiveScale is an end-to-end, AI-driven data platform that enables organizations to store, manage, protect, archive, and analyze unstructured data across the entire lifecycle, securely and at scale. It offers scalability, disaster recovery, erasure coding, automated tiering, performance optimization, versioning, data immutability, and audit logging. Pricing model is not publicly listed; contact Quantum for pricing."
+source_url: "https://www.quantum.com/en/products/active-scale/"
+category: "Object Storage"
+tags:
+  - "enterprise"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.quantum.com.ico"
+markdown: "## Overview\n\nActiveScale is Quantum's end-to-end, AI-driven data platform that enables organizations to store, manage, protect, archive, and analyze their unstructured data across the entire lifecycle, securely and at scale. With decades of expertise, ActiveScale helps unlock the value in data to drive business forward, inform decisions.\n\n## Target Segments\n\n- StartUps\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Key Features\n\n- Scalability\n- Disaster Recovery\n- Erasure Coding\n- Automated Tiering\n- Performance Optimization\n- Versioning\n- Data Immutability\n- Audit Logging\n\n## Pricing\n\nStarting Price: Not publicly listed. Contact Quantum for pricing details.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/quantum-activescale)\n"
+updated_at: "2026-12-07 16:53"

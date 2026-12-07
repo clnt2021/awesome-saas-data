@@ -1,0 +1,10 @@
+name: "VictoriaLogs"
+description: "Log storage and search solution by VictoriaMetrics optimized for high ingestion rates and low resource usage. Compatible with common log agents and offers a Prometheus-like operational model. Available as open-source binary and managed cloud service."
+source_url: "https://victoriametrics.com/products/victorialogs"
+category: "Log Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/victoriametrics.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://victoriametrics.com/products/victorialogs>\n- Repository: <https://github.com/VictoriaMetrics/VictoriaLogs>\n\nLicense: AGPLv3.\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/victorialogs)\n"
+updated_at: "2026-12-07 16:53"

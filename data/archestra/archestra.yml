@@ -1,0 +1,11 @@
+name: "Archestra"
+description: "Platform with an MCP gateway using OAuth and on-behalf-of authentication, an LLM gateway, an A2A gateway, an MCP registry, SSO, RBAC, and guardrails. Open source under AGPL-3.0, implemented in TypeScript."
+source_url: "https://github.com/archestra-ai/archestra"
+category: "LLM Gateways"
+tags:
+  - "open-source"
+  - "agpl-3-0"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nArchestra is a platform with an MCP gateway using OAuth and on-behalf-of authentication, an LLM gateway, an A2A gateway, an MCP registry, SSO, RBAC, and guardrails.\n\n## Features\n\n- MCP gateway with OAuth and on-behalf-of authentication\n- LLM gateway\n- A2A gateway\n- MCP registry\n- SSO and RBAC\n- Guardrails\n\n## License\n\nAGPL-3.0\n\n## Implementation Language\n\nTypeScript\n\n## Repository\n\nhttps://github.com/archestra-ai/archestra\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/archestra)\n"
+updated_at: "2026-12-07 16:53"

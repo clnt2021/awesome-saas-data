@@ -1,0 +1,11 @@
+name: "GitLab"
+description: "A DevOps platform providing Git repository management, code reviews, issue tracking, activity feeds, and wikis. Offers both self-hosted Community Edition (MIT licensed) and cloud SaaS options."
+source_url: "https://about.gitlab.com/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "git"
+icon_url: "https://icons.duckduckgo.com/ip3/about.gitlab.com.ico"
+markdown: "## Overview\n\nGitLab is a DevOps platform that provides Git repository management, code reviews, issue tracking, activity feeds, and wikis. It offers both a self-hosted Community Edition and cloud SaaS options.\n\n## Features\n\n- Git repository management\n- Code reviews\n- Issue tracking\n- Activity feeds\n- Wikis\n- CI/CD pipelines\n- Container registry\n\n## License\n\nMIT (Community Edition)\n\n## Deployment\n\nSelf-hosted, cloud (SaaS), Ruby, Docker, K8S\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/gitlab)\n"
+updated_at: "2026-12-07 16:53"

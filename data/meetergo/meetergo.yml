@@ -1,0 +1,9 @@
+name: "meetergo"
+description: "GDPR-compliant meeting scheduling tool hosted in Germany, offering booking pages, built-in video calls with AI recaps, lead routing, CRM sync (HubSpot, Pipedrive), and payments, with all data stored in Frankfurt and a data processing agreement (DPA/AVV) included."
+source_url: "https://meetergo.com/"
+category: "Appointment Scheduling"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/meetergo.com.ico"
+markdown: "## Overview\n\nmeetergo is a GDPR-compliant meeting scheduling platform hosted in Germany, with all data stored in Frankfurt and a data processing agreement (DPA/AVV) included.\n\n## Key Features\n\n- Booking pages for client self-scheduling\n- Built-in video calls with AI recaps\n- Round-Robin and Collective bookings\n- Lead routing\n- CRM sync with HubSpot and Pipedrive\n- Payments integration\n- German data residency\n\n## Pricing Model\n\nFreemium. Free trial available. Light plan at €9.90 per user per month (billed yearly); Suite plan at €29.90 per month.\n\n## Deployment\n\nCloud-hosted in Germany (Frankfurt).\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/meetergo)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Google Classroom"
+description: "Google Classroom is a free blended learning platform developed by Google for schools. It simplifies creating, distributing, and grading assignments in a paperless way. It integrates with Google Workspace for Education and is available at no cost for educational institutions."
+source_url: "https://classroom.google.com/"
+category: "LMS"
+tags:
+  - "free"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/classroom.google.com.ico"
+markdown: "## Overview\n\nGoogle Classroom is a free web service developed by Google for schools that aims to simplify creating, distributing, and grading assignments in a paperless way. It is part of Google Workspace for Education.\n\n## Features\n\n- Free for educational institutions\n- Assignment creation and distribution\n- Grading and feedback tools\n- Integration with Google Workspace (Docs, Drive, Meet, etc.)\n- Class stream for announcements\n- Student work tracking\n- Guardian email summaries\n- Mobile apps for iOS and Android\n- Originality reports\n- Rubrics\n- Cloud-hosted deployment\n\n## Pricing\n\nFree for schools using Google Workspace for Education. Paid editions (Education Plus, Teaching and Learning Upgrade) available with additional features.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/google-classroom)\n"
+updated_at: "2026-12-07 16:53"

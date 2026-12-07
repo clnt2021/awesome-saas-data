@@ -1,0 +1,11 @@
+name: "Reloop"
+description: "Reloop is a transactional email API and SMTP for developers. The free plan includes 3,000 emails per month, 200 emails per day, one custom domain, and one agent inbox."
+source_url: "https://reloop.io/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "smtp"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/reloop.io.ico"
+markdown: "## Overview\n\nReloop is a transactional email API and SMTP service.\n\n## Key Features\n\n- Free plan: 3,000 emails per month, 200 emails per day\n- One custom domain\n- One agent inbox\n\n## Pricing\n\nFree tier available. Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/reloop)\n"
+updated_at: "2026-12-07 16:53"

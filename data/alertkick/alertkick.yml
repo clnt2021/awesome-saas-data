@@ -1,0 +1,11 @@
+name: "AlertKick"
+description: "AlertKick provides server security (eBPF agent for Linux), uptime monitoring, on-call alerting/status pages in one product. Free tier includes 10 uptime monitors and heartbeats, 5-minute check intervals, 7-day retention. It is a freemium, cloud-hosted monitoring platform."
+source_url: "https://alertkick.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/alertkick.com.ico"
+markdown: "## Overview\n\nAlertKick provides server security, uptime monitoring, on-call alerting/status pages in one product.\n\n## Features\n\n- Server security (eBPF agent for Linux)\n- Uptime monitoring\n- On-call alerting and status pages\n- Free tier: 10 uptime monitors and heartbeats, 5-minute check intervals, 7-day retention\n\n## Pricing\n\nFreemium. Free tier includes 10 uptime monitors and heartbeats.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/alertkick)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/alertkick)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "EmailRelay"
+description: "EmailRelay is a small and easy to configure SMTP and POP3 server for Windows and Linux. It is written in C++ and released under the GPL-3.0 license."
+source_url: "https://emailrelay.sourceforge.net/"
+category: "Transactional Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/emailrelay.sourceforge.net.ico"
+markdown: "## Overview\n\nEmailRelay is a small and easy to configure SMTP and POP3 server for Windows and Linux.\n\n## Deployment\n\nSelf-hosted.\n\n## License\n\nGPL-3.0\n\n## Source Code\n\nSource code repository available from the project website.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/emailrelay)\n"
+updated_at: "2026-12-07 16:53"

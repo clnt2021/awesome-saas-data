@@ -1,0 +1,12 @@
+name: "Apollo Intelligence Network"
+description: "27 x402 endpoints for AI agents: intelligence feeds (pain points, agentic trends, sentiment), crypto prices, OSINT (IP/domain intel), DeFi yields, real-time X/Twitter search, proxy infrastructure, and bundles. MCP server with 26 tools. USDC on Base. Open source on GitHub with npm package."
+source_url: "https://apolloai.team"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/apolloai.team.ico"
+markdown: "## Overview\n\nApollo Intelligence Network provides 27 x402 endpoints for AI agents covering intelligence feeds, crypto prices, OSINT, DeFi yields, real-time social search, and proxy infrastructure. It includes an MCP server with 26 tools.\n\n## Features\n\n- 27 x402 endpoints for AI agents\n- Intelligence feeds: pain points, agentic trends, sentiment\n- Crypto prices\n- OSINT: IP/domain intelligence\n- DeFi yields\n- Real-time X/Twitter search\n- Proxy infrastructure\n- Bundles\n- MCP server with 26 tools\n- USDC on Base\n- Open source on GitHub\n- npm package: @apollo_ai/mcp-proxy\n\n## Pricing\n\n- Pay-per-call via x402 USDC on Base\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted at apolloai.team\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- MCP server\n- GitHub repository: github.com/bnmbnmai/mcp-proxy\n- npm package: @apollo_ai/mcp-proxy\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/apollo-intelligence-network)\n"
+updated_at: "2026-12-07 16:53"

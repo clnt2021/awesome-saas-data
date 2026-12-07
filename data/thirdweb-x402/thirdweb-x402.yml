@@ -1,0 +1,10 @@
+name: "thirdweb x402"
+description: "x402 facilitator integration and SDK for thirdweb applications. Enables x402 payments on supported networks with thirdweb's payment infrastructure and developer tools."
+source_url: "https://portal.thirdweb.com/payments/x402/facilitator"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/portal.thirdweb.com.ico"
+markdown: "## Overview\n\nthirdweb x402 is an x402 facilitator integration for thirdweb applications, enabling x402 payment flows across supported networks.\n\n## Key Features\n\n- x402 facilitator integration for thirdweb\n- Supported networks configuration\n- Developer documentation and quickstart\n- Payment infrastructure for web3 applications\n\n## Deployment\n\nCloud-hosted facilitator service.\n\n## Pricing\n\nPricing details available in thirdweb documentation.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/thirdweb-x402)\n"
+updated_at: "2026-12-07 16:53"

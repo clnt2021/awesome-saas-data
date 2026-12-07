@@ -1,0 +1,11 @@
+name: "Hermes Japanese Research"
+description: "AI-powered research service covering Nikkei news, corporate earnings, and Bank of Japan policy summaries for the Japanese market. Priced at $0.02 USDC per call via x402."
+source_url: "https://base-worker-01.j23726919.workers.dev/api/japanese-research"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/base-worker-01.j23726919.workers.dev.ico"
+markdown: "## Overview\n\nHermes Japanese Research delivers AI summaries of Nikkei news, corporate earnings, and BOJ policy for the Japanese market.\n\n## Features\n\n- Nikkei news monitoring\n- Corporate earnings analysis\n- BOJ policy summaries\n- AI-generated summaries\n- x402 pay-per-call pricing\n\n## Pricing\n\n$0.02 USDC per call via x402.\n\n## Deployment\n\nCloud-hosted API (Cloudflare Workers).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/hermes-japanese-research)\n"
+updated_at: "2026-12-07 16:53"

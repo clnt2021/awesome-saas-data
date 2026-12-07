@@ -1,0 +1,9 @@
+name: "BusinessLOG SOC"
+description: "BusinessLOG SOC is a centralized log management and SIEM platform built for compliance, auditing, anomaly detection, and infrastructure visibility. Pricing model: paid, with a free trial available at €2.70 per month per host. Deployment: cloud."
+source_url: "https://businesslog.com/"
+category: "Uptime Monitoring"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/businesslog.com.ico"
+markdown: "## Overview\n\nBusinessLOG SOC provides centralized log management and SIEM capabilities for compliance, auditing, anomaly detection, and infrastructure visibility.\n\n## Features\n\n- Log Collection\n- SIEM Capabilities\n- Compliance and Auditing\n- Anomaly Detection\n- Infrastructure Visibility\n\n## Pricing\n\n- Free Trial available\n- Paid: €2.70 per month per host\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/businesslog-soc)\n"
+updated_at: "2026-12-07 16:53"

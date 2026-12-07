@@ -1,0 +1,11 @@
+name: "Coinnect"
+description: "x402-payable money transfer routing API. $0.002 USDC per query on Base L2. Finds cheapest multi-hop paths across 45+ live data sources including crypto exchanges, remittance providers, and P2P markets. REST API + MCP tools for AI agents. Non-profit, MIT licensed. Open source on GitHub."
+source_url: "https://coinnect.bot"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/coinnect.bot.ico"
+markdown: "## Overview\n\nCoinnect is a non-profit, open-source money transfer routing API that helps AI agents find the cheapest multi-hop payment paths across 45+ live data sources. It settles via x402 USDC on Base L2.\n\n## Features\n\n- x402-payable money transfer routing API\n- $0.002 USDC per query on Base L2\n- Finds cheapest multi-hop paths across 45+ live data sources\n- Sources: crypto exchanges, remittance providers, P2P markets\n- REST API + MCP tools for AI agents\n- Non-profit, MIT licensed\n- Open source on GitHub\n- Agent discovery via .well-known/agent.json\n\n## Pricing\n\n- $0.002 USDC per query on Base L2\n\n## License\n\nMIT\n\n## Deployment\n\nCloud-hosted at coinnect.bot\n\n## Integrations\n\n- x402 payment protocol\n- Base L2 USDC\n- MCP server\n- REST API\n- .well-known/agent.json discovery\n- GitHub repository: github.com/coinnect-dev/coinnect\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/coinnect)\n"
+updated_at: "2026-12-07 16:53"

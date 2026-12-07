@@ -1,0 +1,12 @@
+name: "InboxPolicy"
+description: "Send-decision email verification for AI agents. Returns an action (send / send_with_caution / review / retry_later / avoid) with confidence and SMTP/DNS evidence. x402 pay-per-call at $0.01 USDC on Base, with batch pricing for up to 5,000 emails per payment. Hosted MCP server available."
+source_url: "https://inboxpolicy.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/inboxpolicy.com.ico"
+markdown: "## Overview\n\nInboxPolicy provides send-decision email verification for AI agents. Instead of returning a raw status field, one call returns an action — send / send_with_caution / review / retry_later / avoid — with confidence and SMTP/DNS evidence.\n\n## Features\n\n- Send-decision email verification\n- Action outputs: send, send_with_caution, review, retry_later, avoid\n- Confidence scoring\n- SMTP/DNS evidence\n- x402 pay-per-call at $0.01 USDC on Base\n- Batch pricing: one payment per batch of up to 5,000 emails\n- No account required\n- Hosted MCP server at https://mcp.inboxpolicy.com\n- MCP tools: decide_send, verify_email, batch\n\n## Pricing\n\n$0.01 USDC per call via x402 on Base. Batch pricing available for up to 5,000 emails per payment.\n\n## Deployment\n\nCloud-hosted API service with hosted MCP server.\n\n## Documentation\n\nhttps://inboxpolicy.com/docs\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/inboxpolicy)\n"
+updated_at: "2026-12-07 16:53"

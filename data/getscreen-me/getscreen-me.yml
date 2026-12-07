@@ -1,0 +1,9 @@
+name: "Getscreen.me"
+description: "Getscreen.me is a browser-based remote desktop solution that is free for up to 2 devices with no limits on the number or duration of sessions. It enables remote access and support without requiring software installation on the client side. Pricing model: free for up to 2 devices; paid plans for more devices and commercial use."
+source_url: "https://getscreen.me/"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/getscreen.me.ico"
+markdown: "## Overview\n\nGetscreen.me is a browser-based remote desktop and remote support solution.\n\n## Features\n\n- Free for up to 2 devices\n- No limits on the number or duration of sessions\n- Browser-based remote access (no client installation required on the remote side)\n- Remote support capabilities\n\n## Pricing\n\nFree for up to 2 devices. Paid plans available for additional devices and commercial use.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/getscreen-me)\n"
+updated_at: "2026-12-07 16:53"

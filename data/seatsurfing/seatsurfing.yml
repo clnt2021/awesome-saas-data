@@ -1,0 +1,10 @@
+name: "Seatsurfing"
+description: "Seatsurfing is a web-based application for booking seats, desks, and rooms for offices. It is released under the GPL-3.0 license with Docker support and designed for workplace resource reservation management."
+source_url: "https://seatsurfing.com/"
+category: "Appointment Scheduling"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/seatsurfing.com.ico"
+markdown: "# Seatsurfing\n\n## Overview\n\nSeatsurfing is an open-source web application for booking seats, desks, and rooms in office environments.\n\n## Features\n\n- Seat booking\n- Desk reservation\n- Room booking\n- Office resource management\n\n## Technology\n\n- Container: Docker\n- License: GPL-3.0\n- Repository: https://github.com/seatsurfing/seatsurfing\n\n## Deployment\n\nSelf-hosted\n\n## Pricing\n\nFree and open-source under GPL-3.0.\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/seatsurfing)\n"
+updated_at: "2026-12-07 16:53"

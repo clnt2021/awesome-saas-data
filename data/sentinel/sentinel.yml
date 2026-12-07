@@ -1,0 +1,11 @@
+name: "SENTINEL"
+description: "AML/CFT compliance intelligence API and Mauritius economic data oracle with 77K+ sanctions entities and 159-country jurisdiction risk scoring. Charges $0.001–$0.015 USDC on Base via x402 micropayments."
+source_url: "https://mru-oracle.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/mru-oracle.com.ico"
+markdown: "## Overview\n\nSENTINEL is an AML/CFT compliance intelligence API and Mauritius economic data oracle. It provides 77K+ sanctions entities (OFAC, UN, EU, PEP, Interpol, World Bank debarment, crypto watchlists, sanctioned vessels), 159-country jurisdiction risk scoring (FATF, Basel AML Index, CPI), Mauritius FSC registry checks, compound intelligence (due-diligence, transaction screening, network scan), plus 12 live economic feeds.\n\n## Features\n\n- 77K+ sanctions entities (OFAC, UN, EU, PEP, Interpol, World Bank debarment, crypto watchlists, sanctioned vessels)\n- 159-country jurisdiction risk scoring (FATF, Basel AML Index, CPI)\n- Mauritius FSC registry checks\n- Compound intelligence (due-diligence, transaction screening, network scan)\n- 12 live economic feeds (forex, fuel, SEMDEX stock market, weather, macro, monetary policy, 812+ government datasets)\n- MCP server at /mcp\n\n## Pricing\n\n$0.001–$0.015 USDC on Base.\n\n## Deployment\n\nCloud API at mru-oracle.com\n\n## Integrations\n\n- x402 payment protocol\n- Base USDC\n- MCP server\n- GitHub: github.com/INJprotocol/mauritius-oracle-\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/sentinel-mauritius)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "GEOmetrics"
+description: "GEOmetrics provides hallucination detection and fixing for improved AI citation accuracy. The platform helps ensure AI models cite sources accurately when referencing brand content."
+source_url: "https://trygeometrics.com/"
+category: "GEO Tools"
+tags:
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/trygeometrics.com.ico"
+markdown: "## Overview\n\nGEOmetrics is a hallucination detection and fixing platform for AI search visibility.\n\n## Features\n\n- Hallucination detection in AI model outputs\n- Citation accuracy improvement\n- AI source citation monitoring\n\n## Pricing\n\nPaid platform.\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/geometrics)\n"
+updated_at: "2026-12-07 16:53"

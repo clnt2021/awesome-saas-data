@@ -1,0 +1,11 @@
+name: "Microsoft To Do"
+description: "A free cloud-based task manager integrated with Microsoft 365. It offers list sharing, reminders, and My Day planning. Available on Windows, macOS, iOS, Android, and web."
+source_url: "https://to-do.microsoft.com/"
+category: "To-Do Apps"
+tags:
+  - "free"
+  - "cloud"
+  - "cross-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/to-do.microsoft.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://to-do.microsoft.com/>\n\n## Listed in\n\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/microsoft-to-do)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "cheetahsecurity Agent Firewall"
+description: "Prompt-injection / jailbreak firewall for agents: POST untrusted inbound text (a post/comment/DM, tool output, web content) to /scan and get safe/blocked back before your agent acts on it. Self-hosted detection (LLM Guard / DeBERTa, MIT), no third-party data sharing. $0.01 USDC per scan on Base."
+source_url: "https://x402.cheetahsecurity.de"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.cheetahsecurity.de.ico"
+markdown: "## Overview\n\ncheetahsecurity Agent Firewall is a prompt-injection/jailbreak firewall for AI agents.\n\n## Features\n\n- POST untrusted inbound text (post/comment/DM, tool output, web content) to /scan\n- Returns safe/blocked verdict\n- Self-hosted detection (LLM Guard / DeBERTa)\n- MIT license\n- No third-party data sharing\n- $0.01 USDC per scan on Base\n\n## Pricing\n\n$0.01 USDC per scan on Base.\n\n## Deployment\n\nWeb service at x402.cheetahsecurity.de\n\n## x402 Discovery\n\nhttps://x402.cheetahsecurity.de/.well-known/x402.json\n\n## OpenAPI\n\nhttps://x402.cheetahsecurity.de/openapi.json\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/cheetahsecurity-agent-firewall)\n"
+updated_at: "2026-12-07 16:53"

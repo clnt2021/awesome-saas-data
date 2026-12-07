@@ -1,0 +1,9 @@
+name: "Browserbase"
+description: "Cloud browser infrastructure with natural language automation."
+source_url: "https://www.browserbase.com/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/www.browserbase.com.ico"
+markdown: "# Browserbase\n\n## Overview\n\nBrowserbase is cloud browser infrastructure with natural language automation.\n\n## Features\n\n- Cloud browser infrastructure\n- Natural language automation\n- AI agent browser access\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/browserbase)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "SAP Business One"
+description: "SAP Business One is a proprietary ERP system from SAP for small and medium-sized enterprises, offering financials, sales, customer relationship management, inventory, and operations. It is a paid commercial ERP for SMBs."
+source_url: "https://www.sap.com/products/business-one.html"
+category: "ERP"
+tags:
+  - "paid"
+  - "smb"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sap.com.ico"
+markdown: "## Overview\n\nSAP Business One is a proprietary ERP system from SAP for small and medium-sized enterprises.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/sap-business-one)\n"
+updated_at: "2026-12-07 16:53"

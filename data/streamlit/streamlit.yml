@@ -1,0 +1,10 @@
+name: "Streamlit"
+description: "Streamlit is an agent-native framework for building data apps and dashboards. It enables rapid development of operational dashboards and internal tools using Python, minimizing boilerplate code so engineering and operational teams can focus on core product features."
+source_url: "https://streamlit.io"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/streamlit.io.ico"
+markdown: "## Overview\n\nStreamlit is an agent-native framework for data apps and dashboards. It is designed for the rapid development of admin panels, operational dashboards, and custom business workflows.\n\n## Key Features\n\n- Python-based framework for building data applications\n- Minimal boilerplate hand-coding required\n- Rapid scaffolding of mission-critical internal software\n- Agent-native design for AI-powered workflows\n\n## Pricing\n\nFree and open-source under the Apache 2.0 license.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/streamlit)\n"
+updated_at: "2026-12-07 16:53"

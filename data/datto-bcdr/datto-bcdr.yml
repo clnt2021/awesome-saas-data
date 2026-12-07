@@ -1,0 +1,9 @@
+name: "Datto BCDR"
+description: "Appliance-based business continuity with ransomware detection and verified restores (SIRIS), now part of Kaseya."
+source_url: "https://www.datto.com/products/siris/"
+category: "RMM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.datto.com.ico"
+markdown: "## Overview\n\nDatto BCDR is appliance-based business continuity with ransomware detection and verified restores (SIRIS), now part of Kaseya.\n\n## Features\n\n- Appliance-based backup\n- Business continuity\n- Ransomware detection\n- Verified restores\n- SIRIS appliances\n- Instant virtualization\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/datto-bcdr)\n"
+updated_at: "2026-12-07 16:53"

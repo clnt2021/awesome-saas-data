@@ -1,0 +1,10 @@
+name: "Kardinal"
+description: "Route optimization API for delivery and field service fleets: multi-vehicle routing with time windows, vehicle capacities and other real-world constraints, also usable by AI agents. Free tier includes 1,000 stops that never expire, no credit card required."
+source_url: "https://kardinal.io/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/kardinal.io.ico"
+markdown: "## Overview\n\nKardinal is a route optimization API for delivery and field service fleets.\n\n## Features\n\n- Route optimization API\n- Multi-vehicle routing with time windows\n- Vehicle capacities and real-world constraints\n- Usable by AI agents\n- Free tier: 1,000 stops that never expire\n- No credit card required\n\n## Pricing\n\nFree tier includes 1,000 stops that never expire, no credit card required.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/kardinal)\n"
+updated_at: "2026-12-07 16:53"

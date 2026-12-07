@@ -1,0 +1,11 @@
+name: "Mockerito"
+description: "Free mock REST API service providing realistic data across 9 domains (e-commerce, finance, healthcare, education, recruitment, social media, stock markets, weather, and aviation). No mandatory signup, no API keys, unlimited requests."
+source_url: "https://mockerito.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "testing"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/mockerito.com.ico"
+markdown: "## Overview\n\nMockerito is a free mock REST API service providing realistic data.\n\n## Features\n\n- Mock REST API service\n- Realistic data across 9 domains\n- No mandatory signup\n- No API keys required\n- Unlimited requests\n- Perfect for frontend prototyping, API testing, learning and teaching web development\n\n## Pricing\n\nFree: unlimited requests, no signup or API keys required.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/mockerito)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Adempiere"
+description: "Adempiere is an open-source ERP and CRM system originally created by Jorg Janke. It is released under GPLv2 license, implemented in Java, and runs on Windows, Linux, Unix, and Mac. The last stable version 3.9.3 was released in December 2019."
+source_url: "https://adempiere.com"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/adempiere.com.ico"
+markdown: "## Overview\n\nAdempiere is an open-source enterprise resource planning (ERP) and customer relationship management (CRM) software platform. It was first released in 2006 and is developed by a community of contributors led by Jorg Janke.\n\n## Features\n\n- ERP and CRM functionality\n- Multi-language and multi-currency support\n- Accounting and financial management\n- Supply chain management\n- Customer relationship management\n- Project management\n- Warehouse management\n- Cross-platform (Windows, Linux, Unix, Mac)\n\n## Pricing\n\nFree and open-source under the GPLv2 license.\n\n## Deployment\n\nSelf-hosted; runs on Windows, Linux, Unix, and Mac.\n\n## Integrations\n\n- Java-based architecture\n- Database backend not specified in source\n\n## Repository\n\nSource code available via the Adempiere project website under GPLv2 license.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/adempiere)\n"
+updated_at: "2026-12-07 16:53"

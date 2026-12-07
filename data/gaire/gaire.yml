@@ -1,0 +1,11 @@
+name: "Gairė"
+description: "Gairė is web change monitoring for research, price changes, out-of/in stock monitoring. Free plan up to 10 pages checked every hour, alerts by sms, email, Webhook, Slack/Discord/Telegram integrations. No card needed. It is a freemium, cloud-hosted change monitoring service."
+source_url: "https://gaire.lt"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "monitoring"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/gaire.lt.ico"
+markdown: "## Overview\n\nGairė is web change monitoring for research, price changes, and stock monitoring.\n\n## Features\n\n- Web change monitoring\n- Free plan: 10 pages checked every hour\n- Alerts by SMS, email, Webhook, Slack/Discord/Telegram\n- No card needed\n\n## Pricing\n\nFreemium. Free plan includes 10 pages checked hourly.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/gaire)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/gaire)\n"
+updated_at: "2026-12-07 16:53"

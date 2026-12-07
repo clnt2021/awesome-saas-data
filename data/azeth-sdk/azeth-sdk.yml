@@ -1,0 +1,11 @@
+name: "Azeth SDK"
+description: "TypeScript SDK with x402 client (`fetch402`), ERC-4337 smart accounts, on-chain reputation feedback after every x402 call, and ERC-8004 service discovery. USDC on Base."
+source_url: "https://github.com/azeth-protocol/sdk"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Azeth SDK\n\n## Overview\nTypeScript SDK for x402 payments with smart accounts and service discovery.\n\n## Features\n- x402 client (`fetch402`)\n- ERC-4337 smart accounts\n- On-chain reputation feedback after every x402 call\n- ERC-8004 service discovery\n- USDC on Base\n\n## Pricing\nFree and open source.\n\n## Deployment\nClient-side SDK, no server deployment required.\n\n## Integrations\n- npm package: `@azeth/sdk`\n- GitHub: https://github.com/azeth-protocol/sdk\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/azeth-sdk)\n"
+updated_at: "2026-12-07 16:53"

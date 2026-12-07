@@ -1,0 +1,10 @@
+name: "CozyCal"
+description: "CozyCal is a streamlined appointment scheduling app with an intuitive, minimalist interface. It offers calendar syncing, an auto-assign feature to route bookings to the next available staff member, white-label booking pages on higher subscriptions, and resource booking. Paid plans start at $15/seat/month."
+source_url: "https://cozycal.com/"
+category: "Appointment Scheduling"
+tags:
+  - "free-plan"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/cozycal.com.ico"
+markdown: "## Overview\n\nCozyCal is an appointment scheduling app with a streamlined, intuitive, and aesthetically pleasing interface. It serves as an alternative to Acuity Scheduling.\n\n## Key Features\n\n- Streamlined, minimalist interface\n- Calendar syncing\n- Auto-assign feature to send new bookings to the next available staff\n- White-label booking pages (higher subscriptions)\n- Resource booking\n- Automated notifications\n- Unlimited event types and booking pages (paid plans)\n\n## Pricing\n\n- Paid plans start at $15/seat/month for unlimited event types and booking pages, automated notifications, resource booking, and more\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/cozycal)\n"
+updated_at: "2026-12-07 16:53"

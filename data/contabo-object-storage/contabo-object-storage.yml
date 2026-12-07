@@ -1,0 +1,11 @@
+name: "Contabo Object Storage"
+description: "Contabo Object Storage is an S3-compatible cloud object storage service offered by Contabo. It provides scalable object storage with S3 API compatibility at competitive pricing. The service is a paid cloud storage offering targeted at cost-conscious customers."
+source_url: "https://contabo.com/en/object-storage/"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/contabo.com.ico"
+markdown: "## Overview\n\nContabo Object Storage is an S3-compatible cloud object storage service offered by Contabo.\n\n## Features\n\n- S3 API compatibility\n- Scalable object storage\n- Cloud deployment model\n\n## Pricing\n\nPaid cloud service. Specific pricing details available on the official website.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/contabo-object-storage)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "GetAccept"
+description: "GetAccept is a digital sales room and document workflow platform with embedded e-signatures. It helps sales teams track engagement and close deals faster. Paid plans for sales organizations."
+source_url: "https://getaccept.com/"
+category: "E-Signature"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/getaccept.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://getaccept.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/getaccept)\n"
+updated_at: "2026-12-07 16:53"

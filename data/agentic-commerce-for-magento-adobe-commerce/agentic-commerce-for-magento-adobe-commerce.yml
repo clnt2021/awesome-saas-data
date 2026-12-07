@@ -1,0 +1,10 @@
+name: "Agentic Commerce for Magento / Adobe Commerce"
+description: "xpaysh reference Magento module implementing ACP, UCP, and AP2 protocols. Supports x402 and cards rails."
+source_url: "https://github.com/xpaysh/agentic-commerce-for-magento"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nxpaysh reference Magento module implementing ACP, UCP, and AP2 protocols. Reference implementation, not production-hardened first-party path.\n\n## Features\n\n- Protocols: ACP, UCP, AP2\n- Rails: x402, cards\n- Type: Magento module\n- Maintainer: xpaysh (reference implementation)\n\n## Pricing\n\nOpen source. License declared in the linked repo.\n\n## Deployment\n\nSelf-hosted (Magento/Adobe Commerce).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentic-commerce-for-magento-adobe-commerce)\n"
+updated_at: "2026-12-07 16:53"

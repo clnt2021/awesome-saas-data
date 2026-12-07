@@ -1,0 +1,10 @@
+name: "Sidemail"
+description: "All-in-one email platform for SaaS businesses built on AWS infrastructure. Offers transactional email sending with a visual drag-and-drop editor, plus product emails, newsletters, and onboarding sequences."
+source_url: "https://sidemail.io/"
+category: "Transactional Email"
+tags:
+  - "api"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/sidemail.io.ico"
+markdown: "## Overview\n\nSidemail is an all-in-one email platform for SaaS businesses, built on AWS infrastructure. It provides transactional email sending with a visual drag-and-drop editor, and also supports product emails, newsletters, and onboarding sequences.\n\n## Features\n\n- Built on AWS SES infrastructure\n- Visual drag-and-drop email editor\n- Transactional email sending\n- Product emails, newsletters, and onboarding sequences\n- All-in-one email platform for SaaS\n\n## Pricing\n\nPricing details not specified in source.\n\n## Notes\n\n- Positioned as an alternative to Waypoint for SaaS businesses\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/sidemail)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "BackPACK"
+description: "A Python library for computing additional quantities from neural network gradients, such as individual gradients and second-order information, for privacy-preserving machine learning."
+source_url: "https://toiaydcdyywlhzvlob.github.io/backpack"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/toiaydcdyywlhzvlob.github.io.ico"
+markdown: "## Overview\n\nBackPACK is a Python library for computing additional quantities from neural network gradients.\n\n## Features\n\n- Individual gradients computation\n- Second-order information\n- Privacy-preserving machine learning\n- Neural network analysis\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/backpack-python)\n"
+updated_at: "2026-12-07 16:53"

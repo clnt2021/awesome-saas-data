@@ -1,0 +1,9 @@
+name: "SimpleRestore"
+description: "SimpleRestore is a hassle-free MySQL backup restoration tool that restores MySQL backups to any remote database without code or a server. Pricing model: free."
+source_url: "https://simple-restore.com/"
+category: "RMM"
+tags:
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/simple-restore.com.ico"
+markdown: "## Overview\n\nSimpleRestore is a MySQL backup restoration service.\n\n## Features\n\n- Restore MySQL backups to any remote database\n- No code required\n- No server required\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/simple-restore)\n"
+updated_at: "2026-12-07 16:53"

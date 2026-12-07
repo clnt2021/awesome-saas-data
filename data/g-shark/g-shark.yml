@@ -1,0 +1,9 @@
+name: "G-Shark"
+description: "Free and open-source geometry library designed for computational designers and software developers in the Architecture, Engineering, and Construction (AEC) industry. C# library for geometric operations and computational design workflows."
+source_url: "https://github.com/Talltux/G-Shark"
+category: "Construction Software"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nG-Shark is a free and open-source geometry library designed for computational designers and software developers in the Architecture, Engineering, and Construction (AEC) industry.\n\n## Features\n\n- Geometry library for AEC industry\n- Computational design operations\n- C# implementation\n- Free and open-source\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nC# library, self-hosted.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/g-shark)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Google Workspace"
+description: "Google Workspace is a cloud-based document collaboration and productivity suite offering tools for creating, storing, and sharing documents. It provides real-time collaboration and secure access controls, serving teams working across locations."
+source_url: "https://workspace.google.com/"
+category: "Document Management"
+tags:
+  - "cloud"
+  - "collaboration"
+icon_url: "https://icons.duckduckgo.com/ip3/workspace.google.com.ico"
+markdown: "## Overview\n\nGoogle Workspace is a cloud-based document management software offering cloud-based tools for creating, storing, and sharing documents. With real-time collaboration and secure access controls, it serves as an efficient cloud document management software for teams working across locations.\n\n## Features\n\n- Google Forms\n- Google Chat\n- Gmail\n- Endpoint Management\n- Google Tasks\n- Google Sites\n- Google Admin Console\n- Google Sheets\n\n## Pricing\n\nPricing information not fully available in source data.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/google-workspace)\n"
+updated_at: "2026-12-07 16:53"

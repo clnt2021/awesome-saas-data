@@ -1,0 +1,9 @@
+name: "Ilograph"
+description: "Interactive diagrams that allow users to see their infrastructure from multiple perspectives and levels of detail. Charts can be expressed in code. The free tier has unlimited private diagrams with up to 3 viewers."
+source_url: "https://ilograph.com"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/ilograph.com.ico"
+markdown: "## Overview\n\nIlograph creates interactive infrastructure diagrams viewable from multiple perspectives and levels of detail.\n\n## Features\n\n- Interactive diagrams\n- Infrastructure visualization\n- Multiple perspectives and detail levels\n- Charts expressed in code\n- Free tier: unlimited private diagrams, up to 3 viewers\n\n## Pricing\n\nFree tier available. Paid plans for more viewers and features.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/ilograph)\n"
+updated_at: "2026-12-07 16:53"

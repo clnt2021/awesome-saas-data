@@ -1,0 +1,10 @@
+name: "HospitalRun"
+description: "Free and open-source healthcare/hospital management software. Provides hospital information system functionality for healthcare facilities in developing regions, with offline capability and sync features."
+source_url: "http://hospitalrun.io/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/hospitalrun.io.ico"
+markdown: "## Overview\n\nHospitalRun is free and open-source healthcare/hospital management software. It provides hospital information system functionality for healthcare facilities in developing regions, with offline capability and sync features.\n\n## Key Features\n\n- Hospital information system\n- Patient management\n- Offline capability with sync\n- Inventory management\n- Open source (self-hosted)\n\n## Pricing\n\nFree and open-source.\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/HospitalRun/hospitalrun\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/hospital-run)\n"
+updated_at: "2026-12-07 16:53"

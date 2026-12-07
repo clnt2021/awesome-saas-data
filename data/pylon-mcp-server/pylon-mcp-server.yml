@@ -1,0 +1,9 @@
+name: "Pylon MCP Server"
+description: "Pylon MCP Server is a 20-tool MCP server for utility APIs including web extraction, search, translation, code execution, image generation, email, and more. Accessible via npx @pylonapi/mcp."
+source_url: "https://www.npmjs.com/package/@pylonapi/mcp"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "## Overview\n\nPylon MCP Server provides 20 MCP tools for various utility APIs.\n\n## Features\n\n- 20 MCP tools\n- Web extraction\n- Search\n- Translation\n- Code execution\n- Image generation\n- Email\n- Usage: `npx @pylonapi/mcp`\n\n## Pricing\n\nNot specified.\n\n## Deployment\n\nnpm package (MCP server).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/pylon-mcp-server)\n"
+updated_at: "2026-12-07 16:53"

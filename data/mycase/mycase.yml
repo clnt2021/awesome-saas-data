@@ -1,0 +1,11 @@
+name: "MyCase"
+description: "Practice management and client intake platform for small law firms. Includes billing, document management, and communication tools. Paid subscription."
+source_url: "https://www.mycase.com/"
+category: "Legal Tech"
+tags:
+  - "paid"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mycase.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.mycase.com/>\n\n## Listed in\n\n- [Awesome Legal Tech](https://legal-tech.ever.works/item/mycase)\n"
+updated_at: "2026-12-07 16:53"

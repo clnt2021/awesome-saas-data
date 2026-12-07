@@ -1,0 +1,11 @@
+name: "Gotenberg"
+description: "Developer-friendly API to interact with powerful tools like Chromium and LibreOffice for converting numerous document formats (HTML, Markdown, Word, Excel, etc.) into PDF files. Licensed under MIT."
+source_url: "https://gotenberg.dev/"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/gotenberg.dev.ico"
+markdown: "## Overview\n\nGotenberg is a developer-friendly API to interact with powerful tools like Chromium and LibreOffice for converting numerous document formats (HTML, Markdown, Word, Excel, etc.) into PDF files and more.\n\n## Features\n\n- Document format conversion\n- HTML to PDF\n- Markdown to PDF\n- Word to PDF\n- Excel to PDF\n- Chromium integration\n- LibreOffice integration\n\n## Deployment\n\nSelf-hosted via Docker\n\n## License\n\nMIT\n\n## Repository\n\nhttps://github.com/gotenberg/gotenberg\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/gotenberg)\n- [Awesome PDF Tools](https://pdf-tools.ever.works/item/gotenberg)\n"
+updated_at: "2026-12-07 16:53"

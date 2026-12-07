@@ -1,0 +1,11 @@
+name: "Infomaniak Public Cloud"
+description: "Infomaniak Public Cloud offers S3-compatible object storage with regional endpoints under infomaniak.cloud."
+source_url: "https://www.infomaniak.com"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.infomaniak.com.ico"
+markdown: "## Overview\n\nInfomaniak Public Cloud provides S3-compatible object storage accessible through regional endpoints.\n\n## Endpoint Format\n\ns3.<region>.infomaniak.cloud\n\n## Addressing Style\n\nVirtual-hosted (bucket in subdomain).\n\n## Pricing Model\n\nPaid service.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/infomaniak-public-cloud)\n"
+updated_at: "2026-12-07 16:53"

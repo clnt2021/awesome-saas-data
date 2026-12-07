@@ -1,0 +1,11 @@
+name: "Zoho Sign"
+description: "Zoho Sign is a cloud-based electronic signature service within the Zoho ecosystem. It supports document signing, in-person signing, and integration with Zoho CRM and other apps. Freemium and paid plans."
+source_url: "https://www.zoho.com/sign"
+category: "E-Signature"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zoho.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.zoho.com/sign>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/zoho-sign)\n"
+updated_at: "2026-12-07 16:53"

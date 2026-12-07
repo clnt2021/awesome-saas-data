@@ -1,0 +1,10 @@
+name: "LinkOK"
+description: "LinkOK is an online broken link checker, free for small websites up to 100 pages, completely free for open-source projects. It is a freemium, cloud-hosted broken link checker."
+source_url: "https://linkok.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/linkok.com.ico"
+markdown: "## Overview\n\nLinkOK is an online broken link checker.\n\n## Features\n\n- Broken link checking\n- Free for small websites up to 100 pages\n- Completely free for open-source projects\n\n## Pricing\n\nFreemium. Free for up to 100 pages; free for open-source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/linkok)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/linkok)\n"
+updated_at: "2026-12-07 16:53"

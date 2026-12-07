@@ -1,0 +1,10 @@
+name: "FractalAI x402 Proofs"
+description: "Post-quantum verification services for AI agents, self-facilitated on Base (USDC). Dilithium-2 (NIST FIPS 204) signature over any message/hash ($0.02), AI-decision attestation anchored on-chain via VAID-1 ($0.05), and a drand + PQC provenance seal for training-data/artifact provenance ($0.05). Signatures resistant to known classical & quantum attacks per NIST FIPS 204, not unbreakable."
+source_url: "https://fractalai.net.co/.well-known/x402.json"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/fractalai.net.co.ico"
+markdown: "## Overview\n\nFractalAI x402 Proofs provides post-quantum verification services for AI agents, self-facilitated on Base (USDC).\n\n## Features\n\n- Dilithium-2 (NIST FIPS 204) signature over any message/hash: $0.02\n- AI-decision attestation anchored on-chain via VAID-1: $0.05\n- drand + PQC provenance seal for training-data/artifact provenance: $0.05\n- Signatures resistant to known classical & quantum attacks per NIST FIPS 204\n- Not unbreakable\n- Self-facilitated on Base (USDC)\n- Discovery manifest at /.well-known/x402.json\n\n## Pricing\n\n- Dilithium-2 signature: $0.02\n- AI-decision attestation: $0.05\n- Provenance seal: $0.05\n\n## Deployment\n\nWeb service at fractalai.net.co\n\n## Discovery\n\nhttps://fractalai.net.co/.well-known/x402.json\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/fractalai-x402-proofs)\n"
+updated_at: "2026-12-07 16:53"

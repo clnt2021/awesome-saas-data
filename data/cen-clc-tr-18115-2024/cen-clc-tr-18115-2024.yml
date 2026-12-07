@@ -1,0 +1,8 @@
+name: "CEN/CLC/TR 18115:2024"
+description: "European standard for data governance and quality for AI within the European context, published by CEN/CENELEC. It provides technical specifications for AI data governance practices."
+source_url: "https://standards.cencenelec.eu/dyn/www/f?p=CEN:110:0::::FSP_PROJECT,FSP_ORG_ID:76985,2916257&cs=1D8677F053BD6A69827AAF37B45211997"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/standards.cencenelec.eu.ico"
+markdown: "## Overview\n\nCEN/CLC/TR 18115:2024 is a European technical report on data governance and quality for AI within the European context, developed by CEN/CENELEC.\n\n## Status\n\nPublished\n\n## Scope\n\nData governance and quality for AI within the European context.\n\n## Availability\n\nAvailable through the CEN/CENELEC standards portal.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/cen-clc-tr-18115-2024)\n"
+updated_at: "2026-12-07 16:53"

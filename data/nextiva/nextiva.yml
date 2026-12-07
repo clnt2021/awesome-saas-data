@@ -1,0 +1,9 @@
+name: "Nextiva"
+description: "Unified communication and collaboration platform that brings voice, video, chat, SMS, and contact-center capabilities into one platform for remote teams."
+source_url: "https://www.nextiva.com"
+category: "Remote Team Tools"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nextiva.com.ico"
+markdown: "## Overview\n\nNextiva consolidates voice, video, team chat, SMS, and contact-center capabilities into a single platform, reducing app switching and enabling remote teams to manage customer conversations in one place. The platform strives for 99.999% uptime and offers built-in contact center features with AI call summaries and transcription.\n\n## Features\n\n- HD voice, video meetings, screen sharing, and team messaging\n- Call routing, interactive voice response, call recording, and analytics\n- Integrations with Salesforce, HubSpot, and other major CRM platforms\n- Mobile and desktop apps that support working from anywhere\n- AI-powered transcription, call summaries, and real-time dashboards (available on higher plans)\n- Built-in contact center capabilities with omnichannel routing\n\n## Pricing\n\n- Core plan: $15 per user per month\n- Engage and Power Suite CX plans available for advanced routing and AI features\n\n## Listed in\n\n- [Awesome VoIP](https://voip.ever.works/item/nextiva)\n"
+updated_at: "2026-12-07 16:53"

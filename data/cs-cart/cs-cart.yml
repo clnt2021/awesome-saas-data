@@ -1,0 +1,10 @@
+name: "CS-Cart"
+description: "CS-Cart is a commercial e-commerce platform for online stores and multi-vendor marketplaces. It offers self-hosted and cloud editions with vendor management, product approvals, and commission tracking. Licensing is paid per installation or subscription."
+source_url: "https://www.cs-cart.com/"
+category: "E-commerce Platforms"
+tags:
+  - "paid"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cs-cart.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.cs-cart.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-commerce Platforms](https://ecommerce-platforms.ever.works/item/cs-cart)\n"
+updated_at: "2026-12-07 16:53"

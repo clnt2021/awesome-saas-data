@@ -1,0 +1,11 @@
+name: "TestInvite"
+description: "TestInvite is online assessment and exam software that enables users to design exams, generate detailed reports, and securely conduct tests with anti-cheating measures including lockdown mode, webcam/screen recording, live proctoring, and chat monitoring. It is tailored for StartUps, SMBs, Mid-Market, and Enterprises. Pricing tiers are Starter at $900/year, Essential at $1900/year, Advanced at $2900/year, and Pro at $3900/year."
+source_url: "https://testinvite.com/"
+category: "LMS"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/testinvite.com.ico"
+markdown: "## Overview\n\nTestInvite is a secure online assessment platform for creating and administering exams with proctoring and anti-cheating capabilities. It serves businesses of various sizes from startups to enterprises.\n\n## Features\n\n- Language Support\n- Candidate Authentication\n- Integration With Lms\n- Detailed Analytics\n- Instant Feedback\n- Timed Assessments\n- Automated Grading\n- Customizable Templates\n- Lockdown mode\n- Webcam/screen recording\n- Live proctoring\n- Chat monitoring\n\n## Pricing\n\n- Starter: $900 per year\n- Essential: $1900 per year\n- Advanced: $2900 per year\n- Pro: $3900 per year\n\n## Target Segments\n\n- StartUps\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/testinvite)\n"
+updated_at: "2026-12-07 16:53"

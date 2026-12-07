@@ -1,0 +1,10 @@
+name: "Feast"
+description: "A Python feature store for machine learning, part of the Feature Stores subsection in the Responsible AI tools directory."
+source_url: "https://github.com/feast-dev/feast"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFeast is a Python feature store for machine learning. Part of the Feature Stores subsection.\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/feast-dev/feast\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/feast)\n"
+updated_at: "2026-12-07 16:53"

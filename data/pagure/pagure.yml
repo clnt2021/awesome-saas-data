@@ -1,0 +1,11 @@
+name: "Pagure"
+description: "A lightweight, powerful, and flexible git-centric forge with features laying the foundation for federated and decentralized development. Provides repository hosting, issue tracking, and pull requests. Licensed under GPL-2.0."
+source_url: "https://pagure.io/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "git"
+icon_url: "https://icons.duckduckgo.com/ip3/pagure.io.ico"
+markdown: "## Overview\n\nPagure is a lightweight, powerful, and flexible git-centric forge designed for federated and decentralized development.\n\n## Features\n\n- Git repository hosting\n- Issue tracking\n- Pull requests\n- Fedora integration\n- Federation support\n\n## License\n\nGPL-2.0\n\n## Deployment\n\nSelf-hosted, Docker, Python, deb\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/pagure)\n"
+updated_at: "2026-12-07 16:53"

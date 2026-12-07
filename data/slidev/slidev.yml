@@ -1,0 +1,9 @@
+name: "Slidev"
+description: "Markdown-based slide deck maker for developers. Runs in the browser, supports live code editing, Vue components, and exports to PDF."
+source_url: "https://sli.dev/"
+category: "Presentation Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/sli.dev.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://sli.dev/>\n- Repository: <https://github.com/slidevjs/slidev>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome Presentation Tools](https://presentation-tools.ever.works/item/slidev)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Splunk IT Service Intelligence (ITSI)"
+description: "Splunk IT Service Intelligence (ITSI) is a unified security and observability solution powered by AI. It helps prevent major issues, ensures quick recovery, and adapts swiftly, keeping organizations resilient and teams productive. Features include real-time alerting, anomaly detection, threshold alerts, custom alert actions, webhook integration, alert acknowledgement, email alerts, and incident management."
+source_url: "https://www.splunk.com/en_us/software/splunk-it-service-intelligence.html"
+category: "Incident Management"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.splunk.com.ico"
+markdown: "## Overview\n\nSplunk IT Service Intelligence (ITSI) is a unified security and observability solution powered by AI, designed to help organizations prevent major issues, ensure quick recovery, and maintain resilience.\n\n## Features\n\n- Real Time Alerting\n- Anomaly Detection\n- Threshold Alerts\n- Custom Alert Actions\n- Webhook Integration\n- Alert Acknowledgement\n- Email Alerts\n- Incident Management\n\n## Target Segments\n\n- StartUps\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Pricing\n\nPricing information not available from the source page.\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/splunk-it-service-intelligence-itsi)\n"
+updated_at: "2026-12-07 16:53"

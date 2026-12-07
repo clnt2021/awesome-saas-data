@@ -1,0 +1,10 @@
+name: "TrinityGuard"
+description: "Multi-agent safety framework with three-layer defense for detecting and preventing unsafe agent behaviors."
+source_url: "https://github.com/AI45Lab/TrinityGuard"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTrinityGuard is a multi-agent safety framework.\n\n## Features\n\n- Three-layer defense\n- Detects unsafe agent behaviors\n- Prevents unsafe agent behaviors\n- Multi-agent\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nNot specified\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/trinityguard)\n"
+updated_at: "2026-12-07 16:53"

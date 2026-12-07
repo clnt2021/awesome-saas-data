@@ -1,0 +1,9 @@
+name: "Agentic Commerce for Salesforce B2C Commerce"
+description: "xpaysh reference B2C Commerce cartridge implementing ACP, UCP, and AP2 protocols. Includes PWA Kit extension. Supports x402 and cards rails."
+source_url: "https://github.com/xpaysh/agentic-commerce-for-salesforce-commerce"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nxpaysh reference B2C Commerce cartridge implementing ACP, UCP, and AP2 protocols for Salesforce B2C Commerce. Includes PWA Kit extension. Reference implementation, not production-hardened first-party path.\n\n## Features\n\n- Protocols: ACP, UCP, AP2\n- Rails: x402, cards\n- Type: B2C Commerce cartridge + PWA Kit extension\n- Maintainer: xpaysh (reference implementation)\n\n## Pricing\n\nOpen source. License declared in the linked repo.\n\n## Deployment\n\nCloud (Salesforce B2C Commerce).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentic-commerce-for-salesforce-b2c-commerce)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "GlitchTip"
+description: "GlitchTip provides simple, open-source error tracking. Compatible with open-source Sentry SDKs. 1000 events per month for free, or can self-host with no limits. It is open-source and self-hostable."
+source_url: "https://glitchtip.com"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/glitchtip.com.ico"
+markdown: "## Overview\n\nGlitchTip provides simple, open-source error tracking.\n\n## Features\n\n- Error tracking\n- Compatible with open-source Sentry SDKs\n- 1000 events per month for free\n- Self-host with no limits\n\n## Pricing\n\nOpen-source; 1000 events/month free; self-hosted unlimited.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/glitchtip)\n- [Awesome Error Tracking](https://error-tracking.ever.works/item/glitchtip)\n"
+updated_at: "2026-12-07 16:53"

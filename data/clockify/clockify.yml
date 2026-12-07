@@ -1,0 +1,10 @@
+name: "Clockify"
+description: "Clockify is a free time-tracking and timesheet app that lets teams track work hours across projects with unlimited users, billable rates, project dashboards, and timesheet approvals. Supporting timer and manual entry alongside 80+ integrations, it is ideal for budget-conscious teams needing robust time tracking without per-user costs. Compared to Toggl Track, Clockify offers a more generous free tier supporting unlimited users, though with less polished reporting and fewer AI-powered features."
+source_url: "https://clockify.me"
+category: "Remote Team Tools"
+tags:
+  - "project-management"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/clockify.me.ico"
+markdown: "## Overview\n\nClockify is a free time tracking software designed for remote teams and freelancers. It allows users to track time spent on tasks, generate detailed reports, and manage projects efficiently.\n\n## Features\n\n- **Free Tier**: Unlimited time tracking for individuals and teams\n- **Timer Interface**: Start/stop tracking with a click\n- **Project & Task Management**: Organize time entries by projects and tasks\n- **Detailed Reports**: Export time logs and generate productivity insights\n- **Team Management**: Track multiple team members' time\n- **Integrations**: Works with Jira, Trello, Asana, and other tools\n\n## Pricing\n\n- **Free Tier**: All essential features for unlimited users\n- **Premium (Business)**: $7.50/user/month - Advanced reports and team analytics\n- **Advanced (Team Leaders)**: $12.50/user/month - Custom fields and bulk edits\n- **Enterprise**: Custom pricing for large organizations\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/clockify)\n"
+updated_at: "2026-12-07 16:53"

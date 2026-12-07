@@ -1,0 +1,12 @@
+name: "Superlog"
+description: "Superlog is open-source OpenTelemetry observability (traces, logs, and metrics) with AI-agent incident investigation. The free tier includes 1M spans, 5M logs, and 10M metric points per month with 30-day retention, no credit card required. Fully open-source and self-hostable. It is open-source and self-hostable."
+source_url: "https://superlog.sh"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "observability"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/superlog.sh.ico"
+markdown: "## Overview\n\nSuperlog is open-source OpenTelemetry observability with AI-agent incident investigation.\n\n## Features\n\n- Traces, logs, and metrics\n- AI-agent incident investigation\n- Free tier: 1M spans, 5M logs, 10M metric points/month, 30-day retention\n- No credit card required\n- Fully open-source and self-hostable\n\n## Pricing\n\nOpen-source; free tier available; self-hostable.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/superlog)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Inngest"
+description: "Inngest is a durable execution and event-driven workflow platform for TypeScript, Python, and Go applications, enabling background jobs, retries, and event-triggered steps without managing queue infrastructure. The open-source engine can be self-hosted, while Inngest Cloud offers a free Hobby plan with 50,000 executions per month, 5 concurrent steps, and 500,000 events ingested, no credit card required."
+source_url: "https://inngest.dev"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/inngest.dev.ico"
+markdown: "## Overview\n\nInngest is a durable execution and event-driven workflow platform for TypeScript, Python, and Go applications. It enables developers to write background jobs, handle retries, and build event-triggered steps without managing queue infrastructure or state machines.\n\n## Features\n\n- Durable execution: functions resume automatically after retries, timeouts, or crashes\n- Event-driven workflows triggered by HTTP events, cron schedules, or application events\n- Built-in retries, rate limiting, and concurrency controls\n- Step-level observability and replay of failed executions\n- TypeScript, Python, and Go SDKs\n- Open-source engine available for self-hosting\n- Inngest Cloud managed platform with a free tier\n\n## Deployment\n\nSelf-host the open-source engine or use Inngest Cloud (managed SaaS).\n\n## Pricing\n\nThe Hobby plan is free with 50,000 executions per month, 5 concurrent steps, 500,000 events ingested, and no credit card required. Paid plans are available for higher limits and team features.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/inngest)\n"
+updated_at: "2026-12-07 16:53"

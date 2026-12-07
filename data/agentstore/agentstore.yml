@@ -1,0 +1,11 @@
+name: "AgentStore"
+description: "Open-source marketplace for Claude Code plugins with x402 USDC payments, 80/20 publisher revenue split, and permissionless publishing via CLI."
+source_url: "https://agentstore.tools"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/agentstore.tools.ico"
+markdown: "## Overview\n\nAgentStore is an open-source marketplace for Claude Code plugins that uses x402 USDC payments. It features an 80/20 publisher revenue split and permissionless publishing via CLI.\n\n## Features\n\n- Open-source marketplace for Claude Code plugins\n- x402 USDC payments\n- 80/20 publisher revenue split\n- Permissionless publishing via CLI\n\n## Pricing\n\n- Pay-per-use via x402 USDC\n- 80/20 publisher revenue split\n\n## License\n\nOpen source\n\n## Deployment\n\nCloud-hosted at agentstore.tools\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- Claude Code\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentstore-tools)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "LedgerSMB"
+description: "LedgerSMB is a Perl and PostgreSQL-based GPL-licensed double entry accounting and ERP system, originally a 2006 fork of SQL-Ledger. It is developed worldwide with a release in July 2026 (version 1.13.7)."
+source_url: "https://www.ledgersmb.org/"
+category: "ERP"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ledgersmb.org.ico"
+markdown: "## Overview\n\nLedgerSMB is an open-source double entry accounting and ERP system, originally a 2006 fork of SQL-Ledger.\n\n## License and Platform\n\n- Platform: Perl, PostgreSQL\n- License: GPL\n- Origin: Worldwide\n- Last stable release: 2026-July (1.13.7)\n\n## Pricing\n\nFree and open-source under the GPL license.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/ledgersmb)\n"
+updated_at: "2026-12-07 16:53"

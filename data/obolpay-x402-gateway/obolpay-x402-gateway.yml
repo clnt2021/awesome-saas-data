@@ -1,0 +1,13 @@
+name: "Obolpay x402 Gateway"
+description: "Pay-per-call premium data on Base (USDC). Free preview embedded in the 402 challenge (evaluate before paying) + self-served reference client at /client.py. Machine-readable discovery at /.well-known/x402."
+source_url: "https://x402.obolpay.xyz/"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "x402"
+  - "base"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.obolpay.xyz.ico"
+markdown: "## Overview\n\nObolpay x402 Gateway provides pay-per-call premium data on Base using USDC.\n\n## Features\n\n- Pay-per-call premium data on Base\n- USDC payments\n- Free preview embedded in the 402 challenge (evaluate before paying)\n- Self-served reference client at /client.py\n- Machine-readable discovery at /.well-known/x402\n\n## Pricing\n\nPay-per-call via x402 USDC on Base. Free preview available.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/obolpay-x402-gateway)\n"
+updated_at: "2026-12-07 16:53"

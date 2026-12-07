@@ -1,0 +1,10 @@
+name: "Wistia"
+description: "Wistia is a video marketing platform with enterprise-level webinar capabilities. It supports live or pre-recorded webinars, simulcasting to up to five destinations, automatic content repurposing (social clips, highlight reels, recaps), and advanced analytics including company-level audience data and heatmaps. Webinar plans start at $537/month for up to 500 attendees; Webinars Plus plan is $1,037/month for simulcasting, branding removal, and embedding on your own site."
+source_url: "https://wistia.com/"
+category: "Event Management"
+tags:
+  - "enterprise"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/wistia.com.ico"
+markdown: "## Overview\n\nWistia is primarily a video marketing platform that includes webinar functionality. It is positioned for enterprise, B2B, and account-based marketing organizations that need detailed audience analytics and content repurposing capabilities.\n\n## Key Features\n\n- Live or pre-recorded webinars\n- Stream from external tools like OBS\n- Simulcast to up to five destinations (with upgrade)\n- Automatic content repurposing: social clips, highlight reels, and recaps\n- Wistia Agent (Remix) for generating highlight reels, trailers, and compilations\n- Full audience funnel analytics\n- Breakdown of registrant organizations and employee counts per company\n- Heatmaps of attendees, focused attendees, and chat activity overlaid on webinar video\n- Individual attendee-level heatmaps with attendance, focus, and chat activity bars\n- Marketing-focused integrations\n- Zapier integration for automating workflows\n\n## Pricing\n\n- Webinar plans: From $537/month for up to 500 attendees and most features\n- Webinars Plus plan: $1,037/month to simulcast to social, remove Wistia branding, and embed webinars on your own site\n\n## Deployment\n\nCloud-based (SaaS)\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/wistia)\n"
+updated_at: "2026-12-07 16:53"

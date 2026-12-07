@@ -1,0 +1,11 @@
+name: "TextLocal"
+description: "Bulk SMS software platform offering API integration, shortcodes, scheduled messaging, MMS messaging, contact management, and two-way messaging for businesses. Provides GDPR-compliant consent management and AI-driven customer experience analysis for targeted SMS marketing. Pricing model: Paid, deployed as cloud-based software."
+source_url: "https://www.textlocal.com/"
+category: "SMS APIs"
+tags:
+  - "api"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.textlocal.com.ico"
+markdown: "## Overview\n\nTextLocal is a bulk SMS software platform that combines AI with real-time customer experiences for targeted SMS marketing. It gathers GDPR-compliant consents and supports campaigns for startups, SMBs, mid-market, and enterprises.\n\n## Features\n\n- API Integration\n- Shortcodes\n- Scheduled Messaging\n- Language Support\n- MMS Messaging\n- Mobile Access\n- Contact Management\n- Two Way Messaging\n\n## Deployment\n\nCloud-based software.\n\n## Pricing\n\nStarting price not publicly listed on the source page. Contact vendor for pricing details.\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/textlocal)\n"
+updated_at: "2026-12-07 16:53"

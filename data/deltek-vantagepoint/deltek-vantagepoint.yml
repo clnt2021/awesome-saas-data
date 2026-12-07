@@ -1,0 +1,11 @@
+name: "Deltek Vantagepoint"
+description: "Deltek Vantagepoint is an ERP and project management platform for architecture, engineering, and construction firms. It combines accounting, resource planning, and project delivery. Pricing is enterprise subscription."
+source_url: "https://www.deltek.com/"
+category: "Construction Software"
+tags:
+  - "enterprise"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.deltek.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.deltek.com/>\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/deltek-vantagepoint)\n- [Awesome ERP](https://erp.ever.works/item/deltek-costpoint)\n"
+updated_at: "2026-12-07 16:53"

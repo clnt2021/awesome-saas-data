@@ -1,0 +1,10 @@
+name: "Papra"
+description: "Minimalist document storage, management and archiving platform designed to be simple to use and accessible to everyone. Licensed under AGPL-3.0."
+source_url: "https://papra.app/"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/papra.app.ico"
+markdown: "## Overview\n\nPapra is a minimalist document storage, management and archiving platform designed to be simple to use and accessible to everyone.\n\n## Features\n\n- Document storage\n- Document management\n- Document archiving\n- Simple user interface\n\n## Deployment\n\nSelf-hosted via Docker\n\n## License\n\nAGPL-3.0\n\n## Repository\n\nhttps://github.com/petriit/papra\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/papra)\n"
+updated_at: "2026-12-07 16:53"

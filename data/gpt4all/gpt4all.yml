@@ -1,0 +1,11 @@
+name: "GPT4All"
+description: "GPT4All is a local AI chatbot and writing assistant that runs on consumer hardware. It allows users to run open-source language models offline. The software is open source and free to download."
+source_url: "https://gpt4all.io/"
+category: "AI Writing Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/gpt4all.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gpt4all.io/>\n- Repository: <https://github.com/nomic-ai/gpt4all>\n\nLicense: Apache-2.0.\n\n## Listed in\n\n- [Awesome AI Writing Tools](https://ai-writing-tools.ever.works/item/gpt4all)\n"
+updated_at: "2026-12-07 16:53"

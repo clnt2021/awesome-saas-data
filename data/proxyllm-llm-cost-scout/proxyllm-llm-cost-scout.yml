@@ -1,0 +1,9 @@
+name: "ProxyLLM LLM Cost Scout"
+description: "Send a monthly OpenAI API bill, get back the flat ChatGPT/Codex subscription tier that absorbs it through the ProxyLLM gateway: exact new total, savings, live model catalog, and machine-readable agent signup steps (email OTP, no browser). $0.005 USDC on Base via Coinbase CDP facilitator, no API keys."
+source_url: "https://api.proxyllm.ai"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/api.proxyllm.ai.ico"
+markdown: "## Overview\n\nProxyLLM LLM Cost Scout helps AI agents optimize LLM costs by finding the right ChatGPT/Codex subscription tier.\n\n## Features\n\n- Send a monthly OpenAI API bill\n- Get back the flat ChatGPT/Codex subscription tier that absorbs it through the ProxyLLM gateway\n- Exact new total, savings, live model catalog\n- Machine-readable agent signup steps (email OTP, no browser)\n\n## Pricing\n\n- $0.005 USDC on Base via Coinbase CDP facilitator\n- No API keys\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/proxyllm-llm-cost-scout)\n"
+updated_at: "2026-12-07 16:53"

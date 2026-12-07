@@ -1,0 +1,11 @@
+name: "PieFed"
+description: "Link aggregator / reddit clone for the fediverse, serving as an alternative to Reddit. It is an open-source, self-hosted platform written in Python, licensed under AGPL-3.0."
+source_url: "https://piefed.social"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/piefed.social.ico"
+markdown: "## Overview\n\nPieFed is a link aggregator / reddit clone for the fediverse, serving as an alternative to Reddit.\n\n## Features\n\n- Link aggregator\n- Reddit alternative\n- Fediverse compatibility\n- Self-hosted deployment\n- Python-based backend\n- Docker support\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted via Docker or from source.\n\n## Repository\n\nhttps://github.com/PieFed/piefed\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/piefed)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "AcumenLogs"
+description: "First class uptime and synthetic monitoring service offering API monitoring, WHOIS & SSL monitoring, global uptime monitoring, and status pages. Provides synthetic monitoring using real Chrome with AI prompt-based journey generation, Lighthouse monitoring, and video recording."
+source_url: "https://www.acumenlogs.com"
+category: "Uptime Monitoring"
+tags:
+  - "api"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/www.acumenlogs.com.ico"
+markdown: "## Overview\n\nAcumenLogs is a first class uptime and synthetic monitoring service focusing on value over price.\n\n## Key Features\n\n### Uptime Monitoring\n- API monitoring\n- WHOIS & SSL monitoring\n- Global uptime monitoring\n- Status pages\n\n### Synthetic Monitoring\n- Synthetic monitoring using real Chrome\n- AI prompt based Synthetic journey generation\n- Lighthouse monitoring\n- Video recording\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/acumenlogs)\n"
+updated_at: "2026-12-07 16:53"

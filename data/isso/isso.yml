@@ -1,0 +1,11 @@
+name: "Isso"
+description: "Lightweight commenting server written in Python and Javascript. It aims to be a drop-in replacement for Disqus. It is an open-source, self-hosted commenting platform licensed under MIT."
+source_url: "https://isso.org"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/isso.org.ico"
+markdown: "## Overview\n\nIsso is a lightweight commenting server written in Python and Javascript, designed as a drop-in replacement for Disqus.\n\n## Features\n\n- Lightweight commenting server\n- Disqus replacement\n- Self-hosted deployment\n- Python-based backend\n- Docker support\n\n## Pricing\n\nFree and open-source under the MIT license.\n\n## Deployment\n\nSelf-hosted via Docker or from source.\n\n## Repository\n\nhttps://github.com/isso/isso\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/isso)\n"
+updated_at: "2026-12-07 16:53"

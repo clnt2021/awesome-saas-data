@@ -1,0 +1,10 @@
+name: "Wachete"
+description: "Wachete monitors five pages, checks every 24 hours. It is a freemium, cloud-hosted page monitoring service."
+source_url: "https://wachete.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/wachete.com.ico"
+markdown: "## Overview\n\nWachete monitors web pages for changes.\n\n## Features\n\n- Monitor five pages\n- Checks every 24 hours\n\n## Pricing\n\nFreemium. Free tier includes 5 pages checked daily.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/wachete)\n"
+updated_at: "2026-12-07 16:53"

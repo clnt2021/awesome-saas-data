@@ -1,0 +1,11 @@
+name: "osTicket"
+description: "osTicket is a widely used open-source support ticket system that manages inquiries via email, web forms, and phone with ticket filtering, SLA, and reporting. It is self-hosted under GPL-2.0 and offers commercial support and cloud hosting options."
+source_url: "https://osticket.com/"
+category: "Help Desk"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/osticket.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://osticket.com/>\n- Repository: <https://github.com/osTicket/osTicket>\n\nLicense: GPL-2.0.\n\n## Listed in\n\n- [Awesome Help Desk](https://help-desk.ever.works/item/osticket)\n- [Awesome ITSM](https://itsm.ever.works/item/osticket)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Zuper"
+description: "Field service management platform for scheduling, dispatching, and work order tracking. Includes mobile apps for technicians and analytics for managers. Subscription pricing for growing service businesses."
+source_url: "https://www.zuper.io/"
+category: "Field Service"
+tags:
+  - "paid"
+  - "api"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zuper.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.zuper.io/>\n\n## Listed in\n\n- [Awesome Field Service](https://field-service.ever.works/item/zuper)\n"
+updated_at: "2026-12-07 16:53"

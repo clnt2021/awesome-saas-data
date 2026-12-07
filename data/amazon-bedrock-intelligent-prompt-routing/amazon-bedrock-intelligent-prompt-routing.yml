@@ -1,0 +1,10 @@
+name: "Amazon Bedrock Intelligent Prompt Routing"
+description: "Serverless Bedrock endpoint that routes each request between models in the same family based on predicted response quality. Proprietary commercial product offered by AWS."
+source_url: "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-routing.html#prompt-routing-works"
+category: "LLM Gateways"
+tags:
+  - "managed"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.aws.amazon.com.ico"
+markdown: "## Overview\n\nAmazon Bedrock Intelligent Prompt Routing is a serverless Bedrock endpoint that routes each request between models in the same family based on predicted response quality.\n\n## Features\n\n- Serverless Bedrock endpoint\n- Routes each request between models in the same family\n- Based on predicted response quality\n\n## Pricing Model\n\nCommercial/AWS pricing.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://docs.aws.amazon.com/bedrock/latest/userguide/prompt-routing.html#prompt-routing-works\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/amazon-bedrock-intelligent-prompt-routing)\n"
+updated_at: "2026-12-07 16:53"

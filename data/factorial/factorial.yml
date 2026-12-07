@@ -1,0 +1,11 @@
+name: "Factorial"
+description: "HRIS for small and midsize businesses that centralizes time tracking, documents, payroll, and performance reviews. Cloud-based with tiered paid plans."
+source_url: "https://www.factorialhr.com/"
+category: "HR Software"
+tags:
+  - "paid"
+  - "api"
+  - "smb"
+icon_url: "https://icons.duckduckgo.com/ip3/www.factorialhr.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.factorialhr.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome HR Software](https://hr-software.ever.works/item/factorial)\n"
+updated_at: "2026-12-07 16:53"

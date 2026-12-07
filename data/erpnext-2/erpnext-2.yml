@@ -1,0 +1,11 @@
+name: "ERPNext"
+description: "ERP with CRM, sales, accounting, inventory and manufacturing modules. Open-source ERP suite with CRM, self-hostable via GitHub repository."
+source_url: "https://github.com/frappe/erpnext"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nERPNext is an open-source ERP suite that includes CRM, sales, accounting, inventory, and manufacturing modules.\n\n## Features\n\n- CRM\n- Sales management\n- Accounting\n- Inventory management\n- Manufacturing modules\n- Self-hostable\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted via GitHub repository: https://github.com/frappe/erpnext\n\n## Repository\n\nhttps://github.com/frappe/erpnext\n"
+updated_at: "2026-12-07 16:53"

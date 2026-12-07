@@ -1,0 +1,11 @@
+name: "Django-CRM"
+description: "Django-CRM is an analytical CRM with tasks management, email marketing, and many more features. It is built for individual use, businesses of any size, or freelancers, and is designed to provide easy customization and quick development. The project is written in Python and licensed under AGPL-3.0."
+source_url: "https://www.django-crm.com"
+category: "CRM"
+tags:
+  - "open-source"
+  - "python"
+  - "agpl-3-0"
+icon_url: "https://icons.duckduckgo.com/ip3/www.django-crm.com.ico"
+markdown: "## Overview\n\nDjango-CRM is an analytical CRM with tasks management, email marketing, and many more features. It is built for individual use, businesses of any size, or freelancers, and is designed to provide easy customization and quick development.\n\n## Features\n\n- Analytical CRM capabilities\n- Tasks management\n- Email marketing\n- Easy customization\n- Quick development\n- Suitable for individual use, businesses, and freelancers\n\n## Technical Details\n\n- Language: Python\n- License: AGPL-3.0\n- Repository: https://github.com/django-crm/django-crm\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license. Self-hosted deployment.\n"
+updated_at: "2026-12-07 16:53"

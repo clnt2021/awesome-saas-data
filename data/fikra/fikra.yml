@@ -1,0 +1,10 @@
+name: "Fikra"
+description: "Hosted OpenAI-compatible API serving open-weight models behind one key, prepaid per-token billing, M-Pesa and card payment, context windows up to 1M tokens. Proprietary commercial product."
+source_url: "https://fikraapi.co.ke/"
+category: "LLM Gateways"
+tags:
+  - "managed"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/fikraapi.co.ke.ico"
+markdown: "## Overview\n\nFikra is a hosted OpenAI-compatible API serving open-weight models behind one key, with prepaid per-token billing, M-Pesa and card payment, and context windows up to 1M tokens.\n\n## Features\n\n- OpenAI-compatible API\n- Open-weight models\n- One key\n- Prepaid per-token billing\n- M-Pesa and card payment\n- Context windows up to 1M tokens\n\n## Pricing Model\n\nPrepaid per-token billing.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://fikraapi.co.ke/\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/fikra)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Parseable"
+description: "Parseable is an open-source and commercial log observability engine that natively supports OpenTelemetry via OTLP. It provides log ingestion, storage, and query with Apache Parquet-compatible storage. Mixed OSS/commercial model."
+source_url: "https://www.parseable.com/"
+category: "Log Management"
+tags:
+  - "open-source"
+  - "commercial"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.parseable.com.ico"
+markdown: "# Parseable\n\n## Overview\nParseable is a log observability engine that natively supports OpenTelemetry via OTLP. It provides log ingestion, storage, and querying with Apache Parquet-compatible storage and native S3 support.\n\n## Features\n- Native OpenTelemetry support via OTLP\n- Log ingestion and storage\n- Log search and analytics\n- Apache Parquet-compatible storage\n- Native S3 object storage support\n- Lightweight and efficient\n\n## Pricing\nMixed open-source and commercial; open-source core available free.\n\n## Deployment\nSelf-hosted or cloud.\n\n## Repository\nhttps://github.com/parseableio/parseable\n\n## Documentation\nhttps://docs.parseable.com/\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/parseable)\n"
+updated_at: "2026-12-07 16:53"

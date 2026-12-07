@@ -1,0 +1,11 @@
+name: "inFlow Inventory"
+description: "Desktop and cloud inventory software for small businesses, supporting barcode scanning, order management, and reporting. One-time purchase or subscription options; no permanent free plan."
+source_url: "https://www.inflowinventory.com/"
+category: "Inventory Management"
+tags:
+  - "paid"
+  - "small-business"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.inflowinventory.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.inflowinventory.com/>\n\n## Listed in\n\n- [Awesome Inventory Management](https://inventory.ever.works/item/inflow-inventory)\n"
+updated_at: "2026-12-07 16:53"

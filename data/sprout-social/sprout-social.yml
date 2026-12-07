@@ -1,0 +1,11 @@
+name: "Sprout Social"
+description: "Sprout Social is an all-in-one social media management platform for publishing, engagement, and analytics. It is designed for agencies and enterprises needing team collaboration, approval workflows, and detailed reporting."
+source_url: "https://sproutsocial.com/"
+category: "Social Media Tools"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/sproutsocial.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://sproutsocial.com/>\n\n## Listed in\n\n- [Awesome Social Media Tools](https://social-media-tools.ever.works/item/sprout-social)\n"
+updated_at: "2026-12-07 16:53"

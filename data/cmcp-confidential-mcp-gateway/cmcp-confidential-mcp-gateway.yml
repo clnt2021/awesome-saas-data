@@ -1,0 +1,11 @@
+name: "cMCP (Confidential MCP Gateway)"
+description: "A gateway that sits between an agent and its MCP tools and checks each tool call against Cedar policy inside a TEE. On real hardware, the policy bundle is recorded in the chip's signed report before any code runs, and the signing key never leaves the protected area; software mode gives no hardware protection. Every tool call produces a signed receipt (a GatewayClaim) tied to that hardware record. Supports TPM, AMD SEV-SNP, and Intel TDX attestation. Developer preview."
+source_url: "https://github.com/agentrust-io/cmcp"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ncMCP is a Confidential MCP Gateway that checks tool calls against Cedar policy inside a TEE.\n\n## Features\n\n- Gateway between agent and MCP tools\n- Cedar policy checks inside TEE\n- Policy bundle recorded in chip's signed report before code runs\n- Signing key never leaves protected area\n- Software mode available (no hardware protection)\n- Signed receipt (GatewayClaim) per tool call\n- Supports TPM, AMD SEV-SNP, Intel TDX attestation\n- Developer preview\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nNot specified\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/cmcp-confidential-mcp-gateway)\n"
+updated_at: "2026-12-07 16:53"

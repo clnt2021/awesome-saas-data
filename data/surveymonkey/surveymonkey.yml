@@ -1,0 +1,11 @@
+name: "SurveyMonkey"
+description: "SurveyMonkey is an online survey platform that enables businesses to create and distribute surveys, collect responses, and analyze feedback from customers and stakeholders. It supports customizable templates, question banks, skip logic, and survey logic across startups, SMBs, and enterprises. Pricing starts from $0 per month with a free trial available."
+source_url: "https://www.surveymonkey.com/"
+category: "Customer Feedback"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.surveymonkey.com.ico"
+markdown: "## Overview\n\nSurveyMonkey is an online survey tool for creating, distributing, and analyzing surveys to gather customer and stakeholder feedback.\n\n## Key Features\n\n- Customizable Templates\n- Question Bank\n- Skip Logic\n- Survey Logic\n\n## Pricing\n\nStarts from $0 per month. Free trial available.\n\n## Business Size\n\nStartups, SMBs, Enterprises\n\n## Listed in\n\n- [Awesome Customer Feedback](https://customer-feedback.ever.works/item/surveymonkey)\n- [Awesome Survey Tools](https://survey-tools.ever.works/item/surveymonkey)\n"
+updated_at: "2026-12-07 16:53"

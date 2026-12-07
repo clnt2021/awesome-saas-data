@@ -1,0 +1,9 @@
+name: "BigMarker"
+description: "Webinar and virtual event platform for marketing, training, and conferences. Supports live, automated, and on-demand webinars. Offers freemium and paid plans."
+source_url: "https://www.bigmarker.com/"
+category: "Event Management"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bigmarker.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.bigmarker.com/>\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/bigmarker)\n"
+updated_at: "2026-12-07 16:53"

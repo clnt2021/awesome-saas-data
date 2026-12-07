@@ -1,0 +1,10 @@
+name: "interactions: Comprehensive, User-Friendly Toolkit for Probing Interactions"
+description: "An R package for probing interactions in statistical models, part of the Interpretability/Explicability subsection."
+source_url: "https://cran.r-project.org/web/packages/interactions/index.html"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cran.r-project.org.ico"
+markdown: "## Overview\n\ninteractions: Comprehensive, User-Friendly Toolkit for Probing Interactions is an R package. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nR\n\n## Category\n\nInterpretability/Explicability\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/interactions-comprehensive-user-friendly-toolkit-for-probing-interactions)\n"
+updated_at: "2026-12-07 16:53"

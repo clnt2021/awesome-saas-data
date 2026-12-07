@@ -1,0 +1,12 @@
+name: "x402watch"
+description: "Wash-filtered intelligence layer for x402. 36k+ services indexed across Base, Solana, Polygon, and Arbitrum, AI-classified into 33 categories with 8-label buyer detection. 24h trends, anonymized case studies, daily CC0 datasets, x402-native paid API, and MCP server."
+source_url: "https://x402.printmoneylab.com"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.printmoneylab.com.ico"
+markdown: "## Overview\n\nx402watch is a wash-filtered intelligence layer for x402 payments.\n\n## Features\n\n- 36k+ services indexed across Base, Solana, Polygon, and Arbitrum\n- AI-classified into 33 categories\n- 8-label buyer detection (organic_user, suspected_wash, self_test, developer, ai_agent, analytics_bot, exchange_user, verifier)\n- 24h trends\n- Anonymized case studies\n- Daily CC0 datasets\n- x402-native paid API\n- MCP server\n\n## Pricing\n\nFree daily CC0 datasets; paid API via x402.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402watch)\n"
+updated_at: "2026-12-07 16:53"

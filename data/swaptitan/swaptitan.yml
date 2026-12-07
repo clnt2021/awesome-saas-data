@@ -1,0 +1,10 @@
+name: "SwapTitan"
+description: "No-KYC cross-chain crypto swap API for AI agents — 1288+ assets aggregated across 3 providers (ChangeNOW, SimpleSwap, Heleket). H2H Privacy Routing automatically pipes any-to-any swaps through Monero so source and destination chains stay unlinkable on-chain. 10 MCP tools available."
+source_url: "https://swaptitan.net"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/swaptitan.net.ico"
+markdown: "## Overview\n\nSwapTitan is a no-KYC cross-chain crypto swap API for AI agents.\n\n## Features\n\n- 1288+ assets aggregated across 3 providers (ChangeNOW, SimpleSwap, Heleket)\n- H2H Privacy Routing — pipes swaps through Monero for unlinkable source/destination chains\n- 10 MCP tools: swap_quote, swap_create, swap_status, get_prices, get_assets, ai_chat (Llama 3.3 70B), check_portfolio, rug_check, create_wallet, set_price_alert\n- On-chain x402 verification with 10-min TX freshness + KV replay protection\n\n## Pricing\n\n- $0.02 USDC on Base per MCP call (2 free/day per IP)\n- $0.05 per swap_create\n- €49.99/mo Agent Tier for unlimited via X-License-Key header\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/swaptitan)\n"
+updated_at: "2026-12-07 16:53"

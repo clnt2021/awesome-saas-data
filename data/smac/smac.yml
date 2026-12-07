@@ -1,0 +1,10 @@
+name: "SMAC"
+description: "StarCraft Multi-Agent Challenge, a benchmark for multi-agent reinforcement learning research built on StarCraft II."
+source_url: "https://github.com/oxwhirl/smac"
+category: "AI Testing Tools"
+tags:
+  - "benchmark"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSMAC (StarCraft Multi-Agent Challenge) is a benchmark for multi-agent reinforcement learning research built on StarCraft II.\n\n## Features\n\n- StarCraft II-based multi-agent benchmark\n- Multi-agent reinforcement learning research\n- Open source on GitHub\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/smac)\n"
+updated_at: "2026-12-07 16:53"

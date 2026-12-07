@@ -1,0 +1,10 @@
+name: "WishKit"
+description: "WishKit is an in-app feature request and feedback board for iOS and web apps where users submit and vote on features. It offers a free forever plan with no card: 1 project, iOS and web SDKs, unlimited users, and shows the first 5 feature requests. It is a freemium, cloud-hosted feedback platform."
+source_url: "https://wishkit.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/wishkit.com.ico"
+markdown: "## Overview\n\nWishKit is an in-app feature request and feedback board for iOS and web apps.\n\n## Features\n\n- Users submit and vote on features\n- iOS and web SDKs\n- Free forever plan: 1 project, unlimited users, shows the first 5 feature requests, no card required\n\n## Pricing\n\nFreemium. Free forever plan available; paid plans unlock more.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/wishkit)\n"
+updated_at: "2026-12-07 16:53"

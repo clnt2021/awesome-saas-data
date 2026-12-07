@@ -1,0 +1,10 @@
+name: "Baileys"
+description: "Baileys is a TypeScript and JavaScript WhatsApp Web API library for building WhatsApp bots and automation. It connects to WhatsApp Web and provides functionality for sending messages, managing groups, and handling media. Licensed under MIT, it is free and self-hosted."
+source_url: "https://github.com/WhiskeySockets/Baileys"
+category: "WhatsApp Business"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBaileys is a TypeScript and JavaScript WhatsApp Web API library for building WhatsApp bots and automation tools.\n\n## Features\n\n- WhatsApp Web API integration\n- Send and receive messages\n- Group management\n- Media handling (images, documents, audio, video)\n- Typing indicators and read receipts\n- Contact and profile management\n\n## Pricing\n\nFree and open source.\n\n## License\n\nMIT License.\n\n## Deployment\n\nSelf-hosted.\n\n## Repository\n\nhttps://github.com/WhiskeySockets/Baileys\n\n## Listed in\n\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/baileys)\n"
+updated_at: "2026-12-07 16:53"

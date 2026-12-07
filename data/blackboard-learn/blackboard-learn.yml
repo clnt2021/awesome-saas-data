@@ -1,0 +1,11 @@
+name: "Blackboard Learn"
+description: "LMS for higher education and K-12 institutions. Provides course delivery, assessment, and analytics tools."
+source_url: "https://www.blackboard.com/"
+category: "LMS"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.blackboard.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.blackboard.com/>\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/blackboard-learn)\n"
+updated_at: "2026-12-07 16:53"

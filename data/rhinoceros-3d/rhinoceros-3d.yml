@@ -1,0 +1,8 @@
+name: "Rhinoceros 3D"
+description: "Rhinoceros 3D (Rhino) is a 3D computer graphics and CAD application used for architectural design, industrial design, and BIM workflows, supporting NURBS modeling and extensive plugin ecosystems including Grasshopper for parametric design."
+source_url: "https://www.rhino3d.com/"
+category: "Construction Software"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.rhino3d.com.ico"
+markdown: "## Overview\n\nRhinoceros 3D (Rhino) is a 3D computer graphics and CAD application used for architectural design, industrial design, and BIM workflows, supporting NURBS modeling and extensive plugin ecosystems including Grasshopper for parametric design.\n\n## Features\n\n- NURBS-based 3D modeling\n- Grasshopper visual programming for parametric design\n- Support for multiple file formats including DWG, DXF, OBJ, STL\n- Rendering and visualization\n- Plugin ecosystem for BIM and analysis\n- Scripting with Python and RhinoScript\n- 2D drafting and documentation\n\n## Pricing\n\nPaid commercial software with educational discounts available.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/rhinoceros-3d)\n"
+updated_at: "2026-12-07 16:53"

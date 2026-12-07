@@ -1,0 +1,11 @@
+name: "Oracle Fusion Cloud ERP"
+description: "Oracle Fusion Cloud ERP is a proprietary cloud ERP suite from Oracle, offering financials, procurement, project management, and enterprise performance management. It is a paid commercial cloud ERP for enterprises."
+source_url: "https://www.oracle.com/applications/fusion-cloud-erp/"
+category: "ERP"
+tags:
+  - "paid"
+  - "cloud"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.oracle.com.ico"
+markdown: "## Overview\n\nOracle Fusion Cloud ERP is a proprietary cloud ERP suite from Oracle.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/oracle-fusion-cloud-erp)\n"
+updated_at: "2026-12-07 16:53"

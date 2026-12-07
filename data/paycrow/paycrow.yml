@@ -1,0 +1,12 @@
+name: "PayCrow"
+description: "PayCrow provides escrow protection for autonomous agent payments. It offers trust scoring from 4 on-chain sources plus USDC escrow with dispute resolution on Base. It includes 10 MCP tools including safe_pay (trust-informed smart escrow) and trust_gate (go/no-go decision before payment)."
+source_url: "https://github.com/michu5696/paycrow"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPayCrow is an escrow protection service for autonomous agent payments with on-chain trust scoring.\n\n## Features\n\n- Escrow protection for autonomous agent payments\n- Trust scoring from 4 on-chain sources\n- USDC escrow with dispute resolution on Base\n- 10 MCP tools\n- safe_pay: trust-informed smart escrow\n- trust_gate: go/no-go decision before payment\n- Available on npm as paycrow\n\n## Pricing\n\nNot specified.\n\n## Deployment\n\nnpm package (MCP server).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/paycrow)\n"
+updated_at: "2026-12-07 16:53"

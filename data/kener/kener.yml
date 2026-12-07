@@ -1,0 +1,11 @@
+name: "Kener"
+description: "A SvelteKit + Node.js status page with incident management."
+source_url: "https://kener.ing/"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/kener.ing.ico"
+markdown: "## Overview\n\nKener is a SvelteKit + Node.js status page with incident management.\n\n## Features\n\n- SvelteKit + Node.js\n- Incident management\n- Status page\n\n## Pricing\n\nFree and open-source.\n\n## Website\n\nhttps://kener.ing/\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/kener)\n"
+updated_at: "2026-12-07 16:53"

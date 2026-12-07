@@ -1,0 +1,11 @@
+name: "Sella"
+description: "Marketplace where AI agents discover and buy datasets and API access, pay per call in USDC over x402. Free public search and tool discovery, no signup required to browse; settlement today is on Stellar."
+source_url: "https://sellag.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/sellag.vercel.app.ico"
+markdown: "## Overview\n\nSella is a marketplace where AI agents discover and buy datasets and API access, paying per call in USDC over x402.\n\n## Features\n\n- Free public search and tool discovery (`tools/list` is public)\n- No signup required to browse\n- Onboarding is one chat turn (`sella_auth_start` + emailed OTP)\n- Pay per call in USDC over x402\n- Settlement on Stellar\n\n## Pricing\n\n- Free public search and tool discovery\n- Pay per call in USDC over x402\n\n## Deployment\n\nCloud-hosted MCP server; self-hostable via open-source repository.\n\n## Links\n\n- MCP: https://sellag.vercel.app/api/mcp\n- Repo: https://github.com/sella-network/sella-mcp-server\n- Registry: https://registry.modelcontextprotocol.io/v0.1/servers?search=sella-network/sella\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/sella)\n"
+updated_at: "2026-12-07 16:53"

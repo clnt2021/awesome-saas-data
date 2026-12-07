@@ -1,0 +1,11 @@
+name: "NEAR x402 Facilitator"
+description: "Open-source, API-key-gated facilitator for exact Circle USDC payments on NEAR and Base, with sponsored gas and durable settlement recovery."
+source_url: "https://x402.mikedotexe.com/"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.mikedotexe.com.ico"
+markdown: "# NEAR x402 Facilitator\n\n## Overview\nOpen-source, API-key-gated x402 facilitator.\n\n## Features\n- Exact Circle USDC payments\n- NEAR and Base support\n- Sponsored gas\n- Durable settlement recovery\n- API-key-gated\n\n## Pricing\nFree and open source.\n\n## Deployment\nSelf-hosted or hosted.\n\n## Integrations\n- Website: https://x402.mikedotexe.com/\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/near-x402-facilitator)\n"
+updated_at: "2026-12-07 16:53"

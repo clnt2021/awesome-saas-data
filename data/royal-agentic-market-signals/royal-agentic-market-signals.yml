@@ -1,0 +1,11 @@
+name: "Royal Agentic Market Signals"
+description: "Paid x402 market intelligence endpoints for AI agents on Base mainnet. Includes NFT collection signal lookup via POST /api/nft-signal and equity ticker analysis via POST /api/analyze-ticker. USDC payments route through the Coinbase CDP facilitator."
+source_url: "https://nft-alpha-x402.fly.dev"
+category: "Agentic Payments"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/nft-alpha-x402.fly.dev.ico"
+markdown: "## Overview\n\nRoyal Agentic Market Signals provides paid x402 market intelligence endpoints for AI agents on Base mainnet.\n\n## Features\n\n- NFT collection signal lookup via POST /api/nft-signal\n- Equity ticker analysis via POST /api/analyze-ticker\n- Settled paid calls\n- Bazaar discovery metadata\n\n## Pricing\n\nPaid via USDC on Base mainnet.\n\n## Integrations\n\n- USDC payments route through Coinbase CDP facilitator\n- x402 payment protocol on Base (eip155:8453)\n- NFT Alpha endpoint: https://nft-alpha-x402.fly.dev/api/nft-signal\n- TradingAgents endpoint: https://tradingagents-x402.fly.dev/api/analyze-ticker\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/royal-agentic-market-signals)\n"
+updated_at: "2026-12-07 16:53"

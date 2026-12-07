@@ -1,0 +1,9 @@
+name: "DragonflyDB"
+description: "DragonflyDB is a high-performance, Redis-compatible in-memory data store that delivers up to 25x more throughput and 80% lower costs than legacy solutions. It is a blazing-fast in-memory data store for modern applications. Pricing: open source, with managed cloud options."
+source_url: "https://dragonflydb.io"
+category: "Managed Databases"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/dragonflydb.io.ico"
+markdown: "## Overview\n\nDragonflyDB is a high-performance, multithreaded, in-memory data store compatible with Redis and Memcached APIs.\n\n## Features\n\n- High-performance, Redis-compatible in-memory data store\n- Up to 25x more throughput than legacy solutions\n- 80% lower costs than legacy solutions\n- Multithreaded architecture\n- Drop-in replacement for Redis and Memcached\n\n## Pricing\n\nOpen source. Managed cloud options available via Dragonfly Cloud.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/dragonflydb)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "FMD Server"
+description: "Server to communicate with the FMD (Find My Device) Android app, to locate and control your devices. Open-source project written in Go, released under the GPL-3.0 license, with Docker support."
+source_url: "https://github.com/fmd-server/fmd"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFMD Server is a server component that communicates with the FMD (Find My Device) Android app to locate and control devices remotely.\n\n## Features\n\n- Communication with FMD Android app\n- Device location tracking\n- Remote device control\n- Written in Go\n- Docker support\n\n## Pricing\n\nFree and open-source under the GPL-3.0 license.\n\n## Deployment\n\nSelf-hosted via Docker.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/fmd-server)\n"
+updated_at: "2026-12-07 16:53"

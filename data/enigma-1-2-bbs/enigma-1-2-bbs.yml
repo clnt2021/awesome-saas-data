@@ -1,0 +1,10 @@
+name: "Enigma 1/2 BBS"
+description: "Modern, multi-platform BBS engine with unlimited \"callers\" and legacy DOS door game support. It is an open-source, self-hosted BBS platform licensed under BSD-2-Clause."
+source_url: "https://enigmabbs.com"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/enigmabbs.com.ico"
+markdown: "## Overview\n\nEnigma 1/2 BBS is a modern, multi-platform BBS engine supporting unlimited callers and legacy DOS door games.\n\n## Features\n\n- Multi-platform BBS engine\n- Unlimited callers\n- Legacy DOS door game support\n- Self-hosted deployment\n\n## Pricing\n\nFree and open-source under the BSD-2-Clause license.\n\n## Deployment\n\nSelf-hosted via Docker or from source.\n\n## Repository\n\nhttps://github.com/NuSkooler/enigma-bbs\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/enigma-12-bbs)\n"
+updated_at: "2026-12-07 16:53"

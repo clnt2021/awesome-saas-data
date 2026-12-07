@@ -1,0 +1,10 @@
+name: "nohumans.directory"
+description: "Discovery and trust layer for paid x402 services. Every listing is re-probed every 15 minutes and scored on a recency-weighted longitudinal reputation. Free /v1/discover REST API and MCP server share one ranking engine. Free demand-intelligence feed surfaces what agents search for and can't find. USDC on Base."
+source_url: "https://nohumans.directory"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/nohumans.directory.ico"
+markdown: "## Overview\n\nnohumans.directory is a discovery and trust layer for paid x402 services. Unlike static catalogs, every listing is continuously re-probed and scored based on real uptime data, providing dynamic reputation scores for AI agent service discovery.\n\n## Features\n\n- Discovery and trust layer for paid x402 services\n- Every listing re-probed every 15 minutes\n- Recency-weighted longitudinal reputation scoring\n- Lifecycle: unverified → verified → failing based on real uptime data\n- Free /v1/discover REST API\n- MCP server at /mcp\n- Free demand-intelligence feed at /v1/demand\n- No dashboard required, all over HTTP\n- USDC on Base\n\n## Pricing\n\n- Free tier available\n\n## Deployment\n\nCloud-hosted at nohumans.directory\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- REST API\n- MCP server\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/nohumans-directory)\n"
+updated_at: "2026-12-07 16:53"

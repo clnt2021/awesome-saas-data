@@ -1,0 +1,8 @@
+name: "SAE J3321"
+description: "SAE International standard for Verification & Validation of AI/ML based Components & Systems in Ground Vehicles, currently a work in progress."
+source_url: "https://www.sae.org/standards/j3321-verification-validation-ai-ml-based-components-systems-ground-vehicles"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.sae.org.ico"
+markdown: "## Overview\n\nSAE J3321 is a work in progress standard for Verification & Validation of AI/ML based Components & Systems in Ground Vehicles, developed by SAE International.\n\n## Status\n\nWork in Progress (WIP)\n\n## Scope\n\nVerification & Validation of AI/ML based Components & Systems in Ground Vehicles.\n\n## Availability\n\nAvailable through the SAE International standards portal.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/sae-j3321)\n"
+updated_at: "2026-12-07 16:53"

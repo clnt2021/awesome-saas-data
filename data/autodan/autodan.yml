@@ -1,0 +1,10 @@
+name: "AutoDan"
+description: "A Python tool for automated red teaming and adversarial attacks on AI models, used for testing model robustness and safety."
+source_url: "https://autodans.github.io/AutoDAN/"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/autodans.github.io.ico"
+markdown: "## Overview\n\nAutoDan is a Python tool for automated red teaming and adversarial attacks on AI models.\n\n## Features\n\n- Automated red teaming\n- Adversarial attacks\n- Model robustness testing\n- Safety evaluation\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/autodan-red-teaming)\n"
+updated_at: "2026-12-07 16:53"

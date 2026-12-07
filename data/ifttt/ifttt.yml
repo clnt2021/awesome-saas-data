@@ -1,0 +1,11 @@
+name: "IFTTT"
+description: "Automation platform to connect apps and devices. Users can create applets that trigger actions across services. Free tier includes 2 Applets for personal automation."
+source_url: "https://ifttt.com/"
+category: "Managed Databases"
+tags:
+  - "automation"
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/ifttt.com.ico"
+markdown: "## Overview\n\nIFTTT (If This Then That) is an automation platform that connects web services, apps, and devices through conditional applets.\n\n## Features\n\n- Connect apps and devices\n- Create conditional applets\n- Free tier includes 2 Applets\n- Wide service integrations\n\n## Pricing\n\nFree plan includes 2 Applets. Paid plans for unlimited applets and advanced features.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/ifttt)\n"
+updated_at: "2026-12-07 16:53"

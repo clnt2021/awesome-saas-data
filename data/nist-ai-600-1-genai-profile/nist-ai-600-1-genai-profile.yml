@@ -1,0 +1,8 @@
+name: "NIST AI 600-1 (GenAI Profile)"
+description: "NIST profile of the AI Risk Management Framework focused on generative AI, enumerating 12 risk categories (CBRN, Confabulation, Dangerous Content, Data Privacy, Environmental Impacts, Harmful Bias, Human-AI Configuration, Information Integrity, Information Security, Intellectual Property, Obscene Content, Value Chain). 200+ suggested actions across Govern/Map/Measure/Manage functions. Published July 2024."
+source_url: "https://www.nist.gov/itl/ai-risk-management-framework"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.nist.gov.ico"
+markdown: "## Overview\n\nNIST AI 600-1 is a NIST profile of the AI Risk Management Framework focused on generative AI. It enumerates 12 risk categories: CBRN, Confabulation, Dangerous Content, Data Privacy, Environmental Impacts, Harmful Bias, Human-AI Configuration, Information Integrity, Information Security, Intellectual Property, Obscene Content, and Value Chain. It provides 200+ suggested actions across the Govern/Map/Measure/Manage functions. Published July 2024.\n\n## Category\n\nFrameworks & Standards\n\n## Pricing\n\nFree government publication.\n\n## Source\n\nWebsite: https://www.nist.gov/itl/ai-risk-management-framework\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/nist-ai-600-1-genai-profile)\n- [Awesome AI Governance](https://ai-governance.ever.works/item/nist-ai-rmf)\n"
+updated_at: "2026-12-07 16:53"

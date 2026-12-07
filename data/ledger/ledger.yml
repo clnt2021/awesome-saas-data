@@ -1,0 +1,10 @@
+name: "Ledger"
+description: "Ledger is a command-line accounting tool using plain-text ledger files, following the double-entry bookkeeping method."
+source_url: "https://www.ledger-cli.org/"
+category: "Accounting Software"
+tags:
+  - "open-source"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ledger-cli.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.ledger-cli.org/>\n- Repository: <https://github.com/ledger/ledger>\n\nLicense: BSD.\n\n## Listed in\n\n- [Awesome Accounting Software](https://accounting.ever.works/item/ledger)\n- [Awesome Personal Finance](https://personal-finance.ever.works/item/ledger-cli)\n"
+updated_at: "2026-12-07 16:53"

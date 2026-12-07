@@ -1,0 +1,9 @@
+name: "Kronos x402 API"
+description: "Pay-per-call crypto derivatives, forecasting, and market-signal API for AI agents. 20 tools priced $0.001–$0.04 USDC per call on Base mainnet, with a free /api/v1/catalog for discovery and free sample data."
+source_url: "https://kronossignals.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/kronossignals.com.ico"
+markdown: "## Overview\n\nKronos x402 API provides pay-per-call crypto derivatives, forecasting, and market signals for AI agents.\n\n## Features\n\n- 20 tools\n- Crypto derivatives, forecasting, and market signals\n- Free /api/v1/catalog for discovery\n- Free sample data\n\n## Pricing\n\n- $0.001–$0.04 USDC per call on Base mainnet\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/kronos-x402-api)\n"
+updated_at: "2026-12-07 16:53"

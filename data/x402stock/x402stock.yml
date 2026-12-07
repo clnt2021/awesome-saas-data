@@ -1,0 +1,11 @@
+name: "x402stock"
+description: "Real-time US stock market data for AI agents. 23 pay-per-call endpoints: quotes, snapshots, OHLC aggregates, company fundamentals, dividends, splits, corporate events, market news, top gainers/losers, whole-market grouped daily, and technical indicators (SMA/EMA/RSI/MACD). $0.01-$0.03 USDC per call on Base via x402 — no API keys, no accounts."
+source_url: "https://x402stock.xyz"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/x402stock.xyz.ico"
+markdown: "## Overview\n\nx402stock is a real-time US stock market data API for AI agents with 23 pay-per-call endpoints accessible via x402 on Base.\n\n## Features\n\n- 23 pay-per-call endpoints\n- Quotes\n- Snapshots\n- OHLC aggregates\n- Company fundamentals\n- Dividends\n- Splits\n- Corporate events\n- Market news\n- Top gainers/losers\n- Whole-market grouped daily\n- Technical indicators: SMA, EMA, RSI, MACD\n- No API keys, no accounts\n\n## Pricing\n\n$0.01-$0.03 USDC per call on Base via x402.\n\n## Deployment\n\nCloud-hosted API.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402stock)\n"
+updated_at: "2026-12-07 16:53"

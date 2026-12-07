@@ -1,0 +1,12 @@
+name: "Limy"
+description: "Limy is a marketing stack for the agentic web and attribution layer for generative discovery. It operates at the infrastructure level, capturing real AI agent behavior on your site, showing which agents visit, what content they extract, and which prompts trigger that activity. It connects those interactions to downstream conversions through prompt-to-conversion marketing attribution, tracking the full path from AI recommendation to revenue. It also includes cross-LLM visibility tracking, AI referral traffic analytics, citation gap detection, and a recommendations engine that identifies and executes high-impact optimizations, with every change tied back to measurable outcomes. Pricing is paid/enterprise."
+source_url: "https://limy.ai"
+category: "GEO Tools"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/limy.ai.ico"
+markdown: "## Overview\n\nLimy operates at a fundamentally different layer from most GEO tools. It is a marketing stack for the agentic web and the attribution layer for generative discovery.\n\n## Key Features\n\n- Infrastructure-level tracking capturing real AI agent behavior on your site\n- Shows which agents visit, what content they extract, and which prompts trigger that activity\n- Cross-LLM visibility tracking across ChatGPT, Gemini, Perplexity, and AI Overviews\n- AI referral traffic analytics\n- Citation gap detection\n- Recommendations engine that identifies and executes high-impact optimizations\n- Prompt-to-conversion marketing attribution connecting AI recommendations to revenue\n- Full funnel attribution from AI recommendation to downstream conversions\n\n## Best For\n\nTeams that need to turn AI search into a measurable revenue channel, not just track visibility. Enterprise and growth teams.\n\n## Pricing Model\n\nPaid / Enterprise. Contact for pricing.\n\n## Deployment\n\nCloud\n\n## Integrations\n\nNot specified in source content.\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/limy)\n"
+updated_at: "2026-12-07 16:53"

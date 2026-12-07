@@ -1,0 +1,10 @@
+name: "Ingenico Terminal"
+description: "Ingenico provides point-of-sale payment terminals and payment-integrated POS hardware for retail and hospitality businesses. It is a commercial paid hardware and payment processing solution supporting credit card, contactless, and mobile payments."
+source_url: "https://www.ingenico.com/"
+category: "POS Systems"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ingenico.com.ico"
+markdown: "## Overview\n\nIngenico Group (now part of Worldline) manufactures point-of-sale payment terminals and payment processing hardware used by merchants worldwide for in-person transactions.\n\n## Features\n\n- Credit and debit card terminals\n- Contactless and NFC payments\n- Mobile payment acceptance\n- EMV chip card support\n- PIN entry and signature capture\n- Ethernet, Wi-Fi, and 4G connectivity\n\n## Deployment\n\nHardware terminals\n\n## Pricing\n\nCommercial paid hardware and payment processing services; pricing varies by region and volume.\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/ingenico-terminal)\n"
+updated_at: "2026-12-07 16:53"

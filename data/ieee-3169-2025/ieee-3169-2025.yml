@@ -1,0 +1,8 @@
+name: "IEEE 3169-2025"
+description: "IEEE Standard for Security Requirement of Privacy-Preserving Computation, published by the Institute of Electrical and Electronics Engineers."
+source_url: "https://standards.ieee.org/ieee/3169/10935/"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/standards.ieee.org.ico"
+markdown: "## Overview\n\nIEEE 3169-2025 is a Standard for Security Requirement of Privacy-Preserving Computation, published by IEEE.\n\n## Status\n\nPublished\n\n## Scope\n\nIEEE Standard for Security Requirement of Privacy-Preserving Computation.\n\n## Availability\n\nAvailable through the IEEE Standards Association.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ieee-3169-2025)\n"
+updated_at: "2026-12-07 16:53"

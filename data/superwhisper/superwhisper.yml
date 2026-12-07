@@ -1,0 +1,9 @@
+name: "superwhisper"
+description: "superwhisper is an extremely accurate, AI-powered voice-to-text application for macOS. It enables users to speak naturally and write up to 4x faster across every app, with advanced AI capabilities and real-time processing."
+source_url: "https://superwhisper.com/"
+category: "AI Meeting Assistants"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/superwhisper.com.ico"
+markdown: "## Overview\n\nsuperwhisper is a voice-to-text application designed for macOS that uses AI to convert speech into text in real time across any application.\n\n## Key Features\n\n- Advanced AI Capabilities - high-accuracy speech recognition\n- User-Friendly Interface\n- Customizable Settings\n- Real-Time Processing - write up to 4x faster across every app\n\n## Pricing Model\n\nPaid application for macOS with a free trial available.\n\n## Listed in\n\n- [Awesome AI Meeting Assistants](https://meeting-assistants.ever.works/item/superwhisper)\n"
+updated_at: "2026-12-07 16:53"

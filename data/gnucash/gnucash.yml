@@ -1,0 +1,10 @@
+name: "GnuCash"
+description: "GnuCash is personal and small-business financial accounting software licensed under the GNU GPL, available for desktop platforms."
+source_url: "https://www.gnucash.org/"
+category: "Accounting Software"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.gnucash.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.gnucash.org/>\n- Repository: <https://github.com/Gnucash/gnucash>\n\nLicense: GPLv3.\n\n## Listed in\n\n- [Awesome Accounting Software](https://accounting.ever.works/item/gnucash)\n- [Awesome Expense Management](https://expense-management.ever.works/item/gnucash)\n- [Awesome Personal Finance](https://personal-finance.ever.works/item/gnucash)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,8 @@
+name: "CSA MCP Security Resource Center"
+description: "Cloud Security Alliance community project for securing MCP servers and AI agents: hardening guides, audit database, and vulnerability database."
+source_url: "https://modelcontextprotocol-security.io/"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/modelcontextprotocol-security.io.ico"
+markdown: "## Overview\n\nThe CSA MCP Security Resource Center is a Cloud Security Alliance community project for securing MCP servers and AI agents. It provides hardening guides, an audit database, and a vulnerability database.\n\n## Category\n\nFrameworks & Standards\n\n## Pricing\n\nFree community resource.\n\n## Source\n\nWebsite: https://modelcontextprotocol-security.io/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/csa-mcp-security-resource-center)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "UserCheck"
+description: "UserCheck prevents users from signing up with temporary email addresses, offering 120 requests per hour (~86,400 per month)."
+source_url: "https://usercheck.io/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/usercheck.io.ico"
+markdown: "## Overview\n\nUserCheck blocks disposable email signups.\n\n## Key Features\n\n- Prevent signups with temporary email addresses\n- 120 requests per hour (~86,400 per month)\n\n## Pricing\n\nFree tier (120 requests/hour). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/usercheck)\n"
+updated_at: "2026-12-07 16:53"

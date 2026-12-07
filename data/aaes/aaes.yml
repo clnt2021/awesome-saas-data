@@ -1,0 +1,9 @@
+name: "AAES"
+description: "Governance layer for enterprise AI agents providing identity management, human approvals, budgets, and sealed, offline-verifiable action records."
+source_url: "https://aaes.dev"
+category: "AI Governance"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/aaes.dev.ico"
+markdown: "## Overview\n\nAAES is a governance layer for enterprise AI agents that provides identity management, human approvals, budgets, and sealed, offline-verifiable action records.\n\n## Features\n\n- Enterprise AI agent identity management\n- Human approval workflows\n- Budget controls\n- Sealed, offline-verifiable action records\n\n## Category\n\nAgent/AI Governance Framework\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/aaes)\n"
+updated_at: "2026-12-07 16:53"

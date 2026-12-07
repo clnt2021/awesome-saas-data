@@ -1,0 +1,11 @@
+name: "motion.tools (Antragsgrün)"
+description: "Self-hosted PHP application for managing motions and amendments for political conventions and assemblies. Licensed under AGPL-3.0, it provides Docker support for deployment."
+source_url: "https://motion.tools/"
+category: "Event Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "agpl-3-0"
+icon_url: "https://icons.duckduckgo.com/ip3/motion.tools.ico"
+markdown: "# motion.tools (Antragsgrün)\n\n## Overview\n\nmotion.tools (also known as Antragsgrün) is a self-hosted web application for managing motions and amendments for political conventions.\n\n## Features\n\n- Manage motions and amendments\n- Support for political conventions\n\n## Technology\n\n- PHP\n- Docker support\n\n## License\n\nAGPL-3.0\n\n## Links\n\n- Source Code: Available on the project website\n- Demo: Available on the project website\n\n## Deployment\n\nSelf-hosted via Docker\n\n## Pricing\n\nFree and open source under AGPL-3.0 license\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/motion-tools-antragsgruen)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,13 @@
+name: "Relaticle"
+description: "Relaticle is a CRM with an MCP server, an AI assistant with human-approved changes, a REST API, custom fields, and kanban boards. It is written in PHP, supports Docker deployment, and is licensed under AGPL-3.0."
+source_url: "https://relaticle.com"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+  - "php"
+  - "agpl-3-0"
+icon_url: "https://icons.duckduckgo.com/ip3/relaticle.com.ico"
+markdown: "## Overview\n\nRelaticle is a CRM with an MCP server, an AI assistant with human-approved changes, a REST API, custom fields, and kanban boards.\n\n## Features\n\n- MCP server integration\n- AI assistant with human-approved changes\n- REST API for integration\n- Custom fields\n- Kanban boards\n- Docker deployment support\n\n## Technical Details\n\n- Language: PHP\n- Deployment: Docker\n- License: AGPL-3.0\n- Repository: https://github.com/relaticle/relaticle\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license. Self-hosted deployment.\n"
+updated_at: "2026-12-07 16:53"

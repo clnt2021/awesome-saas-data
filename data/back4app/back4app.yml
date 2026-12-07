@@ -1,0 +1,12 @@
+name: "Back4App"
+description: "Managed Parse Server hosting with database, cloud code, push notifications, and REST/GraphQL APIs. Offers low-code backend development with scalable infrastructure and relational data support."
+source_url: "https://back4app.com/"
+category: "Backend-as-a-Service"
+tags:
+  - "managed"
+  - "free-plan"
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/back4app.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://back4app.com/>\n\n## Listed in\n\n- [Awesome Backend-as-a-Service](https://baas.ever.works/item/back4app)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/back4app)\n"
+updated_at: "2026-12-07 16:53"

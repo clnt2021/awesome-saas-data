@@ -1,0 +1,11 @@
+name: "Close"
+description: "Close is a SaaS-based sales CRM platform by Close, Inc., first released in 2013. It is designed for inside sales teams and offers web-based access with mobile apps for iOS and Android."
+source_url: "https://close.com"
+category: "CRM"
+tags:
+  - "saas"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/close.com.ico"
+markdown: "## Overview\n\nClose is a sales CRM platform designed for inside sales teams, first released in 2013. It helps sales teams manage leads, make calls, send emails, and close deals through a unified interface.\n\n## Features\n\n- Lead and contact management\n- Built-in calling and SMS\n- Email sequences and automation\n- Sales pipeline and deal tracking\n- Task and activity management\n- Web-based interface\n- Mobile apps for iOS and Android\n- Reporting and analytics\n\n## Pricing\n\nSaaS subscription model with tiered pricing based on features and users.\n\n## Deployment\n\nCloud-based (SaaS) deployment.\n\n## Integrations\n\n- Email providers\n- Calendar systems\n- Various sales and marketing tools via API\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "CARLA"
+description: "Autonomous driving simulation platform, providing an open-source simulator for autonomous driving research and testing."
+source_url: "https://carla.org/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/carla.org.ico"
+markdown: "## Overview\n\nCARLA is an open-source autonomous driving simulation platform for autonomous driving research and testing.\n\n## Features\n\n- Autonomous driving simulation\n- Open-source simulator\n- Autonomous vehicle testing\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/carla)\n"
+updated_at: "2026-12-07 16:53"

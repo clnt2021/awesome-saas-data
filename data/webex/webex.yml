@@ -1,0 +1,9 @@
+name: "Webex"
+description: "Webex is an enterprise virtual event and webinar platform from Cisco. It is mentioned as an enterprise solution option for organizations that need webinars plus additional capabilities beyond standard webinar software."
+source_url: "https://www.webex.com/"
+category: "Event Management"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.webex.com.ico"
+markdown: "## Overview\n\nWebex is an enterprise virtual event and webinar platform from Cisco. It is mentioned as an enterprise solution for organizations that need webinar capabilities as part of a broader virtual event solution.\n\n## Key Features\n\n- Enterprise virtual event capabilities\n- Webinar functionality\n\n## Pricing\n\n- Pricing not specified in source\n\n## Deployment\n\nCloud-based (SaaS)\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/webex)\n"
+updated_at: "2026-12-07 16:53"

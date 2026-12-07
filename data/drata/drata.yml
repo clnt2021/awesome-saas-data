@@ -1,0 +1,11 @@
+name: "Drata"
+description: "Drata is a compliance automation platform that puts SOC 2 compliance on autopilot through automated compliance monitoring, integration capabilities, real-time alerts and insights, and a user-friendly interface. It is a commercial paid product with a free trial available, deployed as a cloud service for enterprise customers."
+source_url: "https://drata.com/"
+category: "AI Governance"
+tags:
+  - "enterprise"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/drata.com.ico"
+markdown: "## Overview\n\nDrata is a security and compliance automation platform that helps organizations achieve and maintain compliance certifications such as SOC 2 through automated monitoring and evidence collection.\n\n## Features\n\n- Automated Compliance Monitoring\n- Integration Capabilities\n- Real-Time Alerts and Insights\n- User-Friendly Interface\n\n## Pricing\n\nPaid (free trial available)\n\n## Deployment\n\nCloud-based\n\n## Integrations\n\nThird-party integrations available\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/drata)\n- [Awesome Compliance Automation](https://compliance-automation.ever.works/item/drata)\n"
+updated_at: "2026-12-07 16:53"

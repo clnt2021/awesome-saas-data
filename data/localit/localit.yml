@@ -1,0 +1,10 @@
+name: "Localit"
+description: "Localit is a fast, developer-friendly localization platform with seamless and free GitHub/GitLab integration, AI-assisted and manual translations, and a generous free plan (includes 2 users, 500 keys, and unlimited projects). It is a freemium, cloud-hosted localization platform."
+source_url: "https://localit.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/localit.io.ico"
+markdown: "## Overview\n\nLocalit is a fast, developer-friendly localization platform.\n\n## Features\n\n- GitHub/GitLab integration\n- AI-assisted and manual translations\n- Free plan: 2 users, 500 keys, unlimited projects\n\n## Pricing\n\nFreemium. Free plan includes 2 users, 500 keys, unlimited projects.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/localit)\n"
+updated_at: "2026-12-07 16:53"

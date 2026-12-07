@@ -1,0 +1,10 @@
+name: "vatcheckapi.com"
+description: "Simple and free VAT number validation API. 150 free validations per month."
+source_url: "https://vatcheckapi.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/vatcheckapi.com.ico"
+markdown: "## Overview\n\nvatcheckapi.com is a VAT number validation API.\n\n## Features\n\n- VAT number validation\n- Simple and free\n- 150 free validations per month\n\n## Pricing\n\n150 free validations per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/vatcheckapicom)\n"
+updated_at: "2026-12-07 16:53"

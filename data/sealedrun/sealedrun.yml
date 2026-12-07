@@ -1,0 +1,10 @@
+name: "SealedRun"
+description: "Recorder that writes each agent step (LLM, MCP and A2A calls through its proxy, plus SDK self-reports) as a hybrid Ed25519 + ML-DSA-65 signed record in a hash chain, with the signing key held by the recorder rather than the agent; run heads are anchored in an RFC 3161 time-stamp authority and evidence bundles verify offline in Python or TypeScript. Apache-2.0."
+source_url: "https://github.com/sealedrun/sealedrun"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSealedRun is a recorder that writes each agent step as a hybrid Ed25519 + ML-DSA-65 signed record in a hash chain.\n\n## Features\n\n- Records agent steps (LLM, MCP and A2A calls through its proxy, plus SDK self-reports)\n- Hybrid Ed25519 + ML-DSA-65 signed records\n- Hash chain\n- Signing key held by the recorder rather than the agent\n- Run heads anchored in RFC 3161 time-stamp authority\n- Evidence bundles verify offline in Python or TypeScript\n\n## Pricing\n\nOpen source under the Apache-2.0 license. Repository: https://github.com/sealedrun/sealedrun\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/sealedrun)\n"
+updated_at: "2026-12-07 16:53"

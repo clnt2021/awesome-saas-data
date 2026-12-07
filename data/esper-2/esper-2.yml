@@ -1,0 +1,9 @@
+name: "Esper"
+description: "Esper is an MDM and MAM platform for Android devices with DevOps-style device management. It enables IT teams to provision, configure, and manage Android device fleets. The free plan supports up to 100 devices with one user license and 25 MB of application storage."
+source_url: "https://esper.io"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/esper.io.ico"
+markdown: "## Overview\n\nEsper is a mobile device management (MDM) and mobile application management (MAM) platform built for Android devices, combining device management with DevOps workflows.\n\n## Key Features\n\n- Android device provisioning and configuration\n- Mobile application management (MAM)\n- Device fleet management and monitoring\n- DevOps-style device operations\n\n## Pricing\n\nThe free plan includes support for up to 100 devices, one user license, and 25 MB of application storage. Paid plans are available for larger deployments.\n\n## Deployment\n\nCloud-hosted SaaS platform.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/esper)\n"
+updated_at: "2026-12-07 16:53"

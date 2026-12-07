@@ -1,0 +1,11 @@
+name: "SMS-iT"
+description: "SMS-iT is an Agentic AI-powered RAAS platform that unifies CRM, ERP, and 60+ microservices to automate sales, marketing, and operations. It is built for scale and helps businesses grow predictably with intelligent, all-in-one automation, including SMS messaging features such as longcodes, keyword management, and autoresponders. The platform is a paid commercial service with tiered licensing."
+source_url: "https://www.smsiit.com"
+category: "SMS APIs"
+tags:
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.smsiit.com.ico"
+markdown: "## Overview\n\nSMS-iT is the world's first Agentic AI-powered RAAS platform that unifies CRM, ERP, and 60+ microservices to automate sales, marketing, and operations. Built for scale, it helps businesses grow predictably with intelligent, all-in-one automation.\n\n## Features\n\n- Reporting And Analytics\n- Contact Management\n- Longcodes\n- API Integration\n- Keyword Management\n- Opt In Management\n- Scheduling\n- Autoresponders\n\n## Pricing\n\nPaid commercial service with tiered licensing:\n- Starter: $299 Full Licence/Single User\n- Business: $699 Full Licence/Single User\n- VIP: $999 Full Licence/Single User\n- Enterprise: $1999 Full Licence/Single User\n\n## Target Segments\n\n- StartUps\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/sms-it)\n"
+updated_at: "2026-12-07 16:53"

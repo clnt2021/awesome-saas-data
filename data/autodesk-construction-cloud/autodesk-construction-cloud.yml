@@ -1,0 +1,11 @@
+name: "Autodesk Construction Cloud"
+description: "Autodesk Construction Cloud is a connected construction platform that unifies design, planning, project management, and field operations through cloud-based BIM and construction management tools."
+source_url: "https://www.autodesk.com/construction-cloud/"
+category: "Construction Software"
+tags:
+  - "cloud"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.autodesk.com.ico"
+markdown: "## Overview\n\nAutodesk Construction Cloud is a connected construction platform that unifies design, planning, project management, and field operations through cloud-based BIM and construction management tools.\n\n## Features\n\n- Document management and control\n- Project cost and field management\n- Design collaboration and BIM coordination\n- Quality and safety management\n- Bid management and trade partner collaboration\n- Analytics and predictive insights\n- Integration with Autodesk Revit, Navisworks, and AutoCAD\n\n## Pricing\n\nPaid enterprise software with tiered pricing based on project volume and user count.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/autodesk-construction-cloud)\n"
+updated_at: "2026-12-07 16:53"

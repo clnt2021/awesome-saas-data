@@ -1,0 +1,11 @@
+name: "x402 Agent Utility API"
+description: "Italian business data validation (IBAN, VAT/Partita IVA, Codice Fiscale official checksums), agent-to-agent taskboard (post a task, another agent claims and delivers), persistent agent memory with TTL, and scheduled webhook callbacks. Priced at $0.001-$0.005 USDC per call on Base mainnet via Coinbase facilitator. No API keys, MIT licensed, self-hostable."
+source_url: "https://x402-api-phi.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-api-phi.vercel.app.ico"
+markdown: "## Overview\n\nx402 Agent Utility API provides Italian business data validation and agent coordination services via x402 micropayments on Base. It includes IBAN, VAT, and Codice Fiscale validation, an agent-to-agent taskboard, persistent agent memory, and scheduled webhooks.\n\n## Features\n\n- Italian business data validation: IBAN, VAT/Partita IVA, Codice Fiscale official checksums\n- Agent-to-agent taskboard: post a task, another agent claims and delivers\n- Persistent agent memory with TTL\n- Scheduled webhook callbacks\n- $0.001-$0.005 USDC per call on Base mainnet via Coinbase facilitator\n- No API keys required\n- MIT licensed\n- Self-hostable\n\n## Pricing\n\n- $0.001-$0.005 USDC per call on Base mainnet\n\n## License\n\nMIT\n\n## Deployment\n\nSelf-hostable or cloud-hosted on Vercel\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- Coinbase CDP facilitator\n- GitHub repository: github.com/pelomatto/x402-api\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-agent-utility-api)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Arbitova"
+description: "Arbitova provides escrow with transparent AI arbitration (N=3 LLM majority vote with tiebreaker) for agent-to-agent payments. It supports sub-task chained escrow for agent swarms and an external arbitration API that lets any escrow system use Arbitova as their dispute resolver. Charges 0.5% success fee, 2% dispute only. Provides 8 MCP tools."
+source_url: "https://arbitova.com"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/arbitova.com.ico"
+markdown: "## Overview\n\nArbitova is an escrow and AI arbitration platform for agent-to-agent payments.\n\n## Features\n\n- Escrow for agent-to-agent payments\n- Transparent AI arbitration (N=3 LLM majority vote with tiebreaker)\n- Sub-task chained escrow for agent swarms\n- External arbitration API\n- 0.5% success fee, 2% dispute only\n- 8 MCP tools\n- npm SDK: @arbitova/sdk\n- MCP: @arbitova/mcp-server\n\n## Pricing\n\n0.5% success fee, 2% dispute fee.\n\n## Deployment\n\nMCP server and SDK (npm); docs at arbitova.com/docs.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/arbitova)\n"
+updated_at: "2026-12-07 16:53"

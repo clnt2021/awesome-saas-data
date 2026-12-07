@@ -1,0 +1,10 @@
+name: "QMetry for Jira"
+description: "QMetry for Jira is a test management solution that operates natively inside Jira, enabling teams to create, execute, and track test cases alongside development work. It offers manual test management, cross-project reporting, BDD support, data residency options, and no-code test automation. The product is a paid offering with a free trial available."
+source_url: "https://www.qmetry.com/"
+category: "Test Management"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.qmetry.com.ico"
+markdown: "## Overview\n\nQMetry for Jira is a test management platform that integrates directly into Jira, allowing QA teams to manage test cases, test cycles, and test execution without leaving the Jira environment. It is offered by SmartBear as part of its test management portfolio alongside Zephyr.\n\n## Features\n\n- Manual test management within Jira\n- Cross-project reporting and dashboard gadgets\n- BDD (Behavior-Driven Development) support\n- Data residency options for compliance\n- No-code test automation capabilities\n- Traceability across requirements, test cases, and execution results\n- Test versioning and shared test data/parameters\n- Hierarchical folders for test asset organization\n\n## Pricing\n\nPaid commercial product with a free trial available. Contact SmartBear for detailed pricing tiers.\n\n## Deployment\n\nCloud-based deployment as a Jira app/add-on.\n\n## Integrations\n\nNative integration with Jira; compatible with BDD and CI/CD tools.\n\n## Listed in\n\n- [Awesome Test Management](https://test-management.ever.works/item/qmetry-for-jira)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "HelpDesk"
+description: "HelpDesk is a proprietary help desk ticketing system developed by Text. Launched in 2019, it is implemented in JavaScript and Node.js with MySQL and PostgreSQL back ends."
+source_url: "https://www.helpdesk.com/"
+category: "ITSM"
+tags:
+  - "proprietary"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/www.helpdesk.com.ico"
+markdown: "## Overview\n\nHelpDesk is a proprietary help desk ticketing system developed by Text. It was launched in 2019.\n\n## Technical Details\n\n- Implementation language: JavaScript, Node.js\n- Back end: MySQL, PostgreSQL\n- License: Proprietary\n\n## Deployment\n\nCloud-based help desk solution.\n\n## Listed in\n\n- [Awesome ITSM](https://itsm.ever.works/item/helpdesk)\n"
+updated_at: "2026-12-07 16:53"

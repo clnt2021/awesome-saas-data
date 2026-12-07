@@ -1,0 +1,10 @@
+name: "StatusGator"
+description: "StatusGator provides status page monitoring, 3 monitors free. It is a freemium, cloud-hosted status page monitoring service."
+source_url: "https://www.statusgator.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.statusgator.com.ico"
+markdown: "## Overview\n\nStatusGator provides status page monitoring.\n\n## Features\n\n- Status page monitoring\n- 3 monitors free\n\n## Pricing\n\nFreemium. Free tier includes 3 monitors.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/statusgator)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/statusgator)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,8 @@
+name: "ISO/IEC 42006:2025"
+description: "International standard for Requirements for bodies providing audit and certification of artificial intelligence management systems, published by ISO/IEC."
+source_url: "https://www.iso.org/standard/42006"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.iso.org.ico"
+markdown: "## Overview\n\nISO/IEC 42006:2025 is an international standard on Information technology — Artificial intelligence — Requirements for bodies providing audit and certification of artificial intelligence management systems, published by ISO/IEC.\n\n## Status\n\nPublished\n\n## Scope\n\nAI Audit and Certification — requirements for audit and certification bodies for AI management systems.\n\n## Availability\n\nAvailable through the ISO standards catalog.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/iso-iec-42006-2025)\n"
+updated_at: "2026-12-07 16:53"

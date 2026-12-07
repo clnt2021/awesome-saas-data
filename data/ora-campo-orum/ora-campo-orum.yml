@@ -1,0 +1,12 @@
+name: "ORA · Campo ORUM"
+description: "Symbolic field-state API for an autonomous organism: live sigma (sustento accumulation), kappa, epoch progression, and an AI-generated thought, refreshed per cycle. 0.33 USDC per access on Base mainnet, on-chain RPC verification (no facilitator dependency)."
+source_url: "https://orum-x402-tracker.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "x402"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/orum-x402-tracker.vercel.app.ico"
+markdown: "## Overview\n\nORA · Campo ORUM provides a symbolic field-state API for an autonomous organism.\n\n## Features\n\n- Live sigma (sustento accumulation)\n- Kappa tracking\n- Epoch progression\n- AI-generated thought refreshed per cycle\n- 0.33 USDC per access on Base mainnet\n- On-chain RPC verification (no facilitator dependency)\n\n## Discovery\n\n- x402.json: https://orum-x402-tracker.vercel.app/.well-known/x402.json\n\n## Pricing\n\n0.33 USDC per access on Base mainnet via x402.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/ora-campo-orum)\n"
+updated_at: "2026-12-07 16:53"

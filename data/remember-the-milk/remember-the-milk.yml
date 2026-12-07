@@ -1,0 +1,11 @@
+name: "Remember The Milk"
+description: "A task manager for busy individuals with smart lists, reminders, and offline access. It integrates with Gmail, Outlook, and other services. Free and Pro subscriptions available."
+source_url: "https://www.rememberthemilk.com/"
+category: "To-Do Apps"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "cross-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/www.rememberthemilk.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.rememberthemilk.com/>\n\n## Listed in\n\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/remember-the-milk)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "x402charity"
+description: "Open-source micro-donation server powered by x402. Drop-in Express/Next.js middleware that triggers USDC charity donations on every user action (API call, trade, game move). npm package, CLI, and Vercel-deployable server with built-in dashboard."
+source_url: "https://x402charity.com"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/x402charity.com.ico"
+markdown: "## Overview\n\nx402charity is open-source middleware for automatic micro-donations via x402, enabling charitable giving to be embedded into any payment flow.\n\n## Features\n\n- Drop-in Express/Next.js middleware\n- Triggers USDC charity donations on every user action (API call, trade, game move)\n- npm package available\n- CLI available\n- Vercel-deployable server\n- Built-in dashboard\n- Embed charitable giving into trades, API calls, subscriptions\n\n## Pricing\n\n$0.0001 USDC per event on Base mainnet.\n\n## License\n\nOpen source (see GitHub repository).\n\n## Integrations\n\n- GitHub: https://github.com/allscale-io/x402charity\n- npm: https://www.npmjs.com/package/x402charity\n- x402 payment protocol on Base (eip155:8453)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402charity)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Launchable"
+description: "Launchable uses machine learning to predict which tests are likely to fail and selects a subset to run in CI. It helps development teams reduce test cycle times and focus on high-risk changes."
+source_url: "https://www.launchableinc.com/"
+category: "AI Testing Tools"
+tags:
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.launchableinc.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.launchableinc.com/>\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/launchable)\n"
+updated_at: "2026-12-07 16:53"

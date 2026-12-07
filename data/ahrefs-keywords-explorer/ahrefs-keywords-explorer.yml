@@ -1,0 +1,10 @@
+name: "Ahrefs Keywords Explorer"
+description: "Keyword research tool for exploring keyword opportunities, search volume, and difficulty metrics."
+source_url: "https://ahrefs.com/keywords-explorer"
+category: "GEO Tools"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/ahrefs.com.ico"
+markdown: "## Overview\n\nAhrefs Keywords Explorer is a keyword research tool within the Ahrefs SEO platform that provides keyword opportunities, search volume data, and difficulty metrics.\n\n## Features\n\n- Keyword opportunity exploration\n- Search volume and difficulty metrics\n- Keyword suggestions\n- SERP overview\n- Competitor keyword analysis\n\n## Pricing\n\nPaid subscription as part of Ahrefs platform. Visit the official website for pricing details.\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/ahrefs-keywords-explorer)\n"
+updated_at: "2026-12-07 16:53"

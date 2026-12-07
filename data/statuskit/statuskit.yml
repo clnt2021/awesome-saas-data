@@ -1,0 +1,9 @@
+name: "StatusKit"
+description: "Status page service."
+source_url: "https://statuskit.com/"
+category: "Uptime Monitoring"
+tags:
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/statuskit.com.ico"
+markdown: "## Overview\n\nStatusKit is a status page service.\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://statuskit.com/\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/statuskit)\n"
+updated_at: "2026-12-07 16:53"

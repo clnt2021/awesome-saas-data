@@ -1,0 +1,12 @@
+name: "Harvey Verify"
+description: "Harvey Verify is an x402-paid MCP server for post-transaction outcome verification using LLM-as-judge. It tracks aggregated service quality scores and offers 5 tools at $0.002–0.01 USDC on Solana."
+source_url: "https://verify.rugslayer.com"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "solana"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/verify.rugslayer.com.ico"
+markdown: "## Overview\n\nHarvey Verify is an x402-paid MCP server for verifying post-transaction outcomes using LLM-as-judge.\n\n## Features\n\n- Post-transaction outcome verification\n- LLM-as-judge\n- Tracks aggregated service quality scores\n- 5 MCP tools\n- Pricing: $0.002–0.01 USDC on Solana\n\n## Pricing\n\n$0.002–0.01 USDC on Solana.\n\n## Deployment\n\nRemote MCP at https://verify.rugslayer.com.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/harvey-verify)\n"
+updated_at: "2026-12-07 16:53"

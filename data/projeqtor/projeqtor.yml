@@ -1,0 +1,11 @@
+name: "ProjeQtOr"
+description: "A complete, mature, multi-user project management system with extensive functionality for all phases of a project. Provides project planning, resource management, time tracking, and issue tracking. Licensed under AGPL-3.0."
+source_url: "https://projeqtor.org/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/projeqtor.org.ico"
+markdown: "## Overview\n\nProjeQtOr is a complete, mature, multi-user project management system with extensive functionality for all phases of a project.\n\n## Features\n\n- Project planning\n- Resource management\n- Time tracking\n- Issue tracking\n- Gantt charts\n- Document management\n- Multi-user support\n\n## License\n\nAGPL-3.0\n\n## Deployment\n\nSelf-hosted, PHP\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/projeqtor)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Convert"
+description: "Privacy-focused A/B testing and conversion rate optimization platform for websites. It provides visual editing, split testing, and personalization with GDPR compliance features. Plans include a free trial and paid subscriptions based on monthly sessions."
+source_url: "https://www.convert.com/"
+category: "A/B Testing"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.convert.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.convert.com/>\n\n## Listed in\n\n- [Awesome A/B Testing](https://ab-testing.ever.works/item/convert)\n"
+updated_at: "2026-12-07 16:53"

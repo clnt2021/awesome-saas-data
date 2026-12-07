@@ -1,0 +1,9 @@
+name: "Kraken.io"
+description: "Image optimization for website performance as a service. The free plan supports files up to 1 MB in size."
+source_url: "https://kraken.io"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/kraken.io.ico"
+markdown: "## Overview\n\nKraken.io is an image optimization service for website performance.\n\n## Features\n\n- Image optimization\n- Website performance improvement\n\n## Pricing\n\nFree plan supports files up to 1 MB in size.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/krakenio)\n"
+updated_at: "2026-12-07 16:53"

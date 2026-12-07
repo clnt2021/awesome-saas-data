@@ -1,0 +1,11 @@
+name: "Drama-3-Japanese"
+description: "Drama-3-Japanese is an open-source text-to-speech model by Aratako, hosted on Hugging Face. It is a 36B parameter Japanese speech synthesis model."
+source_url: "https://huggingface.co/Aratako/Drama-3-Japanese"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "model-weights"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nDrama-3-Japanese is an open-source text-to-speech model developed by Aratako and hosted on Hugging Face.\n\n## Details\n\n- Task: Text-to-Speech\n- Parameters: 36B\n- Platform: Hugging Face Hub\n- Updated: Oct 24\n- Downloads: 1.36k\n- Likes: 50\n\n## License\n\nLicense information is available on the Hugging Face model page.\n\n## Repository\n\nhttps://huggingface.co/Aratako/Drama-3-Japanese\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/drama-3-japanese)\n"
+updated_at: "2026-12-07 16:53"

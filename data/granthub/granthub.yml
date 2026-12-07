@@ -1,0 +1,10 @@
+name: "GrantHub"
+description: "GrantHub is a dedicated grant management tool that helps nonprofits track deadlines, tasks, and relationships for every grant in one place. It replaces messy spreadsheets with a central hub where you can manage proposals, store documents, and monitor your win rate over time."
+source_url: "https://granthub.com/"
+category: "Nonprofit Software"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/granthub.com.ico"
+markdown: "## Overview\n\nGrantHub is a dedicated grant management tool that helps nonprofits track deadlines, tasks, and relationships for every grant in one place.\n\n## Features\n\n- Grant deadline and task tracking\n- Centralized grant and funder records\n- Document storage and version history\n- Activity tracking and reminders\n- Reporting on submissions, awards, and success rates\n\n## Pricing\n\nPricing typically starts around $95 per month, with higher-tier plans available for larger teams and more advanced needs.\n\n## Deployment\n\nCloud-based SaaS platform.\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/granthub)\n"
+updated_at: "2026-12-07 16:53"

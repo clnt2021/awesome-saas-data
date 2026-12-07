@@ -1,0 +1,11 @@
+name: "payfetch"
+description: "Non-custodial paying-fetch client for agents (TypeScript library, CLI, and MCP server) where the operator owns the spending policy: hard per-call/per-day/per-host caps, allow/deny lists, an approval threshold, optional pre-pay endpoint-reliability and token-safety checks, and an append-only local receipt for every attempt, including refusals. No tool widens policy — the agent cannot raise its own limits. USDC on Base, MIT license."
+source_url: "https://github.com/forum-labs/payfetch"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# payfetch\n\n## Overview\nNon-custodial paying-fetch client for agents.\n\n## Features\n- TypeScript library\n- CLI\n- MCP server\n- Operator-owned spending policy\n- Hard per-call/per-day/per-host caps\n- Allow/deny lists\n- Approval threshold\n- Optional pre-pay endpoint-reliability checks\n- Optional pre-pay token-safety checks\n- Append-only local receipt for every attempt, including refusals\n- Agent cannot raise its own limits\n- USDC on Base\n- MIT license\n\n## Pricing\nFree and open source (MIT).\n\n## Deployment\nClient-side library, CLI, and MCP server.\n\n## Integrations\n- npm package: `@forum-labs/payfetch`\n- GitHub: https://github.com/forum-labs/payfetch\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/payfetch)\n"
+updated_at: "2026-12-07 16:53"

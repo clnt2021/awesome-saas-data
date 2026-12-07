@@ -1,0 +1,10 @@
+name: "Fundly"
+description: "Fundly is a crowdfunding platform that enables individuals and organizations to create online fundraising campaigns for a variety of causes, including medical expenses, education, and community projects. It provides social media integration, donation tracking, and donor communication features."
+source_url: "https://www.fundly.com/"
+category: "Nonprofit Software"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.fundly.com.ico"
+markdown: "## Overview\n\nFundly is a crowdfunding platform that grants individuals and entities the capacity to curate online campaigns for a diverse range of causes, including medical expenses, education, and community-based projects.\n\n## Features\n\n- Volunteer interest form widget\n- Donation widget\n- Social sharing\n- Pledge campaigns (add-on)\n- Sterling volunteers integration\n\n## Pricing\n\nCustom pricing\n\n## Deployment\n\nCloud-based (SaaS)\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/fundly)\n"
+updated_at: "2026-12-07 16:53"

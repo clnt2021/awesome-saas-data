@@ -1,0 +1,9 @@
+name: "Parsio.io"
+description: "Parsio.io is a free email parser that forwards email, extracts data, and sends it to your server."
+source_url: "https://parsio.io/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/parsio.io.ico"
+markdown: "## Overview\n\nParsio.io parses incoming emails and extracts data.\n\n## Key Features\n\n- Forward email and extract data\n- Send extracted data to your server\n- Free email parser\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/parsio-io)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "unlock-api"
+description: "Pay-per-unlock website fetcher. POST /unlock returns the rendered body, screenshot, or full XHR capture through a stealth browser + residential proxy. Worker only settles payment when the page passes the caller's expect_status / expect_contains check; failed unlocks return 502 and are not charged. $0.02 USDC per call on Base. No API key."
+source_url: "https://unlock-api.lewis-6d8.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/unlock-api.lewis-6d8.workers.dev.ico"
+markdown: "## Overview\n\nunlock-api is a pay-per-unlock website fetcher that returns rendered body, screenshots, or full XHR captures through a stealth browser and residential proxy.\n\n## Features\n\n- POST /unlock endpoint\n- Rendered body, screenshot, or full XHR capture\n- Stealth browser + residential proxy\n- Conditional settlement: payment only when expect_status / expect_contains checks pass\n- Failed unlocks return 502 and are not charged\n- No API key required\n\n## Pricing\n\n$0.02 USDC per call on Base.\n\n## Deployment\n\nCloud-hosted on Cloudflare Workers.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/unlock-api)\n"
+updated_at: "2026-12-07 16:53"

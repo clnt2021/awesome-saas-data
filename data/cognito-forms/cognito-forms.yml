@@ -1,0 +1,10 @@
+name: "Cognito Forms"
+description: "Cognito Forms is an online form builder featuring calculations, repeating sections, and payment collection. It is designed for businesses needing complex forms, registrations, and online payments. A free plan is offered with paid tiers for more features."
+source_url: "https://www.cognitoforms.com/"
+category: "Form Builders"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cognitoforms.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.cognitoforms.com/>\n\n## Listed in\n\n- [Awesome Form Builders](https://form-builders.ever.works/item/cognito-forms)\n"
+updated_at: "2026-12-07 16:53"

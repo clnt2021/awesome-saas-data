@@ -1,0 +1,9 @@
+name: "Shortest"
+description: "QA via natural language AI tests, built on Playwright."
+source_url: "https://github.com/antiwork/shortest"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Shortest\n\n## Overview\n\nShortest provides QA via natural language AI tests, built on Playwright.\n\n## Features\n\n- Natural language AI tests\n- Playwright-based\n- QA automation\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/shortest)\n"
+updated_at: "2026-12-07 16:53"

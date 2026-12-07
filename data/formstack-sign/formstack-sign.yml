@@ -1,0 +1,10 @@
+name: "Formstack Sign"
+description: "Formstack Sign is an electronic signature solution integrated with the Formstack forms platform. It enables signing of web forms and documents with workflow automation. Paid plans for teams and enterprises."
+source_url: "https://www.formstack.com/"
+category: "E-Signature"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.formstack.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.formstack.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/formstack-sign)\n"
+updated_at: "2026-12-07 16:53"

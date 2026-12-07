@@ -1,0 +1,10 @@
+name: "PDF.js"
+description: "PDF.js is an open-source JavaScript library for rendering PDFs in web browsers without plugins. It is maintained by Mozilla and used by developers to embed PDF viewing in web applications. The library is free to use and modify."
+source_url: "https://github.com/mozilla/pdf.js"
+category: "PDF Tools"
+tags:
+  - "open-source"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/mozilla/pdf.js>\n\nLicense: Apache-2.0.\n\n## Listed in\n\n- [Awesome PDF Tools](https://pdf-tools.ever.works/item/pdf-js)\n"
+updated_at: "2026-12-07 16:53"

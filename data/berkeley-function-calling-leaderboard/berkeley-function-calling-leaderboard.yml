@@ -1,0 +1,11 @@
+name: "Berkeley Function Calling Leaderboard"
+description: "Open-source benchmark for function calling evaluation with multi-turn and parallel function calling, relevance detection, parameter extraction, and support for various model architectures. Licensed under MIT."
+source_url: "https://gorilla.cs.berkeley.edu/leaderboard.html"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "benchmark"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/gorilla.cs.berkeley.edu.ico"
+markdown: "## Overview\n\nBerkeley Function Calling Leaderboard is an open-source benchmark for evaluating function calling capabilities of AI models.\n\n## Features\n\n- Multi-turn and parallel function calling\n- Relevance detection\n- Parameter extraction\n- Support for various model architectures\n- Leaderboard rankings\n- Function call correctness metrics\n\n## Pricing\n\nFree and open-source under the MIT license.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/berkeley-function-calling-leaderboard)\n"
+updated_at: "2026-12-07 16:53"

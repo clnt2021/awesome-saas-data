@@ -1,0 +1,10 @@
+name: "FeatureVisor"
+description: "Feature management for developers with GitOps. An open-source platform that enables teams to manage feature flags, targeting rules, and rollouts using version-controlled configuration files."
+source_url: "https://featurevisor.com"
+category: "Feature Flags"
+tags:
+  - "open-source"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/featurevisor.com.ico"
+markdown: "## Overview\n\nFeatureVisor is a feature management platform designed for developers, emphasizing GitOps workflows. It allows teams to define feature flags and targeting rules in version-controlled files and deploy them consistently across environments.\n\n## Features\n\n- Feature flag management\n- GitOps-based workflow\n- Version-controlled configuration\n- TypeScript SDKs\n- Targeting and segmentation\n- Rollout management\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/featurevisor/featurevisor\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/featurevisor)\n"
+updated_at: "2026-12-07 16:53"

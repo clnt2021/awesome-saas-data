@@ -1,0 +1,11 @@
+name: "Helium"
+description: "Helium is a color-coded open-source student planner for classes, homework, grades, and notes with smart notifications and multi-device sync. It is released under the MIT license and written in Python with Docker support."
+source_url: "https://helium.app/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/helium.app.ico"
+markdown: "## Overview\n\nHelium is an open-source color-coded student planner for managing classes, homework, grades, and notes, with smart notifications and multi-device synchronization.\n\n## Features\n\n- Color-coded student planner\n- Classes, homework, grades, and notes tracking\n- Smart notifications\n- Multi-device sync\n- Self-hosted deployment\n- Web-based interface\n\n## Deployment\n\nSelf-hosted (Docker)\n\n## License\n\nMIT\n\n## Technology\n\nPython, Docker\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/helium)\n"
+updated_at: "2026-12-07 16:53"

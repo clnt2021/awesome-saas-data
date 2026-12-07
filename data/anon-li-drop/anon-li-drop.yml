@@ -1,0 +1,9 @@
+name: "anon.li Drop"
+description: "Zero-knowledge end-to-end encrypted file sharing service with client-side AES-256-GCM encryption and zero server-side data access. Free uploads are available for files up to 5GB with a maximum expiry of 3 days through the website, CLI, or API."
+source_url: "https://anon.li"
+category: "Object Storage"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/anon.li.ico"
+markdown: "## Overview\n\nanon.li Drop is a zero-knowledge end-to-end encrypted file sharing service. Files are encrypted client-side using AES-256-GCM before upload, and the server has zero access to the data.\n\n## Features\n\n- Client-side AES-256-GCM encryption\n- Zero server-side data access\n- Free uploads for files up to 5GB\n- Maximum expiry of 3 days\n- Accessible via website, CLI, or API\n\n## Pricing\n\nFree tier available with file size limit of 5GB and max 3-day expiry.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/anonli-drop)\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/anon-li-alias)\n"
+updated_at: "2026-12-07 16:53"

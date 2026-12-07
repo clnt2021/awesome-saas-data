@@ -1,0 +1,11 @@
+name: "Huly"
+description: "An all-in-one project management platform positioned as an alternative to Linear, Jira, and Slack. Combines task management, documentation, and team communication in a single interface. Licensed under EPL-2.0."
+source_url: "https://huly.io/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/huly.io.ico"
+markdown: "## Overview\n\nHuly is an all-in-one project management platform positioned as an alternative to Linear, Jira, and Slack.\n\n## Features\n\n- Task and project management\n- Documentation\n- Team communication\n- Issue tracking\n- Roadmaps\n\n## License\n\nEPL-2.0\n\n## Deployment\n\nSelf-hosted, Docker, K8S, Nodejs\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/huly)\n"
+updated_at: "2026-12-07 16:53"

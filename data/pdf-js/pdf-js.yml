@@ -1,0 +1,11 @@
+name: "PDF.js"
+description: "An open source PDF viewer/editor with its own blazing fast Rust engine. PDF.js is a JavaScript library for rendering PDF documents in web browsers."
+source_url: "https://mozilla.github.io/pdf.js/"
+category: "Construction Software"
+tags:
+  - "open-source"
+  - "pdf"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/mozilla.github.io.ico"
+markdown: "## Overview\n\nPDF.js is an open-source PDF viewer/editor built with its own Rust engine for fast rendering. It is a JavaScript library that enables PDF documents to be rendered in web browsers without plugins.\n\n## Features\n\n- PDF rendering in web browsers\n- Rust-based rendering engine\n- JavaScript library\n- No browser plugins required\n- Open source\n\n## Pricing\n\nFree and open-source. Repository: https://github.com/mozilla/pdf.js\n\n## Deployment\n\nWeb-based (JavaScript library).\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/pdfjs)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "GAIA Benchmark"
+description: "General AI Assistant benchmark for fundamental agent capabilities, hosted on Hugging Face as a dataset for evaluating AI agent performance across diverse tasks."
+source_url: "https://huggingface.co/datasets/gaia-benchmark/GAIA"
+category: "AI Testing Tools"
+tags:
+  - "benchmark"
+  - "ai-powered"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nGAIA Benchmark is a general AI Assistant benchmark designed to evaluate fundamental agent capabilities. It is provided as a dataset on Hugging Face.\n\n## Features\n\n- General AI Assistant capability evaluation\n- Fundamental agent capability testing\n- Hosted as a Hugging Face dataset\n\n## Pricing\n\nFree and open dataset.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/gaia-benchmark)\n"
+updated_at: "2026-12-07 16:53"

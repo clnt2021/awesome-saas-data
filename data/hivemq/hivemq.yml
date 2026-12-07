@@ -1,0 +1,10 @@
+name: "HiveMQ"
+description: "HiveMQ connects your MQTT devices to the Cloud Native IoT Messaging Broker. It is free to connect up to 100 devices (no credit card required) forever. It is a freemium, cloud-hosted MQTT broker for IoT."
+source_url: "https://www.hivemq.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hivemq.com.ico"
+markdown: "## Overview\n\nHiveMQ connects MQTT devices to the Cloud Native IoT Messaging Broker.\n\n## Features\n\n- MQTT broker for IoT devices\n- Cloud native\n- Free to connect up to 100 devices forever\n- No credit card required\n\n## Pricing\n\nFreemium. Free tier supports up to 100 devices forever.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/hivemq)\n"
+updated_at: "2026-12-07 16:53"

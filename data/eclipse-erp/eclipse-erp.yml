@@ -1,0 +1,9 @@
+name: "Eclipse ERP"
+description: "Eclipse ERP is a proprietary ERP system for manufacturing and distribution companies, offering functionality for inventory, order management, accounting, and manufacturing. It is a paid commercial ERP."
+source_url: "https://www.eclipseerp.com/"
+category: "ERP"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.eclipseerp.com.ico"
+markdown: "## Overview\n\nEclipse ERP is a proprietary ERP system for manufacturing and distribution companies.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/eclipse-erp)\n"
+updated_at: "2026-12-07 16:53"

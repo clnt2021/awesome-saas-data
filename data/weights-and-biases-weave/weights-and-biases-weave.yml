@@ -1,0 +1,8 @@
+name: "Weights & Biases Weave"
+description: "Weights & Biases toolkit for tracing, debugging, and evaluating generative AI applications with built-in LLM-as-judge metrics and dataset management."
+source_url: "https://github.com/wandb/weave"
+category: "AI Testing Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Weights & Biases Weave\n\n## Overview\n\nWeights & Biases Weave is a toolkit for tracing, debugging, and evaluating generative AI applications with built-in LLM-as-judge metrics and dataset management.\n\n## Features\n\n- Tracing for generative AI\n- Debugging\n- Evaluation\n- LLM-as-judge metrics\n- Dataset management\n\n## Pricing\n\nOpen core (free tier with paid features).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/weights-biases-weave)\n"
+updated_at: "2026-12-07 16:53"

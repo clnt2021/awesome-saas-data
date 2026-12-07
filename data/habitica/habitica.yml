@@ -1,0 +1,12 @@
+name: "Habitica"
+description: "A gamified habit and task manager that turns to-dos into a role-playing game. Users complete tasks to level up avatars and earn rewards. The core app is free and open source with optional subscriptions."
+source_url: "https://habitica.com/"
+category: "To-Do Apps"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "freemium"
+  - "cross-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/habitica.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://habitica.com/>\n- Repository: <https://github.com/Habitica/RPG>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/habitica)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Earnings Feed"
+description: "Real-time SEC filings, insider trades, and institutional holdings API. Free tier includes 15 requests per minute."
+source_url: "https://earningsfeed.app/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/earningsfeed.app.ico"
+markdown: "## Overview\n\nEarnings Feed is a real-time SEC filings, insider trades, and institutional holdings API.\n\n## Features\n\n- Real-time SEC filings\n- Insider trades\n- Institutional holdings\n- Free tier: 15 requests per minute\n\n## Pricing\n\nFree tier includes 15 requests per minute.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/earnings-feed)\n"
+updated_at: "2026-12-07 16:53"

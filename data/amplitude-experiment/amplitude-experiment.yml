@@ -1,0 +1,11 @@
+name: "Amplitude Experiment"
+description: "Experimentation layer within Amplitude's digital analytics platform for product-led teams. It allows A/B testing and feature rollouts using existing Amplitude event data and user segments. Pricing is part of Amplitude's paid plans with a free starter tier."
+source_url: "https://amplitude.com/"
+category: "A/B Testing"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/amplitude.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://amplitude.com/>\n\n## Listed in\n\n- [Awesome A/B Testing](https://ab-testing.ever.works/item/amplitude-experiment)\n- [Awesome Customer Data Platforms](https://cdp.ever.works/item/amplitude)\n"
+updated_at: "2026-12-07 16:53"

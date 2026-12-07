@@ -1,0 +1,10 @@
+name: "Microsoft Foundry Model Router"
+description: "Trained language model, deployed like any other Foundry model, that routes each prompt in real time to the most suitable underlying LLM. Proprietary commercial product offered by Microsoft Azure."
+source_url: "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-router#how-model-router-works"
+category: "LLM Gateways"
+tags:
+  - "managed"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/learn.microsoft.com.ico"
+markdown: "## Overview\n\nMicrosoft Foundry Model Router is a trained language model, deployed like any other Foundry model, that routes each prompt in real time to the most suitable underlying LLM.\n\n## Features\n\n- Trained language model for routing\n- Deployed like any other Foundry model\n- Real-time prompt routing\n- Routes to most suitable underlying LLM\n\n## Pricing Model\n\nCommercial/Azure pricing.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-router#how-model-router-works\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/microsoft-foundry-model-router)\n"
+updated_at: "2026-12-07 16:53"

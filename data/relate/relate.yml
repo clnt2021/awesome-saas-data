@@ -1,0 +1,11 @@
+name: "RELATE"
+description: "RELATE is an open-source courseware package featuring flexible rules, statistics, multi-course support, and a class calendar. It is released under the MIT license and written in Python."
+source_url: "https://relate-lms.org/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/relate-lms.org.ico"
+markdown: "## Overview\n\nRELATE is an open-source courseware package for managing courses with flexible rules, statistics, multi-course support, and a class calendar.\n\n## Features\n\n- Courseware package\n- Flexible rules and statistics\n- Multi-course support\n- Class calendar\n- Self-hosted deployment\n- Web-based interface\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nMIT\n\n## Technology\n\nPython\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/relate)\n"
+updated_at: "2026-12-07 16:53"

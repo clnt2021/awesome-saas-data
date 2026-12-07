@@ -1,0 +1,10 @@
+name: "Tego"
+description: "Tego is a pluggable Node.js framework for building customizable development platforms. It enables developers to create their own no-code/low-code systems or event-driven applications, with a core focused on stability and environment adaptability."
+source_url: "https://tego.dev"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/tego.dev.ico"
+markdown: "## Overview\n\nTego is a pluggable Node.js framework for building customizable development platforms. It enables developers to create their own no-code/low-code systems or event-driven applications.\n\n## Key Features\n\n- Pluggable Node.js framework\n- Customizable development platform builder\n- Supports no-code/low-code systems\n- Supports event-driven applications\n- Core focused on stability and environment adaptability\n\n## Pricing\n\nOpen source project.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/tego)\n"
+updated_at: "2026-12-07 16:53"

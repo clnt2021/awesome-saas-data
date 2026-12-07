@@ -1,0 +1,9 @@
+name: "Digital Policy Alert"
+description: "Digital Policy Alert is a policy tracking resource that monitors digital and AI policy developments worldwide. It provides analysis of regulatory changes affecting AI and digital technologies."
+source_url: "https://digitalpolicyalert.org/analysis"
+category: "AI Governance"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/digitalpolicyalert.org.ico"
+markdown: "## Overview\n\nDigital Policy Alert is listed under the Regulations section of the Awesome Responsible AI directory. It monitors digital and AI policy developments globally.\n\n## Features\n\n- Monitoring digital policy developments\n- Analysis of regulatory changes affecting AI\n\n## Pricing\n\nFree access as a public policy resource.\n\n## Deployment\n\nWeb-based resource, accessed via browser.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/digital-policy-alert)\n"
+updated_at: "2026-12-07 16:53"

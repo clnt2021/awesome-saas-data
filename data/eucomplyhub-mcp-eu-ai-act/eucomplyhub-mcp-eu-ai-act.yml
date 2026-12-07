@@ -1,0 +1,11 @@
+name: "@eucomplyhub/mcp-eu-ai-act"
+description: "@eucomplyhub/mcp-eu-ai-act is an open-source MCP server for EU AI Act risk classification and Annex III analysis, supporting compliance workflow automation."
+source_url: "https://github.com/eucomplyhub/mcp-eu-ai-act"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\n@eucomplyhub/mcp-eu-ai-act is an open-source MCP server providing EU AI Act risk classification and Annex III analysis capabilities.\n\n## Features\n\n- EU AI Act risk classification\n- Annex III analysis\n- MCP server protocol\n- Compliance workflow automation\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/eucomplyhub/mcp-eu-ai-act\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/eucomplyhub-mcp-eu-ai-act)\n"
+updated_at: "2026-12-07 16:53"

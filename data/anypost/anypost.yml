@@ -1,0 +1,10 @@
+name: "Anypost"
+description: "Anypost is a transactional and broadcast email API offering 3,000 emails per month free, then as low as 8¢ per 1,000 emails."
+source_url: "https://anypost.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/anypost.com.ico"
+markdown: "## Overview\n\nAnypost is a transactional and broadcast email API service for developers.\n\n## Key Features\n\n- 3,000 emails per month free\n- Pricing as low as 8¢ per 1,000 emails after free tier\n- Transactional and broadcast email support\n\n## Pricing\n\nFree tier (3,000 emails/month). Paid plans starting at 8¢ per 1,000 emails.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/anypost)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Exercism"
+description: "Exercism is a free platform that helps developers practice and level up their coding skills in over 30 different languages. It offers mentorship, a wide variety of languages, and structured learning tracks. The platform is open source and completely free."
+source_url: "https://exercism.org"
+category: "LMS"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/exercism.org.ico"
+markdown: "## Overview\n\nExercism is a free, open-source platform for practicing programming skills through coding exercises and mentorship.\n\n## Features\n\n- Practice problems in over 30 programming languages\n- Mentorship from experienced developers\n- Wide variety of languages\n- Structured learning tracks\n- Free of cost\n- Open source codebase\n\n## Pricing\n\nCompletely free.\n\n## License\n\nOpen source. Repository: https://github.com/exercism\n\n## Deployment\n\nCloud-hosted (SaaS).\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/exercism)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "easyretro.io"
+description: "Simple and intuitive sprint retrospective tool. The free plan has three public boards and one survey per board per month."
+source_url: "https://easyretro.io"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/easyretro.io.ico"
+markdown: "## Overview\n\neasyretro.io is a sprint retrospective tool for agile teams.\n\n## Features\n\n- Sprint retrospective\n- Simple and intuitive interface\n- Free plan: 3 public boards, 1 survey per board per month\n\n## Pricing\n\nFree plan available with limits on boards and surveys. Paid plans for more.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/easyretroio)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "codehooks.io"
+description: "codehooks.io is a JavaScript serverless API/backend and NoSQL database service with functions, MongoDB-ish queries, key/value lookups, a job system, realtime messages, worker queues, a CLI, and a web-based data manager. The free plan includes 5GB storage and 60 API calls per minute, with 2 developers included and no credit card required."
+source_url: "https://codehooks.io"
+category: "Managed Databases"
+tags:
+  - "javascript"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/codehooks.io.ico"
+markdown: "## Overview\n\ncodehooks.io is an easy-to-use JavaScript serverless API/backend and NoSQL database service.\n\n## Features\n\n- Serverless functions\n- MongoDB-ish queries\n- Key/value lookups\n- Job system\n- Realtime messages\n- Worker queues\n- CLI\n- Web-based data manager\n\n## Pricing\n\nFree plan includes:\n- 5GB storage\n- 60 API calls per minute\n- 2 developers included\n- No credit card required\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/codehooksio)\n"
+updated_at: "2026-12-07 16:53"

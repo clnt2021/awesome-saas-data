@@ -1,0 +1,10 @@
+name: "Invoice Parser"
+description: "Structured invoice data extraction for finance automation agents. Extracts vendor, total, line items, dates, tax, and payment details from PDF and image invoices. Returns clean JSON ready for accounting systems. $0.10 USDC per parse on Base. No API keys, no signup required."
+source_url: "https://invoice-parser-572078894996.us-central1.run.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/invoice-parser-572078894996.us-central1.run.app.ico"
+markdown: "## Overview\n\nInvoice Parser is a structured invoice data extraction service for finance automation agents. It extracts key invoice fields from PDF and image documents and returns clean JSON for accounting system integration.\n\n## Features\n\n- Vendor name extraction\n- Total amount extraction\n- Line item extraction\n- Date extraction\n- Tax amount extraction\n- Payment details extraction\n- Clean JSON output\n- PDF and image invoice support\n- No API keys required\n- No signup required\n- x402 USDC payment on Base\n\n## Pricing\n\n- $0.10 USDC per invoice parse\n\n## Deployment\n\nCloud-hosted (Google Cloud Run)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/invoice-parser)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,13 @@
+name: "AWS Amplify"
+description: "Amazon Web Services backend service for building secure, scalable mobile and web applications. Includes authentication, data storage, APIs, and hosting with deep AWS service integration."
+source_url: "https://aws.amazon.com/amplify"
+category: "Backend-as-a-Service"
+tags:
+  - "managed"
+  - "free-plan"
+  - "api"
+  - "enterprise"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://aws.amazon.com/amplify>\n\n## Listed in\n\n- [Awesome Backend-as-a-Service](https://baas.ever.works/item/aws-amplify)\n"
+updated_at: "2026-12-07 16:53"

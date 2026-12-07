@@ -1,0 +1,9 @@
+name: "Prometheus + Grafana"
+description: "Industry-standard metrics and visualization. Foundation for custom agent SLO dashboards."
+source_url: "https://prometheus.io/"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/prometheus.io.ico"
+markdown: "## Overview\n\nPrometheus + Grafana is an industry-standard metrics and visualization stack that serves as a foundation for custom agent SLO dashboards.\n\n## Features\n\n- Industry-standard metrics collection (Prometheus)\n- Visualization dashboards (Grafana)\n- Foundation for custom agent SLO dashboards\n\n## Pricing\n\nOpen source. Website: https://prometheus.io/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/prometheus-grafana)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/prometheus)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "QualityMax"
+description: "Independent AI QA platform that generates, executes, and gates tests across web, mobile, API, performance, and security, with self-healing automation."
+source_url: "https://qualitymax.io/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/qualitymax.io.ico"
+markdown: "# QualityMax\n\n## Overview\n\nQualityMax is an independent AI QA platform that generates, executes, and gates tests across web, mobile, API, performance, and security, with self-healing automation.\n\n## Features\n\n- AI QA platform\n- Test generation, execution, and gating\n- Web, mobile, API, performance, and security testing\n- Self-healing automation\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/qualitymax)\n"
+updated_at: "2026-12-07 16:53"

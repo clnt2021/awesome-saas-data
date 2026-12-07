@@ -1,0 +1,12 @@
+name: "Stelar Digital x402 API (Algorand)"
+description: "Pay-per-call market data and grid-trading params for AI agents on Algorand mainnet via the GoPlausible facilitator. 3 endpoints: live P&L telemetry, price/signal check, and grid-parameter recommendation. $0.005–$0.05 USDC per call. x402 discovery and catalog available."
+source_url: "https://api-algo.stelardigital.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/api-algo.stelardigital.com.ico"
+markdown: "## Overview\n\nStelar Digital x402 API provides pay-per-call market data and grid-trading parameters for AI agents on Algorand mainnet via the GoPlausible facilitator.\n\n## Features\n\n- Live P&L telemetry\n- Price/signal check\n- Grid-parameter recommendation\n- Pay-per-call on Algorand mainnet\n- GoPlausible facilitator\n- $0.005–$0.05 USDC per call\n- x402 discovery at /.well-known/x402\n- Catalog available\n\n## Pricing\n\n- $0.005–$0.05 USDC per call\n\n## Deployment\n\nCloud-hosted on Algorand mainnet via x402 payment rail.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/stelar-digital-x402-api-algorand)\n"
+updated_at: "2026-12-07 16:53"

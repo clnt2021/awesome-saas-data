@@ -1,0 +1,11 @@
+name: "Zoho Mail"
+description: "Zoho Mail is an email hosting service offered as part of the Zoho suite. The free plan supports up to 5 users with 5 GB storage per user and 25 MB attachment limits, with custom domain support for one domain."
+source_url: "https://www.zoho.com/mail/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zoho.com.ico"
+markdown: "## Overview\n\nZoho Mail is an email hosting service that provides business email with custom domain support. It is part of the broader Zoho suite of business applications and offers a forever-free plan for small teams.\n\n## Features\n\n- Free for up to 5 users\n- 5 GB storage per user\n- 25 MB attachment limit\n- One custom domain\n- Webmail access\n- Mobile apps\n\n## Pricing\n\nFree plan for up to 5 users. Paid plans available for additional users and storage.\n\n## Deployment\n\nCloud (Zoho-hosted)\n\n## Source\n\nhttps://www.zoho.com/mail/\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/zoho-mail)\n"
+updated_at: "2026-12-07 16:53"

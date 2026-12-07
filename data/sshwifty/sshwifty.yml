@@ -1,0 +1,10 @@
+name: "Sshwifty"
+description: "SSH and Telnet connector made for the Web. Open-source project written in Go, released under the AGPL-3.0 license, with Docker support and a live demo available."
+source_url: "https://sshwifty.app/"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/sshwifty.app.ico"
+markdown: "## Overview\n\nSshwifty is an SSH and Telnet connector designed for web browsers, enabling browser-based access to SSH and Telnet services.\n\n## Features\n\n- SSH connector for the web\n- Telnet connector for the web\n- Browser-based access\n- Written in Go\n- Docker support\n- Live demo available\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted via Docker.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/sshwifty)\n"
+updated_at: "2026-12-07 16:53"

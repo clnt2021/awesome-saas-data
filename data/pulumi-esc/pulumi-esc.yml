@@ -1,0 +1,10 @@
+name: "Pulumi ESC"
+description: "Pulumi ESC (Environments, Secrets, and Configuration) is built for DevOps teams already using Pulumi for infrastructure-as-code. Its core concept is environments-as-code: hierarchical YAML environments that cascade from base configurations through dev, staging, and production. ESC pulls secrets dynamically from AWS Secrets Manager, Azure Key Vault, GCP Secret Manager, HashiCorp Vault, and 1Password via OIDC—short-lived credentials, no plaintext secrets in pipelines."
+source_url: "https://www.pulumi.com/esc/"
+category: "Secrets Management"
+tags:
+  - "commercial"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pulumi.com.ico"
+markdown: "## Overview\n\nPulumi ESC (Environments, Secrets, and Configuration) is designed for DevOps teams already using Pulumi for infrastructure-as-code. It introduces environments-as-code with hierarchical YAML configurations that cascade across environments.\n\n## Key Features\n\n- **Environments-as-code**: Hierarchical YAML environments that cascade from base configurations through dev, staging, and production\n- **Dynamic secret pulling**: Retrieves secrets from AWS Secrets Manager, Azure Key Vault, GCP Secret Manager, HashiCorp Vault, and 1Password via OIDC\n- **Short-lived credentials**: No plaintext secrets in pipelines\n- **SDKs**: Python, TypeScript/JavaScript, and Go\n- **Automated rotation**: For AWS IAM keys and database credentials (PostgreSQL, MySQL), launched in 2025\n- **Eliminates secrets sprawl**: Reduces manual copying that causes secrets sprawl\n\n## Pricing Model\n\nCommercial product.\n\n## Deployment\n\nCloud-hosted (SaaS).\n\n## Integrations\n\n- AWS Secrets Manager\n- Azure Key Vault\n- GCP Secret Manager\n- HashiCorp Vault\n- 1Password\n- Pulumi IaC\n\n## Listed in\n\n- [Awesome Secrets Management](https://secrets-management.ever.works/item/pulumi-esc)\n"
+updated_at: "2026-12-07 16:53"

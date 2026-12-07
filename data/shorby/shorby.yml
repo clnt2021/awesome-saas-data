@@ -1,0 +1,10 @@
+name: "Shorby"
+description: "Shorby is a link-in-bio tool that builds micro landing pages for social profiles and messenger apps. It includes link retargeting, analytics, and WhatsApp integration. Freemium with paid plans."
+source_url: "https://shorby.com/"
+category: "Link in Bio"
+tags:
+  - "freemium"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/shorby.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://shorby.com/>\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/shorby)\n"
+updated_at: "2026-12-07 16:53"

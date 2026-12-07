@@ -1,0 +1,9 @@
+name: "BIMserver"
+description: "The open source BIMserver platform is a server-based solution for managing and sharing BIM (Building Information Modeling) data. It provides a central repository for IFC models and supports collaborative workflows in AEC projects."
+source_url: "https://bimserver.org/"
+category: "Construction Software"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/bimserver.org.ico"
+markdown: "## Overview\n\nBIMserver is an open-source BIM server platform that provides centralized storage and management of IFC-based building information models. It enables collaborative workflows by allowing multiple stakeholders to access and work with BIM data in a shared environment.\n\n## Features\n\n- IFC model storage and management\n- Centralized BIM data repository\n- Collaborative access for project stakeholders\n- Version control for building models\n- Web-based client interface\n- REST API for integration\n\n## Pricing\n\nFree and open-source. Repository: https://github.com/opensourceBIM/BIMserver\n\n## Deployment\n\nSelf-hosted server.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/bimserver)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Remote Signal API"
+description: "A curated JSON feed API providing 50 RemoteOK dev/SaaS jobs and 20 HN Show HN posts for recruiting teams and indie builders. It offers a free tier (10 requests/day), $5/month API key via USDC on Base, or $0.02 USDC per request via x402 for agents. No signup is required for x402 access; wallet is auth."
+source_url: "https://allan-great-skirt-average.trycloudflare.com/pricing"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/allan-great-skirt-average.trycloudflare.com.ico"
+markdown: "## Overview\n\nRemote Signal API is a curated JSON feed API that aggregates 50 RemoteOK dev/SaaS jobs and 20 Hacker News Show HN posts, designed for recruiting teams and indie builders.\n\n## Pricing\n\n- Free tier: 10 requests per day\n- $5/month API key via USDC on Base\n- $0.02 USDC per request via x402 for agents\n\n## Features\n\n- Curated JSON feed of remote jobs and Show HN posts\n- x402-gated access with wallet-as-auth\n- No signup required for x402 access\n\n## Integrations\n\n- USDC on Base for micropayments\n- RemoteOK job feed\n- Hacker News Show HN feed\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/remote-signal-api)\n"
+updated_at: "2026-12-07 16:53"

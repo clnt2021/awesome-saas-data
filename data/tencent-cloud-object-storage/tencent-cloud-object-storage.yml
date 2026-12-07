@@ -1,0 +1,11 @@
+name: "Tencent Cloud Object Storage"
+description: "Tencent Cloud Object Storage (COS) is an S3-compatible cloud object storage service provided by Tencent Cloud. It offers scalable storage for unstructured data with S3 API compatibility for integration with existing S3-based applications. The service is a paid cloud storage offering within Tencent Cloud's product portfolio."
+source_url: "https://www.tencentcloud.com/products/cos"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tencentcloud.com.ico"
+markdown: "## Overview\n\nTencent Cloud Object Storage (COS) is an S3-compatible cloud object storage service provided by Tencent Cloud for storing unstructured data.\n\n## Features\n\n- S3 API compatibility\n- Scalable object storage\n- Cloud deployment\n- Integration with Tencent Cloud ecosystem\n\n## Pricing\n\nPaid cloud service. Specific pricing details available on the official website.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/tencent-cloud-object-storage)\n"
+updated_at: "2026-12-07 16:53"

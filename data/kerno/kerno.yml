@@ -1,0 +1,9 @@
+name: "Kerno"
+description: "The AI Backend Runtime QA Engineer. Runs locally inside your coding agent's loop through MCP and tests each change against your running app and its real databases, queues and services."
+source_url: "https://kerno.io"
+category: "AI Testing Tools"
+tags:
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/kerno.io.ico"
+markdown: "# Kerno\n\n## Overview\n\nKerno is the AI Backend Runtime QA Engineer. It runs locally inside your coding agent's loop through MCP and tests each change against your running app and its real databases, queues and services.\n\n## Features\n\n- AI Backend Runtime QA Engineer\n- MCP integration\n- Local testing against running app\n- Tests against real databases, queues, and services\n\n## Pricing\n\nOpen core (free tier with paid features).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/kerno)\n"
+updated_at: "2026-12-07 16:53"

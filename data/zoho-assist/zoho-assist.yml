@@ -1,0 +1,9 @@
+name: "Zoho Assist"
+description: "A remote support and remote access solution by Zoho that offers a forever free plan including one concurrent remote support license and access to 5 unattended computer licenses for unlimited duration. Available for both professional and personal use, it integrates with Zoho Desk for remote technician support."
+source_url: "https://www.zoho.com/assist"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zoho.com.ico"
+markdown: "## Overview\n\nZoho Assist is a cloud-based remote support and remote access software by Zoho Corporation. It allows technicians to provide remote support to customers and access unattended computers.\n\n## Features\n\n- Forever free plan with one concurrent remote support license\n- Access to 5 unattended computer licenses for unlimited duration\n- Suitable for both professional and personal use\n- Integrates with Zoho Desk for one remote technician and 5 unattended computers\n- Remote support and remote access capabilities\n\n## Pricing\n\nFree tier available (forever free plan). Paid plans offer additional features and licenses.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/zoho-assist)\n"
+updated_at: "2026-12-07 16:53"

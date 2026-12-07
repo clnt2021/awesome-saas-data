@@ -1,0 +1,11 @@
+name: "Pingzen"
+description: "Pingzen is a free uptime and API monitoring service with up to 55 monitors, 1-minute check intervals, and instant alerts. It is a freemium, cloud-hosted uptime monitoring service."
+source_url: "https://pingzen.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/pingzen.com.ico"
+markdown: "## Overview\n\nPingzen is a free uptime and API monitoring service.\n\n## Features\n\n- Up to 55 monitors\n- 1-minute check intervals\n- Instant alerts\n\n## Pricing\n\nFreemium. Free tier includes up to 55 monitors with 1-minute check intervals.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pingzen)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/pingzen)\n"
+updated_at: "2026-12-07 16:53"

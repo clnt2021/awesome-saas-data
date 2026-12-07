@@ -1,0 +1,9 @@
+name: "Apache IoTDB"
+description: "Apache IoTDB manages industrial IoT time-series data with high-throughput read/write, edge-cloud sync, ultra-high compression, and integrations with Hadoop, Spark, Flink, and Grafana. It is built for industrial IoT workloads. Pricing: open source (Apache-2.0)."
+source_url: "https://iotdb.apache.org"
+category: "Managed Databases"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/iotdb.apache.org.ico"
+markdown: "## Overview\n\nApache IoTDB is a time-series database built for industrial IoT workloads, managing high-throughput time-series data.\n\n## Features\n\n- Time-series database built for industrial IoT workloads\n- High-throughput read/write\n- Edge-cloud sync\n- Ultra-high compression\n- Integrations with Hadoop, Spark, Flink, and Grafana\n\n## Pricing\n\nOpen source under the Apache-2.0 license.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/apache-iotdb)\n"
+updated_at: "2026-12-07 16:53"

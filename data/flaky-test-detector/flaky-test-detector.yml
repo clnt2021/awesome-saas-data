@@ -1,0 +1,9 @@
+name: "flaky-test-detector"
+description: "AI agent skill that detects, analyzes, and eliminates flaky tests across any test runner. Compatible with opencode, Claude Code, Cursor, Windsurf, and GitHub Copilot."
+source_url: "https://github.com/sametcelikbicak/flaky-test-detector"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# flaky-test-detector\n\n## Overview\n\nflaky-test-detector is an AI agent skill that detects, analyzes, and eliminates flaky tests across any test runner. Compatible with opencode, Claude Code, Cursor, Windsurf, and GitHub Copilot.\n\n## Features\n\n- Flaky test detection\n- Flaky test analysis\n- Flaky test elimination\n- Cross-test-runner support\n- Compatible with opencode, Claude Code, Cursor, Windsurf, GitHub Copilot\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/flaky-test-detector)\n"
+updated_at: "2026-12-07 16:53"

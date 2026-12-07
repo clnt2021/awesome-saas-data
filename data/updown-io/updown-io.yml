@@ -1,0 +1,11 @@
+name: "UpDown.io"
+description: "Uptime monitoring with flexible status with REST API."
+source_url: "https://updown.io/"
+category: "Uptime Monitoring"
+tags:
+  - "uptime-monitoring"
+  - "api"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/updown.io.ico"
+markdown: "## Overview\n\nUpDown.io provides uptime monitoring with flexible status and REST API.\n\n## Features\n\n- Uptime monitoring\n- Flexible status\n- REST API\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://updown.io/\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/updown-io)\n"
+updated_at: "2026-12-07 16:53"

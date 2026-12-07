@@ -1,0 +1,10 @@
+name: "Turing Data Safe Haven"
+description: "A Python tool from The Alan Turing Institute for secure data storage and analysis, providing a safe environment for sensitive data processing in AI research."
+source_url: "https://github.com/alan-turing-institute/data-safe-haven"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTuring Data Safe Haven is a Python tool from The Alan Turing Institute for secure data storage and analysis.\n\n## Features\n\n- Secure data storage\n- Safe data processing\n- Sensitive data analysis\n- AI research security\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/turing-data-safe-haven)\n"
+updated_at: "2026-12-07 16:53"

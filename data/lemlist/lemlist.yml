@@ -1,0 +1,11 @@
+name: "lemlist"
+description: "lemlist is a sales engagement platform for personalized cold email and multichannel outreach, including LinkedIn steps and landing pages. It targets sales teams and marketers running outbound campaigns. Offers paid plans with a free trial."
+source_url: "https://lemlist.com/"
+category: "Sales Engagement"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/lemlist.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://lemlist.com/>\n\n## Listed in\n\n- [Awesome Sales Engagement](https://sales-engagement.ever.works/item/lemlist)\n"
+updated_at: "2026-12-07 16:53"

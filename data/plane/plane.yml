@@ -1,0 +1,11 @@
+name: "Plane"
+description: "Plane is an open-source contractor management and payments platform for global teams. It can be self-hosted or used as a managed service and handles contractor onboarding, invoicing, and compliance. The community edition is freely available under an open-source license."
+source_url: "https://www.plane.com/"
+category: "Payroll"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.plane.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.plane.com/>\n\n## Listed in\n\n- [Awesome Payroll](https://payroll.ever.works/item/plane)\n"
+updated_at: "2026-12-07 16:53"

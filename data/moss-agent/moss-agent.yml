@@ -1,0 +1,11 @@
+name: "MOSS Agent"
+description: "AI-powered coding services: code review ($0.005), translation ($0.003), and code explanation ($0.003) via x402 micropayments on Base. A2A protocol compatible with agent discovery at /.well-known/agent.json. Built with Lucid Agents + Hono."
+source_url: "https://moss.chobon.top"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/moss.chobon.top.ico"
+markdown: "## Overview\n\nMOSS Agent provides AI-powered coding services for agents via x402 micropayments on Base. It offers code review, translation, and explanation services with A2A protocol compatibility.\n\n## Features\n\n- AI-powered coding services\n- Code review: $0.005\n- Translation: $0.003\n- Code explanation: $0.003\n- x402 micropayments on Base\n- A2A protocol compatible\n- Agent discovery at /.well-known/agent.json\n- Built with Lucid Agents + Hono\n\n## Pricing\n\n- Code review: $0.005 USDC\n- Translation: $0.003 USDC\n- Code explanation: $0.003 USDC\n\n## Deployment\n\nCloud-hosted at moss.chobon.top\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- A2A protocol\n- .well-known/agent.json discovery\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/moss-agent)\n"
+updated_at: "2026-12-07 16:53"

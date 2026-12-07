@@ -1,0 +1,11 @@
+name: "Onyx Bazaar"
+description: "Free public leaderboard of every paid x402 service indexed via the Coinbase CDP discovery API. Refreshed every 15 minutes with four views (top by volume, unique payers, recently active, cheapest) and a JSON variant at /bazaar.json. Provides a CDP-only slice complementary to x402Scan's multi-source view."
+source_url: "https://onyx-actions.onrender.com/bazaar"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/onyx-actions.onrender.com.ico"
+markdown: "## Overview\n\nOnyx Bazaar is a free public leaderboard of every paid x402 service indexed via the Coinbase CDP discovery API. It is refreshed every 15 minutes and provides four views: top by volume, unique payers, recently active, and cheapest.\n\n## Key Features\n\n- JSON variant available at `/bazaar.json`\n- Refreshed every 15 minutes\n- Four sorting views: volume, unique payers, recently active, cheapest\n- CDP-only slice complementary to x402Scan's multi-source view\n\n## Deployment\n\nHosted public service at onyx-actions.onrender.com.\n\n## Pricing\n\nFree public access.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/onyx-bazaar)\n"
+updated_at: "2026-12-07 16:53"

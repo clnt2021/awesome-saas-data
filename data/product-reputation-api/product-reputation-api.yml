@@ -1,0 +1,12 @@
+name: "Product Reputation API"
+description: "AI-powered product reputation intelligence from Reddit, HN & YouTube. Pay $0.03-$0.08 USDC per query for structured scores, dimensional analysis, and competitor comparisons. Open source with live deployment available."
+source_url: "https://github.com/andichen0420/x402-reputation-api"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "paid"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nProduct Reputation API is an AI-powered product reputation intelligence service that aggregates data from Reddit, Hacker News, and YouTube. It is open source and accessible via x402 micropayments.\n\n## Features\n\n- Structured reputation scores\n- Dimensional analysis\n- Competitor comparisons\n- Data from Reddit, HN & YouTube\n- x402 pay-per-query\n\n## Pricing\n\n$0.03-$0.08 USDC per query.\n\n## License\n\nOpen source. Repository: https://github.com/andichen0420/x402-reputation-api\n\n## Deployment\n\nOpen source, self-hostable or via live deployment at https://x402-reputation-api-production.up.railway.app\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/product-reputation-api)\n"
+updated_at: "2026-12-07 16:53"

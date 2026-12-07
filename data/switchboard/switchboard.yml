@@ -1,0 +1,11 @@
+name: "switchboard"
+description: "Python middleware + on-chain escrow for agent payments. FastAPI/Flask `X402Middleware` server-side, gas budget tracker, reorg-safe nonce manager, and Solidity `AgentEscrow` with timeout/refund. Protocol-agnostic substrate (x402 + escrow shipping; MPP/AP2 in flight)."
+source_url: "https://github.com/kcolbchain/switchboard"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# switchboard\n\n## Overview\nPython middleware + on-chain escrow for agent payments.\n\n## Features\n- FastAPI/Flask `X402Middleware` server-side\n- Gas budget tracker\n- Reorg-safe nonce manager\n- Solidity `AgentEscrow` with timeout/refund\n- Protocol-agnostic substrate\n- x402 + escrow shipping\n- MPP/AP2 in flight\n\n## Pricing\nFree and open source.\n\n## Deployment\nServer-side Python middleware.\n\n## Integrations\n- GitHub: https://github.com/kcolbchain/switchboard\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/switchboard)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "AIxploit"
+description: "A Python tool for AI security testing and exploitation, used for identifying vulnerabilities in machine learning models."
+source_url: "https://github.com/AINTRUST-AI/aixploit"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAIxploit is a Python tool for AI security testing and exploitation.\n\n## Features\n\n- AI security testing\n- Vulnerability identification\n- Exploitation testing\n- Model security assessment\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/aixploit-security)\n"
+updated_at: "2026-12-07 16:53"

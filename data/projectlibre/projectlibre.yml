@@ -1,0 +1,10 @@
+name: "ProjectLibre"
+description: "ProjectLibre is an open-source project management software positioned as a replacement for Microsoft Project. It supports project scheduling, task management, document management, and project budget/expense tracking. Licensed under the Common Public Attribution License."
+source_url: "https://www.projectlibre.com/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.projectlibre.com.ico"
+markdown: "## Overview\n\nProjectLibre is an open-source project management software designed as a desktop replacement for Microsoft Project.\n\n## Features\n\n- Project scheduling and task management\n- Document management\n- Project budget and expense tracking\n- Cloud progress updates\n\n## Pricing\n\nFree and open-source under the Common Public Attribution License.\n\n## Repository\n\nhttps://github.com/projectlibre/projectlibre\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/projectlibre)\n"
+updated_at: "2026-12-07 16:53"

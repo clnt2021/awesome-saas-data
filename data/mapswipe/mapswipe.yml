@@ -1,0 +1,9 @@
+name: "MapSwipe"
+description: "MapSwipe is a mobile application that enables volunteers to support humanitarian organizations by reviewing satellite imagery to map vulnerable populations. It is used by the Missing Maps project and organizations such as Médecins Sans Frontières and the British Red Cross to locate people and infrastructure in unmapped areas."
+source_url: "https://mapswipe.org/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/mapswipe.org.ico"
+markdown: "## Overview\n\nMapSwipe is a mobile application that enables volunteers to help humanitarian organizations map vulnerable populations by reviewing satellite imagery. The app supports the Missing Maps project, which aims to put the world's vulnerable people on the map.\n\n## Key Features\n\n- Mobile application for iOS and Android\n- Satellite imagery review and mapping\n- Volunteer tasking and contribution tracking\n- Support for Missing Maps and humanitarian response\n- Open source codebase\n\n## Deployment\n\nCloud-based with mobile clients for volunteer contributors.\n\n## Integrations\n\n- Missing Maps platform\n- Humanitarian OpenStreetMap Team (HOT)\n- Médecins Sans Frontières (MSF)\n- British Red Cross\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/mapswipe)\n"
+updated_at: "2026-12-07 16:53"

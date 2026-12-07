@@ -1,0 +1,10 @@
+name: "AnyHook"
+description: "Inbound webhook relay: point a Stripe, GitHub or LINE bot webhook at it and it stores each event before delivering to your handler, retries automatically when your endpoint is down, and keeps a log you can replay from. Endpoints can be created from the API with no account. Free plan includes 3,000 events/month, 1 app, 3 retries and 3 days of retention, no credit card."
+source_url: "https://anyhook.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/anyhook.com.ico"
+markdown: "## Overview\n\nAnyHook is an inbound webhook relay service.\n\n## Features\n\n- Inbound webhook relay for Stripe, GitHub, LINE bot webhooks\n- Stores events before delivering to handler\n- Automatic retries when endpoint is down\n- Log replay functionality\n- Endpoints created from API with no account\n- Free plan: 3,000 events/month, 1 app, 3 retries, 3 days retention\n\n## Pricing\n\nFree plan includes 3,000 events/month, 1 app, 3 retries and 3 days of retention, no credit card.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/anyhook)\n"
+updated_at: "2026-12-07 16:53"

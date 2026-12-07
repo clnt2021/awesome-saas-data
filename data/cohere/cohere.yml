@@ -1,0 +1,11 @@
+name: "Cohere"
+description: "Cohere is an AI platform offering Command R+ and Command R models with web search capabilities. Launched in September 2023, it provides customizable, multi-language support with token-based pricing at $1.50 per 1M tokens and search requests at $1 per 1K requests."
+source_url: "https://cohere.com/"
+category: "AI Search APIs"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/cohere.com.ico"
+markdown: "## Overview\n\nCohere is an AI platform that provides large language models with web search capabilities, designed for developers building AI applications.\n\n## Features\n\n- Web search with LLM integration\n- Customizable models\n- Multi-language support\n- Models: Command R+, Command R\n\n## Pricing\n\n- Token Price: $1.50 per 1M tokens\n- Search Price: $1 per 1K requests\n\n## Launch Date\n\nSeptember 21, 2023\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/cohere)\n"
+updated_at: "2026-12-07 16:53"

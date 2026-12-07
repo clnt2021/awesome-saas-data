@@ -1,0 +1,11 @@
+name: "SimpleLogin"
+description: "SimpleLogin is an open-source, self-hostable email alias and forwarding solution. The free plan includes 10 aliases, unlimited bandwidth, and unlimited reply/send. Free for educational staff (student, researcher, etc.)."
+source_url: "https://simplelogin.io/"
+category: "Transactional Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/simplelogin.io.ico"
+markdown: "## Overview\n\nSimpleLogin is an open-source email alias and forwarding solution.\n\n## Key Features\n\n- Open-source and self-hostable\n- Free plan: 10 aliases\n- Unlimited bandwidth\n- Unlimited reply/send\n- Free for educational staff\n\n## Pricing\n\nFree tier available. Paid plans for more aliases and features.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/simplelogin)\n"
+updated_at: "2026-12-07 16:53"

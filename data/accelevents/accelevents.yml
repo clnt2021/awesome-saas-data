@@ -1,0 +1,10 @@
+name: "Accelevents"
+description: "Event management platform focused on customer support with advanced registration workflows featuring conditional logic, automated check-in technology, and a website builder with dynamic widgets. Integrates with CRMs and payment processors. Paid plans start at $7,000 for one event."
+source_url: "https://www.accelevents.com/"
+category: "Event Management"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.accelevents.com.ico"
+markdown: "## Overview\n\nAccelevents is an event management platform known for best-in-class customer support. The platform offers customization and flexibility for event registration, check-in, and website building, with integrations across CRMs and payment processors.\n\n## Features\n\n- Advanced registration workflows with conditional logic\n- Automated check-in technology\n- Website builder with dynamic widgets\n- Native integrations with CRMs and payment processors\n- Zapier integration for connecting with thousands of apps\n- Mobile apps for iOS and Android\n\n## Pricing\n\nPaid plans starting at $7,000 for one event.\n\n## Deployment\n\nCloud-based (Web, iOS, Android)\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/accelevents)\n"
+updated_at: "2026-12-07 16:53"

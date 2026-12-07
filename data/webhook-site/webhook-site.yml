@@ -1,0 +1,9 @@
+name: "Webhook.site"
+description: "Instant webhook testing and debugging endpoint. Offers unique URLs for testing, request inspection, custom responses, and email forwarding."
+source_url: "https://webhook.site"
+category: "Uptime Monitoring"
+tags:
+  - "testing"
+icon_url: "https://icons.duckduckgo.com/ip3/webhook.site.ico"
+markdown: "## Overview\n\nWebhook.site is an instant webhook testing and debugging endpoint.\n\n## Key Features\n\n- Unique URLs for testing\n- Request inspection\n- Custom responses\n- Email forwarding\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/webhook-site)\n- [Awesome Webhooks](https://webhooks.ever.works/item/webhook-site)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "OpenClaw Research API"
+description: "Pay-per-call research API for AI agents. Provides web search, content extraction, code analysis, and PDF processing endpoints. Charges $0.01 USDC per call on Base and Solana via Dexter facilitator."
+source_url: "https://github.com/BumStill/x402-research-api"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "pay-per-call"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenClaw Research API is a pay-per-call research API for AI agents.\n\n## Features\n\n- Web search endpoints\n- Content extraction endpoints\n- Code analysis endpoints\n- PDF processing endpoints\n\n## Pricing\n\n- $0.01 USDC per call on Base and Solana via Dexter facilitator\n\n## Discovery\n\n- https://icq-barbara-treo-moderate.trycloudflare.com/.well-known/x402\n\n## Deployment\n\nSelf-hosted (GitHub repository)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/openclaw-research-api)\n"
+updated_at: "2026-12-07 16:53"

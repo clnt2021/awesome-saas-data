@@ -1,0 +1,11 @@
+name: "Impossible Cloud"
+description: "Impossible Cloud is an EU-focused S3-compatible object storage service offering free egress with object lock and versioning. Storage costs $0.006/GB/mo. A newer provider with limited track record but truly unlimited free egress."
+source_url: "https://impossiblecloud.com"
+category: "Object Storage"
+tags:
+  - "paid"
+  - "api"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/impossiblecloud.com.ico"
+markdown: "## Overview\n\nImpossible Cloud is an EU-focused object storage service with full S3 compatibility. It offers object lock, versioning, and genuinely unlimited free egress without reasonable-use restrictions. Storage is priced at $0.006/GB/mo.\n\n## Pricing\n\nPaid. Storage at $0.006/GB/mo. Egress is free.\n\n## Features\n\n- Full S3 compatibility\n- Object lock\n- Versioning\n- Unlimited free egress\n- EU-focused\n- Max object size: 5 TB\n\n## Links\n\n- Website: <https://impossiblecloud.com>\n- Pricing: <https://impossiblecloud.com/pricing>\n- Docs: <https://docs.impossiblecloud.com/>\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/impossible-cloud)\n"
+updated_at: "2026-12-07 16:53"

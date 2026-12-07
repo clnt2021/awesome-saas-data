@@ -1,0 +1,10 @@
+name: "Casebox"
+description: "Open source case management and organization-wide collaboration software. Designed to help organizations manage cases, records, and collaborative workflows across teams."
+source_url: "https://www.casebox.org/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.casebox.org.ico"
+markdown: "## Overview\n\nCasebox is open-source case management and organization-wide collaboration software. It helps organizations manage cases, records, and collaborative workflows across teams.\n\n## Key Features\n\n- Case management\n- Document management\n- Organization-wide collaboration\n- Task and workflow management\n- Open source (self-hosted)\n\n## Pricing\n\nFree and open-source.\n\n## License\n\nOpen source\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/casebox)\n"
+updated_at: "2026-12-07 16:53"

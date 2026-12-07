@@ -1,0 +1,10 @@
+name: "Egnyte"
+description: "Egnyte is a cloud file collaboration platform with strong security and data governance features. It includes ransomware detection and recovery, built-in compliance, and strict data retention policies. Egnyte bridges the gap between cloud storage and full document management software. Pricing starts at $22/user/month for the Business plan."
+source_url: "https://www.egnyte.com/"
+category: "Document Management"
+tags:
+  - "security"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.egnyte.com.ico"
+markdown: "## Overview\n\nEgnyte is a middle-of-the-road solution bridging cloud storage and full document management software. It includes strong collaboration and workflow features with a focus on security and governance.\n\n## Features\n\n- Strong security and data governance features\n- Ransomware detection and recovery\n- Built-in compliance\n- Strict data retention policies\n- Collaboration and workflow features\n- Single document AI capabilities\n\n## Pricing\n\nStarts at $22/user/month for the Business plan, which includes basic features and single document AI.\n\n## Deployment\n\nCloud-based platform.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/egnyte)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "ClawBench"
+description: "Open benchmark for evaluating AI web agents on 283 real-world tasks across live websites, with Docker-isolated runs and request interception before irreversible actions. Open-source project hosted on GitHub under the TIGER-AI-Lab organization."
+source_url: "https://github.com/TIGER-AI-Lab/ClawBench"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "benchmark"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nClawBench is an open benchmark for evaluating AI web agents on real-world tasks across live websites.\n\n## Features\n\n- 283 real-world tasks across live websites\n- Docker-isolated runs for safety\n- Request interception before irreversible actions\n- Designed for AI web agent evaluation\n\n## License\n\nOpen-source (GitHub repository)\n\n## Repository\n\nhttps://github.com/TIGER-AI-Lab/ClawBench\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/clawbench)\n"
+updated_at: "2026-12-07 16:53"

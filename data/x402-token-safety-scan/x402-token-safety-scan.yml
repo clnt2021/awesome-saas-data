@@ -1,0 +1,11 @@
+name: "x402 Token Safety Scan"
+description: "Live Base ERC-20 honeypot & safety scan for AI trading agents: sellable/isHoneypot (live buy+sell eth_call simulation), buy/sell tax (bps), owner-renounced, and Uniswap v3 WETH pool liquidity, with an overall verdict. 100% computed from raw Base chain — no third-party data."
+source_url: "https://x402-data-api.bodhinindustries.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "free-plan"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-data-api.bodhinindustries.workers.dev.ico"
+markdown: "## Overview\n\nx402 Token Safety Scan provides live Base ERC-20 honeypot and safety scanning for AI trading agents, computing all verdicts from raw Base chain data.\n\n## Features\n\n- sellable/isHoneypot detection via live buy+sell eth_call simulation\n- Buy/sell tax analysis in basis points (bps)\n- Owner-renounced status check\n- Uniswap v3 WETH pool liquidity analysis\n- Overall safety verdict\n- 100% computed from raw Base chain — no third-party data\n- Auditable and reproducible results\n\n## Pricing\n\n$0.01 USDC per call on Base mainnet, no API key required.\n\n## Integrations\n\n- x402 payment protocol on Base (eip155:8453)\n- Sample endpoint available\n- llms.txt documentation available\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-token-safety-scan)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Amie"
+description: "A daily planner combining tasks, calendar, and email in one view. It is designed for individuals who want to plan their day with time blocking. Offers free and paid plans."
+source_url: "https://amie.so/"
+category: "To-Do Apps"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/amie.so.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://amie.so/>\n\n## Listed in\n\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/amie)\n"
+updated_at: "2026-12-07 16:53"

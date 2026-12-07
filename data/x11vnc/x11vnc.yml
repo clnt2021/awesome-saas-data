@@ -1,0 +1,10 @@
+name: "x11vnc"
+description: "x11vnc is an open source VNC server for X11 that allows remote users to view and interact with an existing X11 desktop session. Unlike other VNC servers that create new virtual sessions, x11vnc shares the current real X display. It is designed for Linux and Unix-like systems."
+source_url: "https://github.com/LibVNC/x11vnc"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nx11vnc is an open source VNC server that exports an existing X11 desktop session for remote access, allowing users to view and control their current desktop from another computer.\n\n## Features\n\n- Shares existing X11 desktop (not a virtual session)\n- Remote desktop viewing and control\n- File transfer\n- HTTP access via embedded Java viewer\n- SSL/TLS encryption support\n- Multiple concurrent connections\n- Remote cursor display\n\n## Pricing\n\nFree and open source software.\n\n## Repository\n\nhttps://github.com/LibVNC/x11vnc\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/x11vnc)\n"
+updated_at: "2026-12-07 16:53"

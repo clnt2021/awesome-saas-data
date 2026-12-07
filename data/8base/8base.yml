@@ -1,0 +1,11 @@
+name: "8base"
+description: "8base is a full-stack low-code development platform built for JavaScript developers on top of MySQL and GraphQL with a serverless backend-as-a-service. It includes a UI app builder for quickly creating web applications and offers a free tier with 2,500 rows, 500 storage, 1Gb/h serverless computing, and 5 client app users."
+source_url: "https://8base.com"
+category: "Internal Tools"
+tags:
+  - "low-code"
+  - "free-tier"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/8base.com.ico"
+markdown: "## Overview\n\n8base is a full-stack low-code development platform built for JavaScript developers, built on top of MySQL and GraphQL with a serverless backend-as-a-service.\n\n## Features\n\n- UI app builder for rapid web application development\n- MySQL and GraphQL backend\n- Serverless computing backend-as-a-service\n- JavaScript developer focused\n\n## Pricing\n\nFree tier includes:\n- Rows: 2,500\n- Storage: 500\n- Serverless computing: 1Gb/h\n- Client app users: 5\n\n## Deployment\n\nCloud-hosted.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/8base)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/8base)\n"
+updated_at: "2026-12-07 16:53"

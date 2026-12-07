@@ -1,0 +1,9 @@
+name: "Apache OFBiz"
+description: "Apache OFBiz is a business solutions and applications framework from the Apache Software Foundation, written in Java, JavaScript, FreeMarker, Groovy and XML under the Apache License 2.0. It is a worldwide open-source ERP platform with a release dated 2026-07-04 (version 24.09.07)."
+source_url: "https://ofbiz.apache.org/"
+category: "ERP"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/ofbiz.apache.org.ico"
+markdown: "## Overview\n\nApache OFBiz is a business solutions and applications framework from the Apache Software Foundation.\n\n## License and Platform\n\n- Platform: Java, JavaScript, FreeMarker, Groovy, XML\n- License: Apache License 2.0\n- Origin: Worldwide\n- Last stable release: 2026-07-04 (24.09.07)\n\n## Pricing\n\nFree and open-source under the Apache License 2.0.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/apache-ofbiz)\n"
+updated_at: "2026-12-07 16:53"

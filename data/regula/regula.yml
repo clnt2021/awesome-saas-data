@@ -1,0 +1,11 @@
+name: "Regula"
+description: "Regula is an open-source CLI for EU AI Act risk scanning, conformity evidence packs, and CrowS-Pairs bias evaluation, supporting compliance and bias assessment workflows."
+source_url: "https://github.com/kuzivaai/getregula"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRegula is an open-source CLI tool for EU AI Act risk scanning, conformity evidence pack generation, and CrowS-Pairs bias evaluation.\n\n## Features\n\n- EU AI Act risk scanning\n- Conformity evidence packs\n- CrowS-Pairs bias evaluation\n- Command-line interface\n- Compliance automation\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/kuzivaai/getregula\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/regula-kuzivaai)\n"
+updated_at: "2026-12-07 16:53"

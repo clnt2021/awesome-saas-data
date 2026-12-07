@@ -1,0 +1,11 @@
+name: "Conarium"
+description: "Self-hosted governance layer between AI assistants and a database: deterministic PII masking, allow/deny policy, a hash-chained audit log, and offline-verifiable Ed25519 receipts per access when a receipt sink is configured. MIT."
+source_url: "https://github.com/dogrucanemek-alt/conarium"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nConarium is a self-hosted governance layer between AI assistants and a database.\n\n## Features\n\n- Deterministic PII masking\n- Allow/deny policy\n- Hash-chained audit log\n- Offline-verifiable Ed25519 receipts per access\n- MIT licensed\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nMIT\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/conarium)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Nametag"
+description: "Personal relationship manager that tracks birthdays and contact details and maps how people are connected. Open-source self-hosted CRM for personal relationship management."
+source_url: "https://github.com/mattogodoy/nametag"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nNametag is an open-source personal relationship manager that tracks birthdays, contact details, and maps connections between people. It helps users visualize and manage their personal network.\n\n## Features\n\n- Birthday tracking\n- Contact detail management\n- Relationship mapping\n- Self-hostable\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted via GitHub repository: https://github.com/mattogodoy/nametag\n\n## Repository\n\nhttps://github.com/mattogodoy/nametag\n"
+updated_at: "2026-12-07 16:53"

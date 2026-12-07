@@ -1,0 +1,11 @@
+name: "Ably"
+description: "Ably is a realtime messaging service with presence, persistence, and guaranteed delivery. The free plan includes 3 million messages per month, 100 peak connections, and 100 peak channels. It is a freemium, cloud-hosted realtime messaging platform."
+source_url: "https://ably.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/ably.com.ico"
+markdown: "## Overview\n\nAbly is a realtime messaging service with presence, persistence, and guaranteed delivery.\n\n## Features\n\n- Realtime messaging\n- Presence and persistence\n- Guaranteed delivery\n- Free plan: 3M messages/month, 100 peak connections, 100 peak channels\n\n## Pricing\n\nFreemium. Free plan includes 3M messages/month, 100 peak connections, and 100 peak channels.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/ably)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Treblle"
+description: "Treblle helps teams build, ship, and govern APIs. With advanced API log aggregation, observability, docs, and debugging. You get all features for free, but there is a limit of up to 250k requests per month on the free tier."
+source_url: "https://treblle.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "observability"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/treblle.com.ico"
+markdown: "## Overview\n\nTreblle helps teams build, ship, and govern APIs.\n\n## Features\n\n- API log aggregation\n- Observability\n- API documentation\n- Debugging\n- API governance\n- Free tier: up to 250k requests per month\n\n## Pricing\n\nFree tier up to 250k requests per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/treblle)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/treblle)\n"
+updated_at: "2026-12-07 16:53"

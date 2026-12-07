@@ -1,0 +1,11 @@
+name: "SCM Manager"
+description: "An easy way to share and manage Git, Mercurial, and Subversion repositories over HTTP. Provides a web-based interface for repository administration with user and permission management. Licensed under BSD-3-Clause."
+source_url: "https://scm-manager.org/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "git"
+icon_url: "https://icons.duckduckgo.com/ip3/scm-manager.org.ico"
+markdown: "## Overview\n\nSCM Manager is the easiest way to share and manage Git, Mercurial, and Subversion repositories over HTTP.\n\n## Features\n\n- Git, Mercurial, and Subversion support\n- HTTP-based repository sharing\n- Web-based administration\n- User and permission management\n- Repository browser\n\n## License\n\nBSD-3-Clause\n\n## Deployment\n\nSelf-hosted, Java, Docker, K8S\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/scm-manager)\n"
+updated_at: "2026-12-07 16:53"

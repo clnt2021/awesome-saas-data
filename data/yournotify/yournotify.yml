@@ -1,0 +1,10 @@
+name: "Yournotify"
+description: "Yournotify provides tools and resources to create email and SMS marketing campaigns and manage all digital assets in one place. It serves customers across various sectors and industries with features including campaign tracking, reporting and analytics, personalization, and transactional email."
+source_url: "https://yournotify.com"
+category: "SMS APIs"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/yournotify.com.ico"
+markdown: "## Overview\n\nYournotify provides the tools and resources that help you create email and SMS marketing campaigns and manage all your digital assets in one place. Serving customers across various sectors and industries.\n\n## Target Audience\n\n- Startups\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Features\n\n- Email Scheduling\n- Bounce Management\n- Spam Testing\n- Campaign Tracking\n- Reporting And Analytics\n- Unsubscribe Management\n- Personalization\n- Transactional Email\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/yournotify)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Mattermost"
+description: "Mattermost is an open-source, self-hosted messaging platform for team and community collaboration. It is an alternative to Slack with API access and compliance features."
+source_url: "https://mattermost.org/"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/mattermost.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mattermost.org/>\n- Repository: <https://github.com/mattermost/mattermost-server>\n\nLicense: Apache-2.0.\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/mattermost)\n"
+updated_at: "2026-12-07 16:53"

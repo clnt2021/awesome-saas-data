@@ -1,0 +1,8 @@
+name: "ETSI GR SAI 009"
+description: "ETSI Group Report on Securing Artificial Intelligence - Artificial Intelligence Computing Platform Security Framework, published by the European Telecommunications Standards Institute."
+source_url: "https://www.etsi.org/deliver/etsi_gr/SAI/001_099/009/01.01.01_60/gr_SAI009v010101p.pdf"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.etsi.org.ico"
+markdown: "## Overview\n\nETSI GR SAI 009 V1.1.1 (2023-02) is a Group Report on Securing Artificial Intelligence - Artificial Intelligence Computing Platform Security Framework, published by ETSI.\n\n## Status\n\nPublished\n\n## Scope\n\nSecuring Artificial Intelligence (SAI); Artificial Intelligence Computing Platform Security Framework.\n\n## Availability\n\nAvailable as PDF from the ETSI deliverables portal.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/etsi-gr-sai-009)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "GOWA"
+description: "GOWA is a WhatsApp REST API with support for UI, Multi Account, Webhooks, and MCP, and Chatwoot integration. Built with Golang for efficient memory use. Open source and self-hosted."
+source_url: "https://github.com/go-gowa/gowa"
+category: "WhatsApp Business"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGOWA is a WhatsApp REST API built with Golang for efficient memory use. It supports UI, Multi Account, Webhooks, MCP, and Chatwoot integration.\n\n## Features\n\n- WhatsApp REST API\n- Multi-account support\n- Webhooks\n- UI dashboard\n- MCP and Chatwoot integration\n- Self-hosted deployment\n\n## Pricing\n\nFree and open source.\n\n## Deployment\n\nSelf-hosted.\n\n## Repository\n\nhttps://github.com/go-gowa/gowa\n\n## Listed in\n\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/gowa)\n"
+updated_at: "2026-12-07 16:53"

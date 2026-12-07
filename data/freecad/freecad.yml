@@ -1,0 +1,9 @@
+name: "FreeCAD"
+description: "FreeCAD is a free and open-source multiplatform 3D parametric modeler. It is designed for mechanical engineering and product design but also supports architectural and BIM workflows through its modular architecture and Python scripting API. The project is licensed under LGPL and hosted on GitHub."
+source_url: "https://freecad.org/"
+category: "Construction Software"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/freecad.org.ico"
+markdown: "## Overview\n\nFreeCAD is a free and open-source multiplatform 3D parametric modeler. It is designed primarily for mechanical engineering and product design but extends to architectural and BIM workflows through its modular workbench system.\n\n## Features\n\n- Parametric modeling with history-based design\n- Modular architecture with workbenches for different domains\n- Python scripting API for automation and extension\n- Cross-platform: Windows, macOS, Linux\n- BIM workbench for architectural modeling and IFC support\n- Mesh, FEM, and drafting workbenches\n\n## Pricing\n\nFree and open-source under the GNU LGPL license. Source code available at https://github.com/FreeCAD/FreeCAD\n\n## Deployment\n\nDesktop application (self-hosted, locally installed).\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/freecad)\n"
+updated_at: "2026-12-07 16:53"

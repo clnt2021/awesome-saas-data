@@ -1,0 +1,11 @@
+name: "Todoist"
+description: "Todoist is a to-do list and task management application that helps individuals and teams get organized at work and in life. It offers cross-platform availability, collaboration features, and advanced task management. Todoist follows a freemium pricing model with a free plan and paid upgrades."
+source_url: "https://todoist.com/"
+category: "Project Management"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/todoist.com.ico"
+markdown: "## Overview\n\nTodoist is a to-do list application that helps users get organized at work and in life. It supports individuals and teams managing tasks across multiple platforms.\n\n## Key Features\n\n- Cross-Platform Availability\n- Collaboration Features\n- User-Friendly Interface\n- Advanced Task Management\n\n## Pricing Model\n\nFreemium — a free plan is available, with paid upgrades for additional features.\n\n## Deployment\n\nCloud (SaaS) with native apps across platforms.\n\n## Integrations\n\nTodoist provides an API and integrates with a variety of third-party productivity and calendar tools.\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/todoist)\n- [Awesome RMM](https://rmm.ever.works/item/todoist)\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/todoist)\n"
+updated_at: "2026-12-07 16:53"

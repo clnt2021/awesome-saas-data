@@ -1,0 +1,9 @@
+name: "TradeGecko (QuickBooks Commerce)"
+description: "TradeGecko, now known as QuickBooks Commerce, is inventory management software for ecommerce and wholesalers. It simplifies inventory and order operations with powerful inventory management, multichannel selling, inventory reports, and more."
+source_url: "https://quickbooks.intuit.com/commerce/"
+category: "ERP"
+tags:
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/quickbooks.intuit.com.ico"
+markdown: "## Overview\n\nTradeGecko, now rebranded as QuickBooks Commerce, is inventory management software for ecommerce and wholesalers.\n\n## Key Features\n\n- Inventory Management\n- Order Management\n- Multi-Channel Integration\n- Reporting and Analytics\n\n## Deployment\n\nCloud-based (SaaS).\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/tradegecko-quickbooks-commerce)\n"
+updated_at: "2026-12-07 16:53"

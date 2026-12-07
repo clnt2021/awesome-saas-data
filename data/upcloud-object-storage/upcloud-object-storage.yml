@@ -1,0 +1,11 @@
+name: "UpCloud Object Storage"
+description: "UpCloud Object Storage is an S3-compatible cloud object storage service offered by UpCloud. It provides scalable object storage with S3 API compatibility for cloud-native applications and workloads. The service is a paid cloud storage offering within UpCloud's infrastructure portfolio."
+source_url: "https://upcloud.com/products/object-storage"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/upcloud.com.ico"
+markdown: "## Overview\n\nUpCloud Object Storage is an S3-compatible cloud object storage service offered by UpCloud for cloud-native applications.\n\n## Features\n\n- S3 API compatibility\n- Scalable object storage\n- Cloud deployment model\n\n## Pricing\n\nPaid cloud service. Specific pricing details available on the official website.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/upcloud-object-storage)\n"
+updated_at: "2026-12-07 16:53"

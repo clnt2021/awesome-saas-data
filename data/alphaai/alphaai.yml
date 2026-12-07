@@ -1,0 +1,11 @@
+name: "AlphaAI"
+description: "Financial news API and MCP server. Every article gets per-ticker impact analysis, a category, and a 1-10 relevance score, and SEC Form 4 insider filings are turned into scored events. The free tier includes 20 requests per minute and 100 requests per day on both REST and MCP, no card required."
+source_url: "https://alphaai.app/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "ai-powered"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/alphaai.app.ico"
+markdown: "## Overview\n\nAlphaAI is a financial news API and MCP server.\n\n## Features\n\n- Per-ticker impact analysis\n- Article categorization\n- 1-10 relevance score\n- SEC Form 4 insider filings turned into scored events\n- REST and MCP API access\n- Free tier: 20 requests per minute and 100 requests per day\n\n## Pricing\n\nFree tier includes 20 requests per minute and 100 requests per day on both REST and MCP, no card required.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/alphaai)\n"
+updated_at: "2026-12-07 16:53"

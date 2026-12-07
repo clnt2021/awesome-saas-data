@@ -1,0 +1,9 @@
+name: "Adobe Captivate"
+description: "Adobe Captivate is an eLearning authoring tool for creating interactive and fully responsive e-learning content, including software demonstrations, branching scenarios, virtual tours, simulations, and more. It supports HTML5 publishing, VR capabilities, and closed captioning. Pricing is a perpetual license at $1,299 one-time."
+source_url: "https://www.adobe.com/products/captivate.html"
+category: "LMS"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.adobe.com.ico"
+markdown: "## Overview\n\nAdobe Captivate is an eLearning authoring tool that enables users to create various kinds of interactive and fully responsive e-learning content, including software demonstrations, branching scenarios, virtual tours, simulations, and more.\n\n## Features\n\n- Advanced Actions\n- Fluid Boxes\n- Text To Speech\n- HTML5 Publishing\n- Branching Scenarios\n- Closed Captioning\n- VR Capabilities\n- Themes And Templates\n\n## Pricing\n\n- Perpetual Licence: $1,299 one-time\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/adobe-captivate)\n"
+updated_at: "2026-12-07 16:53"

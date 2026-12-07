@@ -1,0 +1,11 @@
+name: "PortsideLabs KoinChappie"
+description: "A crypto signals API with x402 pay-per-request. It returns bull and bear signals for the top 10 cryptocurrencies by market cap across 8 timeframes (1m–1D) using SMA(14). Single-coin lookup supports any CryptoCompare symbol. USDC micropayments on Base mainnet and Solana mainnet. Priced at $0.001 USDC per call."
+source_url: "https://portsidelabs-x402-koinchappie-536698811508.us-west1.run.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/portsidelabs-x402-koinchappie-536698811508.us-west1.run.app.ico"
+markdown: "## Overview\n\nPortsideLabs KoinChappie is a crypto signals API that returns bull and bear signals for top cryptocurrencies using SMA(14) across multiple timeframes.\n\n## Pricing\n\n- $0.001 USDC per call\n\n## Features\n\n- Bull and bear signals for top 10 cryptocurrencies by market cap\n- 8 timeframes (1m–1D)\n- SMA(14) based signals\n- Single-coin lookup supports any CryptoCompare symbol\n\n## Integrations\n\n- USDC on Base mainnet and Solana mainnet for micropayments\n- x402 payment enforcement\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/portsidelabs-koinchappie)\n"
+updated_at: "2026-12-07 16:53"

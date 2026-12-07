@@ -1,0 +1,9 @@
+name: "snapbrief"
+description: "Full-page PNG screenshots of any public URL rendered in headless Chromium, with SSRF protection blocking private and loopback targets. $0.02 USDC on Base per capture."
+source_url: "https://89.106.83.95.sslip.io:8445"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/89.106.83.95.sslip.io.ico"
+markdown: "## Overview\n\nsnapbrief provides full-page PNG screenshots of public URLs rendered in headless Chromium.\n\n## Features\n\n- Full-page PNG screenshots of any public URL\n- Rendered in headless Chromium\n- SSRF protection blocking private and loopback targets\n\n## Pricing\n\n- $0.02 USDC on Base per capture\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/snapbrief)\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/weatherbrief)\n"
+updated_at: "2026-12-07 16:53"

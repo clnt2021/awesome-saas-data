@@ -1,0 +1,11 @@
+name: "Google Drive"
+description: "Google Drive is a cloud storage platform with document management features including real-time collaboration, versioning, and commenting. It integrates with Google Workspace and third-party tools, and includes Gemini AI for AI search and AI-powered security. Google Drive is free for personal use with paid Google Workspace plans starting at $7/user/month."
+source_url: "https://drive.google.com/"
+category: "Document Management"
+tags:
+  - "collaboration"
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/drive.google.com.ico"
+markdown: "## Overview\n\nGoogle Drive is a cloud storage platform that offers document management features including real-time collaboration, version tracking, and commenting. It integrates with Google Workspace and thousands of third-party apps.\n\n## Features\n\n- Intuitive and easy to use\n- Real-time collaboration with multiple team members\n- Versioning and change tracking\n- Commenting on documents\n- Integration with Google Workspace\n- Third-party app integrations\n- Gemini AI for AI search and AI-powered security\n- Document summarization\n- eSign option\n- Zapier integration for workflow automation\n\n## Pricing\n\n- Free for personal use\n- Paid Google Workspace plans start at $7/user/month (annual billing)\n\n## Deployment\n\nCloud-based platform.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/google-drive)\n"
+updated_at: "2026-12-07 16:53"

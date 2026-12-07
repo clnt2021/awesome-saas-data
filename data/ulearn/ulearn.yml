@@ -1,0 +1,11 @@
+name: "ULEARN"
+description: "ULEARN is an open source (FREE) LMS script built with Laravel 5.8 and ReactJS 16.9. It provides a learning management system for creating and managing online courses."
+source_url: "https://github.com/ulearn-lms/ulearn"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nULEARN is an open source (FREE) LMS script in Laravel 5.8 and ReactJS 16.9.\n\n## Deployment\n\nSelf-hosted open source solution.\n\n## Technology\n\n- Backend: Laravel 5.8 (PHP)\n- Frontend: ReactJS 16.9\n\n## License\n\nFree and open source.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/ulearn)\n"
+updated_at: "2026-12-07 16:53"

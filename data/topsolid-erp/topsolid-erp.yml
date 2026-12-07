@@ -1,0 +1,9 @@
+name: "TopSolid'Erp"
+description: "TopSolid'Erp is a proprietary ERP system from TopSolid, integrated with CAD/CAM software for manufacturing companies. It is a paid commercial ERP for manufacturing and design engineering."
+source_url: "https://www.topsolid.com/"
+category: "ERP"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.topsolid.com.ico"
+markdown: "## Overview\n\nTopSolid'Erp is a proprietary ERP system from TopSolid, integrated with CAD/CAM software for manufacturing companies.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/topsoliderp)\n"
+updated_at: "2026-12-07 16:53"

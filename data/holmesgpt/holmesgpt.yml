@@ -1,0 +1,10 @@
+name: "HolmesGPT"
+description: "HolmesGPT is an open-source AI-powered incident response tool that leverages GPT-3 for automated incident analysis and response. It helps engineering teams analyze incidents and generate response guidance using AI. The project is hosted on GitHub under the robusta-dev organization."
+source_url: "https://github.com/robusta-dev/holmesgpt"
+category: "Incident Management"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHolmesGPT is an open-source AI-powered incident response tool that leverages GPT-3 for automated incident analysis and response.\n\n## Key Features\n\n- AI-powered automated incident analysis\n- GPT-3 based incident response assistance\n- Open-source project hosted on GitHub\n\n## Pricing\n\nFree and open-source. Source code available at https://github.com/robusta-dev/holmesgpt\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/holmesgpt)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "ImgBB"
+description: "Unlimited image hosting service with drag and drop upload. 32 MB per image limit. Provides direct image links, BBCode, and HTML thumbnails after uploading. Login required to see upload history."
+source_url: "https://imgbb.com"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/imgbb.com.ico"
+markdown: "## Overview\n\nImgBB is an unlimited image hosting service with drag and drop functionality.\n\n## Features\n\n- Unlimited image hosting\n- Drag and drop upload\n- 32 MB per image limit\n- Direct image links\n- BBCode and HTML thumbnails\n- Upload history with login\n\n## Pricing\n\nFree tier available.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/imgbb)\n"
+updated_at: "2026-12-07 16:53"

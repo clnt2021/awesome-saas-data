@@ -1,0 +1,11 @@
+name: "DownForAI"
+description: "Status page aggregator for AI services with real-time monitoring of 800+ AI tools and APIs (OpenAI, Anthropic, Gemini, Groq, Midjourney, etc.). Free public API and SVG status badges."
+source_url: "https://downforai.com"
+category: "Uptime Monitoring"
+tags:
+  - "status-pages"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/downforai.com.ico"
+markdown: "## Overview\n\nDownForAI is a status page aggregator for AI services.\n\n## Features\n\n- Real-time monitoring of 800+ AI tools and APIs\n- OpenAI, Anthropic, Gemini, Groq, Midjourney monitoring\n- Free public API\n- SVG status badges\n\n## Pricing\n\nFreemium (free public API).\n\n## Website\n\nhttps://downforai.com\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/downforai)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Micro Data API Factory — JP Data Enrich"
+description: "Japan public-company and supplier intelligence for AI agents. Gateway endpoints resolve Japanese companies by name, domain, or corporate number and return gBizINFO profiles, business signals, EDINET filings, EDINET officer rows, and batch enrichment. Not an authoritative KYB verification API. Wallet-free preview routes live under /preview/v1/enrich/...; x402-paid production routes live under /v1/enrich/... on Base USDC. $0.01–$0.05 USDC per call. Sources include gBizINFO, EDINET public filings, and official public-data feeds."
+source_url: "https://api.kasanegi.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/api.kasanegi.com.ico"
+markdown: "## Overview\n\nMicro Data API Factory — JP Data Enrich provides Japan public-company and supplier intelligence for AI agents, resolving companies by name, domain, or corporate number.\n\n## Pricing\n\n- $0.01–$0.05 USDC per call on Base USDC\n\n## Features\n\n- Company resolution by name, domain, or corporate number\n- gBizINFO profiles\n- Business signals\n- EDINET filings\n- EDINET officer rows\n- Batch enrichment\n- Wallet-free preview routes under /preview/v1/enrich/...\n- x402-paid production routes under /v1/enrich/...\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n- gBizINFO, EDINET public filings, official public-data feeds\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/micro-data-api-factory-jp-data-enrich)\n"
+updated_at: "2026-12-07 16:53"

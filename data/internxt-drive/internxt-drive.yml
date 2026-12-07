@@ -1,0 +1,9 @@
+name: "Internxt Drive"
+description: "Zero-knowledge file storage service based on absolute privacy and uncompromising security. Sign up and get 10 GB for free, forever."
+source_url: "https://internxt.com"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/internxt.com.ico"
+markdown: "## Overview\n\nInternxt Drive is a zero-knowledge file storage service focused on privacy and security.\n\n## Features\n\n- Zero-knowledge file storage\n- Privacy-focused\n- 10 GB free storage forever\n\n## Pricing\n\nFree tier includes 10 GB of storage forever.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/internxt-drive)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "CryptoSignalBot"
+description: "x402-gated crypto volume anomaly scanner. Returns tokens with unusual trading volume patterns (current vs 30-day average). $0.01 USDC/request on Ethereum mainnet via Primev facilitator. Python/FastAPI. Live endpoint available."
+source_url: "https://frog03-20494.wykr.es"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/frog03-20494.wykr.es.ico"
+markdown: "## Overview\n\nCryptoSignalBot is an x402-gated crypto volume anomaly scanner that identifies tokens with unusual trading volume patterns. It settles on Ethereum mainnet via the Primev facilitator.\n\n## Features\n\n- x402-gated crypto volume anomaly scanner\n- Returns tokens with unusual trading volume patterns\n- Compares current vs 30-day average volume\n- $0.01 USDC per request on Ethereum mainnet\n- Via Primev facilitator\n- Python/FastAPI\n- Live endpoint available\n\n## Pricing\n\n- $0.01 USDC per request on Ethereum mainnet\n\n## Deployment\n\nCloud-hosted at frog03-20494.wykr.es\n\n## Integrations\n\n- x402 payment protocol\n- Ethereum mainnet USDC\n- Primev facilitator\n- Python/FastAPI\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/cryptosignalbot)\n"
+updated_at: "2026-12-07 16:53"

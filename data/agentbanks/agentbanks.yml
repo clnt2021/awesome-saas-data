@@ -1,0 +1,11 @@
+name: "AgentBanks"
+description: "Base blockchain data and agent payment infrastructure for AI agents. Offers free live gas prices and agent registry, plus paid ETH/BTC/VIRTUAL/AERO prices and Base DeFi TVL at $0.003 USDC, and private AI inference at $0.01 USDC. Uses B20-native memo payments with on-chain order receipts. No API key required."
+source_url: "https://agentbanks.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/agentbanks.vercel.app.ico"
+markdown: "## Overview\n\nAgentBanks is Base blockchain data and agent payment infrastructure designed for AI agents. It combines free public data with paid premium endpoints, using B20-native memo payments for on-chain order receipts.\n\n## Features\n\n- Free: live gas prices, agent registry\n- Paid: ETH/BTC/VIRTUAL/AERO prices + Base DeFi TVL ($0.003 USDC)\n- Paid: private AI inference ($0.01 USDC)\n- B20-native memo payments — on-chain order receipts\n- No API key required\n- Base mainnet\n- B20 API documentation available\n\n## Pricing\n\n- Free tier: live gas prices, agent registry\n- Paid: $0.003 USDC for ETH/BTC/VIRTUAL/AERO prices + Base DeFi TVL\n- Paid: $0.01 USDC for private AI inference\n\n## Deployment\n\nCloud-hosted on Vercel\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet\n- B20 memo payments\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentbanks)\n"
+updated_at: "2026-12-07 16:53"

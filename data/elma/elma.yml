@@ -1,0 +1,11 @@
+name: "Elma"
+description: "Email platform for sending newsletters, campaigns and automated sequences from one contact list, with transactional email and an API on the same sending domain. 1,000 free credits a month, then $5/mo for 7,500 emails."
+source_url: "https://elma.sh/"
+category: "Creator Tools"
+tags:
+  - "freemium"
+  - "api"
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/elma.sh.ico"
+markdown: "## Overview\n\nElma lets a creator or small business run a newsletter, one-off campaigns and automated sequences from a single contact list, and send receipts or login emails through the same account and domain.\n\n## Pricing\n\nFreemium: 1,000 free credits a month, then $5/mo for 7,500 emails.\n\n## Links\n\n- Website: <https://elma.sh/>\n- Pricing: <https://elma.sh/pricing>\n\n## Listed in\n\n- [Awesome Creator Tools](https://creator-tools.ever.works/item/elma)\n- [Awesome Email Marketing](https://email-marketing.ever.works/item/elma)\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/elma)\n"
+updated_at: "2026-12-07 16:53"

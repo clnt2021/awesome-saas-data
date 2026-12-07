@@ -1,0 +1,10 @@
+name: "CatchDoms"
+description: "Aggregator of expired and dropping domain listings from 16 marketplaces, with SEO enrichment (backlinks, Trust Flow, Wayback history) and a quality score. Free plan: 10 unlocked listings, 5 favorites, 3 saved searches. 7-day Pro trial on signup includes full REST API and MCP server access."
+source_url: "https://catchdoms.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/catchdoms.com.ico"
+markdown: "## Overview\n\nCatchDoms is an aggregator of expired and dropping domain listings.\n\n## Features\n\n- Aggregates from 16 marketplaces\n- SEO enrichment (backlinks, Trust Flow, Wayback history)\n- Quality score\n- Free plan: 10 unlocked listings, 5 favorites, 3 saved searches\n- 7-day Pro trial includes full REST API and MCP server access\n\n## Pricing\n\nFree plan: 10 unlocked listings, 5 favorites, 3 saved searches.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/catchdoms)\n"
+updated_at: "2026-12-07 16:53"

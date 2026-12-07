@@ -1,0 +1,8 @@
+name: "ISO/IEC AWI TR 42103"
+description: "International standard under development for Overview of synthetic data in the context of AI systems, published by ISO/IEC."
+source_url: "https://www.iso.org/standard/86899.html"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.iso.org.ico"
+markdown: "## Overview\n\nISO/IEC AWI TR 42103 is an international standard under development on Information technology — Artificial intelligence — Overview of synthetic data in the context of AI systems, published by ISO/IEC.\n\n## Status\n\nUnder Development\n\n## Scope\n\nSynthetic Data — overview of synthetic data in the context of AI systems.\n\n## Availability\n\nAvailable through the ISO standards catalog.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/iso-iec-awi-tr-42103)\n"
+updated_at: "2026-12-07 16:53"

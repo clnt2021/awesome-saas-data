@@ -1,0 +1,10 @@
+name: "Upstash"
+description: "Serverless Redis and Kafka datastore with edge replication and HTTP-based APIs. Designed for serverless applications with a free tier and usage-based pricing."
+source_url: "https://upstash.com/"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/upstash.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://upstash.com/>\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/upstash)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Apify llmstxt Generator"
+description: "Apify llmstxt Generator is a scraping-based generator for creating llms.txt files. It is hosted on the Apify platform."
+source_url: "https://apify.com/jakub.kopecky/llmstxt-generator"
+category: "GEO Tools"
+tags:
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/apify.com.ico"
+markdown: "## Overview\n\nApify llmstxt Generator is a scraping-based tool for generating llms.txt files for AI search optimization.\n\n## Features\n\n- Scraping-based llms.txt generation\n\n## Pricing\n\nPaid (Apify platform).\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/apify-llmstxt-generator)\n"
+updated_at: "2026-12-07 16:53"

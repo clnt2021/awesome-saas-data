@@ -1,0 +1,10 @@
+name: "Cron-job.org"
+description: "Free cron job and HTTP endpoint monitoring service with scheduling and logging. Sends notifications via email, Telegram, or webhook when jobs fail. Offers a free tier and paid plans for more frequent execution."
+source_url: "https://cron-job.org/"
+category: "Uptime Monitoring"
+tags:
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/cron-job.org.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://cron-job.org/>\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/cron-job-org)\n"
+updated_at: "2026-12-07 16:53"

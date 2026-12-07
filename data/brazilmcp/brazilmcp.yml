@@ -1,0 +1,10 @@
+name: "BrazilMCP"
+description: "Official-source Brazilian company data (KYB) for AI agents. Receita Federal registry lookup by CNPJ or company name ($0.005), sanctions screening across all 5 Brazilian federal lists ($0.02), and a full due-diligence dossier with government procurement history and compliance risk flags ($0.25). Own dataset rebuilt monthly from the full official publication (68M+ companies), not a wrapper."
+source_url: "https://api.brazilmcp.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/api.brazilmcp.dev.ico"
+markdown: "## Overview\n\nBrazilMCP provides official-source Brazilian company data (KYB) for AI agents.\n\n## Features\n\n- Receita Federal registry lookup by CNPJ or company name ($0.005)\n- Sanctions screening across all 5 Brazilian federal lists ($0.02)\n- Full due-diligence dossier with government procurement history and compliance risk flags ($0.25)\n- Own dataset rebuilt monthly from the full official publication (68M+ companies), not a wrapper\n- x402 v1+v2 USDC on Base via CDP facilitator\n- No API keys, no signup\n- Paid MCP server, listed in the official MCP Registry\n\n## Pricing\n\n- $0.005–$0.25 USDC per call depending on endpoint\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/brazilmcp)\n"
+updated_at: "2026-12-07 16:53"

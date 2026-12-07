@@ -1,0 +1,9 @@
+name: "Apache Druid"
+description: "Apache Druid is a real-time analytics database for sub-second OLAP queries. It is a columnar, time-indexed analytics database built for streaming and batch data at scale, handling billions to trillions of rows with millisecond query response times. Pricing: open source (Apache-2.0)."
+source_url: "https://druid.apache.org"
+category: "Managed Databases"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/druid.apache.org.ico"
+markdown: "## Overview\n\nApache Druid is a high-performance, column-oriented, distributed data store designed for sub-second OLAP queries on streaming and batch data.\n\n## Features\n\n- Real-time analytics database for sub-second OLAP queries\n- Columnar, time-indexed analytics database\n- Handles billions to trillions of rows\n- Millisecond query response times\n- Built for streaming and batch data at scale\n\n## Pricing\n\nOpen source under the Apache-2.0 license.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/apache-druid)\n"
+updated_at: "2026-12-07 16:53"

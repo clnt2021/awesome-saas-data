@@ -1,0 +1,10 @@
+name: "Notion"
+description: "All-in-one workspace with a generous free plan for personal users, allowing unlimited contacts and data visualizations to track clients, projects, or anything else. Supports up to 15 guests per page for collaboration without upgrading to a paid team space. Can be configured as a CRM using templates."
+source_url: "https://notion.so"
+category: "CRM"
+tags:
+  - "free-plan"
+  - "collaboration"
+icon_url: "https://icons.duckduckgo.com/ip3/notion.so.ico"
+markdown: "## Overview\n\nNotion is an all-in-one workspace that combines notes, documents, databases, and project management tools. It can be adapted as a CRM using templates to track clients, projects, and relationships.\n\n## Features\n\n- Generous free plan for personal users with unlimited blocks\n- Add unlimited contacts and data visualizations\n- Up to 15 guests per page for collaboration without upgrading\n- Customizable databases with multiple views (table, board, gallery, calendar, list)\n- CRM templates available for quick setup\n- Integration with Zapier for workflow automation\n\n## Pricing\n\n- Free plan available for personal users with generous limits\n- Paid plans start at $10/user/month for additional features and guest limits\n\n## Deployment\n\nCloud-hosted SaaS with web, desktop, and mobile applications.\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/notion)\n- [Awesome Project Management](https://project-management.ever.works/item/notion)\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/notion)\n"
+updated_at: "2026-12-07 16:53"

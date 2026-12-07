@@ -1,0 +1,10 @@
+name: "Roundup"
+description: "Roundup is an open-source issue tracking system developed by the Roundup-Team. Launched in 2001, it is implemented in Python and supports MySQL, PostgreSQL, SQLite, and Berkeley DB back ends."
+source_url: "https://roundup.sourceforge.io/"
+category: "ITSM"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/roundup.sourceforge.io.ico"
+markdown: "## Overview\n\nRoundup is an open-source issue tracking system developed by the Roundup-Team. It was launched on August 18, 2001.\n\n## Technical Details\n\n- Implementation language: Python\n- Back end: MySQL, PostgreSQL, SQLite, Berkeley DB\n- License: MIT, Zope\n\n## Deployment\n\nSelf-hosted open-source solution.\n\n## Listed in\n\n- [Awesome ITSM](https://itsm.ever.works/item/roundup)\n"
+updated_at: "2026-12-07 16:53"

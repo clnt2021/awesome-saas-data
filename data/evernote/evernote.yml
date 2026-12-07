@@ -1,0 +1,8 @@
+name: "Evernote"
+description: "Evernote is a versatile note-taking and organization tool that allows remote teams to capture ideas, create to-do lists, and share information across devices."
+source_url: "https://evernote.com"
+category: "Remote Team Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/evernote.com.ico"
+markdown: "## Overview\nEvernote helps teams organize tasks, notes, and ideas in a centralized platform. It supports real-time collaboration, document sharing, and cross-device synchronization.\n\n## Features\n- Note-taking with text, images, and voice\n- Task lists and reminders\n- Cloud storage and syncing\n- Document scanning and OCR\n- Team collaboration and shared notebooks\n\n## Pricing\n- Free plan with basic features\n- Premium plan ($7.99/month) with advanced organization tools\n- Business plan (custom pricing)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Simple Machines Forum"
+description: "Simple Machines Forum (SMF) is an open-source Internet forum software package developed by Simple Machines. It is written in PHP and supports MariaDB, MySQL, and PostgreSQL databases, released under the BSD License."
+source_url: "https://www.simplemachines.org/"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/www.simplemachines.org.ico"
+markdown: "## Overview\n\nSimple Machines Forum (SMF) is an open-source Internet forum software package written in PHP.\n\n## Technical Details\n\n- Programming language: PHP\n- Supported databases: MariaDB, MySQL, PostgreSQL\n- License: BSD License\n- Creator: Simple Machines\n- Latest release: 2.1.7 (2026-03-08)\n\n## Deployment\n\nSelf-hosted.\n\n## Pricing\n\nFree and open-source under the BSD License.\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/simple-machines-forum)\n"
+updated_at: "2026-12-07 16:53"

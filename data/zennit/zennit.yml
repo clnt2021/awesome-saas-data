@@ -1,0 +1,11 @@
+name: "Zennit"
+description: "A Python library for interpretability, part of the Interpretability/Explicability subsection."
+source_url: "https://github.com/chr5tphr/zennit"
+category: "AI Governance"
+tags:
+  - "python"
+  - "interpretability"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nZennit is a Python library for interpretability. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/chr5tphr/zennit\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/zennit)\n"
+updated_at: "2026-12-07 16:53"

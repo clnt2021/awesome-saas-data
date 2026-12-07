@@ -1,0 +1,10 @@
+name: "The Odin Project"
+description: "The Odin Project is a free, open-source curriculum for learning web development. It provides a comprehensive, project-based curriculum with community support. The platform is completely free of cost and scours the internet for the best learning resources."
+source_url: "https://www.theodinproject.com"
+category: "LMS"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.theodinproject.com.ico"
+markdown: "## Overview\n\nThe Odin Project is a free, open-source online curriculum for learning web development, designed as an alternative to expensive bootcamps.\n\n## Features\n\n- Comprehensive full-stack JavaScript and Ruby on Rails curriculum\n- Project-based learning\n- Community support via Discord and forums\n- Completely free of cost\n- Curated external resources presented in logical order\n\n## Pricing\n\nCompletely free.\n\n## License\n\nOpen source. Repository: https://github.com/TheOdinProject/theodinproject\n\n## Deployment\n\nCloud-hosted (SaaS).\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/the-odin-project)\n"
+updated_at: "2026-12-07 16:53"

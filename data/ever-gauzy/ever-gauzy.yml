@@ -1,0 +1,11 @@
+name: "Ever Gauzy"
+description: "Ever Gauzy is an open-source applicant tracking system and HR management platform. It supports job posting, candidate pipelines, and recruitment workflows. Community edition is free and self-hosted."
+source_url: "https://gauzy.co/"
+category: "Applicant Tracking"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/gauzy.co.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gauzy.co/>\n- Repository: <https://github.com/ever-co/ever-gauzy>\n\nLicense: AGPL-3.0.\n\n## Listed in\n\n- [Awesome Applicant Tracking](https://applicant-tracking.ever.works/item/ever-gauzy)\n- [Awesome ERP](https://erp.ever.works/item/ever-gauzy)\n- [Awesome HR Software](https://hr-software.ever.works/item/ever-gauzy)\n- [Awesome Invoicing](https://invoicing.ever.works/item/ever-gauzy)\n"
+updated_at: "2026-12-07 16:53"

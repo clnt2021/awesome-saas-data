@@ -1,0 +1,9 @@
+name: "PA Server Monitor"
+description: "PA Server Monitor is a Windows-based server monitoring tool written in C++ and .NET. It uses SQLite and Microsoft SQL Server for data storage, offers auto-discovery, SNMP, syslog, plugins, trending, trend prediction, triggers, a web app for viewing/acknowledging/reporting, distributed monitoring, and inventory under a limited free / commercial license."
+source_url: "https://www.poweradmin.com"
+category: "Uptime Monitoring"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/www.poweradmin.com.ico"
+markdown: "## Overview\n\nPA Server Monitor is a server monitoring tool for Windows environments that monitors servers, applications, and network devices. It is written in C++ and .NET.\n\n## Features\n\n- Auto-discovery of hosts and network devices\n- Agentless monitoring\n- SNMP, Syslog, and plugin support\n- Trending and trend prediction\n- Threshold triggers and alerts\n- Web application for viewing, acknowledging, and reporting\n- Distributed monitoring and inventory\n- Access control and IPv6 support\n- Network maps\n- SQLite, Microsoft SQL Server data storage\n\n## Pricing\n\nLimited free edition available; commercial licensing for full features.\n\n## Platform\n\nWindows\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/pa-server-monitor)\n"
+updated_at: "2026-12-07 16:53"

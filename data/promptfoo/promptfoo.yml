@@ -1,0 +1,11 @@
+name: "Promptfoo"
+description: "Promptfoo is an open-source testing and red-teaming tool for LLM applications. It evaluates prompts, models, and RAG pipelines with automated assertions and CI/CD integration."
+source_url: "https://promptfoo.dev/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/promptfoo.dev.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://promptfoo.dev/>\n- Repository: <https://github.com/promptfoo/promptfoo>\n\nLicense: Apache-2.0.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/promptfoo)\n"
+updated_at: "2026-12-07 16:53"

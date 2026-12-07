@@ -1,0 +1,9 @@
+name: "MSW (Mock Service Worker)"
+description: "API mocking library for browser and Node.js, ideal for frontend AI testing."
+source_url: "https://github.com/mswjs/msw"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# MSW (Mock Service Worker)\n\n## Overview\n\nMSW (Mock Service Worker) is an API mocking library for browser and Node.js, ideal for frontend AI testing.\n\n## Features\n\n- API mocking\n- Browser and Node.js support\n- Frontend AI testing\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/msw)\n"
+updated_at: "2026-12-07 16:53"

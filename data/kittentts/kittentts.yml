@@ -1,0 +1,10 @@
+name: "KittenTTS"
+description: "KittenTTS is an ONNX-based library for low-latency text-to-speech that does not require a GPU. It is designed for efficient on-device TTS inference."
+source_url: "https://github.com/KittenML/KittenTTS"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nKittenTTS is an ONNX-based library for low-latency TTS without requiring a GPU, optimized for efficient on-device inference.\n\n## License\n\nOpen source\n\n## Deployment\n\nSelf-hosted, local\n\n## Repository\n\nhttps://github.com/KittenML/KittenTTS\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/kittentts)\n"
+updated_at: "2026-12-07 16:53"

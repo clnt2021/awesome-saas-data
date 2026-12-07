@@ -1,0 +1,10 @@
+name: "CodeI Lab"
+description: "Hosted gateway for coding agents that sells discounted GPT credit for GPT-6 Astra/Sol, GPT-6.1 Sol/Terra, and GPT-5.6 Sol/Terra over OpenAI or Claude protocols, with one-command setup for Claude Code, Codex CLI, and OpenCode on weekly or monthly plans. Proprietary commercial product."
+source_url: "https://www.codeilab.com"
+category: "LLM Gateways"
+tags:
+  - "managed"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.codeilab.com.ico"
+markdown: "## Overview\n\nCodeI Lab is a hosted gateway for coding agents that sells discounted GPT credit for GPT-6 Astra/Sol, GPT-6.1 Sol/Terra, and GPT-5.6 Sol/Terra over OpenAI or Claude protocols. It offers one-command setup for Claude Code, Codex CLI, and OpenCode on weekly or monthly plans.\n\n## Pricing Model\n\nWeekly or monthly plans with discounted GPT credit.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://www.codeilab.com\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/codei-lab)\n"
+updated_at: "2026-12-07 16:53"

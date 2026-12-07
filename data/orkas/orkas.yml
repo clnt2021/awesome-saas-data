@@ -1,0 +1,9 @@
+name: "Orkas"
+description: "Local-first desktop AI workforce whose Commander coordinates specialist agents through one chat. License: MIT. Hosting: local desktop."
+source_url: "https://github.com/Orkas-AI/Orkas"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOrkas is a local-first desktop AI workforce where a Commander coordinates specialist agents through a single chat interface.\n\n## Features\n\n- Local-first desktop operation\n- Commander agent coordination\n- Specialist agent management\n- Single chat interface\n\n## Deployment\n\n- Local desktop\n\n## License\n\nMIT License\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/orkas)\n"
+updated_at: "2026-12-07 16:53"

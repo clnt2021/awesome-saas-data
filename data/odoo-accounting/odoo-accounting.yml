@@ -1,0 +1,12 @@
+name: "Odoo Accounting"
+description: "Odoo Accounting is a module within the Odoo ERP platform, available as open-source community edition and a paid cloud enterprise version."
+source_url: "https://www.odoo.com/"
+category: "Accounting Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.odoo.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.odoo.com/>\n- Repository: <https://github.com/odoo/odoo>\n\nLicense: LGPLv3.\n\n## Listed in\n\n- [Awesome Accounting Software](https://accounting.ever.works/item/odoo-accounting)\n- [Awesome Affiliate Marketing](https://affiliate-marketing.ever.works/item/odoo)\n- [Awesome AI Sales Tools](https://ai-sales-tools.ever.works/item/odoo)\n- [Awesome Applicant Tracking](https://applicant-tracking.ever.works/item/odoo)\n- [Awesome Document Management](https://document-management.ever.works/item/odoo)\n- [Awesome Employee Scheduling](https://shift-scheduling.ever.works/item/odoo-community)\n- [Awesome ERP](https://erp.ever.works/item/odoo)\n- [Awesome Expense Management](https://expense-management.ever.works/item/odoo)\n- [Awesome Field Service](https://field-service.ever.works/item/odoo-field-service)\n- [Awesome HR Software](https://hr-software.ever.works/item/odoo)\n- [Awesome Inventory Management](https://inventory.ever.works/item/odoo-inventory)\n- [Awesome Invoicing](https://invoicing.ever.works/item/odoo-community)\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/odoo)\n- [Awesome Payroll](https://payroll.ever.works/item/odoo)\n- [Awesome POS Systems](https://pos-systems.ever.works/item/odoo-point-of-sale)\n- [Awesome Property Management](https://property-management.ever.works/item/odoo)\n- [Awesome Restaurant Software](https://restaurants.ever.works/item/odoo)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "PixelFed"
+description: "Ethical photo sharing platform, powered by ActivityPub federation, serving as an alternative to Instagram. It is an open-source, self-hosted platform written in PHP, licensed under AGPL-3.0."
+source_url: "https://pixelfed.org"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/pixelfed.org.ico"
+markdown: "## Overview\n\nPixelFed is an ethical photo sharing platform powered by ActivityPub federation, serving as an alternative to Instagram.\n\n## Features\n\n- Photo sharing platform\n- ActivityPub federation\n- Instagram alternative\n- Self-hosted deployment\n- PHP-based backend\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted from source.\n\n## Repository\n\nhttps://github.com/pixelfed/pixelfed\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/pixelfed)\n"
+updated_at: "2026-12-07 16:53"

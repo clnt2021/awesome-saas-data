@@ -1,0 +1,10 @@
+name: "ValGuard"
+description: "Hosted runtime validation and policy enforcement for LLM calls and agent steps, with deterministic rules and shadow mode; free tier available. Growth+ plans provide downloadable HMAC-signed evidence for individual requests."
+source_url: "https://valguard.ai"
+category: "AI Governance"
+tags:
+  - "api"
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/valguard.ai.ico"
+markdown: "## Overview\n\nValGuard is a hosted runtime validation and policy enforcement platform for LLM calls and agent steps.\n\n## Features\n\n- Runtime validation\n- Policy enforcement\n- Deterministic rules\n- Shadow mode\n- Free tier\n- HMAC-signed evidence for individual requests (Growth+ plans)\n\n## Deployment\n\nHosted (cloud)\n\n## Pricing\n\nFree tier available; Growth+ plans (paid)\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/valguard)\n"
+updated_at: "2026-12-07 16:53"

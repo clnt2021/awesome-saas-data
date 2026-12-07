@@ -1,0 +1,10 @@
+name: "Strale"
+description: "Trust layer for AI agents with 250+ independently tested business data and compliance capabilities via x402 micropayments. IBAN validation, VAT checks, sanctions screening, company data, SSL checks, and more. MCP server + REST API. Quality-scored (SQS) with dual-profile reliability tracking. $0.02–$1.00 USDC."
+source_url: "https://strale.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/strale.dev.ico"
+markdown: "## Overview\n\nStrale is a trust layer for AI agents providing 250+ business data and compliance capabilities via x402 micropayments. It offers quality-scored data with dual-profile reliability tracking and both MCP server and REST API access.\n\n## Features\n\n- 250+ independently tested business data and compliance capabilities\n- x402 micropayments\n- IBAN validation, VAT checks, sanctions screening\n- Company data, SSL checks\n- MCP server + REST API\n- Quality-scored (SQS) with dual-profile reliability tracking\n- $0.02–$1.00 USDC\n\n## Pricing\n\n- $0.02–$1.00 USDC per capability\n\n## Deployment\n\nAPI at api.strale.io\n\n## Integrations\n\n- x402 payment protocol\n- MCP server\n- REST API\n- Base mainnet USDC\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/strale)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Pinggy"
+description: "Public URLs for localhost with a single command, no downloads required. Supports HTTPS / TCP / TLS tunnels. The free plan has a 60-minute tunnel lifetime."
+source_url: "https://pinggy.io"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/pinggy.io.ico"
+markdown: "## Overview\n\nPinggy provides public URLs for localhost with a single command, requiring no downloads. Supports HTTPS, TCP, and TLS tunnels.\n\n## Features\n\n- Public URLs for localhost via single command\n- No downloads required\n- HTTPS / TCP / TLS tunnels\n- Free plan: 60-minute tunnel lifetime\n\n## Pricing\n\nFree plan available with 60-minute tunnel lifetime. Paid plans for extended features.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/pinggy)\n"
+updated_at: "2026-12-07 16:53"

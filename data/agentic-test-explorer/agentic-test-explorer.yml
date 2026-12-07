@@ -1,0 +1,9 @@
+name: "Agentic Test Explorer"
+description: "LangGraph multi-agent framework for exploratory testing of any web app, where persona agents drive Playwright through a deterministic engine that records every action and turns each bug into a reproducible Playwright spec."
+source_url: "https://github.com/srbarrios/agentic-test-explorer"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Agentic Test Explorer\n\n## Overview\n\nAgentic Test Explorer is a LangGraph multi-agent framework for exploratory testing of any web app, where persona agents drive Playwright through a deterministic engine that records every action and turns each bug into a reproducible Playwright spec.\n\n## Features\n\n- LangGraph multi-agent framework\n- Exploratory testing for web apps\n- Persona agents\n- Playwright-driven testing\n- Deterministic engine\n- Bug-to-spec reproduction\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/agentic-test-explorer)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "LMSYS Chatbot Arena"
+description: "Live competitive evaluation platform for chatbots and language models, using crowdsourced human preferences to rank model performance."
+source_url: "https://chat.lmsys.org/"
+category: "AI Testing Tools"
+tags:
+  - "benchmark"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/chat.lmsys.org.ico"
+markdown: "## Overview\n\nLMSYS Chatbot Arena is a live competitive evaluation platform for chatbots and language models, using crowdsourced human preferences to rank model performance.\n\n## Features\n\n- Live competitive evaluation\n- Crowdsourced human preference ranking\n- Chatbot and language model benchmarking\n\n## Pricing\n\nFree to use.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/lmsys-chatbot-arena)\n"
+updated_at: "2026-12-07 16:53"

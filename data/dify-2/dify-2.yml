@@ -1,0 +1,9 @@
+name: "Dify"
+description: "LLM app development platform with content moderation, rate limiting, and annotation logging."
+source_url: "https://github.com/langgenius/dify"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDify is an LLM application development platform that includes content moderation, rate limiting, and annotation logging capabilities.\n\n## Features\n\n- LLM app development platform\n- Content moderation\n- Rate limiting\n- Annotation logging\n\n## Pricing\n\nOpen source. Repository: https://github.com/langgenius/dify\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/dify)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Catchpoint"
+description: "Digital experience monitoring platform with advanced synthetics. Offers network path analysis, BGP monitoring, WebPageTest integration, and 850+ global testing nodes."
+source_url: "https://catchpoint.com"
+category: "Uptime Monitoring"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/catchpoint.com.ico"
+markdown: "## Overview\n\nCatchpoint is a digital experience monitoring platform with advanced synthetics.\n\n## Key Features\n\n- Network path analysis\n- BGP monitoring\n- WebPageTest integration\n- 850+ global testing nodes\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/catchpoint)\n"
+updated_at: "2026-12-07 16:53"

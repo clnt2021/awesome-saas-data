@@ -1,0 +1,10 @@
+name: "Watchcron"
+description: "Watchcron provides cron job monitoring with heartbeat pings and alerts. Free tier with up to 5 monitors and email notifications. It is a freemium, cloud-hosted cron monitoring service."
+source_url: "https://watchcron.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/watchcron.com.ico"
+markdown: "## Overview\n\nWatchcron provides cron job monitoring with heartbeat pings and alerts.\n\n## Features\n\n- Cron job monitoring\n- Heartbeat pings and alerts\n- Free tier: up to 5 monitors and email notifications\n\n## Pricing\n\nFreemium. Free tier includes up to 5 monitors.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/watchcron)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/watchcron)\n"
+updated_at: "2026-12-07 16:53"

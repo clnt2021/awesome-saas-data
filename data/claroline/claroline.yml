@@ -1,0 +1,11 @@
+name: "Claroline"
+description: "Claroline is an open-source learning management system and course management system written in PHP. It enables institutions to create and manage online courses and collaborative learning environments. Released under the GNU General Public License (GPL), it supports self-hosted deployment."
+source_url: "https://www.claroline.net/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/www.claroline.net.ico"
+markdown: "## Overview\n\nClaroline is an open-source learning management system (LMS) and course management system written in PHP.\n\n## Features\n\n- Open-source under the GNU General Public License (GPL)\n- Written in PHP\n- Course creation and management\n- Collaborative learning tools\n- Self-hosted deployment\n- Document sharing\n- Calendar and agenda management\n\n## Pricing\n\nFree and open-source under the GPL license. Self-hosted with no licensing fees.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/claroline)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Sorry™"
+description: "Status page service."
+source_url: "https://www.sorryapp.com"
+category: "Uptime Monitoring"
+tags:
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sorryapp.com.ico"
+markdown: "## Overview\n\nSorry™ is a status page service.\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://www.sorryapp.com\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/sorryapp)\n"
+updated_at: "2026-12-07 16:53"

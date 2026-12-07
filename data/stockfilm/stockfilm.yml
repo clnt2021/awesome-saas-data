@@ -1,0 +1,11 @@
+name: "Stockfilm"
+description: "Archival footage marketplace with 217,000+ authentic vintage 8mm home movie clips (1930s-1980s) restored in 4K. AI agents search, preview, and license archival footage via x402 at $10 USDC per clip on Solana and Base."
+source_url: "https://stockfilm.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/stockfilm.com.ico"
+markdown: "## Overview\n\nStockfilm offers 217,000+ authentic vintage 8mm home movie clips (1930s-1980s) restored in 4K. AI agents can search, preview, and license archival footage via x402. Real film — not AI-generated.\n\n## Features\n\n- 217,000+ vintage 8mm home movie clips (1930s-1980s)\n- Restored in 4K\n- AI agents search, preview, and license archival footage\n- x402 payment integration\n- $10 USDC per clip on Solana and Base\n- MCP server with 6 tools (search, details, visual similarity, rough-cut timeline, rights, licensing)\n\n## Pricing\n\n$10 USDC per clip on Solana and Base.\n\n## Deployment\n\nCloud API at stockfilm.com\n\n## Integrations\n\n- x402 payment protocol\n- Solana USDC\n- Base USDC\n- MCP server\n- GitHub: github.com/ReplicantArmy/stockfilm-mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/stockfilm)\n"
+updated_at: "2026-12-07 16:53"

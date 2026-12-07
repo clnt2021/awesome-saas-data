@@ -1,0 +1,9 @@
+name: "Netdisco"
+description: "Netdisco is an open-source network management and discovery tool written in Perl. It uses PostgreSQL for data storage, offers auto-discovery, SNMP, syslog, plugins, triggers, a web app, distributed monitoring, and inventory, and is released under the BSD license."
+source_url: "https://netdisco.org"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/netdisco.org.ico"
+markdown: "## Overview\n\nNetdisco is an open-source network management platform that provides network discovery, inventory, and monitoring. It is written in Perl and uses PostgreSQL as its data store.\n\n## Features\n\n- Auto-discovery of hosts and network devices\n- Agentless monitoring\n- SNMP, Syslog, and plugin support\n- Triggers and alerts\n- Web application\n- Distributed monitoring and inventory\n- Access control and IPv6 support\n- Network maps\n- PostgreSQL data storage\n\n## License\n\nReleased under the BSD license.\n\n## Repository\n\nhttps://github.com/netdisco/netdisco\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/netdisco)\n"
+updated_at: "2026-12-07 16:53"

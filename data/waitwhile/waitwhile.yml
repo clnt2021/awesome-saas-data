@@ -1,0 +1,9 @@
+name: "Waitwhile"
+description: "Waitwhile is an appointment scheduling and waitlist management app with a Kanban-esque dashboard and streamlined calendar view. It is user-friendly for managing bookings, waitlists, and resources, though it lacks calendar sync and payment processing. Suitable for businesses with a physical location and waitlist needs."
+source_url: "https://www.waitwhile.com/"
+category: "Appointment Scheduling"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.waitwhile.com.ico"
+markdown: "## Overview\n\nWaitwhile is an appointment scheduling product focused on managing bookings, waitlists, and resources for businesses with a physical location.\n\n## Key Features\n\n- Appointment scheduling\n- Waitlist management\n- Resource management\n- Kanban-esque dashboard\n- Streamlined calendar view\n\n## Limitations\n\n- No calendar sync\n- No payment processing\n\n## Pricing\n\nPricing details not specified in the source.\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/waitwhile)\n"
+updated_at: "2026-12-07 16:53"

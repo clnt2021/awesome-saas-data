@@ -1,0 +1,13 @@
+name: "SqueezeOS"
+description: "Institutional market-intelligence MCP server (squeeze detection, options flow, IWM 0DTE signals) from Script Master Labs. x402/HTTP-402 micropayment-gated premium endpoints settling on Base and XRPL, free-tier tools with no auth."
+source_url: "https://github.com/Timwal78/squeezeos-api"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+  - "free-plan"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSqueezeOS is an institutional market-intelligence MCP server from Script Master Labs focused on squeeze detection, options flow, and IWM 0DTE signals.\n\n## Features\n\n- Squeeze detection\n- Options flow\n- IWM 0DTE signals\n- x402/HTTP-402 micropayment-gated premium endpoints\n- Settles on Base and XRPL\n- Free-tier tools with no auth\n\n## Pricing\n\n- Free-tier tools available\n- Premium endpoints paid via x402/HTTP-402 micropayments\n- Settles on Base and XRPL\n\n## Deployment\n\nCloud-hosted MCP server; self-hostable via GitHub repository.\n\n## Links\n\n- GitHub: https://github.com/Timwal78/squeezeos-api\n- MCP: squeezeos-api.onrender.com/mcp\n- Site: https://www.scriptmasterlabs.com\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/squeezeos)\n"
+updated_at: "2026-12-07 16:53"

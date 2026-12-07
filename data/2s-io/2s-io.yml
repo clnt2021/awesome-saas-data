@@ -1,0 +1,12 @@
+name: "2s.io"
+description: "Pay-per-call JSON API for AI agents with 35 endpoints covering geo/IP, web extract/summarize/translate/screenshot, image compress/describe, barcodes (QR/Aztec/DataMatrix/PDF417), DNS + WHOIS, EVM gas oracle, US weather (NWS), climate stations + tides + sunrise (NOAA), live quakes + wildfires (USGS), Wikipedia, papers (arXiv/PubMed/Semantic Scholar), patents, federal court opinions + Federal Register + OFAC sanctions, US Census demographics, and airport registry. Sub-cent to $0.03 USDC on Base via the Coinbase facilitator; bearer-account flow in preview."
+source_url: "https://2s.io"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/2s.io.ico"
+markdown: "## Overview\n\n2s.io is a pay-per-call JSON API for AI agents with 35 endpoints spanning geolocation, web tools, image processing, barcodes, DNS/WHOIS, weather, climate, natural disaster data, reference content, legal/regulatory data, and demographics.\n\n## Features\n\n- 35 endpoints across multiple categories\n- Geo/IP lookups\n- Web extract, summarize, translate, screenshot\n- Image compress and describe\n- Barcodes: QR, Aztec, DataMatrix, PDF417\n- DNS + WHOIS\n- EVM gas oracle\n- US weather (NWS)\n- Climate stations, tides, sunrise (NOAA)\n- Live quakes and wildfires (USGS)\n- Wikipedia\n- Papers: arXiv, PubMed, Semantic Scholar\n- Patents\n- Federal court opinions, Federal Register, OFAC sanctions\n- US Census demographics\n- Airport registry\n- Sub-cent to $0.03 USDC on Base via Coinbase facilitator\n- Bearer-account flow in preview\n- x402 discovery at /.well-known/x402\n- OpenAPI specification\n- llms.txt\n\n## Pricing\n\n- Sub-cent to $0.03 USDC per call on Base\n\n## Deployment\n\nCloud-hosted on Base mainnet via x402 payment rail.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/2sio)\n"
+updated_at: "2026-12-07 16:53"

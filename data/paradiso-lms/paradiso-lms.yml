@@ -1,0 +1,11 @@
+name: "Paradiso LMS"
+description: "Paradiso LMS is an enterprise-grade corporate LMS built to streamline workforce training, compliance certification, and leadership development. It features automated enrollments, multi-tenant architecture, advanced analytics dashboards, multilingual support, customizable interface, gamification, SCORM compliance, content library, mobile learning, and e-commerce integration. Pricing starts at $5 per user/month for the USA."
+source_url: "https://www.paradisosolutions.com/"
+category: "LMS"
+tags:
+  - "enterprise"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.paradisosolutions.com.ico"
+markdown: "## Overview\n\nParadiso LMS is an enterprise-grade corporate LMS designed to streamline workforce training, compliance certification, and leadership development across global departments and business units.\n\n## Key Features\n\n- Automated Enrollments\n- Multi-Tenant Architecture\n- Advanced Analytics Dashboards\n- Multilingual Support\n- Customizable Interface\n- Gamification\n- SCORM Compliance\n- Content Library\n- Mobile Learning\n- E-Commerce Integration\n\n## Pricing Model\n\nPaid: $5 per user/month (USA pricing)\n\n## Deployment\n\nCloud-based (SaaS)\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/paradiso-lms)\n"
+updated_at: "2026-12-07 16:53"

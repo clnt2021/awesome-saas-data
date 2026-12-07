@@ -1,0 +1,10 @@
+name: "cors.dev"
+description: "CORS proxy for calling third-party APIs from frontend code: prefix any HTTPS URL with https://proxy.cors.dev/. Free without signup or an API key for GET and HEAD requests, 600 requests per minute per IP, responses up to 1 MiB, no monthly quota."
+source_url: "https://cors.dev/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/cors.dev.ico"
+markdown: "## Overview\n\ncors.dev is a CORS proxy for calling third-party APIs from frontend code.\n\n## Features\n\n- CORS proxy for frontend API calls\n- Prefix any HTTPS URL with https://proxy.cors.dev/\n- Free without signup or API key\n- GET and HEAD requests\n- 600 requests per minute per IP\n- Responses up to 1 MiB\n- No monthly quota\n\n## Pricing\n\nFree without signup or API key.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/corsdev)\n"
+updated_at: "2026-12-07 16:53"

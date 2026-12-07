@@ -1,0 +1,11 @@
+name: "Ever Gauzy"
+description: "Business management platform covering ERP, CRM, HR, applicant tracking and projects. Open-source ERP suite with CRM, self-hostable via GitHub repository."
+source_url: "https://github.com/ever-co/ever-gauzy"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nEver Gauzy is an open-source business management platform covering ERP, CRM, HR, applicant tracking, and projects.\n\n## Features\n\n- ERP\n- CRM\n- HR management\n- Applicant tracking\n- Project management\n- Self-hostable\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted via GitHub repository: https://github.com/ever-co/ever-gauzy\n\n## Repository\n\nhttps://github.com/ever-co/ever-gauzy\n"
+updated_at: "2026-12-07 16:53"

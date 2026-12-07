@@ -1,0 +1,10 @@
+name: "x402node"
+description: "528 pay-per-call APIs for AI agents covering real-time crypto/forex/stock/commodity prices, on-chain data (gas, DeFi TVL, wallet analytics, whale tracking, token risk/honeypot), residential-IP web extraction, aviation, and dev tools. USDC on Base via Coinbase CDP facilitator, no API keys. OpenAPI and .well-known/x402 manifest available."
+source_url: "https://api.x402node.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/api.x402node.dev.ico"
+markdown: "## Overview\n\nx402node is a comprehensive API marketplace with 528 pay-per-call endpoints for AI agents. It covers financial data, on-chain analytics, web extraction, and developer tools, all settled via USDC on Base through Coinbase CDP facilitator.\n\n## Features\n\n- 528 pay-per-call APIs for AI agents\n- Real-time crypto/forex/stock/commodity prices\n- On-chain data: gas, DeFi TVL, wallet analytics, whale tracking, token risk/honeypot\n- Residential-IP web extraction\n- Aviation and dev tools\n- USDC on Base via Coinbase CDP facilitator\n- No API keys required\n- OpenAPI specification available\n- .well-known/x402 manifest\n\n## Pricing\n\n- Pay-per-call via x402 USDC on Base\n\n## Deployment\n\nCloud-hosted at api.x402node.dev\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- Coinbase CDP facilitator\n- OpenAPI\n- .well-known/x402 discovery\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402node)\n"
+updated_at: "2026-12-07 16:53"

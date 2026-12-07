@@ -1,0 +1,9 @@
+name: "metasfresh"
+description: "metasfresh is an integrated ERP built with Java, JavaScript and PostgreSQL 9.5, dual-licensed under GPL and commercial terms for cloud-based use. It began as a friendly fork of ADempiere and is developed worldwide, with a release in 2022-03 (version 5.174)."
+source_url: "https://www.metasfresh.org/"
+category: "ERP"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.metasfresh.org.ico"
+markdown: "## Overview\n\nmetasfresh is an integrated ERP that began as a friendly fork of ADempiere.\n\n## License and Platform\n\n- Platform: Java, JavaScript, PostgreSQL 9.5\n- License: GPL, Commercial (cloud based)\n- Origin: Worldwide\n- Last stable release: 2022-03 (5.174)\n\n## Pricing\n\nOpen-source under GPL; commercial cloud-based edition available.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/metasfresh)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "PingPong"
+description: "PingPong is an advanced status page platform with monitoring. The free tier includes one public customizable status page with an SSL subdomain. Pro plan is offered to open-source projects and non-profits free of charge. It is a freemium, cloud-hosted status page platform."
+source_url: "https://pingpong.one"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/pingpong.one.ico"
+markdown: "## Overview\n\nPingPong is a status page platform with monitoring.\n\n## Features\n\n- Public customizable status page\n- SSL subdomain\n- Pro plan free for open-source projects and non-profits\n\n## Pricing\n\nFreemium. Free tier includes one public status page.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pingpong)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/pingpong)\n"
+updated_at: "2026-12-07 16:53"

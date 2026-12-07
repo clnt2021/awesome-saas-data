@@ -1,0 +1,9 @@
+name: "Repast"
+description: "Open-source agent-based modeling and simulation platform for creating and testing complex agent systems. Licensed under BSD."
+source_url: "https://repast.github.io/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/repast.github.io.ico"
+markdown: "## Overview\n\nRepast is an open-source agent-based modeling and simulation platform for creating and testing complex agent systems.\n\n## Features\n\n- Agent-based modeling and simulation\n- Testing capabilities for agent systems\n- Multiple programming language support\n- Visualization and analysis tools\n- Distributed computing support\n\n## Pricing\n\nFree and open-source under the BSD license.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/repast)\n"
+updated_at: "2026-12-07 16:53"

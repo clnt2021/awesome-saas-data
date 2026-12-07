@@ -1,0 +1,9 @@
+name: "Callbell"
+description: "Callbell is a WhatsApp communication and customer support platform that provides a shared team inbox for managing WhatsApp conversations. It enables multiple team members to collaborate on customer messages across WhatsApp, Instagram, and Messenger. Paid plans with a free trial available."
+source_url: "https://www.callbell.eu/"
+category: "WhatsApp Business"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.callbell.eu.ico"
+markdown: "## Overview\n\nCallbell is a WhatsApp communication and customer support platform that provides a shared team inbox for managing customer conversations.\n\n## Features\n\n- Shared team inbox for WhatsApp conversations\n- Multi-agent collaboration on customer messages\n- WhatsApp, Instagram, and Messenger support\n- Conversation assignment and routing\n- Contact management and profiles\n- Message templates and quick replies\n- Analytics and reporting\n\n## Pricing\n\nPaid plans with a free trial available.\n\n## Deployment\n\nCloud-hosted (SaaS).\n\n## Integrations\n\nWhatsApp, Instagram, Messenger, CRM, and business tools via API and native integrations.\n\n## Listed in\n\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/callbell)\n"
+updated_at: "2026-12-07 16:53"

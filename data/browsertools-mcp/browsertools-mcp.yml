@@ -1,0 +1,10 @@
+name: "BrowserTools MCP"
+description: "Browser monitoring and console log access for AI agents via Chrome extension."
+source_url: "https://github.com/AgentDeskAI/browser-tools-mcp"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# BrowserTools MCP\n\n## Overview\n\nBrowserTools MCP is a browser monitoring and console log access tool for AI agents via Chrome extension.\n\n## Features\n\n- MCP server for browser monitoring\n- Console log access for AI agents\n- Chrome extension\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/browsertools-mcp)\n"
+updated_at: "2026-12-07 16:53"

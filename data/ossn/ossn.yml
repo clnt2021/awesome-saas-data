@@ -1,0 +1,11 @@
+name: "OSSN"
+description: "Social networking software that allows you to make a social networking website and helps your members build social relationships with people who share similar professional or personal interests. It is an open-source, self-hosted platform written in PHP, licensed under CAL-1.0."
+source_url: "https://www.opensource-socialnetwork.org"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/www.opensource-socialnetwork.org.ico"
+markdown: "## Overview\n\nOSSN is social networking software that allows you to make a social networking website and helps members build social relationships.\n\n## Features\n\n- Social networking website builder\n- Member relationship building\n- Self-hosted deployment\n- PHP-based backend\n\n## Pricing\n\nFree and open-source under the CAL-1.0 license.\n\n## Deployment\n\nSelf-hosted from source.\n\n## Repository\n\nhttps://github.com/opensource-socialnetwork/opensource-socialnetwork\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/ossn)\n"
+updated_at: "2026-12-07 16:53"

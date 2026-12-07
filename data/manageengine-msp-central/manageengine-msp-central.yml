@@ -1,0 +1,9 @@
+name: "ManageEngine MSP Central"
+description: "ManageEngine MSP Central is an integrated IT management platform for managed service providers combining endpoint management, network monitoring, and service desk capabilities. It provides issue tracking, performance analytics, accounting, and asset management features with multi-tenancy support. Pricing starts at $34 per technician per month with a free trial available."
+source_url: "https://www.manageengine.com/msp-central/"
+category: "RMM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.manageengine.com.ico"
+markdown: "## Overview\n\nManageEngine MSP Central is an integrated IT management platform for managed service providers, combining endpoint management, network monitoring, and service desk capabilities in a single console.\n\n## Key Features\n\n- Issue Tracking\n- Performance Analytics\n- Accounting\n- Asset Management\n- Multi Tenancy\n- Remote Access\n- Billing\n\n## Pricing\n\nStarts at $34 per technician per month. Free trial available.\n\n## Deployment\n\nCloud-based\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/manageengine-msp-central)\n"
+updated_at: "2026-12-07 16:53"

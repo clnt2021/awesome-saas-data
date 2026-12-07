@@ -1,0 +1,12 @@
+name: "Salesbox CRM"
+description: "Salesbox CRM is a SaaS-based customer relationship management platform first released in 2014. It is implemented in JavaScript and React, uses PostgreSQL database, and offers web-based access with mobile apps for iOS and Android."
+source_url: "https://www.salesboxcrm.com"
+category: "CRM"
+tags:
+  - "saas"
+  - "paid"
+  - "api"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/www.salesboxcrm.com.ico"
+markdown: "## Overview\n\nSalesbox CRM is a customer relationship management platform first released in 2014. It provides sales pipeline management, contact management, and collaboration features for sales teams.\n\n## Features\n\n- Contact and account management\n- Sales pipeline and deal tracking\n- Team collaboration\n- Web-based interface\n- Mobile apps for iOS and Android\n- Multi-language support (de, en, es, fr, nl, pt, se, no, fi, tr, ro, ru, jp, ch, ko, hu)\n- Office integration\n- Email attachment to business objects\n- Global search\n- Time tracking\n\n## Pricing\n\nSaaS subscription model with tiered pricing based on features and users.\n\n## Deployment\n\nCloud-based (SaaS) deployment.\n\n## Integrations\n\n- Office integration\n- Email clients\n- Various third-party integrations\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

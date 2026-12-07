@@ -1,0 +1,13 @@
+name: "Shiftboard"
+description: "Shiftboard provides enterprise employee scheduling software for large, complex workforces with features like shift bidding, compliance, and analytics. It is a cloud-based solution with custom pricing."
+source_url: "https://www.shiftboard.com/"
+category: "Employee Scheduling"
+tags:
+  - "cloud"
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "compliance"
+icon_url: "https://icons.duckduckgo.com/ip3/www.shiftboard.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.shiftboard.com/>\n\n## Listed in\n\n- [Awesome Employee Scheduling](https://shift-scheduling.ever.works/item/shiftboard)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "OnchainAI"
+description: "OnchainAI is a crypto tool directory MCP server for AI agents offering search, trust/install-risk assessment, comparison, x402 endpoint probes, verified picks, and gap audits. Remote MCP calls use x402 pay-per-call (~$0.1 USDT0 on X Layer when OKX gate is active; CDP/Base premium routes also paid). Website browsing may be free; no third-party fund custody."
+source_url: "https://www.onchain-ai.xyz"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/www.onchain-ai.xyz.ico"
+markdown: "## Overview\n\nOnchainAI is a crypto tool directory MCP (Model Context Protocol) server designed for AI agents. It provides tool discovery, trust scoring, and x402 pay-per-call endpoints for accessing crypto tooling.\n\n## Features\n\n- Search crypto tools for agents\n- Trust/install-risk assessment\n- Tool comparison\n- x402 endpoint probes\n- Verified picks\n- Gap audits\n- Remote `POST /mcp` tools/call with x402 pay-per-call\n- No third-party fund custody\n- Endpoint: https://www.onchain-ai.xyz/mcp\n\n## Pricing\n\n~$0.1 USDT0 per call on X Layer (when OKX gate is active); CDP/Base premium routes also paid. Website browsing may be free.\n\n## Deployment\n\nRemote MCP endpoint (cloud-hosted).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/onchainai)\n"
+updated_at: "2026-12-07 16:53"

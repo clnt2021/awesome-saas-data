@@ -1,0 +1,10 @@
+name: "Teramind"
+description: "Teramind is a comprehensive employee monitoring and threat detection platform featuring screen recording, keystroke logging, data loss prevention, behavior analytics, and customizable dashboards. Designed for security-conscious enterprises, it helps organizations maintain compliance while protecting sensitive data through automated policy alerts and insider threat detection. Compared to lighter alternatives like ActivTrak, Teramind delivers deeper security and DLP capabilities at the cost of a more complex setup."
+source_url: "https://www.teramind.co"
+category: "Remote Team Tools"
+tags:
+  - "security"
+  - "compliance"
+icon_url: "https://icons.duckduckgo.com/ip3/www.teramind.co.ico"
+markdown: "## Overview\n\nTeramind is an advanced employee monitoring platform with real-time monitoring, historical activity playback (DVR-style), and OCR (optical character recognition) technology for extracting text from screenshots. It is well-suited for security-focused organizations operating in regulated industries.\n\n## Features\n\n- Screen recording with real-time monitoring and historical playback\n- OCR technology that extracts and recognizes text from screenshots\n- Website and application tracking\n- Email and message monitoring\n- Remote desktop control\n- User behavior analytics that automatically flag unusual behavior indicating insider threats\n- Deep customization of monitoring policies and security settings\n- Risk mitigation tools that monitor unauthorized access to confidential data\n\n## Integrations\n\n- SIEM and SOAR platforms\n- HR systems\n- Custom API support\n\n## Pricing\n\nStarting at $14 per user per month. Pricing increases significantly with the number of employees monitored. Requires training due to its feature-rich and complex interface.\n"
+updated_at: "2026-12-07 16:53"

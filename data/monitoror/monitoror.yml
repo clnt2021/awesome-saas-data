@@ -1,0 +1,11 @@
+name: "Monitoror"
+description: "Monitoring wallboard."
+source_url: "https://monitoror.com/"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/monitoror.com.ico"
+markdown: "## Overview\n\nMonitoror is a monitoring wallboard tool.\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/monitoror/monitoror\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/monitoror)\n"
+updated_at: "2026-12-07 16:53"

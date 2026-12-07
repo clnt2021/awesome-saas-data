@@ -1,0 +1,10 @@
+name: "Agentic Commerce for commercetools"
+description: "xpaysh reference TypeScript service implementing ACP, UCP, and AP2 protocols for commercetools. Includes RFC 9421 middleware (env-gated). Supports x402 and cards rails."
+source_url: "https://github.com/xpaysh/agentic-commerce-for-commercetools"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nxpaysh reference TypeScript service implementing ACP, UCP, and AP2 protocols for commercetools. Includes RFC 9421 middleware (env-gated). Reference implementation, not production-hardened first-party path.\n\n## Features\n\n- Protocols: ACP, UCP, AP2\n- Rails: x402, cards\n- Type: TypeScript service, RFC 9421 middleware (env-gated)\n- Maintainer: xpaysh (reference implementation)\n\n## Pricing\n\nOpen source. License declared in the linked repo.\n\n## Deployment\n\nSelf-hosted or cloud.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentic-commerce-for-commercetools)\n"
+updated_at: "2026-12-07 16:53"

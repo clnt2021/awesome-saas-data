@@ -1,0 +1,11 @@
+name: "Adobe Document Cloud"
+description: "Adobe Document Cloud is a document management solution specializing in PDF creation, editing, and eSignatures. It enables secure sharing and document tracking, helping businesses digitize workflows and maintain compliance with advanced document handling capabilities. Pricing starts at $11 per month for Acrobat Pro DC."
+source_url: "https://documentcloud.adobe.com/"
+category: "Document Management"
+tags:
+  - "paid"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/documentcloud.adobe.com.ico"
+markdown: "## Overview\n\nAdobe Document Cloud is a document management solution that specializes in PDF creation, editing, and eSignatures. It enables secure sharing and document tracking, helping businesses digitize workflows and maintain compliance with advanced document handling capabilities.\n\n## Features\n\n- Version Control\n- PDF Creation\n- Access Control\n- Mobile Access\n- Integration With Apps\n- Customizable Workflows\n- Audit Trail\n\n## Pricing\n\n- **Acrobat Pro DC**: $11 per month\n\n## Target Segments\n\nStartUps, SMBs, Mid-Market, Enterprises\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/adobe-document-cloud)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "ZipTie"
+description: "A generative engine optimization (GEO) platform focused on deep analysis and reporting for AI search visibility. It provides granular filtering at the URL, query, and AI platform level, an AI Success Score for at-a-glance visibility assessment, Indexation Audits to check whether URLs can be indexed by LLM bots, and an in-platform content optimization tool that identifies questions your content could answer better. Pricing starts at $35.63/month for the Starter preset."
+source_url: "https://ziptie.ai/"
+category: "GEO Tools"
+tags:
+  - "freemium"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/ziptie.ai.ico"
+markdown: "## Overview\n\nZipTie is an LLM monitoring and visibility tool built for teams that need granular, deep-dive analysis of their brand's presence in AI-generated responses. It offers detailed insights beyond surface-level metrics, with filtering at the URL level (not just domain level), by query, and by AI platform.\n\n## Features\n\n- Descriptive, detailed insights into LLM visibility performance\n- Granular filtering at URL level, query level, and AI platform level\n- AI Success Score — an at-a-glance estimate based on tracked mentions, sentiment, and citation inclusion\n- Indexation Audits (technical GEO audit) — analyzes URLs to detect issues preventing indexation by LLM bots\n- In-platform content optimization tool — identifies questions your existing content could answer better, with suggestions for where to incorporate answers\n- Identifies the most influential URLs targeting relevant queries\n\n## Pricing\n\n- Customizable pricing plans beginning with the Starter preset at $35.63/month\n- Charges for each tracked AI engine\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/ziptie)\n"
+updated_at: "2026-12-07 16:53"

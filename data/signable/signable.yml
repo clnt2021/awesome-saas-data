@@ -1,0 +1,9 @@
+name: "Signable"
+description: "Signable is a UK-based electronic signature solution for property, legal, and finance teams. It focuses on document sending, signing, and reminders with compliance features. Paid monthly plans."
+source_url: "https://www.signable.co.uk/"
+category: "E-Signature"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.signable.co.uk.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.signable.co.uk/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/signable)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Copper"
+description: "CRM for Google Workspace users with a full CRM feature set integrated directly with Google Workspace. Provides native integration with Gmail, Google Calendar, and other Google Workspace apps. Pricing starts from $29/user/month."
+source_url: "https://www.copper.com/"
+category: "CRM"
+tags:
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.copper.com.ico"
+markdown: "# Copper\n\n## Overview\nCopper is a CRM platform built specifically for Google Workspace users. It offers a full CRM feature set integrated directly with Google Workspace, providing native integration with Gmail, Google Calendar, and other Google apps.\n\n## Key Features\n- **Google Workspace integration**: full CRM feature set integrated with Google Workspace\n- **Gmail integration**: work with CRM data directly from Gmail\n- **Google Calendar integration**: schedule and track activities\n- **Native Google apps integration**: work within the Google ecosystem\n\n## Pricing\nFrom $29/user/month.\n\n## Deployment\nCloud (SaaS).\n\n## Integrations\n- Google Workspace (Gmail, Google Calendar, etc.)\n- API available\n- Zapier integration\n"
+updated_at: "2026-12-07 16:53"

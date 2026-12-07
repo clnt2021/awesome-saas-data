@@ -1,0 +1,11 @@
+name: "Owner.com"
+description: "Online ordering and marketing platform built for independent restaurants. Includes commission-free ordering, website builder, and guest data tools. Paid monthly subscription."
+source_url: "https://www.owner.com/"
+category: "Restaurant Software"
+tags:
+  - "paid"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.owner.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.owner.com/>\n\n## Listed in\n\n- [Awesome Restaurant Software](https://restaurants.ever.works/item/owner-com)\n"
+updated_at: "2026-12-07 16:53"

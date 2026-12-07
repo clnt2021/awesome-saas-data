@@ -1,0 +1,10 @@
+name: "URLpipe"
+description: "Read any page after its JavaScript runs: Markdown, screenshots, metadata, console errors and Lighthouse audits. Free 1000 credits per month."
+source_url: "https://urlpipe.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/urlpipe.com.ico"
+markdown: "## Overview\n\nURLpipe reads any page after JavaScript runs.\n\n## Features\n\n- Read pages after JavaScript executes\n- Markdown, screenshots, metadata\n- Console errors\n- Lighthouse audits\n- Free: 1000 credits per month\n\n## Pricing\n\nFree: 1000 credits per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/urlpipe)\n"
+updated_at: "2026-12-07 16:53"

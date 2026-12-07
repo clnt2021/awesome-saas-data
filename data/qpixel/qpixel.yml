@@ -1,0 +1,10 @@
+name: "qpixel"
+description: "Q&A-based community knowledge-sharing software. It is an open-source, self-hosted platform written in Ruby, licensed under AGPL-3.0."
+source_url: "https://qpixel.org"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/qpixel.org.ico"
+markdown: "## Overview\n\nqpixel is Q&A-based community knowledge-sharing software.\n\n## Features\n\n- Q&A community platform\n- Knowledge sharing\n- Self-hosted deployment\n- Ruby-based backend\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted from source.\n\n## Repository\n\nhttps://github.com/qpixel/qpixel\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/qpixel)\n"
+updated_at: "2026-12-07 16:53"

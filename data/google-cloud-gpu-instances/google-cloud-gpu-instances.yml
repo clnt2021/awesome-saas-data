@@ -1,0 +1,11 @@
+name: "Google Cloud GPU Instances"
+description: "Google Cloud Platform GPU-accelerated virtual machine instances including A3 (H100), A3 Ultra (H200), A4 (B200), A4X (GB200), G2 (L4), and G4 (RTX PRO 6000) machine types. Tightly integrated with Vertex AI, GKE, and TPUs for AI training and inference workloads."
+source_url: "https://cloud.google.com/compute/docs/gpus"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Overview\n\nGoogle Cloud GPU Instances provide NVIDIA GPU-accelerated VMs for AI, ML, and HPC workloads on Google Cloud Platform.\n\n## GPU Instance Families\n\n- A3: NVIDIA H100 GPUs\n- A3 Ultra: NVIDIA H200 GPUs\n- A4: NVIDIA B200 GPUs\n- A4X: NVIDIA GB200 GPUs\n- G2: NVIDIA L4 GPUs\n- G4: NVIDIA RTX PRO 6000 GPUs\n\n## Features\n\n- Integration with Vertex AI for model training and serving\n- Google Kubernetes Engine (GKE) support for containerized GPU workloads\n- TPU integration for ML workloads\n- Multiple machine types optimized for different GPU generations\n\n## Pricing\n\nPaid. On-demand, committed use, and spot pricing available. Rates vary by GPU type, region, and commitment.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/google-cloud-gpu-instances)\n"
+updated_at: "2026-12-07 16:53"

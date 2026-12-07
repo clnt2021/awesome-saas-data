@@ -1,0 +1,9 @@
+name: "LocalXpose"
+description: "Reverse proxy that enables you to expose your localhost servers to the internet. The free plan has a 15-minute tunnel lifetime."
+source_url: "https://localxpose.io"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/localxpose.io.ico"
+markdown: "## Overview\n\nLocalXpose is a reverse proxy service that exposes localhost servers to the internet via public tunnels.\n\n## Features\n\n- Reverse proxy for localhost servers\n- Expose local servers to internet\n- Free plan with 15-minute tunnel lifetime\n\n## Pricing\n\nFree plan available with 15-minute tunnel lifetime. Paid plans for longer sessions and additional features.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/localxpose)\n"
+updated_at: "2026-12-07 16:53"

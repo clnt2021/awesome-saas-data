@@ -1,0 +1,11 @@
+name: "Exotel"
+description: "Exotel is a cloud telephony and bulk SMS platform offering SMS authentication and verification codes, phone number masking, virtual numbers, IVR, call conferencing, and API integration. It serves startups, SMBs, mid-market, and enterprises across 190+ countries with a paid subscription model starting at $111 per 3 months."
+source_url: "https://www.exotel.com/"
+category: "SMS APIs"
+tags:
+  - "api"
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.exotel.com.ico"
+markdown: "## Overview\n\nExotel is a cloud telephony and bulk SMS platform that enables businesses to send authentication and verification codes via SMS, mask phone numbers, and manage voice communications.\n\n## Key Features\n\n- SMS authentication and verification codes\n- Phone number masking\n- Virtual numbers\n- API integration\n- Multi-level IVR\n- Call conferencing\n- Call masking\n- IVR system\n- Custom greetings\n- Call analytics\n\n## Pricing\n\n- Dabbler: $111 per 3 months\n- Believer: $222 per 12 months\n- Influencer: $550 per 12 months\n\n## Deployment\n\nCloud-based SaaS platform.\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/exotel)\n"
+updated_at: "2026-12-07 16:53"

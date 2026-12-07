@@ -1,0 +1,9 @@
+name: "CloudBees Smart Tests"
+description: "Formerly Launchable. ML-driven predictive test selection and flaky test detection."
+source_url: "https://www.cloudbees.com/capabilities/cloudbees-smart-tests"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cloudbees.com.ico"
+markdown: "# CloudBees Smart Tests\n\n## Overview\n\nCloudBees Smart Tests (formerly Launchable) is an ML-driven predictive test selection and flaky test detection platform.\n\n## Features\n\n- Predictive test selection\n- Flaky test detection\n- ML-driven\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/cloudbees-smart-tests)\n"
+updated_at: "2026-12-07 16:53"

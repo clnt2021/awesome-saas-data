@@ -1,0 +1,11 @@
+name: "Token Intelligence API"
+description: "EVM token security analysis with deterministic risk scoring and natural language summaries via x402 micropayments. Aggregates GoPlus contract, holder, and liquidity data in one request. Batch endpoint available (up to 10 tokens, $0.020). $0.01 USDC on Base. Open source on GitHub with llms.txt."
+source_url: "https://token-intel-api.tatsu77.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/token-intel-api.tatsu77.workers.dev.ico"
+markdown: "## Overview\n\nToken Intelligence API provides EVM token security analysis with deterministic risk scoring and natural language summaries. It aggregates GoPlus contract, holder, and liquidity data in a single request via x402 micropayments.\n\n## Features\n\n- EVM token security analysis\n- Deterministic risk scoring\n- Natural language summaries\n- x402 micropayments\n- Aggregates GoPlus contract, holder, and liquidity data in one request\n- Batch endpoint: up to 10 tokens ($0.020)\n- $0.01 USDC on Base\n- Open source on GitHub\n- llms.txt available\n\n## Pricing\n\n- $0.01 USDC per call on Base\n- Batch endpoint (up to 10 tokens): $0.020 USDC\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted on Cloudflare Workers\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- GitHub repository: github.com/TKtokyo/token-intel-api\n- llms.txt\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/token-intelligence-api-tatsu77)\n"
+updated_at: "2026-12-07 16:53"

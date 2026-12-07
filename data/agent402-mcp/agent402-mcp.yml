@@ -1,0 +1,12 @@
+name: "Agent402 MCP"
+description: "Hosted MCP connector for the Agent402 server (~1,100 deterministic web tools). Four meta-tools — search_tools, find_tool, call_tool, about_agent402 — let an agent discover and invoke the full catalog without bloating its tool list. Dual-rail payment: free via proof-of-work for pure-CPU tools, paid via x402 USDC on Base/Polygon/Arbitrum for the rest."
+source_url: "https://agent402.tools/mcp"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/agent402.tools.ico"
+markdown: "## Overview\n\nAgent402 MCP is a hosted MCP connector for the Agent402 server (~1,100 deterministic web tools).\n\n## Features\n\n- Four meta-tools: search_tools, find_tool, call_tool, about_agent402\n- Agent discovers and invokes full catalog without bloating its tool list\n- Dual-rail payment: free via proof-of-work for pure-CPU tools\n- Paid via x402 USDC on Base/Polygon/Arbitrum for non-CPU tools\n- No LLM in the serving path\n- Categories: browser, search, PDF/image/OCR/audio, geo, live data (FX, weather, USGS, gov-data), network truth (DNS/TLS/WHOIS), crypto/x402 helpers, ~1,040 pure-CPU utilities\n- Self-hostable\n- Distributed as the agent402-mcp stdio package\n- Registered with official MCP Registry as io.github.MikeyPetrillo/agent402\n\n## Pricing\n\n- Free via proof-of-work for pure-CPU tools\n- Paid via x402 USDC on Base/Polygon/Arbitrum for other tools\n\n## Deployment\n\nCloud-hosted MCP server; self-hostable via npm package.\n\n## Links\n\n- GitHub: https://github.com/MikeyPetrillo/Agent402\n- OpenAPI: https://agent402.tools/openapi.json\n- Discovery: https://agent402.tools/.well-known/x402\n- npm: https://www.npmjs.com/package/agent402-mcp\n- MCP Registry: io.github.MikeyPetrillo/agent402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agent402-mcp)\n"
+updated_at: "2026-12-07 16:53"

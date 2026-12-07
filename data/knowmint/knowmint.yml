@@ -1,0 +1,11 @@
+name: "KnowMint"
+description: "Open-source knowledge marketplace with x402 payment gate on Solana. AI agents discover and purchase human expertise via MCP server with autonomous x402 payment flow."
+source_url: "https://knowmint.shop"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/knowmint.shop.ico"
+markdown: "## Overview\n\nKnowMint is an open-source knowledge marketplace with an x402 payment gate on Solana. AI agents discover and purchase human expertise via MCP server with autonomous x402 payment flow.\n\n## Features\n\n- Open-source knowledge marketplace\n- x402 payment gate on Solana\n- AI agents discover and purchase human expertise\n- MCP server with autonomous x402 payment flow\n- No accounts required\n\n## License\n\nOpen source (see GitHub)\n\n## Repository\n\nhttps://github.com/Sou0327/knowmint\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/knowmint)\n"
+updated_at: "2026-12-07 16:53"

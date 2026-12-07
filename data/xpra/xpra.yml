@@ -1,0 +1,9 @@
+name: "xpra"
+description: "xpra is an open source tool that allows users to run X applications on a remote host and display them on a local machine, similar to GNU Screen for X11. It supports persistent sessions that survive disconnections, application forwarding, and seamless window integration. The software is designed for Linux and Unix-like systems."
+source_url: "https://xpra.org/"
+category: "RMM"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/xpra.org.ico"
+markdown: "## Overview\n\nxpra is an open source remote display server and client for X11 applications, allowing individual applications or full desktops to be forwarded from a remote host to a local display.\n\n## Features\n\n- Remote X11 application forwarding\n- Persistent sessions that survive disconnection\n- Seamless window mode\n- Session resumption after network loss\n- HTML5 client support\n- SSH tunneling support\n- PulseAudio audio forwarding\n- IPv6 support\n\n## Pricing\n\nFree and open source software.\n\n## Repository\n\nhttps://github.com/Xpra/xpra\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/xpra)\n"
+updated_at: "2026-12-07 16:53"

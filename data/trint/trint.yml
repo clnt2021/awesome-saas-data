@@ -1,0 +1,9 @@
+name: "Trint"
+description: "Trint transcribes spoken words from video and audio files into text. It offers accurate transcriptions, a user-friendly interface, integration capabilities, and real-time collaboration for editorial and media teams."
+source_url: "https://trint.com/"
+category: "AI Meeting Assistants"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/trint.com.ico"
+markdown: "## Overview\n\nTrint is an automated transcription platform that converts spoken words from video and audio files into searchable, editable text. It is widely used by journalists, media organizations, and content creators.\n\n## Key Features\n\n- Accurate Transcriptions - speech-to-text conversion for audio and video\n- User-Friendly Interface - easy-to-use editor for reviewing transcripts\n- Integration Capabilities - connects with publishing and editing workflows\n- Real-Time Collaboration - multiple users can work on transcripts together\n\n## Pricing Model\n\nPaid service with subscription plans for individuals and teams.\n\n## Listed in\n\n- [Awesome AI Meeting Assistants](https://meeting-assistants.ever.works/item/trint)\n"
+updated_at: "2026-12-07 16:53"

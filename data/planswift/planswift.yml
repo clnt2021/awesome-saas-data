@@ -1,0 +1,9 @@
+name: "PlanSwift"
+description: "Takeoff software that allows contractors to create accurate project estimates specific to their individual trade. Provides comprehensive takeoff tools with customization options and integration capabilities for construction estimating workflows. Pricing model is paid with perpetual license or subscription options."
+source_url: "https://www.planswift.com"
+category: "Construction Software"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.planswift.com.ico"
+markdown: "## Overview\n\nPlanSwift is takeoff software that enables contractors to create accurate project estimates specific to their individual trade. It provides comprehensive takeoff tools with customization options for construction estimating workflows.\n\n## Features\n\n- Digital takeoff tools\n- Trade-specific estimating\n- Customizable templates and tools\n- Integration capabilities with other construction software\n- User-friendly interface\n- Measurement and quantity extraction\n\n## Pricing\n\nPaid with perpetual license or subscription options.\n\n## Deployment\n\nDesktop software with optional cloud features.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/planswift)\n"
+updated_at: "2026-12-07 16:53"

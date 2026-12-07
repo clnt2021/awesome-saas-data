@@ -1,0 +1,10 @@
+name: "Flopflip"
+description: "Feature management for React apps backed by a flag provider of your choice. A TypeScript library that abstracts feature flag providers, allowing React applications to consume flags from any compatible source."
+source_url: "https://github.com/tdeekens/flopflip"
+category: "Feature Flags"
+tags:
+  - "typescript"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFlopflip is a feature management library for React applications written in TypeScript. It provides an abstraction layer over feature flag providers, enabling React apps to consume flags from any compatible source without being locked into a specific vendor.\n\n## Features\n\n- React feature flag integration\n- Provider-agnostic architecture\n- TypeScript support\n- Multiple provider support\n- Hook-based API\n- Declarative components\n\n## Pricing\n\nFree and open-source under the MIT license.\n\n## Repository\n\nhttps://github.com/tdeekens/flopflip\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/flopflip)\n"
+updated_at: "2026-12-07 16:53"

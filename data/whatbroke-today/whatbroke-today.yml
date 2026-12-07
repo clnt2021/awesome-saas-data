@@ -1,0 +1,11 @@
+name: "whatbroke.today"
+description: "AI-powered outage aggregator that monitors 100+ cloud services and sends alerts when they go down. Monitors AWS, Vercel, Stripe, GitHub, Cloudflare, and 100+ services with AI-generated incident summaries and real-time Telegram alerts. Free to use."
+source_url: "https://whatbroke.today"
+category: "Uptime Monitoring"
+tags:
+  - "free-plan"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/whatbroke.today.ico"
+markdown: "## Overview\n\nwhatbroke.today is an AI-powered outage aggregator that monitors 100+ cloud services and sends alerts when they go down.\n\n## Key Features\n\n- Monitors AWS, Vercel, Stripe, GitHub, Cloudflare, and 100+ services\n- AI-generated incident summaries\n- Real-time Telegram alerts (@whatbroketoday)\n- RSS feed for DevOps workflows\n\n## Pricing\n\nFree to use.\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/whatbroke-today)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Rasayel"
+description: "Rasayel is a WhatsApp shared inbox and sales engagement platform for teams. It includes broadcast messaging, CRM integrations, and conversation assignment. Paid monthly subscription plans."
+source_url: "https://rasayel.io/"
+category: "WhatsApp Business"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/rasayel.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://rasayel.io/>\n\n## Listed in\n\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/rasayel)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "TradeRoute"
+description: "Crypto-trading data router for AI agents: 55 paid endpoints across signals, market data, DEX routing, whale alerts, portfolio, news, identity, Solana routing, bridges, and onchain primitives. ~40 endpoints return live keyless data from 60+ upstream services with cross-agent cache. $0.001-$0.05 USDC per call on Base mainnet via Coinbase CDP facilitator."
+source_url: "https://traderoute-psi.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/traderoute-psi.vercel.app.ico"
+markdown: "## Overview\n\nTradeRoute is a crypto-trading data router for AI agents with 55 paid endpoints across multiple data categories, backed by 60+ upstream services.\n\n## Features\n\n- 55 paid endpoints\n- Signals, market data, DEX routing\n- Whale alerts\n- Portfolio data\n- News\n- Identity\n- Solana routing\n- Bridges\n- Onchain primitives\n- ~40 keyless live data endpoints\n- 60+ upstream services (CoinGecko, DefiLlama, DexScreener, Jupiter, Across, Warpcast, Web3.bio, ScamSniffer, Base/Solana RPCs)\n- Trust-band routing\n- Cross-agent cache\n\n## Pricing\n\n$0.001-$0.05 USDC per call on Base mainnet via Coinbase CDP facilitator.\n\n## Deployment\n\nCloud-hosted API. Source: https://github.com/SMXFREEZE/traderoute\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/traderoute)\n"
+updated_at: "2026-12-07 16:53"

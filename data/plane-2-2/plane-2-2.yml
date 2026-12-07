@@ -1,0 +1,11 @@
+name: "Plane"
+description: "Plane is a simple, extensible, open-source project and product management tool. Free for unlimited members, up to 5MB file upload size, and 1000 issues."
+source_url: "https://plane.io"
+category: "RMM"
+tags:
+  - "open-source"
+  - "project-management"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/plane.io.ico"
+markdown: "## Overview\n\nPlane is an open-source project and product management tool designed to be simple and extensible.\n\n## Features\n\n- Open-source project management\n- Product management\n- Free for unlimited members\n- Up to 5MB file upload size\n- 1000 issues\n\n## Pricing\n\nFree and open source. Paid plans available for cloud hosting and enterprise features.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/plane)\n"
+updated_at: "2026-12-07 16:53"

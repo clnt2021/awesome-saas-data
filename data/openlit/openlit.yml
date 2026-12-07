@@ -1,0 +1,10 @@
+name: "OpenLIT"
+description: "OpenLIT is an open-source observability platform for LLM and AI applications that natively supports OpenTelemetry via OTLP. It provides tracing and monitoring for generative AI workloads. Open source, self-hosted."
+source_url: "https://docs.openlit.io/"
+category: "Log Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.openlit.io.ico"
+markdown: "# OpenLIT\n\n## Overview\nOpenLIT is an open-source observability solution designed for LLM and AI applications. It natively supports OpenTelemetry via OTLP for tracing and monitoring generative AI workloads.\n\n## Features\n- Native OpenTelemetry support via OTLP\n- LLM and AI application tracing\n- Monitoring for generative AI workloads\n- Token usage and cost tracking\n- Self-hosted deployment\n\n## Pricing\nFree and open-source.\n\n## Deployment\nSelf-hosted.\n\n## Documentation\nhttps://docs.openlit.io/\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/openlit)\n"
+updated_at: "2026-12-07 16:53"

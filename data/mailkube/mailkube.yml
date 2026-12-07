@@ -1,0 +1,10 @@
+name: "Mailkube"
+description: "Mailkube is email infrastructure for developers, offering 4,000 emails per month free with unlimited domains included."
+source_url: "https://mailkube.io/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/mailkube.io.ico"
+markdown: "## Overview\n\nMailkube is email infrastructure for developers.\n\n## Key Features\n\n- 4,000 emails per month free\n- Unlimited domains included\n\n## Pricing\n\nFree tier (4,000 emails/month). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/mailkube)\n"
+updated_at: "2026-12-07 16:53"

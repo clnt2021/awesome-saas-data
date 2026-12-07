@@ -1,0 +1,10 @@
+name: "Freshping"
+description: "Free website monitoring service with unlimited checks and 50 endpoints. Offers 1-minute intervals, global monitoring locations, status pages, and Slack, email, and webhook alerts."
+source_url: "https://www.freshping.io"
+category: "Uptime Monitoring"
+tags:
+  - "free-plan"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/www.freshping.io.ico"
+markdown: "## Overview\n\nFreshping by Freshworks is a free website monitoring service with unlimited checks and 50 endpoints.\n\n## Key Features\n\n- 1-minute intervals\n- Global monitoring locations\n- Status pages included\n- Slack, email, and webhook alerts\n\n## Pricing\n\nFree plan available with unlimited checks and 50 endpoints.\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/freshping)\n"
+updated_at: "2026-12-07 16:53"

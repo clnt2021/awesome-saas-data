@@ -1,0 +1,12 @@
+name: "FreeScout"
+description: "FreeScout is a lightweight, self-hosted shared inbox and help desk written in PHP, offering email integration, knowledge base, and mobile apps. It is open source under AGPL-3.0 with a free community edition and paid pro modules."
+source_url: "https://freescout.net/"
+category: "Help Desk"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "agpl-3-0"
+icon_url: "https://icons.duckduckgo.com/ip3/freescout.net.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://freescout.net/>\n- Repository: <https://github.com/freescout-helpdesk/freescout>\n\nLicense: AGPL-3.0.\n\n## Listed in\n\n- [Awesome Help Desk](https://help-desk.ever.works/item/freescout)\n"
+updated_at: "2026-12-07 16:53"

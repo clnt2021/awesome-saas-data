@@ -1,0 +1,12 @@
+name: "PartnerStack"
+description: "Partner relationship management platform for SaaS companies to manage affiliates, resellers, and referral partners. It includes partner onboarding, reward automation, and a marketplace for partner discovery. Paid, enterprise-oriented."
+source_url: "https://www.partnerstack.com/"
+category: "Affiliate Marketing"
+tags:
+  - "saas"
+  - "api"
+  - "enterprise"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.partnerstack.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.partnerstack.com/>\n\n## Listed in\n\n- [Awesome Affiliate Marketing](https://affiliate-marketing.ever.works/item/partnerstack)\n"
+updated_at: "2026-12-07 16:53"

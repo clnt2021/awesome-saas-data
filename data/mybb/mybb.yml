@@ -1,0 +1,11 @@
+name: "MyBB"
+description: "Free, extensible forum software package for building online communities. It is an open-source, self-hosted forum platform written in PHP, licensed under LGPL-3.0."
+source_url: "https://mybb.com"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/mybb.com.ico"
+markdown: "## Overview\n\nMyBB is a free, extensible forum software package for building online communities.\n\n## Features\n\n- Forum software\n- Extensible plugin system\n- Self-hosted deployment\n- PHP-based backend\n\n## Pricing\n\nFree and open-source under the LGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted from source.\n\n## Repository\n\nhttps://github.com/mybb/mybb\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/mybb)\n"
+updated_at: "2026-12-07 16:53"

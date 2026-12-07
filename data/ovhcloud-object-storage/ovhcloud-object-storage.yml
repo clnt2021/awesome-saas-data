@@ -1,0 +1,11 @@
+name: "OVHcloud Object Storage"
+description: "OVHcloud Object Storage is an EU-based S3-compatible object storage service. Storage costs $0.007/GB/mo with free egress (as of January 2026) and supports object lock and versioning. Has a 30-day minimum retention policy on all tiers."
+source_url: "https://www.ovhcloud.com/en/public-cloud/object-storage/"
+category: "Object Storage"
+tags:
+  - "paid"
+  - "api"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ovhcloud.com.ico"
+markdown: "## Overview\n\nOVHcloud Object Storage is an EU-headquartered object storage service with full S3 compatibility. It offers object lock and versioning support, with free egress introduced in January 2026. All storage tiers have a 30-day minimum retention policy.\n\n## Pricing\n\nPaid. Storage at $0.007/GB/mo. Egress is free (as of January 2026).\n\n## Features\n\n- Full S3 compatibility\n- Object lock\n- Versioning\n- Free egress\n- 30-day minimum retention on all tiers\n- Max object size: 5 TB\n\n## Links\n\n- Website: <https://www.ovhcloud.com/en/public-cloud/object-storage/>\n- Docs: <https://docs.ovh.com/gb/en/storage/object-storage/s3/>\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/ovhcloud-object-storage)\n"
+updated_at: "2026-12-07 16:53"

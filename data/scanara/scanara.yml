@@ -1,0 +1,11 @@
+name: "Scanara"
+description: "Scanara scans code and documentation, classifies AI system risk, and generates EU AI Act compliance dossiers for organizations."
+source_url: "https://scanara.io/en/"
+category: "AI Governance"
+tags:
+  - "ai-powered"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/scanara.io.ico"
+markdown: "## Overview\n\nScanara is a compliance platform that scans code and documentation, classifies AI system risk, and generates EU AI Act compliance dossiers.\n\n## Features\n\n- Code and documentation scanning\n- AI system risk classification\n- EU AI Act compliance dossier generation\n- Compliance automation\n\n## Pricing\n\nPricing information is not publicly disclosed; contact Scanara for details.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/scanara)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Autodesk Navisworks"
+description: "Autodesk Navisworks is a BIM project review software for 3D model coordination, clash detection, and construction simulation, enabling multidisciplinary design review and conflict resolution before construction begins."
+source_url: "https://www.autodesk.com/products/navisworks/overview"
+category: "Construction Software"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.autodesk.com.ico"
+markdown: "## Overview\n\nAutodesk Navisworks is a BIM project review software for 3D model coordination, clash detection, and construction simulation, enabling multidisciplinary design review and conflict resolution before construction begins.\n\n## Features\n\n- 3D model aggregation from multiple BIM formats\n- Clash detection and interference checking\n- 4D construction simulation and sequencing\n- 5D cost estimation and quantification\n- Model review and navigation\n- Timeliner for construction sequencing\n- Integration with Revit, AutoCAD, and AutoCAD MEP\n\n## Pricing\n\nPaid commercial software with subscription licensing through Autodesk.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/autodesk-navisworks)\n"
+updated_at: "2026-12-07 16:53"

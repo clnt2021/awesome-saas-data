@@ -1,0 +1,10 @@
+name: "MetaMCP"
+description: "An MCP (Model Context Protocol) gateway for orchestrating AI agent connections to tools and data sources. Provides routing, discovery, and management of MCP servers for AI applications."
+source_url: "https://github.com/metamcp"
+category: "LLM Gateways"
+tags:
+  - "mcp"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMetaMCP is an MCP (Model Context Protocol) gateway for orchestrating AI agent connections to tools and data sources. It provides routing, discovery, and management of MCP servers for AI applications.\n\n## Features\n\n- MCP protocol gateway\n- AI agent orchestration\n- MCP server discovery and routing\n- Tool and data source management\n- Open-source\n\n## Pricing\n\nFree and open-source. Self-hosted; infrastructure costs borne by the operator.\n\n## Deployment\n\nSelf-hosted\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/metamcp)\n"
+updated_at: "2026-12-07 16:53"

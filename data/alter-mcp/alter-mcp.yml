@@ -1,0 +1,11 @@
+name: "ALTER MCP"
+description: "ALTER MCP is identity infrastructure for the AI economy. Agents query verified human identity via a 33-trait psychometric engine measuring belonging probability, trait alignment, and Ed25519-signed identity vectors. Identity income is earned via x402 USDC with tiered per-query pricing. SDK available as @truealter/sdk."
+source_url: "https://mcp.truealter.com/api/v1/mcp"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/mcp.truealter.com.ico"
+markdown: "## Overview\n\nALTER MCP provides verified human identity infrastructure for AI agents using a 33-trait psychometric engine.\n\n## Features\n\n- 33-trait psychometric engine\n- Belonging probability scoring\n- Trait alignment analysis\n- Ed25519-signed identity vectors\n- Identity income via x402 USDC\n- Tiered per-query pricing (L0 free → L5 $0.50)\n- Identity holders earn 75% per verified query\n- 24 free tools, 40 invokable at launch\n- 100 free queries/bot\n- SDK: @truealter/sdk\n\n## Pricing\n\nTiered per-query pricing: L0 (free) → L5 ($0.50). Identity holders earn 75% per verified query.\n\n## Deployment\n\nRemote MCP endpoint at https://mcp.truealter.com/api/v1/mcp.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/alter-mcp)\n"
+updated_at: "2026-12-07 16:53"

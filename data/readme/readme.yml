@@ -1,0 +1,11 @@
+name: "ReadMe"
+description: "Documentation platform that helps companies build AI-ready developer hubs and llms.txt files. Supports technical GEO by structuring content for LLM ingestion. Freemium with paid plans."
+source_url: "https://readme.com/"
+category: "GEO Tools"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/readme.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://readme.com/>\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/readme)\n"
+updated_at: "2026-12-07 16:53"

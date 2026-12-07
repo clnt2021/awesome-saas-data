@@ -1,0 +1,10 @@
+name: "Ironheights"
+description: "Apache-2.0 local scanner for OpenClaw/ClawHub agent skills that flags prompt injection, credential reads, remote-exec installs and persistence before install, and records an integrity baseline to flag later changes."
+source_url: "https://github.com/Frank-Masciopinto/ironheights"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nIronheights is an Apache-2.0 local scanner for OpenClaw/ClawHub agent skills that flags prompt injection, credential reads, remote-exec installs and persistence before install.\n\n## Features\n\n- Local scanner for OpenClaw/ClawHub agent skills\n- Flags prompt injection\n- Flags credential reads\n- Flags remote-exec installs\n- Flags persistence before install\n- Records integrity baseline to flag later changes\n\n## Pricing\n\nOpen source under the Apache-2.0 license. Repository: https://github.com/Frank-Masciopinto/ironheights\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ironheights)\n"
+updated_at: "2026-12-07 16:53"

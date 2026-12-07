@@ -1,0 +1,10 @@
+name: "Chatterbox"
+description: "Chatterbox by Resemble AI is an advanced neural voice synthesis model with emotion control and high-fidelity cloning. It provides zero-shot voice cloning capabilities for instant voice replication."
+source_url: "https://github.com/resemble-ai/chatterbox"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nChatterbox by Resemble AI is an advanced neural voice synthesis model with emotion control and high-fidelity cloning, offering zero-shot voice cloning capabilities.\n\n## License\n\nOpen source\n\n## Deployment\n\nSelf-hosted, local\n\n## Repository\n\nhttps://github.com/resemble-ai/chatterbox\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/chatterbox)\n"
+updated_at: "2026-12-07 16:53"

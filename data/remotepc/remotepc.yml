@@ -1,0 +1,9 @@
+name: "RemotePC"
+description: "RemotePC is a remote access solution that enables users to remotely access and manage computers from any device. It supports remote access, file transfer, remote printing, and multi-platform connectivity for managed service providers and IT teams. Pricing starts from $0 forever with a free trial available."
+source_url: "https://www.remotepc.com/"
+category: "RMM"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.remotepc.com.ico"
+markdown: "## Overview\n\nRemotePC is a remote access solution that enables users to access and manage computers remotely from any device, supporting managed service providers and IT teams in delivering remote support.\n\n## Key Features\n\n- Remote Access\n- File Transfer\n- Remote Printing\n- Multi Platform\n- Unattended Access\n- Multi-session Handling\n\n## Pricing\n\nStarts from $0 forever. Free trial available.\n\n## Deployment\n\nCloud-based\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/remotepc)\n"
+updated_at: "2026-12-07 16:53"

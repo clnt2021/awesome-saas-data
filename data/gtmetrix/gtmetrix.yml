@@ -1,0 +1,9 @@
+name: "GTmetrix"
+description: "Free website performance analysis tool that uses PageSpeed and YSlow to generate page speed scores and provide actionable recommendations for fixing performance issues. Offers comprehensive performance metrics, waterfall charts, and global test locations."
+source_url: "https://gtmetrix.com"
+category: "Uptime Monitoring"
+tags:
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/gtmetrix.com.ico"
+markdown: "## Overview\n\nGTmetrix is a free tool that analyzes page speed performance using PageSpeed and YSlow, generating scores and offering actionable recommendations on how to fix performance issues.\n\n## Features\n\n- Comprehensive Performance Metrics\n- Waterfall Chart\n- Global Test Locations\n- Integration with Third-Party Tools\n\n## Pricing\n\nFree tool\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/gtmetrix)\n"
+updated_at: "2026-12-07 16:53"

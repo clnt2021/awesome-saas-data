@@ -1,0 +1,11 @@
+name: "Tolgee"
+description: "Tolgee is a localization platform with a free SaaS offering with limited translations, and a forever-free self-hosted version. It is open-source and self-hostable."
+source_url: "https://tolgee.io"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/tolgee.io.ico"
+markdown: "## Overview\n\nTolgee is a localization platform.\n\n## Features\n\n- Free SaaS offering with limited translations\n- Forever-free self-hosted version\n\n## Pricing\n\nOpen-source; free SaaS tier with limited translations; forever-free self-hosted version.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/tolgee)\n- [Awesome Localization](https://localization.ever.works/item/tolgee)\n"
+updated_at: "2026-12-07 16:53"

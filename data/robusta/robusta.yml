@@ -1,0 +1,11 @@
+name: "Robusta"
+description: "Robusta is powerful Kubernetes monitoring based on Prometheus. Bring your own Prometheus or install the all-in-one bundle. The free tier includes up to 20 Kubernetes nodes. Alerts via Slack, Microsoft Teams, Discord, and more. Integrations with PagerDuty, OpsGenie, VictorOps, DataDog, and many other tools. It is open-source and cloud-hosted."
+source_url: "https://robusta.dev"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "kubernetes"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/robusta.dev.ico"
+markdown: "## Overview\n\nRobusta is Kubernetes monitoring based on Prometheus.\n\n## Features\n\n- Bring your own Prometheus or all-in-one bundle\n- Free tier: up to 20 Kubernetes nodes\n- Alerts via Slack, Teams, Discord\n- Integrations: PagerDuty, OpsGenie, VictorOps, DataDog\n\n## Pricing\n\nOpen-source; free tier for up to 20 K8s nodes.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/robusta)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/robusta)\n"
+updated_at: "2026-12-07 16:53"

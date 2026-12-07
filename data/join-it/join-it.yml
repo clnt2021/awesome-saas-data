@@ -1,0 +1,10 @@
+name: "Join It"
+description: "Join It is a simple, modern membership management platform built for nonprofits that want an intuitive, no-frills way to manage members. It centralizes sign-ups, renewals, payments, and communication, making it especially popular among small and mid-sized organizations."
+source_url: "https://joinit.com/"
+category: "Nonprofit Software"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/joinit.com.ico"
+markdown: "## Overview\n\nJoin It is a simple, modern membership management platform built for nonprofits that want an intuitive, no-frills way to manage members.\n\n## Features\n\n- Custom membership levels and pricing\n- Automated renewals and reminders\n- Member directory and profiles\n- Integrated payment processing\n- Event and ticketing connections\n\n## Pricing\n\nPlans start at $29/month, with pricing based on the number of members and automation needs.\n\n## Integrations\n\n- Eventbrite\n- Mailchimp\n- Constant Contact\n- Stripe\n- Zapier\n\n## Deployment\n\nCloud-based SaaS platform.\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/join-it)\n"
+updated_at: "2026-12-07 16:53"

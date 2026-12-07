@@ -1,0 +1,8 @@
+name: "Open Ethics Label"
+description: "A disclosure tool for AI systems, part of the Disclosure subsection in the Responsible AI tools directory."
+source_url: "https://openethics.ai/label/"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/openethics.ai.ico"
+markdown: "## Overview\n\nOpen Ethics Label is a disclosure tool for AI systems, included in the Disclosure subsection.\n\n## Category\n\nDisclosure\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/open-ethics-label)\n"
+updated_at: "2026-12-07 16:53"

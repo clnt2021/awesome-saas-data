@@ -1,0 +1,10 @@
+name: "fairmetrics"
+description: "An R package for fairness metrics, part of the Fairness subsection in the Responsible AI tools directory."
+source_url: "https://jianhuig.github.io/fairmetrics/"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/jianhuig.github.io.ico"
+markdown: "## Overview\n\nfairmetrics is an R package for fairness metrics. Part of the Fairness subsection.\n\n## Language\n\nR\n\n## Category\n\nFairness\n\n## Website\n\nhttps://jianhuig.github.io/fairmetrics/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/fairmetrics)\n"
+updated_at: "2026-12-07 16:53"

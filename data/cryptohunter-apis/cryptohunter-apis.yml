@@ -1,0 +1,11 @@
+name: "CryptoHunter APIs"
+description: "Live crypto data and DeFi safety tools for AI agents with 8 x402-paid endpoints on Base mainnet. Endpoints include real-time prices ($0.001 USDC), gas fees ($0.001), best DEX swap quotes via CoW Protocol ($0.003), token honeypot/rug analysis via GoPlus Security ($0.003), multi-token portfolio ($0.003), and novelty endpoints. No API keys needed; USDC on Base mainnet."
+source_url: "https://cryptohunterx402apis.loca.lt"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/cryptohunterx402apis.loca.lt.ico"
+markdown: "## Overview\n\nCryptoHunter APIs provides live crypto data and DeFi safety tools for AI agents through 8 x402-paid endpoints on Base mainnet.\n\n## Pricing\n\n- Real-time prices: $0.001 USDC\n- Gas fees: $0.001 USDC\n- Best DEX swap quotes (CoW Protocol): $0.003 USDC\n- Token honeypot/rug analysis (GoPlus Security): $0.003 USDC\n- Multi-token portfolio: $0.003 USDC\n- Novelty endpoints: $0.01 USDC\n- All payments in USDC on Base mainnet\n\n## Features\n\n- 8 x402-paid endpoints\n- Real-time crypto prices\n- Gas fee data\n- DEX swap quotes\n- Token safety analysis\n- Multi-token portfolio\n- No API keys required\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n- CoW Protocol\n- GoPlus Security\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/cryptohunter-apis)\n"
+updated_at: "2026-12-07 16:53"

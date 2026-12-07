@@ -1,0 +1,9 @@
+name: "UCP Samples"
+description: "Official UCP sample agents and merchants from the UCP Tech Standards Council. Mixed-language reference implementations for Universal Commerce Protocol."
+source_url: "https://github.com/Universal-Commerce-Protocol/samples"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOfficial UCP sample agents and merchants from the UCP Tech Standards Council. Mixed-language reference implementations for Universal Commerce Protocol.\n\n## Features\n\n- Sample agents and merchants\n- Mixed-language implementations\n- Official UCP TSC project\n\n## Specification\n\n- Type: Sample agents + merchants\n- Protocols: UCP\n- Language: mixed\n- Maintainer: UCP TSC (official)\n\n## Pricing\n\nOpen source.\n\n## Deployment\n\nSelf-hosted or cloud, depending on implementation.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/ucp-samples)\n"
+updated_at: "2026-12-07 16:53"

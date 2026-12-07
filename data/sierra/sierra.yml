@@ -1,0 +1,12 @@
+name: "Sierra"
+description: "Sierra is a conversational AI platform for customer support that enables companies to deploy AI agents capable of taking actions and resolving issues beyond simple FAQ responses."
+source_url: "https://www.sierra.ai/"
+category: "AI Customer Support"
+tags:
+  - "ai-powered"
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sierra.ai.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.sierra.ai/>\n\n## Listed in\n\n- [Awesome AI Customer Support](https://ai-support.ever.works/item/sierra)\n"
+updated_at: "2026-12-07 16:53"

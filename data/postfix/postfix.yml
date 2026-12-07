@@ -1,0 +1,11 @@
+name: "Postfix"
+description: "Open-source mail transfer agent (MTA) for routing and delivering email. Widely used as a self-hosted SMTP server on Unix-like systems. Known for security and modular architecture."
+source_url: "https://www.postfix.org/"
+category: "Transactional Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/www.postfix.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.postfix.org/>\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/postfix)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "CMiC"
+description: "Cloud-based, single database project management and financials software for construction companies. Provides an integrated platform with scalability, real-time data access, and mobile access for field and office teams. Pricing model is paid enterprise subscription."
+source_url: "https://www.cmic.com"
+category: "Construction Software"
+tags:
+  - "paid"
+  - "cloud"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cmic.com.ico"
+markdown: "## Overview\n\nCMiC is cloud-based, single database project management and financials software designed for construction companies. It provides an integrated platform with scalability, real-time data access, and mobile access for field and office teams.\n\n## Features\n\n- Integrated project management and financials\n- Single database architecture\n- Scalability for growing companies\n- Real-time data access\n- Mobile access for field and office teams\n- Accounting and ERP capabilities\n\n## Pricing\n\nPaid enterprise subscription with tiered pricing based on company size and modules.\n\n## Deployment\n\nCloud-based (SaaS).\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/cmic)\n"
+updated_at: "2026-12-07 16:53"

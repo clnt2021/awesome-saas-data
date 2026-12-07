@@ -1,0 +1,11 @@
+name: "OpenVPS"
+description: "AI-agent VPS hosting. Pay USDC on Base, Celo, or Tempo to get root SSH to Ubuntu 24.04 Firecracker microVMs in seconds. Supports x402 + MPP dual-protocol. From $0.005/hr. Skill, OpenAPI, and GitHub repository available."
+source_url: "https://openvps.sh"
+category: "Agentic Payments"
+tags:
+  - "paid"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/openvps.sh.ico"
+markdown: "## Overview\n\nOpenVPS is AI-agent VPS hosting that accepts USDC payments on Base, Celo, or Tempo. It provides root SSH access to Ubuntu 24.04 Firecracker microVMs, with support for both x402 and MPP payment protocols.\n\n## Features\n\n- AI-agent VPS hosting\n- Pay USDC on Base, Celo, or Tempo\n- Root SSH to Ubuntu 24.04 Firecracker microVMs\n- Provision in seconds\n- Supports x402 + MPP dual-protocol\n- From $0.005/hr\n- Skill.md available\n- OpenAPI specification\n- Open source on GitHub\n\n## Pricing\n\n- From $0.005/hr USDC\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted at openvps.sh\n\n## Integrations\n\n- x402 payment protocol\n- MPP protocol\n- Base, Celo, Tempo USDC\n- OpenAPI\n- GitHub repository: github.com/kartojal/openvps\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/openvps)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "DataCrunch / Verda"
+description: "Low-cost GPU instances and clusters in Iceland and Finland, offering affordable GPU computing with renewable energy-powered data centers."
+source_url: "https://datacrunch.io/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/datacrunch.io.ico"
+markdown: "## Overview\n\nDataCrunch (also known as Verda) provides low-cost GPU instances and clusters in Iceland and Finland, powered by renewable energy data centers.\n\n## Features\n\n- Low-cost GPU instances\n- Clusters in Iceland and Finland\n- Renewable energy-powered data centers\n- Affordable GPU computing for AI and HPC\n\n## Pricing\n\nPaid. H100 from ~$2.29/hr.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/datacrunch-verda)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Autodesk BIM 360"
+description: "Construction project management software from Autodesk that provides cloud-based collaboration, document management, and issue tracking for AEC teams. Part of the Autodesk Construction Cloud ecosystem, enabling connected workflows across design and construction teams. Pricing model is paid enterprise subscription."
+source_url: "https://www.autodesk.com/products/bim-360/"
+category: "Construction Software"
+tags:
+  - "cloud"
+  - "paid"
+  - "collaboration"
+icon_url: "https://icons.duckduckgo.com/ip3/www.autodesk.com.ico"
+markdown: "## Overview\n\nAutodesk BIM 360 is construction project management software that provides cloud-based collaboration, document management, and issue tracking for architecture, engineering, and construction teams. It is part of the Autodesk Construction Cloud ecosystem.\n\n## Features\n\n- Cloud-based document management\n- Team collaboration tools\n- Issue tracking and resolution\n- Model coordination\n- Field management\n- Project analytics\n\n## Pricing\n\nPaid enterprise subscription with tiered pricing based on users and features.\n\n## Deployment\n\nCloud-based (SaaS).\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/autodesk-bim-360)\n"
+updated_at: "2026-12-07 16:53"

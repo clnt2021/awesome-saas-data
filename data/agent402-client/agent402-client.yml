@@ -1,0 +1,11 @@
+name: "agent402-client"
+description: "Non-custodial buyer SDK for x402 + MCP. Two methods: `find()` resolves a natural-language task to a paid tool, `call()` invokes it with automatic dual-rail payment (free via proof-of-work on pure-CPU tools, paid via x402 USDC on Base/Polygon/Arbitrum). Built-in caching, idempotent retries (`Idempotency-Key`), and Bazaar-shape 402 challenge handling. Works against any Agent402-compatible server."
+source_url: "https://github.com/MikeyPetrillo/Agent402/tree/main/client"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# agent402-client\n\n## Overview\nNon-custodial buyer SDK for x402 + MCP payments.\n\n## Features\n- `find()` resolves a natural-language task to a paid tool\n- `call()` invokes it with automatic dual-rail payment\n- Free via proof-of-work on pure-CPU tools\n- Paid via x402 USDC on Base/Polygon/Arbitrum\n- Built-in caching\n- Idempotent retries (`Idempotency-Key`)\n- Bazaar-shape 402 challenge handling\n- Works against any Agent402-compatible server\n\n## Pricing\nFree and open source.\n\n## Deployment\nClient-side SDK, no server deployment required.\n\n## Integrations\n- GitHub: https://github.com/MikeyPetrillo/Agent402/tree/main/client\n- npm package: `agent402-client`\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agent402-client)\n"
+updated_at: "2026-12-07 16:53"

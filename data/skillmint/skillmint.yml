@@ -1,0 +1,11 @@
+name: "SkillMint"
+description: "Pay-per-call AI skills marketplace with 51 skills across 7 categories (dev tools, creative design, research, writing, docs). Charges $0.01–$0.50 USDC per call on Base with no API keys or subscriptions."
+source_url: "https://skillmint.sagasu.art"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/skillmint.sagasu.art.ico"
+markdown: "## Overview\n\nSkillMint is a pay-per-call AI skills marketplace with 51 skills across 7 categories including dev tools, creative design, research, writing, and docs. No API keys or subscriptions are required.\n\n## Features\n\n- 51 skills across 7 categories\n- Dev tools, creative design, research, writing, docs\n- Pay-per-call pricing\n- No API keys\n- No subscriptions\n- x402 micropayments on Base\n\n## Pricing\n\n$0.01–$0.50 USDC per call on Base.\n\n## Repository\n\nhttps://github.com/s87343472/skillmint\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/skillmint)\n"
+updated_at: "2026-12-07 16:53"

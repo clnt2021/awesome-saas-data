@@ -1,0 +1,11 @@
+name: "Vibe Springs"
+description: "Hosted MCP server with 22 tools spanning weather, environment, finance, and on-chain intelligence. Free health and search_services tools; paid tools $0.001–$0.20 USDC on Base — call once for payment requirements, sign, then retry with payment_signature. Official MCP Registry as net.vibesprings/x402-tools."
+source_url: "https://vibesprings.net"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/vibesprings.net.ico"
+markdown: "## Overview\n\nVibe Springs is a hosted MCP server with 22 tools spanning weather, environment, finance, and on-chain intelligence for AI agents.\n\n## Features\n\n- 22 tools spanning weather, environment, finance, and on-chain intelligence\n- NOAA-backed outdoor delay-risk scoring\n- ECB FX rates\n- Crypto prices and news sentiment\n- DeFi yields\n- Gas oracles\n- Wallet intelligence\n- On-chain risk reports\n- Monitoring watches\n- Bazaar merchant analytics\n- Free health and search_services tools\n- Paid tools: $0.001–$0.20 USDC on Base\n- Call once for payment requirements, sign, then retry with payment_signature\n- Official MCP Registry as net.vibesprings/x402-tools\n\n## Pricing\n\nFree for health and search_services; paid tools $0.001–$0.20 USDC on Base.\n\n## Deployment\n\nHosted MCP server at https://vibesprings.net/mcp (streamable-http)\n\n## Repository\n\nhttps://github.com/chrispy90/vibesprings-mcp\n\n## Docs\n\nhttps://vibesprings.net/for-agents\n\n## Discovery\n\nhttps://vibesprings.net/.well-known/x402.json\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/vibe-springs)\n"
+updated_at: "2026-12-07 16:53"

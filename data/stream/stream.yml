@@ -1,0 +1,9 @@
+name: "Stream"
+description: "Backend-as-a-Service for building scalable In-App Chat, Messaging, Video and audio, and Feeds. Provides APIs and SDKs to add chat, activity feeds, and video capabilities to applications without building infrastructure from scratch."
+source_url: "https://getstream.io/"
+category: "Managed Databases"
+tags:
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/getstream.io.ico"
+markdown: "## Overview\n\nStream provides backend APIs and SDKs for adding In-App Chat, Messaging, Video, Audio, and Activity Feeds to web and mobile applications.\n\n## Features\n\n- Scalable In-App Chat and Messaging\n- Video and audio calling\n- Activity Feeds\n- SDKs for multiple platforms\n- Enterprise-grade infrastructure\n\n## Pricing\n\nContact for pricing. Free tier available for getting started.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/stream)\n"
+updated_at: "2026-12-07 16:53"

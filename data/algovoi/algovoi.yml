@@ -1,0 +1,10 @@
+name: "AlgoVoi"
+description: "Multi-chain x402 facilitator spanning EVM (Base, Tempo), SVM (Solana), AVM (Algorand, VOI), Stellar, and Hedera on a single endpoint. Native Solana Pay `reference` pubkey binding (cryptographic tx↔order correlation without memos). Also implements MPP and AP2 at the same URL."
+source_url: "https://api1.ilovechicken.co.uk/.well-known/agent.json"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "solana"
+icon_url: "https://icons.duckduckgo.com/ip3/api1.ilovechicken.co.uk.ico"
+markdown: "# AlgoVoi\n\n## Overview\nMulti-chain x402 facilitator.\n\n## Features\n- EVM: Base, Tempo\n- SVM: Solana\n- AVM: Algorand, VOI\n- Stellar support\n- Hedera support\n- Single endpoint\n- Native Solana Pay `reference` pubkey binding (cryptographic tx↔order correlation without memos)\n- Implements MPP and AP2 at the same URL\n\n## Pricing\nNot specified in source.\n\n## Deployment\nHosted service.\n\n## Integrations\n- Open-source MCP adapter: https://github.com/chopmob-cloud/AlgoVoi-Platform-Adapters\n- Website: https://api1.ilovechicken.co.uk/.well-known/agent.json\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/algovoi)\n"
+updated_at: "2026-12-07 16:53"

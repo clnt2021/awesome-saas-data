@@ -1,0 +1,8 @@
+name: "NIST ARIA (Assessing Risks and Impacts of AI)"
+description: "A NIST program for assessing risks and impacts of AI systems, part of the NIST AI Risk Management Framework ecosystem."
+source_url: "https://ai-challenges.nist.gov/aria"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/ai-challenges.nist.gov.ico"
+markdown: "## Overview\n\nNIST ARIA (Assessing Risks and Impacts of AI) is a NIST program for assessing risks and impacts of AI systems.\n\n## Availability\n\nAvailable at ai-challenges.nist.gov/aria.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/nist-aria)\n"
+updated_at: "2026-12-07 16:53"

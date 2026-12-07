@@ -1,0 +1,12 @@
+name: "Ada"
+description: "Ada is an AI-powered customer service automation platform that lets enterprises build and deploy chat and voice agents to resolve inquiries without human intervention."
+source_url: "https://www.ada.cx/"
+category: "AI Customer Support"
+tags:
+  - "ai-powered"
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ada.cx.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.ada.cx/>\n\n## Listed in\n\n- [Awesome AI Customer Support](https://ai-support.ever.works/item/ada)\n- [Awesome Contact Center](https://contact-center.ever.works/item/ada)\n"
+updated_at: "2026-12-07 16:53"

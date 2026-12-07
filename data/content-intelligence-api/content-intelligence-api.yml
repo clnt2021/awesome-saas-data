@@ -1,0 +1,12 @@
+name: "Content Intelligence API"
+description: "An AI-powered web content extraction and analysis API for AI agents. It provides clean text extraction with trafilatura (F1=0.909), metadata/OG tags, link classification, AI summarization with key points and entity extraction, and full sentiment/topic/credibility analysis via Gemini. 5 endpoints from $0.003 USDC on Base."
+source_url: "https://content.hugen.tokyo"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/content.hugen.tokyo.ico"
+markdown: "## Overview\n\nContent Intelligence API provides AI-powered web content extraction and analysis for AI agents through 5 endpoints.\n\n## Pricing\n\n- 5 endpoints from $0.003 USDC on Base\n\n## Features\n\n- Clean text extraction with trafilatura (F1=0.909)\n- Metadata/OG tags\n- Link classification\n- AI summarization with key points and entity extraction\n- Full sentiment/topic/credibility analysis via Gemini\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n- Gemini\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/content-intelligence-api)\n"
+updated_at: "2026-12-07 16:53"

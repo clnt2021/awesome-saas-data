@@ -1,0 +1,9 @@
+name: "Spreaker"
+description: "Podcast hosting, distribution, and monetization platform with a built-in recording studio. It supports live broadcasting and programmatic advertising. Freemium with paid tiers for more storage and features."
+source_url: "https://www.spreaker.com/"
+category: "Podcasting"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.spreaker.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.spreaker.com/>\n\n## Listed in\n\n- [Awesome Podcasting](https://podcasting.ever.works/item/spreaker)\n"
+updated_at: "2026-12-07 16:53"

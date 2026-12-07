@@ -1,0 +1,10 @@
+name: "Operational Memory Gates"
+description: "MIT specification and reference implementation of 21 mechanical pre-code gates for AI-assisted development, each documented as either a production incident made mechanical or a discipline made mechanical. Twenty refuse with a non-zero exit; one advises. The reference script is deliberately hardcoded to the author's stack, so the artifact is a checkable specification rather than a turnkey tool."
+source_url: "https://github.com/NiraNexus-Ltd/operational-memory-gates"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOperational Memory Gates is a specification and reference implementation of pre-code gates for AI-assisted development.\n\n## Features\n\n- 21 mechanical pre-code gates\n- Each documented as production incident or discipline made mechanical\n- Twenty refuse with non-zero exit; one advises\n- MIT specification\n\n## Deployment\n\nSpecification/reference implementation\n\n## License\n\nMIT\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/operational-memory-gates)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "CogniDox"
+description: "CogniDox is document management software and quality management system (QMS) for high-tech product development. It offers comprehensive document management, customization, collaboration features, and integration capabilities. Pricing is open source, deployed via cloud or self-hosted."
+source_url: "https://www.cognidox.com"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cognidox.com.ico"
+markdown: "## Overview\n\nCogniDox is document management software and quality management system (QMS) for high-tech product development.\n\n## Features\n\n- Comprehensive Document Management\n- Customization\n- Collaboration Features\n- Integration Capabilities\n\n## Pricing\n\nOpen source.\n\n## Deployment\n\nCloud or self-hosted.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/cognidox)\n"
+updated_at: "2026-12-07 16:53"

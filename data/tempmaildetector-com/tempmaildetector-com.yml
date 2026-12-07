@@ -1,0 +1,9 @@
+name: "TempMailDetector.com"
+description: "TempMailDetector.com verifies up to 200 emails per month for free and checks if an email is temporary or not."
+source_url: "https://tempmaildetector.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/tempmaildetector.com.ico"
+markdown: "## Overview\n\nTempMailDetector.com detects temporary/disposable email addresses.\n\n## Key Features\n\n- Verify up to 200 emails per month for free\n- Detect temporary/disposable email addresses\n\n## Pricing\n\nFree tier (200 verifications/month). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/tempmaildetector-com)\n"
+updated_at: "2026-12-07 16:53"

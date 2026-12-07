@@ -1,0 +1,11 @@
+name: "ComplyACT AI"
+description: "ComplyACT AI is an AI compliance platform that auto-classifies AI systems, generates audit-ready Annex IV documentation, and provides continuous monitoring for EU AI Act obligations."
+source_url: "https://complyactai.com/blog/software-for-compliance-management"
+category: "AI Governance"
+tags:
+  - "ai-powered"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/complyactai.com.ico"
+markdown: "## Overview\n\nComplyACT AI is a compliance platform that automates AI system classification, Annex IV technical documentation generation, and continuous monitoring for EU AI Act compliance.\n\n## Features\n\n- Auto-classification of AI systems\n- Audit-ready Annex IV documentation generation\n- Continuous monitoring\n- Compliance automation\n\n## Pricing\n\nPricing information is not publicly disclosed; contact ComplyACT AI for details.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/complyact-ai)\n"
+updated_at: "2026-12-07 16:53"

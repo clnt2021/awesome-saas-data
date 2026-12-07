@@ -1,0 +1,11 @@
+name: "Gerrit"
+description: "A code review and project management tool for Git-based projects. Provides web-based code review, repository management, and access control for teams collaborating on Git repositories. Licensed under Apache-2.0."
+source_url: "https://www.gerritcodereview.com/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "git"
+icon_url: "https://icons.duckduckgo.com/ip3/www.gerritcodereview.com.ico"
+markdown: "## Overview\n\nGerrit is a code review and project management tool for Git-based projects. It provides web-based code review functionality with repository management and access control.\n\n## Features\n\n- Code review for Git repositories\n- Repository management\n- Access control\n- Web-based interface\n- Integration with Git workflows\n\n## License\n\nApache-2.0\n\n## Deployment\n\nSelf-hosted, Docker, Java\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/gerrit)\n"
+updated_at: "2026-12-07 16:53"

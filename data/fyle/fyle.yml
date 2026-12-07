@@ -1,0 +1,10 @@
+name: "Fyle"
+description: "Fyle is an expense management platform for businesses that integrates with corporate cards and accounting software. It automates receipt collection, expense reporting, and reimbursements. Fyle offers paid plans with a free trial."
+source_url: "https://www.fylehq.com/"
+category: "Expense Management"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.fylehq.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.fylehq.com/>\n\n## Listed in\n\n- [Awesome Expense Management](https://expense-management.ever.works/item/fyle)\n"
+updated_at: "2026-12-07 16:53"

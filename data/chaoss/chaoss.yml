@@ -1,0 +1,10 @@
+name: "CHAOSS"
+description: "Open-source community health analytics project that provides metrics and software for measuring open-source community growth, diversity, and contribution."
+source_url: "https://chaoss.community/"
+category: "Engineering Metrics"
+tags:
+  - "open-source"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/chaoss.community.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://chaoss.community/>\n- Repository: <https://github.com/chaoss>\n\nLicense: Various.\n\n## Listed in\n\n- [Awesome Engineering Metrics](https://engineering-metrics.ever.works/item/chaoss)\n"
+updated_at: "2026-12-07 16:53"

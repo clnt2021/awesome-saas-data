@@ -1,0 +1,11 @@
+name: "Kata Containers"
+description: "Open-source lightweight virtual machines that provide stronger isolation for container workloads using hardware virtualization. Compatible with Kubernetes and container runtimes for secure multi-tenant execution."
+source_url: "https://katacontainers.io/"
+category: "Agent Sandboxes"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/katacontainers.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://katacontainers.io/>\n- Repository: <https://github.com/kata-containers/kata-containers>\n\nLicense: Apache 2.0.\n\n## Listed in\n\n- [Awesome Agent Sandboxes](https://agent-sandboxes.ever.works/item/kata-containers)\n"
+updated_at: "2026-12-07 16:53"

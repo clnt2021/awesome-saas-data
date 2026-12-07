@@ -1,0 +1,9 @@
+name: "x402-got"
+description: "Got HTTP client integration for x402 payments."
+source_url: "https://www.npmjs.com/package/x402-got"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "# x402-got\n\n## Overview\nGot HTTP client integration for x402 payments.\n\n## Pricing\nFree and open source.\n\n## Deployment\nClient-side library.\n\n## Integrations\n- npm package: `x402-got`\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-got)\n"
+updated_at: "2026-12-07 16:53"

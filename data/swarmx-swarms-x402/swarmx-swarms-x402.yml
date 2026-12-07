@@ -1,0 +1,13 @@
+name: "SwarmX (swarms-x402)"
+description: "Multi-agent AI orchestration platform with native x402 micropayments on Solana. Features 49 endpoints, 39 MCP tools, dual LLM (Gemini + OpenAI), knowledge/RAG with pgvector, and ElizaOS v2 plugin. Priced at $0.001–$5 per call USDC."
+source_url: "https://github.com/SolTwizzy/swarms-x402"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "solana"
+  - "ai-powered"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSwarmX is a multi-agent AI orchestration platform with native x402 micropayments on Solana. It offers 49 endpoints, 39 MCP tools, dual LLM support (Gemini + OpenAI), knowledge/RAG with pgvector, and an ElizaOS v2 plugin.\n\n## Features\n\n- Multi-agent AI orchestration\n- Native x402 micropayments on Solana\n- 49 API endpoints\n- 39 MCP tools\n- Dual LLM (Gemini + OpenAI)\n- Knowledge/RAG with pgvector\n- ElizaOS v2 plugin\n- Priced at $0.001–$5 per call USDC\n\n## Pricing\n\n$0.001–$5 per call USDC.\n\n## Deployment\n\nCloud-hosted platform with npm package available.\n\n## npm Package\n\nhttps://www.npmjs.com/package/swarms-x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/swarmx-swarms-x402)\n"
+updated_at: "2026-12-07 16:53"

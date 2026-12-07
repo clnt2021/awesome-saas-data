@@ -1,0 +1,11 @@
+name: "Leantime"
+description: "A lean project management system for small teams and startups helping to manage projects from ideation through delivery. Focuses on strategic planning, roadmaps, and task management. Licensed under AGPL-3.0."
+source_url: "https://leantime.io/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/leantime.io.ico"
+markdown: "## Overview\n\nLeantime is a lean project management system for small teams and startups that helps manage projects from ideation through delivery.\n\n## Features\n\n- Strategic planning\n- Roadmaps\n- Task management\n- Ideation management\n- Delivery tracking\n\n## License\n\nAGPL-3.0\n\n## Deployment\n\nSelf-hosted, PHP, Docker\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/leantime)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "AuditBoard"
+description: "AuditBoard is a compliance and audit management platform that allows auditors to analyze, manage, and report on business operations. It provides a comprehensive platform with a user-friendly interface, collaborative features, and scalability. The product is commercial (paid), cloud-deployed, and designed for enterprise customers."
+source_url: "https://www.auditboard.com/"
+category: "AI Governance"
+tags:
+  - "enterprise"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.auditboard.com.ico"
+markdown: "## Overview\n\nAuditBoard is a cloud-based platform for audit, risk, and compliance management that enables audit teams to analyze, manage, and report on business operations.\n\n## Features\n\n- Comprehensive Platform\n- User-Friendly Interface\n- Collaborative Features\n- Scalability\n\n## Pricing\n\nPaid (enterprise pricing, contact vendor for details)\n\n## Deployment\n\nCloud-based\n\n## Integrations\n\nThird-party integrations available\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/auditboard)\n"
+updated_at: "2026-12-07 16:53"

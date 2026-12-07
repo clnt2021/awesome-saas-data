@@ -1,0 +1,12 @@
+name: "Alloy Navigator"
+description: "An ITSM and asset management platform for incident, problem, change, and configuration management. Available as cloud or on-premise software under a paid license. Includes API access and a self-service portal."
+source_url: "https://www.alloysoftware.com/navigator"
+category: "ITSM"
+tags:
+  - "paid"
+  - "self-hosted"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.alloysoftware.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.alloysoftware.com/navigator>\n\n## Listed in\n\n- [Awesome ITSM](https://itsm.ever.works/item/alloy-navigator)\n"
+updated_at: "2026-12-07 16:53"

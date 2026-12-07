@@ -1,0 +1,10 @@
+name: "Comarch ERP"
+description: "Comarch ERP is a proprietary ERP suite from Comarch, ranging from Comarch ERP XT for small businesses to Comarch ERP Enterprise (Semiramis) for large companies. It includes Optima and Standard (Altum) editions and is a paid commercial ERP."
+source_url: "https://www.comarch.com/"
+category: "ERP"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.comarch.com.ico"
+markdown: "## Overview\n\nComarch ERP is a proprietary ERP suite from Comarch with editions for small businesses to large companies.\n\n## Products\n\n- Comarch ERP XT\n- Comarch Optima\n- Comarch ERP Standard (Altum)\n- Comarch ERP Enterprise (Semiramis)\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/comarch-erp)\n"
+updated_at: "2026-12-07 16:53"

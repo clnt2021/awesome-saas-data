@@ -1,0 +1,11 @@
+name: "PureSignal402"
+description: "A high-confidence prediction-market signals API from Kalshi across crypto, macro, politics, weather, sports, and tech. It returns markets above a configurable confidence threshold with TTL, 24h volume, and liquidity for tradability. /v1/live surfaces markets settling soon (e.g., BTC/ETH/SOL/BNB/DOGE 15-minute markets at 92%+ confidence). Priced at $0.005 USDC per call on Base mainnet via Coinbase CDP facilitator."
+source_url: "https://puresignal402.xyz"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/puresignal402.xyz.ico"
+markdown: "## Overview\n\nPureSignal402 provides high-confidence prediction-market signals from Kalshi across multiple categories including crypto, macro, politics, weather, sports, and tech.\n\n## Pricing\n\n- $0.005 USDC per call on Base mainnet via Coinbase CDP facilitator\n\n## Features\n\n- Markets above configurable confidence threshold\n- TTL, 24h volume, and liquidity for tradability\n- /v1/live surfaces markets settling soon (?within_minutes=30 for BTC/ETH/SOL/BNB/DOGE 15-minute markets at 92%+ confidence)\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n- Coinbase CDP facilitator\n- OpenAPI spec\n- Agent Card\n- MCP\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/puresignal402)\n"
+updated_at: "2026-12-07 16:53"

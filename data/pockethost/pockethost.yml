@@ -1,0 +1,12 @@
+name: "PocketHost"
+description: "Managed hosting service for PocketBase instances with automated backups, SSL, and domain management. Simplifies deployment of PocketBase backends without server administration."
+source_url: "https://pockethost.io/"
+category: "Backend-as-a-Service"
+tags:
+  - "managed"
+  - "free-plan"
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/pockethost.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://pockethost.io/>\n\n## Listed in\n\n- [Awesome Backend-as-a-Service](https://baas.ever.works/item/pockethost)\n"
+updated_at: "2026-12-07 16:53"

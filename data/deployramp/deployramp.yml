@@ -1,0 +1,11 @@
+name: "DeployRamp"
+description: "An AI-powered platform that automatically wraps risky code changes in feature flags. Helps teams deploy code more safely by intelligently identifying and flagging high-risk changes."
+source_url: "https://www.deployramp.com"
+category: "Feature Flags"
+tags:
+  - "ai-powered"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.deployramp.com.ico"
+markdown: "## Overview\n\nDeployRamp is an AI-powered platform that automatically wraps risky code changes in feature flags. It helps teams deploy code more safely by intelligently identifying high-risk changes and wrapping them in feature flags for controlled rollout.\n\n## Features\n\n- AI-powered risk detection\n- Automated feature flag wrapping\n- Code change analysis\n- Controlled rollouts\n- Managed cloud platform\n- CI/CD integration\n\n## Pricing\n\nPaid platform.\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/deployramp)\n"
+updated_at: "2026-12-07 16:53"

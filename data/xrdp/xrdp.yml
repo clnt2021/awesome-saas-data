@@ -1,0 +1,10 @@
+name: "xrdp"
+description: "xrdp is an open source Remote Desktop Protocol (RDP) server for Linux and Unix-like operating systems. It allows users to connect to a Linux desktop from Windows Remote Desktop clients and other RDP-compatible clients. The software provides a full desktop session over RDP."
+source_url: "https://www.xrdp.org/"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.xrdp.org.ico"
+markdown: "## Overview\n\nxrdp is an open source Remote Desktop Protocol (RDP) server for Linux and Unix-like systems, enabling remote desktop access from Windows RDP clients and other RDP-compatible clients.\n\n## Features\n\n- RDP server for Linux/Unix\n- Full desktop session over RDP\n- Compatible with Windows Remote Desktop Connection\n- Support for X11 and Xorg\n- Session management\n- TLS encryption support\n- Audio redirection\n- Clipboard sharing\n\n## Pricing\n\nFree and open source software.\n\n## Repository\n\nhttps://github.com/neutrinolabs/xrdp\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/xrdp)\n"
+updated_at: "2026-12-07 16:53"

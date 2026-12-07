@@ -1,0 +1,11 @@
+name: "RunCloud"
+description: "RunCloud is a server management platform focusing mainly on PHP projects. It is free for up to one server. It is a freemium, cloud-hosted server management service."
+source_url: "https://runcloud.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "php"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/runcloud.io.ico"
+markdown: "## Overview\n\nRunCloud is a server management platform focused mainly on PHP projects.\n\n## Features\n\n- Server management for PHP projects\n- Free for up to one server\n\n## Pricing\n\nFreemium. Free for up to one server.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/runcloud)\n- [Awesome RMM](https://rmm.ever.works/item/runcloud)\n"
+updated_at: "2026-12-07 16:53"

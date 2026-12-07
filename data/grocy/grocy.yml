@@ -1,0 +1,10 @@
+name: "grocy"
+description: "ERP beyond your fridge - a groceries and household management solution for tracking food inventory, shopping lists, chores, and household tasks. Licensed under MIT, it supports self-hosted deployment via PHP and Docker."
+source_url: "https://grocy.info/"
+category: "ERP"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/grocy.info.ico"
+markdown: "# grocy\n\ngrocy is an ERP-style household and grocery management solution for tracking food inventory, shopping lists, chores, and household tasks.\n\n## Features\n\n- Food and product inventory management\n- Shopping list generation and tracking\n- Chore and task management\n- Expiration date tracking\n- Recipe and meal planning\n- Barcode scanning support\n- User and household management\n\n## Deployment\n\nSelf-hosted via PHP and Docker.\n\n## License\n\nMIT\n\n## Repository\n\nSource code is available on GitHub.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/grocy)\n"
+updated_at: "2026-12-07 16:53"

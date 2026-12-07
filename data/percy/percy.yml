@@ -1,0 +1,10 @@
+name: "Percy"
+description: "Percy is a visual testing and review platform by BrowserStack that catches UI changes through automated screenshot comparisons. It integrates with CI/CD and popular test frameworks for frontend teams."
+source_url: "https://percy.io/"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/percy.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://percy.io/>\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/percy)\n"
+updated_at: "2026-12-07 16:53"

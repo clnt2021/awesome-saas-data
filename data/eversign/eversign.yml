@@ -1,0 +1,12 @@
+name: "eversign"
+description: "eversign is a cloud-based electronic signature platform for small businesses and enterprises. It offers document editing, signing, and audit trails with API access. Freemium and paid plans."
+source_url: "https://eversign.com/"
+category: "E-Signature"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/eversign.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://eversign.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/eversign)\n"
+updated_at: "2026-12-07 16:53"

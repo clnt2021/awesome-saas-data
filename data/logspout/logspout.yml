@@ -1,0 +1,10 @@
+name: "logspout"
+description: "Logspout is a log router for Docker containers that captures stdout and stderr from containers and forwards them to various destinations. It attaches to all containers on a Docker host and routes their logs to a configured endpoint, supporting custom modules for additional outputs."
+source_url: "https://github.com/progrium/logspout"
+category: "Log Management"
+tags:
+  - "open-source"
+  - "docker"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLogspout is a log router for Docker containers. It attaches to all containers on a Docker host, captures their stdout and stderr output, and forwards the logs to a configured destination.\n\n## Features\n\n- Captures container logs (stdout/stderr) from Docker\n- Forwards logs to configurable destinations\n- Supports custom modules for additional output targets\n- Lightweight Docker log routing\n\n## Deployment\n\nSelf-hosted as a Docker container\n\n## License\n\nOpen source\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/logspout)\n"
+updated_at: "2026-12-07 16:53"

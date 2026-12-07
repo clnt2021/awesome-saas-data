@@ -1,0 +1,11 @@
+name: "PolyAI"
+description: "PolyAI develops enterprise-grade voice assistants for customer service automation in industries like banking, hospitality, and telecommunications. Their agents handle complex, multi-turn conversations over the phone. Pricing is custom enterprise contracts."
+source_url: "https://poly.ai/"
+category: "AI Voice Agents"
+tags:
+  - "enterprise"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/poly.ai.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://poly.ai/>\n\n## Listed in\n\n- [Awesome AI Voice Agents](https://ai-voice-agents.ever.works/item/polyai)\n"
+updated_at: "2026-12-07 16:53"

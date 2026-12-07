@@ -1,0 +1,9 @@
+name: "Dynamo"
+description: "Open Source Graphical Programming for Computational Design and Automation. Dynamo is a visual programming platform used with Autodesk Revit and other design applications for computational design workflows."
+source_url: "https://www.dynamobim.org/"
+category: "Construction Software"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.dynamobim.org.ico"
+markdown: "## Overview\n\nDynamo is an open-source graphical programming environment for computational design and automation. It is commonly used with Autodesk Revit and other BIM authoring tools to create custom workflows, automate tasks, and perform generative design.\n\n## Features\n\n- Visual programming interface\n- Computational design and automation\n- Integration with Autodesk Revit\n- Custom node creation\n- Data import/export from multiple sources\n- Generative design capabilities\n\n## Pricing\n\nFree and open-source. Repository: https://github.com/DynamoDS/Dynamo\n\n## Deployment\n\nDesktop application (plug-in for Revit and other hosts).\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/dynamo)\n"
+updated_at: "2026-12-07 16:53"

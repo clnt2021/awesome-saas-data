@@ -1,0 +1,11 @@
+name: "innvestigate"
+description: "A Python library for neural network interpretation, part of the Interpretability/Explicability subsection."
+source_url: "https://github.com/albermax/innvestigate"
+category: "AI Governance"
+tags:
+  - "python"
+  - "interpretability"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ninnvestigate is a Python library for neural network interpretation. Part of the Interpretability/Explicability subsection.\n\n## Features\n\n- Neural network interpretation\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/albermax/innvestigate\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/innvestigate)\n"
+updated_at: "2026-12-07 16:53"

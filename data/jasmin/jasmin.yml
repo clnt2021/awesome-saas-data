@@ -1,0 +1,11 @@
+name: "Jasmin"
+description: "Jasmin is a complete open source SMS Gateway written in Python with enterprise-class features including SMPP Client/Server, HTTP Client/Server, AMQP-based store-and-forward queuing, Redis-backed DLR tracking and billing, advanced message routing and filtering, Unicode support, binary SMS, and concatenated SMS. It is designed for high traffic loads and full in-memory execution, built on Twisted matrix. Released under the Apache License Version 2.0."
+source_url: "https://github.com/jookies/jasmin"
+category: "SMS APIs"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nJasmin is an open source SMS Gateway written in Python and based on Twisted matrix, an event-driven networking engine. It relies on message brokers using AMQP for store-and-forward mechanisms and Redis for in-memory DLR tracking and billing.\n\n## Key Features\n\n- SMPP Client and Server\n- HTTP Client and Server\n- Console-based configuration with no service restart required\n- AMQP broker for store-and-forward and queuing\n- Redis for in-memory DLR tracking and billing\n- Advanced message routing and filtering: Simple, Roundrobin, Failover, HLR lookup, Leastcost\n- Unicode (UTF-8) support for multilingual SMS\n- Specialized/binary SMS: mono Ringtones, WAP Push, Vcards\n- Concatenated SMS strings (long SMS)\n- Telnet connector\n- Kubernetes deployment support\n- Experimental Heroku deployment\n\n## Deployment\n\nSelf-hosted. Installation steps are documented to get Jasmin up and running with a simple SMS sending scenario. Documentation is available at http://docs.jasminsms.com.\n\n## Pricing\n\nFree and open source under the Apache License Version 2.0.\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/jasmin)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Appho.st"
+description: "Appho.st is a mobile app hosting platform for distributing apps to testers. The free plan includes five apps, 50 monthly downloads, and a maximum file size of 100 MB. It is a freemium, cloud-hosted mobile distribution service."
+source_url: "https://appho.st"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/appho.st.ico"
+markdown: "## Overview\n\nAppho.st is a mobile app hosting platform that enables developers to host and distribute builds to testers.\n\n## Features\n\n- Host mobile apps for distribution\n- Free plan: five apps, 50 monthly downloads, max 100 MB file size\n\n## Pricing\n\nFreemium. A free plan is available with the limits above; paid tiers offer higher limits.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/apphost)\n"
+updated_at: "2026-12-07 16:53"

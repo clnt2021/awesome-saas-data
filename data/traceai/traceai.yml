@@ -1,0 +1,9 @@
+name: "traceAI"
+description: "Open-source OpenTelemetry-native tracing for LLM and agent apps with 50+ framework integrations."
+source_url: "https://github.com/future-agi/traceAI"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ntraceAI is an open-source OpenTelemetry-native tracing solution for LLM and agent applications with 50+ framework integrations.\n\n## Features\n\n- Open-source OpenTelemetry-native tracing\n- For LLM and agent applications\n- 50+ framework integrations\n\n## Pricing\n\nOpen source. Repository: https://github.com/future-agi/traceAI\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/traceai)\n"
+updated_at: "2026-12-07 16:53"

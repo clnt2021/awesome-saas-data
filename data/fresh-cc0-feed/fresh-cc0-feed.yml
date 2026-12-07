@@ -1,0 +1,11 @@
+name: "Fresh CC0 Feed"
+description: "Pay-per-call feed of works freshly dedicated to the public domain (CC0/Unlicense), aggregated from GitHub + Zenodo into one schema with reproducible provenance (verbatim LICENSE SHA-256). For AI agents needing modern, rights-clean assets/code/datasets."
+source_url: "https://cc0-feed-api.bodhinindustries.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/cc0-feed-api.bodhinindustries.workers.dev.ico"
+markdown: "## Overview\n\nFresh CC0 Feed is a pay-per-call feed of works freshly dedicated to the public domain (CC0/Unlicense), aggregated from GitHub and Zenodo into a single schema with reproducible provenance.\n\n## Features\n\n- Feed of CC0/Unlicense dedicated works\n- Aggregated from GitHub and Zenodo\n- Reproducible provenance with verbatim LICENSE SHA-256\n- Rights-clean assets, code, and datasets for AI agents\n- Disclosure-ready proof\n\n## Pricing\n\n$0.02 USDC per call on Base mainnet, no API key required.\n\n## Integrations\n\n- x402 payment protocol on Base (eip155:8453)\n- Sample endpoint available\n- llms.txt documentation available\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/fresh-cc0-feed)\n"
+updated_at: "2026-12-07 16:53"

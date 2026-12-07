@@ -1,0 +1,11 @@
+name: "Relvato"
+description: "Relvato provides continuous website monitoring - rechecks all your site vitals (performance, critical user journeys, visual design, security, SEO, legal compliance, accessibility etc) after every code update. Free for one site, no card needed. MCP also available. It is a freemium, cloud-hosted website monitoring service."
+source_url: "https://relvato.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/relvato.com.ico"
+markdown: "## Overview\n\nRelvato provides continuous website monitoring after every code update.\n\n## Features\n\n- Performance, critical user journeys, visual design monitoring\n- Security, SEO, legal compliance, accessibility checks\n- Free for one site\n- No card needed\n- MCP available\n\n## Pricing\n\nFreemium. Free for one site.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/relvato)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/relvato)\n"
+updated_at: "2026-12-07 16:53"

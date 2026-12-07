@@ -1,0 +1,11 @@
+name: "Rukovoditel"
+description: "A configurable project management web-based application. Allows teams to create custom databases, forms, and workflows for tracking projects and tasks. Licensed under GPL-2.0."
+source_url: "https://rukovoditel.net/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/rukovoditel.net.ico"
+markdown: "## Overview\n\nRukovoditel is a configurable project management web-based application that allows teams to create custom databases, forms, and workflows.\n\n## Features\n\n- Custom databases and forms\n- Configurable workflows\n- Project tracking\n- Task management\n- Multi-user support\n\n## License\n\nGPL-2.0\n\n## Deployment\n\nSelf-hosted, PHP\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/rukovoditel)\n"
+updated_at: "2026-12-07 16:53"

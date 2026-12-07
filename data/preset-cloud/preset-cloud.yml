@@ -1,0 +1,10 @@
+name: "Preset Cloud"
+description: "A hosted Apache Superset service. Forever free for teams of up to 5 users, featuring unlimited dashboards and charts, a no-code chart builder, and a collaborative SQL editor."
+source_url: "https://preset.io/"
+category: "AI Testing Tools"
+tags:
+  - "analytics"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/preset.io.ico"
+markdown: "## Overview\n\nPreset Cloud is a hosted Apache Superset service.\n\n## Features\n\n- Hosted Apache Superset\n- Unlimited dashboards and charts\n- No-code chart builder\n- Collaborative SQL editor\n- Free for teams of up to 5 users\n\n## Pricing\n\nForever free for teams of up to 5 users.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/preset-cloud)\n"
+updated_at: "2026-12-07 16:53"

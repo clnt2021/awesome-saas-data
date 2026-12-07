@@ -1,0 +1,10 @@
+name: "ShellHub"
+description: "Modern SSH server for remotely accessing Linux devices via command line (using any SSH client) or web-based user interface. Open-source alternative to sshd, written with Docker support, released under the Apache-2.0 license."
+source_url: "https://www.shellhub.io/"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.shellhub.io.ico"
+markdown: "## Overview\n\nShellHub is a modern SSH server for remotely accessing Linux devices via command line using any SSH client, or through a web-based user interface. It serves as an alternative to traditional sshd.\n\n## Features\n\n- Modern SSH server\n- Command-line access via any SSH client\n- Web-based user interface\n- Alternative to sshd\n- Docker support\n\n## Pricing\n\nFree and open-source under the Apache-2.0 license.\n\n## Deployment\n\nSelf-hosted via Docker.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/shellhub)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,13 @@
+name: "tx402.ai"
+description: "An agent-native LLM inference gateway with 20+ EU-hosted models including DeepSeek, Qwen, Llama, GLM, and Mixtral, accessible via x402 USDC micropayments on Base. It offers an OpenAI-compatible API with SSE streaming, GDPR compliance, and zero data retention. No API keys are required; wallet is auth. The project is open source on GitHub."
+source_url: "https://tx402.ai"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "ai-powered"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/tx402.ai.ico"
+markdown: "## Overview\n\ntx402.ai is an agent-native LLM inference gateway that provides access to 20+ EU-hosted models via x402 USDC micropayments on Base.\n\n## Pricing\n\n- x402 USDC micropayments on Base (pricing varies by model)\n\n## Features\n\n- 20+ EU-hosted models (DeepSeek, Qwen, Llama, GLM, Mixtral)\n- OpenAI-compatible API\n- SSE streaming\n- GDPR-compliant\n- Zero data retention\n- No API keys; wallet is auth\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n\n## License\n\nOpen source. Repository available on GitHub.\n\n## Repository\n\nhttps://github.com/Tensorix-ai/agent-gateway\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/tx402-ai)\n"
+updated_at: "2026-12-07 16:53"

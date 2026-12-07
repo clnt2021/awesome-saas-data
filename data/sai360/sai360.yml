@@ -1,0 +1,11 @@
+name: "SAI360"
+description: "SAI360 is a GRC software platform that helps organizations balance ethics, risk, and compliance through an integrated solution managing all types of risks while supporting a risk-aware compliance program. It offers comprehensive risk management with customizable modules, a user-friendly interface, and cloud-based deployment. The platform is commercial (paid) and targets enterprise customers."
+source_url: "https://www.sai360.com/"
+category: "AI Governance"
+tags:
+  - "enterprise"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sai360.com.ico"
+markdown: "## Overview\n\nSAI360 is a governance, risk, and compliance (GRC) software platform designed to help organizations manage ethics, risk, and compliance in an integrated solution.\n\n## Features\n\n- Comprehensive Risk Management\n- Customizable Modules\n- User-Friendly Interface\n- Cloud-Based Solution\n\n## Pricing\n\nPaid (enterprise pricing, contact vendor for details)\n\n## Deployment\n\nCloud-based\n\n## Integrations\n\nThird-party integrations available\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/sai360)\n"
+updated_at: "2026-12-07 16:53"

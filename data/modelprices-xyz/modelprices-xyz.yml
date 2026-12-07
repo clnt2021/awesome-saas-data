@@ -1,0 +1,11 @@
+name: "modelprices.xyz"
+description: "Normalized LLM market data service providing per-token prices, context windows, capability limits, and a price-change feed for 2,000+ AI models across 70+ providers. Data is cross-checked and refreshed hourly. Single-model lookups $0.002, cheapest-model queries $0.005, full tables $0.01-0.02 — USDC on Base, no signup required."
+source_url: "https://modelprices.xyz"
+category: "Agentic Payments"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/modelprices.xyz.ico"
+markdown: "## Overview\n\nmodelprices.xyz provides normalized LLM market data across 2,000+ AI models from 70+ providers, with data cross-checked and refreshed hourly.\n\n## Features\n\n- Per-token prices\n- Context windows\n- Capability limits\n- Price-change feed\n- 2,000+ AI models across 70+ providers\n- Cross-checked data refreshed hourly\n- Single-model lookups: $0.002\n- Cheapest-model queries: $0.005\n- Full tables: $0.01-0.02\n- USDC on Base, no signup required\n\n## Integrations\n\n- OpenAPI spec available\n- llms.txt available\n- MCP available\n- GitHub repository: pennyforgehq/modelprices\n\n## Pricing\n\n- Single-model lookups: $0.002 USDC\n- Cheapest-model queries: $0.005 USDC\n- Full tables: $0.01-0.02 USDC\n- Settlement: USDC on Base\n- No signup required\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/modelpricesxyz)\n"
+updated_at: "2026-12-07 16:53"

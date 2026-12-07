@@ -1,0 +1,11 @@
+name: "FileShot.io"
+description: "Zero-knowledge encrypted file sharing service with AES-256-GCM browser-side encryption. Files are encrypted in-browser before upload. No account required for sender or recipient. Self-hostable under the MIT license. Free tier includes unlimited uploads with no file size restrictions."
+source_url: "https://fileshot.io"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/fileshot.io.ico"
+markdown: "## Overview\n\nFileShot.io is a zero-knowledge encrypted file sharing service that uses AES-256-GCM browser-side encryption to encrypt files in-browser before upload.\n\n## Features\n\n- Zero-knowledge encryption\n- AES-256-GCM browser-side encryption\n- No account required for sender or recipient\n- Self-hostable (MIT open-source)\n- Unlimited uploads with no file size restrictions\n\n## Pricing\n\nFree tier available with unlimited uploads and no file size restrictions.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/fileshotio)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Encompix ERP"
+description: "Encompix ERP is a proprietary ERP system for engineer-to-order manufacturers, offering estimating, project management, engineering change control, and shop floor control functionality. It is a paid commercial ERP for manufacturing."
+source_url: "https://encompix.com/"
+category: "ERP"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/encompix.com.ico"
+markdown: "## Overview\n\nEncompix ERP is a proprietary ERP system for engineer-to-order manufacturers.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/encompix-erp)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "roclab: ROC-Optimizing Binary Classifiers"
+description: "An R package for ROC-optimizing binary classifiers, providing tools to optimize classification thresholds based on receiver operating characteristic analysis."
+source_url: "https://cran.r-project.org/web/packages/roclab/index.html"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cran.r-project.org.ico"
+markdown: "## Overview\n\nroclab is an R package for ROC-optimizing binary classifiers.\n\n## Features\n\n- ROC optimization\n- Binary classification\n- Threshold optimization\n\n## Pricing\n\nFree and open-source via CRAN.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/roclab-r-roc-optimization)\n"
+updated_at: "2026-12-07 16:53"

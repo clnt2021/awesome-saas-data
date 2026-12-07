@@ -1,0 +1,9 @@
+name: "VPS Snaps"
+description: "VPS Snaps is an automated server backups and snapshots service across 8 cloud providers, storing backups in your own bucket or Google Drive. Free plan: 1 server, daily backups, no credit card. Pricing model: freemium with a free plan and paid tiers."
+source_url: "https://vpsnaps.com/"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/vpsnaps.com.ico"
+markdown: "## Overview\n\nVPS Snaps is an automated server backup and snapshots service spanning multiple cloud providers.\n\n## Features\n\n- Automated server backups and snapshots across 8 cloud providers\n- Stores backups in your own bucket or Google Drive\n- Free plan: 1 server, daily backups, no credit card required\n\n## Pricing\n\nFreemium: a free plan covering 1 server with daily backups (no credit card), with paid tiers for additional servers and features.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/vpsnaps-com)\n"
+updated_at: "2026-12-07 16:53"

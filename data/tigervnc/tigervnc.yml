@@ -1,0 +1,10 @@
+name: "TigerVNC"
+description: "TigerVNC is a high-performance VNC (Virtual Network Computing) implementation for remote desktop access. It is an open source project derived from TightVNC and TurboVNC code, optimized for performance across LAN and WAN connections. The software is cross-platform and supports Windows, Linux, and macOS."
+source_url: "https://tigervnc.org/"
+category: "RMM"
+tags:
+  - "open-source"
+  - "cross-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/tigervnc.org.ico"
+markdown: "## Overview\n\nTigerVNC is a high-performance, open source VNC implementation for remote desktop access and control across different platforms.\n\n## Features\n\n- High-performance remote desktop access\n- Cross-platform support (Windows, Linux, macOS)\n- Built-in encryption support\n- File transfer\n- Multiple simultaneous connections\n- Session persistence\n- IPv6 support\n\n## Pricing\n\nFree and open source software.\n\n## Repository\n\nhttps://github.com/TigerVNC/tigervnc\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/tigervnc)\n"
+updated_at: "2026-12-07 16:53"

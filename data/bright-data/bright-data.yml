@@ -1,0 +1,11 @@
+name: "Bright Data"
+description: "Bright Data offers web scraping, SERP APIs, and proxy networks for large-scale public web data collection. It serves enterprises needing reliable, scalable data pipelines. Paid enterprise service."
+source_url: "https://brightdata.com/"
+category: "AI Search APIs"
+tags:
+  - "api"
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/brightdata.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://brightdata.com/>\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/bright-data)\n"
+updated_at: "2026-12-07 16:53"

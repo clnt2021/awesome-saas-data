@@ -1,0 +1,12 @@
+name: "Vendure"
+description: "Vendure is an open-source headless e-commerce framework built with TypeScript and Node.js. It features a GraphQL API, plugin architecture, and is designed for developers creating custom commerce experiences. It is self-hosted under an open-source license."
+source_url: "https://www.vendure.io/"
+category: "E-commerce Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/www.vendure.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.vendure.io/>\n- Repository: <https://github.com/vendure-ecommerce/vendure>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome E-commerce Platforms](https://ecommerce-platforms.ever.works/item/vendure)\n"
+updated_at: "2026-12-07 16:53"

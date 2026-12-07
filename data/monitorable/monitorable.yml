@@ -1,0 +1,10 @@
+name: "Monitorable"
+description: "Monitorable provides server health monitoring for Linux (bare metal, VMs, LXC): host and Docker metrics, systemd services and SMART disk health, with alerting, OpenTelemetry Collector agent. Free for 3 servers, no card required. It is a freemium, cloud-hosted server monitoring service."
+source_url: "https://monitorable.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/monitorable.io.ico"
+markdown: "## Overview\n\nMonitorable provides server health monitoring for Linux.\n\n## Features\n\n- Host and Docker metrics\n- systemd services and SMART disk health\n- Alerting\n- OpenTelemetry Collector agent\n- Free for 3 servers, no card required\n\n## Pricing\n\nFreemium. Free for 3 servers.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/monitorable)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/monitorable)\n"
+updated_at: "2026-12-07 16:53"

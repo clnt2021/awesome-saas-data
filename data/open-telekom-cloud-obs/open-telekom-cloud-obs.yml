@@ -1,0 +1,11 @@
+name: "Open Telekom Cloud OBS"
+description: "Open Telekom Cloud OBS offers S3-compatible object storage with regional endpoints under otc.t-systems.com."
+source_url: "https://open-telekom-cloud.com"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/open-telekom-cloud.com.ico"
+markdown: "## Overview\n\nOpen Telekom Cloud OBS provides S3-compatible object storage accessible through regional endpoints.\n\n## Endpoint Format\n\nobs.<region>.otc.t-systems.com\n\n## Addressing Style\n\nVirtual-hosted (bucket in subdomain).\n\n## Pricing Model\n\nPaid service.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/open-telekom-cloud-obs)\n"
+updated_at: "2026-12-07 16:53"

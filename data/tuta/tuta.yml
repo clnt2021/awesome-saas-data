@@ -1,0 +1,11 @@
+name: "Tuta"
+description: "Tuta is a free secure email account service provider with built-in end-to-end encryption, no ads, and no tracking. It offers 1GB of storage and one calendar free. Tuta is partially open source and can be self-hosted."
+source_url: "https://tuta.com/"
+category: "Transactional Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/tuta.com.ico"
+markdown: "## Overview\n\nTuta provides secure, encrypted email accounts.\n\n## Key Features\n\n- End-to-end encryption\n- No ads, no tracking\n- Free: 1GB storage, one calendar\n- Partially open source\n- Can be self-hosted\n\n## Pricing\n\nFree tier (1GB storage). Paid plans for more storage and features.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/tuta)\n"
+updated_at: "2026-12-07 16:53"

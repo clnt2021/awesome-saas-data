@@ -1,0 +1,10 @@
+name: "ai-evaluation"
+description: "Open-source LLM evaluation framework with 50+ metrics, LLM-as-Judge, and guardrail scanners (jailbreak, PII, injection)."
+source_url: "https://github.com/future-agi/ai-evaluation"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nai-evaluation is an open-source LLM evaluation framework.\n\n## Features\n\n- 50+ metrics\n- LLM-as-Judge\n- Guardrail scanners: jailbreak, PII, injection\n- Open-source\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nOpen-source\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ai-evaluation)\n"
+updated_at: "2026-12-07 16:53"

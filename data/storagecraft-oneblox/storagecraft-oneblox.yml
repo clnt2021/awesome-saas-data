@@ -1,0 +1,11 @@
+name: "StorageCraft OneBlox"
+description: "OneBlox is a software-defined storage solution that simplifies data management with features like global deduplication, inline compression, automated tiering, and disaster recovery. It provides RESTful API access and audit logging for secure data management."
+source_url: "https://www.storagecraft.com/products/oneblox"
+category: "Object Storage"
+tags:
+  - "self-hosted"
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.storagecraft.com.ico"
+markdown: "## Overview\n\nOneBlox is an innovative software solution that simplifies data management and storage, streamlining operations for businesses with a user-friendly interface and robust feature set.\n\n## Key Features\n\n- Protocol Support\n- Data Tiering\n- Disaster Recovery\n- Automated Management\n- Global Deduplication\n- RESTful API\n- Audit Logging\n- Inline Compression\n\n## Deployment\n\nOneBlox is deployed on-premises.\n\n## Pricing\n\nPricing information is not publicly listed; contact StorageCraft for details.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/storagecraft-oneblox)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Lessonly"
+description: "Lessonly is learning and training management software for capturing and sharing team knowledge, improving skills with feedback, and driving productivity. It is tailored for startups, SMBs, mid-market, and enterprises. Pricing starts with a free plan and paid tiers from $200/month billed annually."
+source_url: "https://www.lessonly.com/"
+category: "LMS"
+tags:
+  - "paid"
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.lessonly.com.ico"
+markdown: "## Overview\n\nLessonly is learning and training management software designed for capturing and sharing team knowledge, improving skills with feedback, and driving greater productivity. It serves startups, SMBs, mid-market, and enterprises.\n\n## Features\n\n- Single Sign On (SSO)\n- Learning Paths\n- Surveys & Feedback\n- Knowledge Base\n- Reporting And Analytics\n- Role Based Permissions\n- SCORM Compliance\n- API Access\n\n## Pricing\n\n- Free: $0/month (billed annually)\n- Basic: $200/month (billed annually)\n- Plus: $500/month (billed annually)\n- Growth: $1,000/month (billed annually)\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/lessonly)\n"
+updated_at: "2026-12-07 16:53"

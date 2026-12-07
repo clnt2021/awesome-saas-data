@@ -1,0 +1,11 @@
+name: "Supportworks"
+description: "Supportworks is a proprietary IT service management solution developed by Hornbill Systems. Launched in 1994, it is implemented in Visual C++ and PHP with Microsoft SQL Server, MySQL, Oracle, and Sybase back ends."
+source_url: "https://www.hornbill.com/supportworks/"
+category: "ITSM"
+tags:
+  - "proprietary"
+  - "enterprise"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hornbill.com.ico"
+markdown: "## Overview\n\nSupportworks is a proprietary IT service management solution developed by Hornbill Systems. It was launched in 1994.\n\n## Technical Details\n\n- Implementation language: Visual C++ and PHP\n- Back end: Microsoft SQL Server, MySQL, Oracle, Sybase\n- License: Proprietary\n\n## Deployment\n\nAvailable as an enterprise ITSM suite.\n\n## Listed in\n\n- [Awesome ITSM](https://itsm.ever.works/item/supportworks)\n"
+updated_at: "2026-12-07 16:53"

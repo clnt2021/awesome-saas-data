@@ -1,0 +1,11 @@
+name: "CardZero"
+description: "Payment wallet for AI agents on Base L2. Each agent gets an ERC-4337 smart contract wallet with owner-controlled spending rules including per-transaction limits, daily caps, whitelist, and freeze. Supports x402 buyer payments via POST /v1/x402/pay."
+source_url: "https://cardzero.ai"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/cardzero.ai.ico"
+markdown: "## Overview\n\nCardZero is a payment wallet built for AI agents on Base L2. Each agent receives an ERC-4337 smart contract wallet with owner-controlled spending rules, including per-transaction limits, daily caps, whitelist controls, and freeze functionality. x402 buyer support is available via POST /v1/x402/pay.\n\n## Features\n\n- ERC-4337 smart contract wallet per agent\n- Owner-controlled spending rules\n- Per-transaction limits\n- Daily spending caps\n- Whitelist controls\n- Freeze/unfreeze capability\n- x402 buyer support via POST /v1/x402/pay\n- Built on Base L2\n\n## Pricing\n\nPricing details available on the official website.\n\n## Deployment\n\nCloud-hosted wallet service.\n\n## Documentation\n\nhttps://cardzero.ai/docs/api\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/cardzero)\n"
+updated_at: "2026-12-07 16:53"

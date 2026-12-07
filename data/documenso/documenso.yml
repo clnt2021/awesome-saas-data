@@ -1,0 +1,10 @@
+name: "Documenso"
+description: "Digital document signing platform, an open-source alternative to DocuSign. Licensed under AGPL-3.0."
+source_url: "https://documenso.com/"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/documenso.com.ico"
+markdown: "## Overview\n\nDocumenso is a digital document signing platform and open-source alternative to DocuSign.\n\n## Features\n\n- Digital document signing\n- Open-source alternative to DocuSign\n\n## Deployment\n\nSelf-hosted via Docker\n\n## License\n\nAGPL-3.0\n\n## Repository\n\nhttps://github.com/documenso/community\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/documenso)\n- [Awesome E-Signature](https://e-signature.ever.works/item/documenso)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "shhgit"
+description: "shhgit is an open-source secrets detection tool that finds secrets and passwords in GitHub, GitLab, and Bitbucket repositories. It scans commit history and file contents to detect hardcoded credentials before they are exposed. Licensed under MIT."
+source_url: "https://github.com/eth0izzle/shhgit"
+category: "Secrets Management"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Repository: <https://github.com/eth0izzle/shhgit>\n\nLicense: MIT.\n\n## Features\n\n- Secrets detection for GitHub, GitLab, and Bitbucket repositories\n- Scans commit history and file contents\n- Detects hardcoded credentials\n\n## Deployment\n\nSelf-hosted / CLI.\n\n## Listed in\n\n- [Awesome Secrets Management](https://secrets-management.ever.works/item/shhgit)\n"
+updated_at: "2026-12-07 16:53"

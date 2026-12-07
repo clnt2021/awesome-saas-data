@@ -1,0 +1,10 @@
+name: "ROIC.ai"
+description: "Financial Data API: income statements, balance sheets and cash flows, and earnings call transcripts (with audio and slides) for 68k+ companies. Free tier: 5 requests/minute, 2 years of history, no credit card."
+source_url: "https://roic.ai/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/roic.ai.ico"
+markdown: "## Overview\n\nROIC.ai is a Financial Data API for income statements, balance sheets, cash flows, and earnings call transcripts.\n\n## Features\n\n- Income statements, balance sheets, cash flows\n- Earnings call transcripts (with audio and slides)\n- 68k+ companies\n- Free tier: 5 requests/minute, 2 years of history\n- No credit card\n\n## Pricing\n\nFree tier: 5 requests/minute, 2 years of history, no credit card.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/roicai)\n"
+updated_at: "2026-12-07 16:53"

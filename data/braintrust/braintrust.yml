@@ -1,0 +1,10 @@
+name: "Braintrust"
+description: "Evaluation and monitoring platform with logging, scoring, and experiment comparison."
+source_url: "https://www.braintrust.dev/"
+category: "AI Governance"
+tags:
+  - "commercial"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.braintrust.dev.ico"
+markdown: "## Overview\n\nBraintrust is an evaluation and monitoring platform for AI applications that provides logging, scoring, and experiment comparison.\n\n## Features\n\n- Evaluation and monitoring platform\n- Logging\n- Scoring\n- Experiment comparison\n\n## Pricing\n\nCommercial. Website: https://www.braintrust.dev/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/braintrust)\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/braintrust)\n"
+updated_at: "2026-12-07 16:53"

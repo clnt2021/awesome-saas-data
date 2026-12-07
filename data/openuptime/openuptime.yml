@@ -1,0 +1,11 @@
+name: "OpenUptime"
+description: "OpenUptime is hosted uptime monitoring and status pages. Free tier includes 3 active monitors with 5-minute check intervals, 26,000 checks and 100 emails per month, and 30 days of check history. It is a freemium, cloud-hosted uptime monitoring service."
+source_url: "https://openuptime.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/openuptime.com.ico"
+markdown: "## Overview\n\nOpenUptime is hosted uptime monitoring and status pages.\n\n## Features\n\n- Free tier: 3 active monitors, 5-minute check intervals\n- 26,000 checks and 100 emails per month\n- 30 days of check history\n\n## Pricing\n\nFreemium. Free tier includes 3 monitors with 5-minute intervals.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/openuptime)\n"
+updated_at: "2026-12-07 16:53"

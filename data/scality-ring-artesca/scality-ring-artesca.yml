@@ -1,0 +1,11 @@
+name: "Scality RING / ARTESCA"
+description: "Scality RING and ARTESCA are on-premises enterprise object storage platforms with S3-compatible API support."
+source_url: "https://scality.com"
+category: "Object Storage"
+tags:
+  - "self-hosted"
+  - "enterprise"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/scality.com.ico"
+markdown: "## Overview\n\nScality RING and ARTESCA provide on-premises enterprise object storage with S3-compatible API support.\n\n## Deployment\n\nOn-premises.\n\n## Pricing Model\n\nEnterprise, paid.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/scality-ring)\n"
+updated_at: "2026-12-07 16:53"

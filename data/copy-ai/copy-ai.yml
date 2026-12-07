@@ -1,0 +1,12 @@
+name: "Copy.ai"
+description: "Copy.ai generates marketing copy, social media posts, and email content using AI. It includes workflow automation and multilingual support. A free plan with limited credits is offered, alongside paid subscriptions."
+source_url: "https://www.copy.ai/"
+category: "AI Writing Tools"
+tags:
+  - "ai-powered"
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.copy.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.copy.ai/>\n\n## Listed in\n\n- [Awesome AI Writing Tools](https://ai-writing-tools.ever.works/item/copy-ai)\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/copy-ai)\n"
+updated_at: "2026-12-07 16:53"

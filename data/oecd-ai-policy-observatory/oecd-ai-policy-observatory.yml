@@ -1,0 +1,8 @@
+name: "OECD.AI Policy Observatory"
+description: "Interactive platform from the OECD with 900+ national AI policies and tools for building trustworthy AI. Provides a global database of AI policy initiatives, principles, and governance frameworks."
+source_url: "https://oecd.ai/en/"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/oecd.ai.ico"
+markdown: "## Overview\n\nOECD.AI Policy Observatory is an interactive platform from the Organisation for Economic Co-operation and Development (OECD). It hosts a database of over 900 national AI policies and provides tools and resources for building trustworthy AI systems based on the OECD AI Principles.\n\n## Features\n\n- Database of 900+ national AI policies and initiatives\n- OECD AI Principles tracking and adherence\n- Country-level AI policy comparisons\n- AI policy tools and guidance resources\n- Live data on global AI governance developments\n\n## Pricing\n\nFree access to all platform resources\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/oecdai-policy-observatory)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Mailmodo"
+description: "Email marketing platform specializing in interactive AMP emails. Enables creation of interactive transactional emails with embedded widgets like spin-the-wheel, NPS forms, and product recommendations. Pricing is based on contacts and emails; offers a 21-day free trial and discounted plans for NGOs."
+source_url: "https://mailmodo.com/"
+category: "Transactional Email"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/mailmodo.com.ico"
+markdown: "## Overview\n\nMailmodo is an email marketing platform that enables creating and sending interactive AMP emails. It is designed for transactional emails that include interactive elements within the email content itself.\n\n## Features\n\n- Interactive AMP email editor with drag-and-drop interface\n- Over 300 interactive email templates\n- Various widgets for gamification, forms, and product recommendations\n- Automatically fetches brand logo, fonts, and colors into emails\n- Domain reputation score monitoring\n- Deliverability infrastructure for transactional sending\n- Zapier integrations for automation\n\n## Pricing\n\nFree trial for 21 days. Paid plans begin at $49/month for 2,500 contacts and 20,000 emails. Pricing is tied to the number of contacts. Mailmodo offers discounted plans for NGOs.\n\n## Limitations\n\n- No free plan available\n- Interactive emails require email clients that support AMP\n- Requires strong email reputation and domain reputation monitoring\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/mailmodo)\n"
+updated_at: "2026-12-07 16:53"

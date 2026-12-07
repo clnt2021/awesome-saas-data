@@ -1,0 +1,9 @@
+name: "Flagship"
+description: "Feature management and feature experimentation platform. Enables teams to manage feature flags and run experiments across web, mobile, and server-side applications."
+source_url: "https://flagship.io"
+category: "Feature Flags"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/flagship.io.ico"
+markdown: "## Overview\n\nFlagship is a feature management and feature experimentation platform that enables teams to manage feature flags and run experiments across web, mobile, and server-side applications.\n\n## Features\n\n- Feature flag management\n- Feature experimentation\n- A/B testing\n- Multi-platform SDKs\n- Real-time flag updates\n- Managed cloud platform\n\n## Pricing\n\nPaid platform with custom pricing plans.\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/flagship)\n"
+updated_at: "2026-12-07 16:53"

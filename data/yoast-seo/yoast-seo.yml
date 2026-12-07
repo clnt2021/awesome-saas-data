@@ -1,0 +1,11 @@
+name: "Yoast SEO"
+description: "WordPress plugin with AI-enhanced suggestions for on-page SEO optimization and content analysis."
+source_url: "https://yoast.com/"
+category: "GEO Tools"
+tags:
+  - "paid"
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/yoast.com.ico"
+markdown: "## Overview\n\nYoast SEO is a popular WordPress plugin that provides AI-enhanced suggestions for on-page SEO optimization, content readability, and technical SEO.\n\n## Features\n\n- On-page SEO analysis and suggestions\n- AI-enhanced content recommendations\n- Readability analysis\n- XML sitemap generation\n- Schema markup support\n- Technical SEO auditing\n\n## Pricing\n\nFreemium model with free and premium versions. Visit the official website for pricing details.\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/yoast-seo)\n"
+updated_at: "2026-12-07 16:53"

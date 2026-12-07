@@ -1,0 +1,11 @@
+name: "Tryton"
+description: "Tryton is an open-source enterprise resource planning (ERP) platform with CRM functionality, first released in 2008. It is released under GPLv3 license, implemented in Python and JavaScript, and supports PostgreSQL, MySQL, and SQLite databases."
+source_url: "https://www.tryton.org"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tryton.org.ico"
+markdown: "## Overview\n\nTryton is an open-source enterprise resource planning (ERP) platform with customer relationship management functionality, first released in 2008. It provides a modular, high-level platform for business applications.\n\n## Features\n\n- Customer relationship management\n- Accounting and financial management\n- Inventory and stock management\n- Sales and purchase management\n- Project management\n- Multi-language support (bg, ca, cs, de, en, es-ar, es-co, es-es, fr, nl, ru, sl)\n- Web-based interface\n- Cross-platform deployment\n- Global search\n- LDAP support\n- Time tracking\n- Email attachment to business objects\n\n## Pricing\n\nFree and open-source under the GPLv3 license.\n\n## Deployment\n\nSelf-hosted; cross-platform deployment.\n\n## Integrations\n\n- PostgreSQL, MySQL, SQLite databases\n- Email systems\n- LDAP directory services\n\n## Repository\n\nSource code available at https://hg.savannah.nongnu.org/hgweb/tryton under GPLv3 license.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/tryton)\n"
+updated_at: "2026-12-07 16:53"

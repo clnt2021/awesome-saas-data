@@ -1,0 +1,9 @@
+name: "Loki"
+description: "Visual regression testing for Storybook."
+source_url: "https://github.com/oblador/loki"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Loki\n\n## Overview\n\nLoki is a visual regression testing tool for Storybook.\n\n## Features\n\n- Visual regression testing\n- Storybook integration\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/loki)\n"
+updated_at: "2026-12-07 16:53"

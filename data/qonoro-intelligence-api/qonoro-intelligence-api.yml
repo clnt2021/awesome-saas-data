@@ -1,0 +1,12 @@
+name: "Qonoro Intelligence API"
+description: "x402-native intelligence APIs for AI agents and business workflows on Base mainnet. Endpoints include /v1/company/research for company intelligence, /v1/competitors/analyze for business competitor analysis, and /v1/sales-signals/find for sales signal detection. Structured JSON outputs include source-backed evidence and confidence scores. Pricing by endpoint via /v1/pricing/{agent_id}; additional services documented in the API docs."
+source_url: "https://api.qonoro.ai/docs"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/api.qonoro.ai.ico"
+markdown: "## Overview\n\nQonoro Intelligence API provides x402-native intelligence APIs for AI agents and business workflows on Base mainnet.\n\n## Features\n\n- /v1/company/research: company intelligence\n- /v1/competitors/analyze: business competitor analysis\n- /v1/sales-signals/find: sales signal detection\n- Structured JSON outputs with source-backed evidence and confidence scores\n- Pricing by endpoint via /v1/pricing/{agent_id}\n- x402-native on Base mainnet\n\n## Pricing\n\n- Pricing by endpoint via /v1/pricing/{agent_id}\n\n## Deployment\n\nCloud-hosted on Base mainnet via x402 payment rail.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/qonoro-intelligence-api)\n"
+updated_at: "2026-12-07 16:53"

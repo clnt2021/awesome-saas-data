@@ -1,0 +1,11 @@
+name: "Entrata"
+description: "Operating system for multifamily property management. It includes leasing, marketing, and resident management tools. It targets enterprise clients with AI-powered features."
+source_url: "https://www.entrata.com/"
+category: "Property Management"
+tags:
+  - "paid"
+  - "enterprise"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.entrata.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.entrata.com/>\n\n## Listed in\n\n- [Awesome Property Management](https://property-management.ever.works/item/entrata)\n"
+updated_at: "2026-12-07 16:53"

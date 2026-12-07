@@ -1,0 +1,12 @@
+name: "Paymo"
+description: "Paymo is a project management platform designed for managing projects, invoices, and billing across multiple clients. It centralizes client management with built-in time tracking, billable rates, flat-fee options, and automatic invoice generation based on tracked time. The free plan includes unlimited invoices and tasks for 1 user, 2 projects, and 1 client; paid plans start at $5.90/user/month."
+source_url: "https://paymoapp.com/"
+category: "Project Management"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/paymoapp.com.ico"
+markdown: "## Overview\n\nPaymo is a project management platform built for teams that manage client work, combining project tracking, time tracking, invoicing, and billing in one tool.\n\n## Features\n\n- Project setup per client with billable (hourly rate or flat fee) or non-billable options\n- Built-in timer to track time spent on each task and project\n- Automatic invoice generation based on tracked time\n- Five view options: list, table, Kanban board, Gantt chart, and calendar\n- Filter tasks across all clients and projects by status, due dates, and priorities\n- Timesheets, team communication, and file storage per project\n- Customizable user roles\n- Native integrations (limited set) plus Zapier connectivity for thousands of other tools\n\n## Pricing\n\n- **Free plan**: Unlimited invoices and tasks, 1 user, 2 projects, 1 client\n- **Solo plan**: From $5.90/user/month, includes 5 projects and 3 clients plus additional view options\n\n## Deployment\n\nCloud-based SaaS (Web, macOS, Windows, Linux, iOS, Android)\n\n## Integrations\n\nNative integrations available; Zapier integration connects with thousands of other apps including accounting and calendar tools.\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/paymo)\n"
+updated_at: "2026-12-07 16:53"

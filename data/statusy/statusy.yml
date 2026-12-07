@@ -1,0 +1,10 @@
+name: "Statusy"
+description: "Open source Statuspage aggregator."
+source_url: "https://www.statusy.dev/"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/www.statusy.dev.ico"
+markdown: "## Overview\n\nStatusy is an open source Statuspage aggregator.\n\n## Pricing\n\nFree and open-source.\n\n## Website\n\nhttps://www.statusy.dev/\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/statusy-open-source)\n"
+updated_at: "2026-12-07 16:53"

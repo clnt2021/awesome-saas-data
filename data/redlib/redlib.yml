@@ -1,0 +1,10 @@
+name: "Redlib"
+description: "Private alternative front-end to Reddit, with its origins in Libreddit. It is an open-source, self-hosted platform written in Rust, licensed under AGPL-3.0."
+source_url: "https://redlib.kavin.rocks"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/redlib.kavin.rocks.ico"
+markdown: "## Overview\n\nRedlib is a private alternative front-end to Reddit, with its origins in Libreddit.\n\n## Features\n\n- Private Reddit front-end\n- Reddit alternative\n- Self-hosted deployment\n- Rust-based backend\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted from source.\n\n## Repository\n\nhttps://github.com/libreddit/redlib\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/redlib)\n"
+updated_at: "2026-12-07 16:53"

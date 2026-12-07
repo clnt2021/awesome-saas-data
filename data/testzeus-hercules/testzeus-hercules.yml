@@ -1,0 +1,10 @@
+name: "TestZeus Hercules"
+description: "World's first open-source testing agent for UI, API, security, accessibility, and visual validations, no code required."
+source_url: "https://github.com/test-zeus-ai/testzeus-hercules"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "no-code"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# TestZeus Hercules\n\n## Overview\n\nTestZeus Hercules is the world's first open-source testing agent for UI, API, security, accessibility, and visual validations, no code required.\n\n## Features\n\n- Open-source testing agent\n- UI, API, security, accessibility, and visual validations\n- No code required\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/testzeus-hercules)\n"
+updated_at: "2026-12-07 16:53"

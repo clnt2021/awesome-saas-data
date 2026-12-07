@@ -1,0 +1,10 @@
+name: "Kitemaker"
+description: "Collaborate through all phases of the product development process and keep track of work across Slack, Discord, Figma, and Github. Unlimited users, unlimited spaces. Free plan up to 250 work items."
+source_url: "https://kitemaker.co"
+category: "RMM"
+tags:
+  - "collaboration"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/kitemaker.co.ico"
+markdown: "## Overview\n\nKitemaker is a product development collaboration tool that integrates with Slack, Discord, Figma, and GitHub.\n\n## Features\n\n- Product development process collaboration\n- Work tracking across Slack, Discord, Figma, GitHub\n- Unlimited users, unlimited spaces\n- Free plan: up to 250 work items\n\n## Pricing\n\nFree plan available up to 250 work items. Paid plans for larger teams.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/kitemaker)\n"
+updated_at: "2026-12-07 16:53"

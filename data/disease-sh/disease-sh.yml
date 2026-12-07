@@ -1,0 +1,10 @@
+name: "Disease.sh"
+description: "A free API providing accurate data for building the Covid-19 related useful Apps."
+source_url: "https://disease.sh/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/disease.sh.ico"
+markdown: "## Overview\n\nDisease.sh is a free API providing data for COVID-19 related applications.\n\n## Features\n\n- Free API\n- Accurate data for COVID-19 related apps\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/diseasesh)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Eva MCP"
+description: "Autonomous research desk for crypto, DeFi and global markets from the Everything.inc ecosystem. One paid ask call runs a multi-step AI agent that writes and runs code over live market data (prices, TVL, open interest, funding rates, liquidations, order-book depth, on-chain flows, news and sentiment) and returns a plain-text answer. $0.01 USDC per call on Arbitrum One or Base, x402 v1 and v2, no API keys."
+source_url: "https://api.ai.everything.inc/mcp"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/api.ai.everything.inc.ico"
+markdown: "## Overview\n\nEva MCP is an autonomous research desk for crypto, DeFi and global markets from the Everything.inc ecosystem.\n\n## Features\n\n- One paid `ask` call runs a multi-step AI agent\n- Writes and runs code over live market data\n- Data: prices, TVL, open interest, funding rates, liquidations, order-book depth, on-chain flows, news and sentiment\n- Returns a plain-text answer\n- $0.01 USDC per call on Arbitrum One or Base\n- x402 v1 and v2 support\n- No API keys\n\n## Pricing\n\n- $0.01 USDC per call on Arbitrum One or Base\n- No API keys required\n\n## Deployment\n\nCloud-hosted MCP server.\n\n## Links\n\n- OpenAPI: https://api.ai.everything.inc/openapi.json\n- MCP: https://api.ai.everything.inc/mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/eva-mcp)\n"
+updated_at: "2026-12-07 16:53"

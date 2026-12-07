@@ -1,0 +1,11 @@
+name: "Site24x7"
+description: "Site24x7 is a remote monitoring and management platform for IT infrastructure, offering uptime monitoring, page speed tracking, transaction monitoring, and real user monitoring. It serves freelancers, startups, SMBs, and enterprises with pricing starting from $6 per month and a free trial available."
+source_url: "https://www.site24x7.com"
+category: "RMM"
+tags:
+  - "saas"
+  - "monitoring"
+  - "uptime"
+icon_url: "https://icons.duckduckgo.com/ip3/www.site24x7.com.ico"
+markdown: "## Overview\n\nSite24x7 is a cloud-based remote monitoring and management solution designed for IT teams and managed service providers. It enables monitoring of websites, servers, applications, and network infrastructure from a unified console.\n\n## Key Features\n\n- Uptime Monitoring\n- Page Speed Monitoring\n- Transaction Monitoring\n- Real User Monitoring\n- Free trial available\n\n## Pricing\n\nStarts from $6 per month. A free trial is offered.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/site24x7)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/site24x7)\n"
+updated_at: "2026-12-07 16:53"

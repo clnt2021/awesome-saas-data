@@ -1,0 +1,11 @@
+name: "WORKetc"
+description: "WORKetc is a SaaS-based all-in-one business management platform by Daniel Barnett, first released in 2009. It is implemented in C# and .NET, uses Microsoft SQL Server database, and runs on Windows."
+source_url: "https://www.worketc.com"
+category: "CRM"
+tags:
+  - "saas"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.worketc.com.ico"
+markdown: "## Overview\n\nWORKetc is an all-in-one business management platform first released in 2009. It combines CRM, project management, billing, help desk, and time tracking functionality in a single system.\n\n## Features\n\n- Customer relationship management\n- Project management\n- Billing and invoicing\n- Help desk and support\n- Time tracking\n- Web-based interface\n- Multi-language support (de, en, es, fr, it, nl)\n- Office integration (Outlook Addon and Google Docs)\n- Email attachment to business objects\n- Global search\n- LDAP support\n\n## Pricing\n\nSaaS subscription model with tiered pricing based on features and users.\n\n## Deployment\n\nCloud-based (SaaS) deployment.\n\n## Integrations\n\n- Microsoft Outlook Addon\n- Google Docs\n- Email systems\n- LDAP directory services\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

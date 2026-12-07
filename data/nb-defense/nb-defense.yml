@@ -1,0 +1,10 @@
+name: "NB Defense"
+description: "A Python tool for Jupyter notebook security, providing security scanning and vulnerability detection for notebook-based AI and ML workflows."
+source_url: "https://nbdefense.ai"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/nbdefense.ai.ico"
+markdown: "## Overview\n\nNB Defense is a Python tool for Jupyter notebook security.\n\n## Features\n\n- Notebook security scanning\n- Vulnerability detection\n- Jupyter notebook protection\n- ML workflow security\n\n## Pricing\n\nPricing information not available.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/nb-defense)\n"
+updated_at: "2026-12-07 16:53"

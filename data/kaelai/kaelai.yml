@@ -1,0 +1,11 @@
+name: "KaelAi"
+description: "Wallet trust scoring API for the agentic economy. Scores wallets 0-100 across 10 chains with behavioural analysis. Built for x402 servers to vet incoming and outgoing payment wallets before serving or initiating requests."
+source_url: "https://kaelai.io"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/kaelai.io.ico"
+markdown: "## Overview\n\nKaelAi provides wallet trust scoring for the agentic economy.\n\n## Features\n\n- Wallet trust scores 0-100\n- Coverage across 10 chains\n- Behavioural analysis\n- Vetting for x402 incoming and outgoing payment wallets\n\n## Pricing\n\nPay-per-call API for x402 servers.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/kaelai)\n"
+updated_at: "2026-12-07 16:53"

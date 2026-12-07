@@ -1,0 +1,9 @@
+name: "Hitachi Content"
+description: "Hitachi Content is a robust data management solution that unifies diverse storage resources, ensuring seamless data access, protection, and compliance. It simplifies hybrid cloud operations, enhances data resilience, and supports sustainable practices for mid-size enterprises. Pricing model is not publicly listed; contact Hitachi Vantara for pricing."
+source_url: "https://www.hitachivantara.com/en-us/products/storage/hitachi-content.html"
+category: "Object Storage"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hitachivantara.com.ico"
+markdown: "## Overview\n\nHitachi Content is a robust data management solution that unifies diverse storage resources, ensuring seamless data access, protection, and compliance. It simplifies hybrid cloud operations, enhances data resilience, and supports sustainable practices for mid-size enterprises.\n\n## Target Segments\n\n- StartUps\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Key Features\n\n- Disaster Recovery\n- Content Sharing\n- Metadata Management\n- Replication\n- Access Control\n- Data Migration\n- Global Namespace\n- Data Tiering\n\n## Pricing\n\nStarting Price: Not publicly listed. Contact Hitachi Vantara for pricing details.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/hitachi-content)\n"
+updated_at: "2026-12-07 16:53"

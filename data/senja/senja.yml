@@ -1,0 +1,10 @@
+name: "Senja"
+description: "Testimonial collection tool for gathering text and video customer feedback and displaying it on websites. Offers customizable forms and embeddable widgets. Provides a free plan and paid subscriptions."
+source_url: "https://senja.io/"
+category: "Review Management"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/senja.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://senja.io/>\n\n## Listed in\n\n- [Awesome Review Management](https://review-management.ever.works/item/senja)\n"
+updated_at: "2026-12-07 16:53"

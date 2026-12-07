@@ -1,0 +1,11 @@
+name: "Stalwart"
+description: "Stalwart is an open-source mail server written in Rust that supports IMAP, JMAP, SMTP, and submission protocols. It is designed for high performance and low resource usage. Stalwart offers both community and enterprise editions with different feature sets."
+source_url: "https://stalwart.mail/"
+category: "Transactional Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/stalwart.mail.ico"
+markdown: "## Overview\n\nStalwart is an open-source mail server written in Rust that supports IMAP, JMAP, SMTP, and submission protocols.\n\n## License\n\nOpen-source software.\n\n## Features\n\n- IMAP protocol support\n- JMAP protocol support\n- SMTP protocol support\n- Submission service\n- High performance\n- Low resource usage\n- Automatic banning\n- Authentication support\n- Storage options\n\n## Editions\n\nCommunity edition and Enterprise edition available.\n\n## Repository\n\nSource code available on GitHub.\n\n## Pricing\n\nCommunity edition is free and open-source. Enterprise edition is a paid commercial product.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/stalwart)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Review Board"
+description: "An extensible and friendly code review tool for projects and companies of all sizes. Provides pre- and post-commit review capabilities with support for Git, Mercurial, Subversion, and Perforce. Licensed under MIT."
+source_url: "https://www.reviewboard.org/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.reviewboard.org.ico"
+markdown: "## Overview\n\nReview Board is an extensible and friendly code review tool for projects and companies of all sizes.\n\n## Features\n\n- Code review (pre-commit and post-commit)\n- Support for Git, Mercurial, Subversion, Perforce\n- Review requests\n- Commenting and discussion\n- Approval workflows\n- Integration with issue trackers\n\n## License\n\nMIT\n\n## Deployment\n\nSelf-hosted, Python, Docker\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/review-board)\n"
+updated_at: "2026-12-07 16:53"

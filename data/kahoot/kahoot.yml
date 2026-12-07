@@ -1,0 +1,10 @@
+name: "Kahoot!"
+description: "Kahoot! is a game-based learning platform and student response system used in schools, universities, and corporate training. It enables users to create and play interactive quizzes and learning games. It operates on a freemium model with cloud deployment."
+source_url: "https://kahoot.com/"
+category: "LMS"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/kahoot.com.ico"
+markdown: "## Overview\n\nKahoot! is a game-based learning platform used in educational institutions and corporate settings for creating and playing interactive quizzes, polls, and learning games.\n\n## Features\n\n- Quiz and game creation\n- Real-time student response system\n- Question banks and templates\n- Reports and analytics\n- Mobile app\n- Team mode\n- Kahoot! Academy creator community\n- Integration with Microsoft Teams, PowerPoint, and Google Slides\n- Cloud-hosted deployment\n\n## Pricing\n\nFreemium model. Free basic plan for teachers and individuals. Paid plans for schools, higher education, and businesses with advanced features.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/kahoot)\n"
+updated_at: "2026-12-07 16:53"

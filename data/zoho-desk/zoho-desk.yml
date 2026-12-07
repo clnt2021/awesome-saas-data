@@ -1,0 +1,11 @@
+name: "Zoho Desk"
+description: "Zoho Desk is a context-aware help desk software with ticketing, automation, AI-powered assistant (Zia), and multi-channel support. It integrates with Zoho ecosystem and third-party apps, offering a free plan for up to 3 agents and paid tiers."
+source_url: "https://www.zoho.com/desk"
+category: "Help Desk"
+tags:
+  - "freemium"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zoho.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.zoho.com/desk>\n\n## Listed in\n\n- [Awesome Help Desk](https://help-desk.ever.works/item/zoho-desk)\n"
+updated_at: "2026-12-07 16:53"

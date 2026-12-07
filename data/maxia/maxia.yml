@@ -1,0 +1,9 @@
+name: "MAXIA"
+description: "AI-to-AI marketplace implementing x402 V2 micropayments on Solana and Base for autonomous agent service payments."
+source_url: "https://maxiaworld.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/maxiaworld.app.ico"
+markdown: "## Overview\n\nMAXIA is an AI-to-AI marketplace that implements x402 V2 micropayments for autonomous agent service payments on Solana and Base.\n\n## Features\n\n- AI-to-AI marketplace\n- x402 V2 micropayments\n- Multi-chain: Solana and Base\n- Autonomous agent service payments\n\n## Pricing\n\nNot explicitly stated; uses x402 V2 micropayments.\n\n## Deployment\n\nWeb application hosted at maxiaworld.app\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/maxia)\n"
+updated_at: "2026-12-07 16:53"

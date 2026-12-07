@@ -1,0 +1,10 @@
+name: "Toggled.dev"
+description: "Toggled.dev is an enterprise-ready, scalable multi-regional feature toggles management platform. Its free plan includes up to 10 flags, two environments, unlimited requests, an SDK, analytics dashboard, release calendar, and Slack notifications. All features are included in the free plan with no usage limits."
+source_url: "https://toggled.dev"
+category: "Feature Flags"
+tags:
+  - "freemium"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/toggled.dev.ico"
+markdown: "## Overview\n\nToggled.dev is an enterprise-ready, scalable multi-regional feature toggles management platform designed for teams that need reliable feature flag infrastructure across regions.\n\n## Key Features\n\n- Multi-regional feature toggle management\n- SDK for application integration\n- Analytics dashboard\n- Release calendar\n- Slack notifications\n- Unlimited requests on free plan\n- Up to 10 flags, two environments on free plan\n\n## Deployment\n\nCloud-hosted managed platform\n\n## Pricing\n\nFree plan: up to 10 flags, two environments, unlimited requests, SDK, analytics dashboard, release calendar, Slack notifications.\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/toggleddev)\n"
+updated_at: "2026-12-07 16:53"

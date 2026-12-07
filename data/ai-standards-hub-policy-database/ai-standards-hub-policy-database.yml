@@ -1,0 +1,9 @@
+name: "AI Standards Hub Policy Database"
+description: "AI Standards Hub Policy Database is a searchable resource that tracks AI policies and strategies worldwide. It helps organizations navigate the AI regulatory landscape and standards ecosystem."
+source_url: "https://aistandardshub.org/policy-and-strategy-search/"
+category: "AI Governance"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/aistandardshub.org.ico"
+markdown: "## Overview\n\nAI Standards Hub Policy Database is listed under the Regulations section of the Awesome Responsible AI directory. It tracks AI policies and strategies globally.\n\n## Features\n\n- Searchable database of AI policies and strategies\n- Tracking AI regulatory developments worldwide\n\n## Pricing\n\nFree access as a public policy resource.\n\n## Deployment\n\nWeb-based resource, accessed via browser.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ai-standards-hub-policy-database)\n"
+updated_at: "2026-12-07 16:53"

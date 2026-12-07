@@ -1,0 +1,10 @@
+name: "Postmark"
+description: "Transactional email API and SMTP service for applications. Focuses on delivery speed and inbox placement for transactional messages. Offers message templates, analytics, and inbound parsing."
+source_url: "https://postmarkapp.com/"
+category: "Transactional Email"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/postmarkapp.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://postmarkapp.com/>\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/postmark)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Schema.org"
+description: "Structured data standards for marking up web content so it can be understood by search engines and AI models. Provides the vocabulary used for schema markup that helps AI search engines interpret page content."
+source_url: "https://schema.org"
+category: "GEO Tools"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/schema.org.ico"
+markdown: "## Overview\n\nSchema.org is a collaborative community standard for structured data markup on web pages, providing a shared vocabulary that helps search engines and AI models understand page content.\n\n## Features\n\n- Structured data standards and vocabulary\n- Schema markup definitions for web content\n- Community-driven standard adopted by major search engines\n- AI-readable content markup support\n\n## Pricing\n\nFree and open standard.\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/schema-org)\n"
+updated_at: "2026-12-07 16:53"

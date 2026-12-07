@@ -1,0 +1,10 @@
+name: "Hermes Agent"
+description: "Personal agent with memory, skills, tools, scheduled jobs, and messaging channels. License: MIT. Hosting: self-hosted; desktop application available."
+source_url: "https://github.com/NousResearch/hermes-agent"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHermes Agent is a personal AI agent with memory, skills, tools, scheduled jobs, and messaging channels for autonomous task execution.\n\n## Features\n\n- Agent memory and context retention\n- Skills system\n- Tool integration\n- Scheduled job execution\n- Messaging channels\n\n## Deployment\n\n- Self-hosted\n- Desktop application available\n\n## License\n\nMIT License\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/hermes-agent)\n"
+updated_at: "2026-12-07 16:53"

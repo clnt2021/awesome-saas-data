@@ -1,0 +1,10 @@
+name: "imodels"
+description: "A Python library for interpretable models, part of the Interpretable Models subsection in the Responsible AI tools directory."
+source_url: "https://github.com/csinva/imodels"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nimodels is a Python library for interpretable models. Part of the Interpretable Models subsection.\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/csinva/imodels\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/imodels)\n"
+updated_at: "2026-12-07 16:53"

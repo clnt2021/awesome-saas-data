@@ -1,0 +1,10 @@
+name: "Rendi"
+description: "FFmpeg API - A REST API for FFmpeg, run FFmpeg online without handling the infrastructure. Free tier with monthly processing quota and 4 vCPUs available."
+source_url: "https://rendi.co/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/rendi.co.ico"
+markdown: "## Overview\n\nRendi is a REST API for FFmpeg.\n\n## Features\n\n- Run FFmpeg online\n- No infrastructure handling\n- Free tier: monthly processing quota\n- 4 vCPUs available\n\n## Pricing\n\nFree tier with monthly processing quota and 4 vCPUs available.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/rendi)\n"
+updated_at: "2026-12-07 16:53"

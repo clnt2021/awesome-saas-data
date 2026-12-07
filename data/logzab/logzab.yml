@@ -1,0 +1,10 @@
+name: "Logzab"
+description: "Logzab is an audit trail management system. It offers free 1,000 user activity logs per month, 1-month retention, for up to 5 projects. It is a freemium, cloud-hosted audit trail service."
+source_url: "https://logzab.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/logzab.com.ico"
+markdown: "## Overview\n\nLogzab is an audit trail management system.\n\n## Features\n\n- User activity log management\n- Free: 1,000 user activity logs per month, 1-month retention, up to 5 projects\n\n## Pricing\n\nFreemium. Free tier includes 1,000 logs/month, 1-month retention, up to 5 projects.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/logzab)\n- [Awesome Log Management](https://log-management.ever.works/item/logzab)\n"
+updated_at: "2026-12-07 16:53"

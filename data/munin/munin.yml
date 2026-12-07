@@ -1,0 +1,9 @@
+name: "Munin"
+description: "Munin is an open-source networked resource monitoring tool written in Perl. It uses RRDtool for data storage, supports logical grouping, trending, trend prediction, plugins, and a web viewing frontend, and is released under the GNU GPL license."
+source_url: "https://munin-monitoring.org"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/munin-monitoring.org.ico"
+markdown: "## Overview\n\nMunin is an open-source monitoring and alerting tool that monitors servers and services and presents data through graphs. It uses a node-based architecture where agents run on monitored hosts.\n\n## Features\n\n- Logical grouping of hosts\n- Trending and trend prediction\n- Plugin-based architecture\n- Partial triggers and alerts\n- Web-based viewing frontend\n- Monitoring via nodes (distributed)\n- RRDtool data storage\n- IPv6 support\n\n## License\n\nReleased under the GNU General Public License (GPL).\n\n## Repository\n\nhttps://github.com/munin-monitoring/munin\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/munin)\n"
+updated_at: "2026-12-07 16:53"

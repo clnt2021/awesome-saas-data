@@ -1,0 +1,9 @@
+name: "Tracker"
+description: "Tracker is a proprietary groupware-based issue tracking system developed by Automation Centre. Launched in 2001, it requires IBM Lotus Notes and runs on IBM Lotus Domino."
+source_url: "https://www.automationcentre.com/"
+category: "ITSM"
+tags:
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.automationcentre.com.ico"
+markdown: "## Overview\n\nTracker is a proprietary groupware-based issue tracking system developed by Automation Centre. It was launched in 2001.\n\n## Technical Details\n\n- Implementation language: Groupware, requires Lotus Notes\n- Back end: IBM Lotus Domino\n- License: Proprietary\n\n## Deployment\n\nSelf-hosted on IBM Lotus Domino.\n\n## Listed in\n\n- [Awesome ITSM](https://itsm.ever.works/item/tracker)\n"
+updated_at: "2026-12-07 16:53"

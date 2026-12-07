@@ -1,0 +1,13 @@
+name: "Bubble"
+description: "No-code platform for building web applications and dynamic websites with visual logic and database management. Supports responsive design and plugins. Freemium with paid plans."
+source_url: "https://bubble.io/"
+category: "Website Builders"
+tags:
+  - "no-code"
+  - "database"
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/bubble.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://bubble.io/>\n\n## Listed in\n\n- [Awesome Website Builders](https://website-builders.ever.works/item/bubble)\n"
+updated_at: "2026-12-07 16:53"

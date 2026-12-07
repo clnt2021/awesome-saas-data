@@ -1,0 +1,11 @@
+name: "Agent Commerce Desk"
+description: "Base wallet readiness, agent-commerce receipt, crypto market snapshot, OHLCV, and GitHub repo intelligence APIs for AI agents. x402 v2 on Base mainnet with native USDC settlement; endpoints range from $0.01-$2.00 per call."
+source_url: "https://x402-wallet-readiness-service.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-wallet-readiness-service.vercel.app.ico"
+markdown: "## Overview\n\nAgent Commerce Desk provides Base wallet readiness, agent-commerce receipt, crypto market snapshot, OHLCV, and GitHub repo intelligence APIs for AI agents.\n\n## Features\n\n- Base wallet readiness\n- Agent-commerce receipt\n- Crypto market snapshot\n- OHLCV data\n- GitHub repo intelligence\n- x402 v2 on Base mainnet\n- Native USDC settlement\n\n## Pricing\n\nEndpoints range from $0.01-$2.00 per call.\n\n## Deployment\n\nCloud-hosted at x402-wallet-readiness-service.vercel.app\n\n## Links\n\n- [Discovery](https://x402-wallet-readiness-service.vercel.app/.well-known/x402)\n- [Agent Card](https://x402-wallet-readiness-service.vercel.app/.well-known/agent-card.json)\n- [Manifest](https://x402-wallet-readiness-service.vercel.app/manifest)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agent-commerce-desk)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Xentral"
+description: "Xentral is a proprietary cloud ERP system from Xentral for e-commerce and small businesses, offering inventory, order management, purchasing, and accounting functionality. It is a paid commercial ERP with e-commerce integrations."
+source_url: "https://xentral.com/"
+category: "ERP"
+tags:
+  - "paid"
+  - "cloud"
+  - "e-commerce"
+  - "smb"
+icon_url: "https://icons.duckduckgo.com/ip3/xentral.com.ico"
+markdown: "## Overview\n\nXentral is a proprietary cloud ERP system for e-commerce and small businesses.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/xentral)\n"
+updated_at: "2026-12-07 16:53"

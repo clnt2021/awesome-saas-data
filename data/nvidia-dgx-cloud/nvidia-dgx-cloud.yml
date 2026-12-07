@@ -1,0 +1,11 @@
+name: "NVIDIA DGX Cloud"
+description: "AI supercomputing-as-a-service with NVIDIA DGX systems, NIM/NeMo microservices, and access through NVIDIA Cloud Partners for enterprise AI training and inference."
+source_url: "https://www.nvidia.com/en-us/data-center/dgx-cloud/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nvidia.com.ico"
+markdown: "## Overview\n\nNVIDIA DGX Cloud is AI supercomputing-as-a-service providing access to NVIDIA DGX systems for large-scale AI training and inference.\n\n## Features\n\n- NVIDIA DGX systems with H100 and other GPUs\n- NVIDIA NIM and NeMo microservices\n- Access through NVIDIA Cloud Partners\n- Enterprise-grade AI supercomputing\n- Managed infrastructure for AI training\n\n## Pricing\n\nPaid. Enterprise pricing based on DGX system allocation and usage duration.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/nvidia-dgx-cloud)\n"
+updated_at: "2026-12-07 16:53"

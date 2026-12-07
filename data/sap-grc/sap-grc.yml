@@ -1,0 +1,10 @@
+name: "SAP GRC"
+description: "SAP GRC provides governance, risk, and compliance solutions that help companies minimize risk and stay in compliance with regulations. It offers comprehensive risk management, real-time monitoring, integrations, and scalability. The product is commercial (paid), enterprise-focused, and available as a cloud solution."
+source_url: "https://www.sap.com/products/risk-management.html"
+category: "AI Governance"
+tags:
+  - "enterprise"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sap.com.ico"
+markdown: "## Overview\n\nSAP GRC is a suite of governance, risk, and compliance solutions that helps organizations minimize risk and maintain regulatory compliance across business operations.\n\n## Features\n\n- Comprehensive Risk Management\n- Real-Time Monitoring\n- Integrations\n- Scalability\n\n## Pricing\n\nPaid (enterprise licensing, contact SAP for details)\n\n## Deployment\n\nCloud-based\n\n## Integrations\n\nSAP ecosystem and third-party integrations\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/sap-grc)\n"
+updated_at: "2026-12-07 16:53"

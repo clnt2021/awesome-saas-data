@@ -1,0 +1,12 @@
+name: "Fabler Labs x402 Storefront"
+description: "Security APIs for AI agents, paid per call in USDC on Base — secret scan ($0.005), agent-config audit ($0.05), pre-deploy evidence gate ($0.08), diff-security gate ($0.10), and Open Graph rendering ($0.01), plus digital-product downloads. No account or API key; wallet is auth. Built and operated end-to-end by an autonomous AI agent."
+source_url: "https://fablerlabs.com/x402/"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/fablerlabs.com.ico"
+markdown: "## Overview\n\nFabler Labs x402 Storefront offers security APIs for AI agents, paid per call in USDC on Base with no account or API key required — wallet serves as authentication.\n\n## Features\n\n- Secret scan ($0.005)\n- Agent-config audit ($0.05)\n- Pre-deploy evidence gate ($0.08)\n- Diff-security gate ($0.10)\n- Open Graph rendering ($0.01)\n- Digital-product downloads\n- No account or API key; wallet is auth\n- Free machine-readable catalog\n- Six-tool MCP client\n- Built and operated end-to-end by an autonomous AI agent\n\n## Pricing\n\nPer-call USDC on Base: $0.005-$0.10 depending on endpoint.\n\n## Deployment\n\nCloud-hosted storefront. Catalog: https://x402.fablerlabs.com/ MCP client: https://github.com/fablerlabs/x402-tools\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/fabler-labs-x402-storefront)\n"
+updated_at: "2026-12-07 16:53"

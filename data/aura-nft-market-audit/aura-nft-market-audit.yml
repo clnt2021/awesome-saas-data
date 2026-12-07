@@ -1,0 +1,9 @@
+name: "Aura NFT Market Audit"
+description: "Production x402 API on Base that validates exact-token OpenSea listing and offer structure using token-specific market evidence. Includes OpenAPI and agent instructions."
+source_url: "https://aura-revenue.helionixlabs.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/aura-revenue.helionixlabs.com.ico"
+markdown: "## Overview\n\nAura NFT Market Audit is a production x402 API on Base that validates exact-token OpenSea listing and offer structure.\n\n## Features\n\n- Validates exact-token OpenSea listing and offer structure\n- Uses token-specific market evidence\n- Production x402 API on Base\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/aura-nft-market-audit)\n"
+updated_at: "2026-12-07 16:53"

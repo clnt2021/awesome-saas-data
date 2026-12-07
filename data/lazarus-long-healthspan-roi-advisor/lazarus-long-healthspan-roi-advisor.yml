@@ -1,0 +1,9 @@
+name: "Lazarus Long Healthspan ROI Advisor"
+description: "Evidence-based longevity interventions ranked by ROI for older adults. POST a user profile (age cohort, health concerns, time, budget) and receive the top 5 interventions with evidence grades, expected benefits, and effort levels. $0.05 USDC per call on Base mainnet via Coinbase CDP facilitator."
+source_url: "https://roi-advisor-pi.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/roi-advisor-pi.vercel.app.ico"
+markdown: "## Overview\n\nLazarus Long Healthspan ROI Advisor ranks evidence-based longevity interventions by ROI for older adults.\n\n## Features\n\n- POST a user profile (age cohort, health concerns, time, budget)\n- Receive top 5 interventions with evidence grades, expected benefits, and effort levels\n\n## Pricing\n\n- $0.05 USDC per call on Base mainnet via Coinbase CDP facilitator\n- No API keys, no signup\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/lazarus-long-healthspan-roi-advisor)\n"
+updated_at: "2026-12-07 16:53"

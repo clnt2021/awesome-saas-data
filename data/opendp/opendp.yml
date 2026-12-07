@@ -1,0 +1,10 @@
+name: "OpenDP"
+description: "Open-source library for privacy-aware computations with differential privacy. Provides a framework for constructing and executing differentially private data analyses and measurements."
+source_url: "https://github.com/opendp/opendp"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenDP is an open-source library for privacy-aware computations with differential privacy. It provides a framework for constructing, transforming, and executing differentially private data analyses with formal privacy guarantees.\n\n## Features\n\n- Differential privacy transformations and measurements\n- Privacy budget tracking and composition\n- Support for multiple programming languages (Rust, Python, etc.)\n- Formal privacy guarantees with mathematical verification\n- Modular architecture for extensible privacy computations\n\n## License\n\nApache 2.0\n\n## Repository\n\nhttps://github.com/opendp/opendp\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/opendp)\n"
+updated_at: "2026-12-07 16:53"

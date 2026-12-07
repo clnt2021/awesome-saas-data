@@ -1,0 +1,10 @@
+name: "Chainlink VRF"
+description: "Random number generation for NFT minting with payment demo."
+source_url: "https://chain.link"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/chain.link.ico"
+markdown: "## Overview\n\nChainlink VRF (Verifiable Random Function) provides random NFT minting with payment demo.\n\n## Features\n\n- Verifiable random number generation\n- NFT minting with payment demo\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/chainlink-vrf)\n"
+updated_at: "2026-12-07 16:53"

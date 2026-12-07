@@ -1,0 +1,12 @@
+name: "bill-negotiation-api"
+description: "Voice-agent that dials ISP / cell / insurance retention lines and negotiates a lower bill. POST /negotiate returns the call transcript and the booked saving. Flat $20 USDC per attempt on Base. No subscription."
+source_url: "https://bill-negotiation-api.lewis-6d8.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/bill-negotiation-api.lewis-6d8.workers.dev.ico"
+markdown: "## Overview\n\nbill-negotiation-api is a voice-agent service that dials ISP, cell, and insurance retention lines to negotiate lower bills on behalf of users.\n\n## Features\n\n- POST /negotiate endpoint\n- Voice-agent dials retention lines\n- Returns call transcript\n- Returns booked saving amount\n- ISP / cell / insurance support\n- Flat fee per attempt\n- No subscription\n\n## Pricing\n\nFlat $20 USDC per attempt on Base.\n\n## Deployment\n\nCloud-hosted on Cloudflare Workers.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/bill-negotiation-api)\n"
+updated_at: "2026-12-07 16:53"

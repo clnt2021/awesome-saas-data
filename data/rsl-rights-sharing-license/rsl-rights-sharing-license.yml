@@ -1,0 +1,8 @@
+name: "RSL (Rights Sharing License)"
+description: "An open standard focused on content licensing, published at rslstandard.org. It is an emerging standard that still needs to gain traction in the market."
+source_url: "https://rslstandard.org"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/rslstandard.org.ico"
+markdown: "## Overview\n\nRSL is an open standard focused on content licensing, mentioned in the Standards Database section. It still needs to gain traction in the market.\n\n## Status\n\nEmerging\n\n## Scope\n\nContent licensing standard.\n\n## Availability\n\nAvailable at rslstandard.org.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/rsl-standard)\n"
+updated_at: "2026-12-07 16:53"

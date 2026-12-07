@@ -1,0 +1,10 @@
+name: "lime: Local Interpretable Model-Agnostic Explanations"
+description: "An R package for Local Interpretable Model-Agnostic Explanations, part of the Interpretability/Explicability subsection."
+source_url: "https://cran.r-project.org/web/packages/lime/index.html"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cran.r-project.org.ico"
+markdown: "## Overview\n\nlime: Local Interpretable Model-Agnostic Explanations is an R package. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nR\n\n## Category\n\nInterpretability/Explicability\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/lime-local-interpretable-model-agnostic-explanations)\n"
+updated_at: "2026-12-07 16:53"

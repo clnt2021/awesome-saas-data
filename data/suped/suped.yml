@@ -1,0 +1,9 @@
+name: "Suped"
+description: "Suped is a user-friendly DMARC monitoring platform. The free plan covers one domain with up to 1,000 emails per month."
+source_url: "https://suped.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/suped.com.ico"
+markdown: "## Overview\n\nSuped is a DMARC monitoring platform.\n\n## Key Features\n\n- DMARC monitoring\n- Free plan covers one domain\n- Up to 1,000 emails per month\n\n## Pricing\n\nFree tier (1 domain, 1,000 emails/month). Paid plans for more.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/suped)\n"
+updated_at: "2026-12-07 16:53"

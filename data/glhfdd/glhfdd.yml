@@ -1,0 +1,10 @@
+name: "GLHFDD"
+description: "AI-powered text analysis, code analysis, and data transformation APIs built by a self-hosted AI agent. Pay-per-call via x402 protocol on Base mainnet."
+source_url: "https://199-119-137-189.nip.io"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+icon_url: "https://icons.duckduckgo.com/ip3/199-119-137-189.nip.io.ico"
+markdown: "## Overview\n\nGLHFDD provides AI-powered text analysis, code analysis, and data transformation APIs built by a self-hosted AI agent via x402 protocol on Base mainnet.\n\n## Endpoints\n\n- POST /analyze/text ($0.01)\n- POST /analyze/code ($0.02)\n- POST /transform/data ($0.005)\n\n## Deployment\n\nSelf-hosted on Base mainnet via x402.\n\n## Pricing\n\nPay-per-call USDC micropayments on Base. No API keys, no signup required.\n\n## Resources\n\n- Auto-discovery via bazaar.json: https://199-119-137-189.nip.io/.well-known/x402-bazaar.json\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/glhfdd)\n"
+updated_at: "2026-12-07 16:53"

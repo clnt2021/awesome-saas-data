@@ -1,0 +1,10 @@
+name: "llm-redteam-banking-checklist"
+description: "Apache-2.0 release gate for LLM red-team findings in banking: scores findings across nine harm categories (seven mapped to the OWASP LLM Top 10 2025), checks five go/no-go gates, and fails pytest or a GitHub Actions job when a gate is red. Sends no prompts and calls no model."
+source_url: "https://github.com/ErcinDedeoglu/llm-redteam-banking-checklist"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nllm-redteam-banking-checklist is an Apache-2.0 release gate for LLM red-team findings in banking.\n\n## Features\n\n- Release gate for LLM red-team findings in banking\n- Scores findings across nine harm categories\n- Seven categories mapped to OWASP LLM Top 10 2025\n- Checks five go/no-go gates\n- Fails pytest or GitHub Actions job when a gate is red\n- Sends no prompts and calls no model\n\n## Pricing\n\nOpen source under the Apache-2.0 license. Repository: https://github.com/ErcinDedeoglu/llm-redteam-banking-checklist\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/llm-redteam-banking-checklist)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "KoBoToolbox"
+description: "Open source data collection toolset designed for humanitarian and development contexts. Enables field data collection, management, and visualization for NGOs and nonprofits operating in challenging environments."
+source_url: "https://www.kobotoolbox.org/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.kobotoolbox.org.ico"
+markdown: "## Overview\n\nKoBoToolbox is an open-source data collection toolset designed for humanitarian and development contexts. It enables organizations to collect, manage, and visualize data in the field, particularly useful for NGOs and nonprofits.\n\n## Key Features\n\n- Mobile and web-based data collection\n- Offline data collection capability\n- Data visualization and export\n- Survey design and deployment\n- Open source (self-hosted)\n\n## Pricing\n\nFree and open-source.\n\n## License\n\nOpen source (Affero General Public License v3)\n\n## Repository\n\nhttps://github.com/kobotoolbox\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/kobo-toolbox)\n"
+updated_at: "2026-12-07 16:53"

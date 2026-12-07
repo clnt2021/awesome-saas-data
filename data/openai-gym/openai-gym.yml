@@ -1,0 +1,9 @@
+name: "OpenAI Gym"
+description: "Toolkit for developing and comparing reinforcement learning agents, providing a standard API for RL environments and tasks."
+source_url: "https://www.gymlibrary.dev/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.gymlibrary.dev.ico"
+markdown: "## Overview\n\nOpenAI Gym is a toolkit for developing and comparing reinforcement learning agents, providing a standard API for RL environments and tasks.\n\n## Features\n\n- Reinforcement learning agent development\n- Standard RL environment API\n- Agent comparison framework\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/openai-gym)\n"
+updated_at: "2026-12-07 16:53"

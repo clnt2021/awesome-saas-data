@@ -1,0 +1,10 @@
+name: "ExplainerHub"
+description: "A Python explainer dashboard tool, part of the Interpretability/Explicability subsection in the Responsible AI tools directory."
+source_url: "https://explainerdashboard.readthedocs.io/en/latest/index.html"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/explainerdashboard.readthedocs.io.ico"
+markdown: "## Overview\n\nExplainerHub is a Python explainer dashboard tool. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/oegedijk/explainerdashboard\n\n## Website\n\nhttps://explainerdashboard.readthedocs.io/en/latest/index.html\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/explainerhub)\n"
+updated_at: "2026-12-07 16:53"

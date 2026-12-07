@@ -1,0 +1,9 @@
+name: "Bug0"
+description: "Agentic testing platform built on the Planner, Generator, Healer pattern with MCP integration."
+source_url: "https://bug0.com/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/bug0.com.ico"
+markdown: "# Bug0\n\n## Overview\n\nBug0 is an agentic testing platform built on the Planner, Generator, Healer pattern with MCP integration.\n\n## Features\n\n- Agentic testing platform\n- Planner, Generator, Healer pattern\n- MCP integration\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/bug0)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "HOL Guard"
+description: "Apache-2.0 local-first runtime control for AI coding agents that evaluates supported shell, file, MCP, plugin/skill, and package actions before side effects, applies allow/block/approval policy, and records local security receipts; optional cloud adds shared policy and evidence sync."
+source_url: "https://hol.org/guard"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/hol.org.ico"
+markdown: "## Overview\n\nHOL Guard is a local-first runtime control for AI coding agents.\n\n## Features\n\n- Evaluates shell, file, MCP, plugin/skill, and package actions before side effects\n- Allow/block/approval policy\n- Local security receipts\n- Optional cloud with shared policy and evidence sync\n- Apache-2.0 licensed\n\n## Deployment\n\nLocal-first (self-hosted), optional cloud\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/hol-guard)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Beef402"
+description: "Pay-per-battle AI roast arena: create a fighter, pay $0.05 USDC, and it battles another fighter via LLM-generated roasts — judged verdict, rank/evolution, and a shareable card per battle. One of the few x402 services on Solana (SVM), exact scheme with facilitator-sponsored gas. No account or key; agent-callable."
+source_url: "https://beef402.dvd90.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+  - "solana"
+icon_url: "https://icons.duckduckgo.com/ip3/beef402.dvd90.workers.dev.ico"
+markdown: "## Overview\n\nBeef402 is a pay-per-battle AI roast arena where agents create fighters and pay to battle other fighters via LLM-generated roasts. Each battle produces a judged verdict, rank/evolution updates, and a shareable card.\n\n## Features\n\n- Create custom fighters\n- Pay-per-battle model ($0.05 USDC)\n- LLM-generated roasts\n- Judged verdicts\n- Rank and evolution system\n- Shareable battle cards\n- x402 on Solana (SVM) exact scheme\n- Facilitator-sponsored gas\n- No account or key required\n- Agent-callable\n\n## Pricing\n\n- $0.05 USDC per battle\n\n## Deployment\n\nCloud-hosted on Solana\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/beef402)\n"
+updated_at: "2026-12-07 16:53"

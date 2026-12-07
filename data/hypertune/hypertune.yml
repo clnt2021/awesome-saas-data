@@ -1,0 +1,10 @@
+name: "Hypertune"
+description: "Type-safe feature flags, A/B testing, analytics, and app configuration with Git-style version control. Provides a strongly-typed configuration platform for feature management."
+source_url: "https://www.hypertune.com"
+category: "Feature Flags"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hypertune.com.ico"
+markdown: "## Overview\n\nHypertune is a configuration platform providing type-safe feature flags, A/B testing, analytics, and app configuration with Git-style version control. It enables teams to manage feature flags with strong type safety and version-controlled configuration.\n\n## Features\n\n- Type-safe feature flags\n- A/B testing\n- Analytics and insights\n- App configuration\n- Git-style version control\n- Strongly-typed SDKs\n- Managed platform\n\n## Pricing\n\nPaid platform with custom pricing.\n\n## Listed in\n\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/hypertune)\n"
+updated_at: "2026-12-07 16:53"

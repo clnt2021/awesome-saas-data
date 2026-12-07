@@ -1,0 +1,10 @@
+name: "farmOS"
+description: "Web-based farm record keeping application built for managing farm activities, crops, livestock, equipment, and financials. Licensed under GPL-2.0, it supports self-hosted deployment via PHP and Docker."
+source_url: "https://farmos.org/"
+category: "ERP"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/farmos.org.ico"
+markdown: "# farmOS\n\nfarmOS is a web-based farm record keeping application designed for managing farm operations including crops, livestock, equipment, and financials.\n\n## Features\n\n- Crop and field record keeping\n- Livestock and animal management\n- Equipment and asset tracking\n- Financial logging and activity tracking\n- Map-based field and location management\n- Event and task logging\n\n## Deployment\n\nSelf-hosted via PHP and Docker.\n\n## License\n\nGPL-2.0\n\n## Repository\n\nSource code is available on GitHub.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/farmos)\n"
+updated_at: "2026-12-07 16:53"

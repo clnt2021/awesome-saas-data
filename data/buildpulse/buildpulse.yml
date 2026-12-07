@@ -1,0 +1,10 @@
+name: "BuildPulse"
+description: "Flaky test detection and analytics platform."
+source_url: "https://buildpulse.io/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/buildpulse.io.ico"
+markdown: "# BuildPulse\n\n## Overview\n\nBuildPulse is a flaky test detection and analytics platform.\n\n## Features\n\n- Flaky test detection\n- Test analytics\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/buildpulse)\n"
+updated_at: "2026-12-07 16:53"

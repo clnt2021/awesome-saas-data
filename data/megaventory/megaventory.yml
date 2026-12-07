@@ -1,0 +1,12 @@
+name: "Megaventory"
+description: "Cloud-based inventory and order management for small and midsize businesses, supporting multi-location stock, purchase orders, and e-commerce integrations. Paid subscription with a free trial."
+source_url: "https://www.megaventory.com/"
+category: "Inventory Management"
+tags:
+  - "paid"
+  - "api"
+  - "e-commerce"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/www.megaventory.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.megaventory.com/>\n\n## Listed in\n\n- [Awesome Inventory Management](https://inventory.ever.works/item/megaventory)\n"
+updated_at: "2026-12-07 16:53"

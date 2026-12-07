@@ -1,0 +1,9 @@
+name: "Gumlet"
+description: "Image and video hosting, processing and streaming via CDN. Provides a generous free tier of 250 GB per month for videos and 30 GB per month for images."
+source_url: "https://gumlet.com"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/gumlet.com.ico"
+markdown: "## Overview\n\nGumlet provides image and video hosting, processing, and streaming via CDN.\n\n## Features\n\n- Image and video hosting\n- Image and video processing\n- CDN streaming\n\n## Pricing\n\nFree tier includes 250 GB per month for videos and 30 GB per month for images.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/gumlet)\n"
+updated_at: "2026-12-07 16:53"

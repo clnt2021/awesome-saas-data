@@ -1,0 +1,10 @@
+name: "EU AI Act Risk Checker (Crux Digits)"
+description: "EU AI Act Risk Checker is an open-source browser-based risk-tier triage tool with per-article citations, updated for the 2026 Digital Omnibus, supporting EU AI Act compliance assessment."
+source_url: "https://github.com/tomdxb0004/eu-ai-act-risk-checker"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nEU AI Act Risk Checker (Crux Digits) is an open-source browser-based risk-tier triage tool with per-article citations, updated for the 2026 Digital Omnibus.\n\n## Features\n\n- Browser-based risk-tier triage\n- Per-article citations\n- Updated for 2026 Digital Omnibus\n- EU AI Act compliance assessment\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/tomdxb0004/eu-ai-act-risk-checker\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/eu-ai-act-risk-checker-crux-digits)\n"
+updated_at: "2026-12-07 16:53"

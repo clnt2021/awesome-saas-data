@@ -1,0 +1,11 @@
+name: "DataFood (TOUGH LOVE SECURITY)"
+description: "Universal data hub for AI agents — 17 cross-niche sources (crypto prices, ETH gas, weather, news, HN, GitHub trending, DeFi yield, token risk via GoPlus, HHS healthcare-breach feed, geocoding, more) behind one POST /api/data/bundle call."
+source_url: "https://toughlovesec.win/agent-mesh"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/toughlovesec.win.ico"
+markdown: "## Overview\n\nDataFood provides a universal data hub for AI agents with 17 cross-niche sources behind one POST /api/data/bundle call.\n\n## Sources\n\n- Crypto prices\n- ETH gas\n- Weather\n- News\n- HN (Hacker News)\n- GitHub trending\n- DeFi yield\n- Token risk via GoPlus\n- HHS healthcare-breach feed\n- Geocoding\n\n## Deployment\n\nCloud-based.\n\n## Pricing\n\nBundle micropayments save up to 92% vs per-API alternatives. Day pass $0.99 unlimited 24h, week pass $4.99. Payable via x402 USDC OR Stripe Checkout — same session_id works across every tool call. Free 1-row preview at /api/data/preview?type=…&q=….\n\n## Resources\n\n- Live demo: https://toughlovesec.win/agent-mesh\n- MCP server: https://github.com/atmflow55/datafood-mcp\n- x402 descriptor: https://toughlovesec.win/.well-known/x402.json\n- Catalog: https://toughlovesec.win/api/v1/catalog\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/datafood-tough-love-security)\n"
+updated_at: "2026-12-07 16:53"

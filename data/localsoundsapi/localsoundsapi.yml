@@ -1,0 +1,11 @@
+name: "LocalSoundsAPI"
+description: "LocalSoundsAPI is a portable offline audio studio for Windows with a Web UI and local REST API. It bundles XTTS v2, Fish Speech, and Kokoro TTS with voice cloning, Whisper verification, Stable Audio, and ACE-Step music/SFX, with per-model CPU/GPU selection. No install; MIT licensed."
+source_url: "https://github.com/aivrar/LocalSoundsAPI"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLocalSoundsAPI is a portable offline audio studio for Windows bundling XTTS v2, Fish Speech, and Kokoro TTS with voice cloning, Whisper verification, and music/SFX generation.\n\n## License\n\nMIT\n\n## Deployment\n\nSelf-hosted, offline, Windows\n\n## Repository\n\nhttps://github.com/aivrar/LocalSoundsAPI\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/localsoundsapi)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Weaviate"
+description: "Weaviate is an open-source vector database designed for AI applications. It stores, searches, and retrieves embeddings with semantic similarity matching and metadata filtering. Pricing: open source (Apache-2.0), with managed cloud options."
+source_url: "https://weaviate.io"
+category: "Managed Databases"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/weaviate.io.ico"
+markdown: "## Overview\n\nWeaviate is an open-source vector search engine and vector database built for AI and machine learning applications.\n\n## Features\n\n- Open-source vector database designed for AI applications\n- Store, search, and retrieve embeddings\n- Semantic similarity matching and metadata filtering\n- Hybrid search (keyword + vector)\n- Modular architecture with AI-native integrations\n\n## Pricing\n\nOpen source under the Apache-2.0 license. Managed cloud options available via Weaviate Cloud.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/weaviate)\n"
+updated_at: "2026-12-07 16:53"

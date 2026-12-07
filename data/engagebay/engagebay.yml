@@ -1,0 +1,10 @@
+name: "EngageBay"
+description: "EngageBay is an all-in-one CRM platform that combines sales, marketing, live chat, and help desk features into a single system. It offers a free plan for up to 250 contacts and 1,000 branded emails per month, including an AI chatbot, ticketing, and canned responses. Paid plans start at $14.99/user/month."
+source_url: "https://engagebay.com"
+category: "CRM"
+tags:
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/engagebay.com.ico"
+markdown: "## Overview\n\nEngageBay is an all-in-one CRM platform designed for small businesses, combining sales, marketing, service, and live chat capabilities in a unified system.\n\n## Key Features\n\n- **Sales CRM**: Contact management, deal tracking, sales pipeline with Kanban view\n- **Marketing**: Email marketing, landing pages, forms, email sequences\n- **Service & Help Desk**: Ticketing, live chat, canned responses, AI chatbot\n- **Unified Inbox**: All customer conversations (email, chat, social) in one place\n- **Automation**: Workflow automation (paid plans)\n- **Reporting**: Dashboards and reports for sales and marketing performance\n- **Integrations**: Native integrations plus Zapier connectivity for thousands of apps\n- **Mobile**: iOS and Android apps available\n\n## Pricing\n\n- **Free Plan**: Up to 250 contacts, 1,000 branded emails per month, includes AI chatbot, ticketing, live chat, canned responses\n- **Basic Plan**: $14.99/user/month\n- **Growth Plan**: Higher tier with additional features\n- **Pro Plan**: Enterprise-grade features\n\n## Deployment\n\nCloud-based (SaaS) with mobile apps for iOS and Android.\n"
+updated_at: "2026-12-07 16:53"

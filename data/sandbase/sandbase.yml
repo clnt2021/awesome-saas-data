@@ -1,0 +1,10 @@
+name: "SandBase"
+description: "Hosted API for 2,000+ AI models and data APIs behind one OpenAI-compatible key, with free agents and sandboxes and usage billed per model or API call. Proprietary commercial product."
+source_url: "https://www.sandbase.ai"
+category: "LLM Gateways"
+tags:
+  - "managed"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sandbase.ai.ico"
+markdown: "## Overview\n\nSandBase is a hosted API for 2,000+ AI models and data APIs behind one OpenAI-compatible key, with free agents and sandboxes and usage billed per model or API call.\n\n## Features\n\n- 2,000+ AI models and data APIs\n- One OpenAI-compatible key\n- Free agents and sandboxes\n- Usage billed per model or API call\n\n## Pricing Model\n\nPer model or API call billing.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://www.sandbase.ai\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/sandbase)\n"
+updated_at: "2026-12-07 16:53"

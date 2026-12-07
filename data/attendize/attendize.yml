@@ -1,0 +1,11 @@
+name: "Attendize"
+description: "Attendize is an open-source ticket selling and event management platform built on Laravel. It provides features for selling event tickets, managing attendees, and handling event registrations. The platform is self-hosted and released under an open-source license."
+source_url: "https://github.com/attendize/attendize"
+category: "Event Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAttendize is an open-source ticket selling and event management platform built on Laravel. It is designed for selling event tickets and managing event registrations on a self-hosted basis.\n\n## Features\n\n- Open-source ticket selling platform\n- Built on Laravel PHP framework\n- Self-hosted deployment\n- Event management and attendee tracking\n- Ticket sales and registration management\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nOpen-source (GitHub repository)\n\n## Source Code\n\nhttps://github.com/attendize/attendize\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/attendize)\n"
+updated_at: "2026-12-07 16:53"

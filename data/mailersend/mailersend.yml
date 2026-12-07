@@ -1,0 +1,11 @@
+name: "MailerSend"
+description: "Transactional email API and SMTP relay for SaaS businesses. Includes email builder, analytics, and inbound routing. Offers a free tier and paid plans."
+source_url: "https://mailersend.com/"
+category: "Transactional Email"
+tags:
+  - "api"
+  - "freemium"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/mailersend.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://mailersend.com/>\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/mailersend)\n"
+updated_at: "2026-12-07 16:53"

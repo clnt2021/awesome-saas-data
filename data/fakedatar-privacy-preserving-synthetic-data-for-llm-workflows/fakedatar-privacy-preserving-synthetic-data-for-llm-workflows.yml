@@ -1,0 +1,10 @@
+name: "FakeDataR: Privacy-Preserving Synthetic Data for 'LLM' Workflows"
+description: "An R package for generating privacy-preserving synthetic data for LLM workflows, enabling safe data sharing and analysis."
+source_url: "https://cran.r-project.org/web/packages/FakeDataR/index.html"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cran.r-project.org.ico"
+markdown: "## Overview\n\nFakeDataR is an R package for privacy-preserving synthetic data generation for LLM workflows.\n\n## Features\n\n- Synthetic data generation\n- Privacy preservation\n- LLM workflows\n- Safe data sharing\n\n## Pricing\n\nFree and open-source via CRAN.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/fakedatar-r-package)\n"
+updated_at: "2026-12-07 16:53"

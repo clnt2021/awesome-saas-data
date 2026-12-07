@@ -1,0 +1,10 @@
+name: "Sunglasses"
+description: "Open-source local scanner that checks text and files for prompt injection, credential leaks and data exfiltration. Runs as a CLI, a Python API or an MCP server."
+source_url: "https://github.com/sunglasses-dev/sunglasses"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSunglasses is an open-source local scanner for prompt injection, credential leaks, and data exfiltration.\n\n## Features\n\n- Checks text and files for prompt injection\n- Credential leak detection\n- Data exfiltration detection\n- CLI, Python API, or MCP server\n- Local scanner\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nOpen-source\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/sunglasses)\n"
+updated_at: "2026-12-07 16:53"

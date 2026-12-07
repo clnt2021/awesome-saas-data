@@ -1,0 +1,10 @@
+name: "Pocket Alert"
+description: "Pocket Alert sends push notifications to your iOS and Android devices. It integrates via API or Webhooks and maintains full control over your alerts. The free plan allows 50 messages per day to 1 device and 1 application. It is a freemium, cloud-hosted push notification service."
+source_url: "https://pocketalert.app"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/pocketalert.app.ico"
+markdown: "## Overview\n\nPocket Alert sends push notifications to iOS and Android devices.\n\n## Features\n\n- Integrate via API or Webhooks\n- Full control over alerts\n- Free plan: 50 messages per day to 1 device and 1 application\n\n## Pricing\n\nFreemium. Free plan allows 50 messages/day to 1 device and 1 application.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pocket-alert)\n"
+updated_at: "2026-12-07 16:53"

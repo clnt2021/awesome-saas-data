@@ -1,0 +1,12 @@
+name: "Linode Object Storage"
+description: "Linode (Akamai Cloud) Object Storage is an S3-compatible object storage service. Storage costs $0.020/GB/mo with egress at $0.005/GB after transfer pool allowance. Max object size is capped at 5 GB, meaning no multipart uploads above that limit."
+source_url: "https://www.linode.com/products/object-storage"
+category: "Object Storage"
+tags:
+  - "paid"
+  - "api"
+  - "s3-compatible"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.linode.com.ico"
+markdown: "## Overview\n\nLinode Object Storage (part of Akamai Cloud) provides S3-compatible object storage with full S3 API support. It supports versioning but does not support object lock. Objects are capped at 5 GB maximum size, which limits multipart uploads.\n\n## Pricing\n\nPaid. Storage at $0.020/GB/mo. Egress at $0.005/GB after transfer pool.\n\n## Features\n\n- Full S3 compatibility\n- Versioning\n- No object lock\n- Max object size: 5 GB (no multipart above that)\n- Transfer pool for egress\n\n## Links\n\n- Website: <https://www.linode.com/products/object-storage>\n- Pricing: <https://www.linode.com/pricing/#object-storage>\n- Docs: <https://techdocs.akamai.com/cloud-computing/docs/object-storage>\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/linode-object-storage)\n"
+updated_at: "2026-12-07 16:53"

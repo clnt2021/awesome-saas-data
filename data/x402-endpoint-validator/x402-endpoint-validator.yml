@@ -1,0 +1,9 @@
+name: "x402-endpoint-validator"
+description: "GitHub Action that validates x402 endpoints in CI: 402 challenge shape, EIP-712 typed data, settlement path, well-known schema. Drop-in YAML, MIT licensed."
+source_url: "https://github.com/smartflowproai-lang/x402-endpoint-validator"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nx402-endpoint-validator is a GitHub Action that validates x402 endpoints in CI pipelines.\n\n## Features\n\n- Validates 402 challenge shape\n- Validates EIP-712 typed data\n- Validates settlement path\n- Validates well-known schema\n- Drop-in YAML configuration\n- MIT licensed\n\n## Pricing\n\nOpen source, free to use.\n\n## Deployment\n\nGitHub Action (CI/CD)\n\n## Links\n\n- [GitHub](https://github.com/smartflowproai-lang/x402-endpoint-validator)\n- [Marketplace](https://github.com/marketplace/actions/x402-endpoint-validator)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-endpoint-validator)\n"
+updated_at: "2026-12-07 16:53"

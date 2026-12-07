@@ -1,0 +1,11 @@
+name: "Hydrozen.io"
+description: "Uptime monitoring with built-in fast Statuspages & Analytics."
+source_url: "https://hydrozen.io/"
+category: "Uptime Monitoring"
+tags:
+  - "uptime-monitoring"
+  - "status-pages"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/hydrozen.io.ico"
+markdown: "## Overview\n\nHydrozen.io provides uptime monitoring with built-in fast Statuspages and Analytics.\n\n## Features\n\n- Uptime monitoring\n- Fast status pages\n- Analytics\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://hydrozen.io/\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/hydrozen-io)\n"
+updated_at: "2026-12-07 16:53"

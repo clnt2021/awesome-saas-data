@@ -1,0 +1,10 @@
+name: "IP.City"
+description: "100 Free IP geolocation requests per day."
+source_url: "https://ip.city/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/ip.city.ico"
+markdown: "## Overview\n\nIP.City provides free IP geolocation requests.\n\n## Features\n\n- IP geolocation API\n- 100 free requests per day\n\n## Pricing\n\n100 free IP geolocation requests per day.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/ipcity)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Azeth MCP Server"
+description: "Azeth MCP Server is an MCP server with x402 payment tool (azeth_pay), ERC-8004 trust registry discovery, on-chain reputation scoring, and payment agreements for recurring x402 billing. Uses USDC on Base."
+source_url: "https://github.com/azeth-protocol/mcp-server"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAzeth MCP Server provides x402 payment capabilities and on-chain reputation scoring for AI agents.\n\n## Features\n\n- x402 payment tool (azeth_pay)\n- ERC-8004 trust registry discovery\n- On-chain reputation scoring\n- Payment agreements for recurring x402 billing\n- USDC on Base\n- Available on npm as @azeth/mcp-server\n\n## Pricing\n\nNot specified.\n\n## Deployment\n\nnpm package (MCP server).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/azeth-mcp-server)\n"
+updated_at: "2026-12-07 16:53"

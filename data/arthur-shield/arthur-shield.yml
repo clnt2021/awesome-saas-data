@@ -1,0 +1,9 @@
+name: "Arthur Shield"
+description: "Firewall for LLMs that detects hallucinations, toxicity, PII leakage, and prompt injection in real time."
+source_url: "https://www.arthur.ai/product/shield"
+category: "AI Governance"
+tags:
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.arthur.ai.ico"
+markdown: "## Overview\n\nArthur Shield is a firewall for LLMs.\n\n## Features\n\n- Detects hallucinations\n- Detects toxicity\n- Detects PII leakage\n- Detects prompt injection\n- Real-time detection\n\n## Deployment\n\nHosted (cloud)\n\n## Pricing\n\nPaid (part of Arthur AI platform)\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/arthur-shield)\n"
+updated_at: "2026-12-07 16:53"

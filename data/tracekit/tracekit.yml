@@ -1,0 +1,10 @@
+name: "Tracekit"
+description: "MIT signer that decides each agent tool call before it runs (allow, deny, or wait for a person) and records the call, the decision and the result as Ed25519 signatures over RFC 8785 canonical JSON in an RFC 6962 Merkle log, with C2SP checkpoints for witnesses to cosign. Each run exports as a .tkb bundle that independent Python and TypeScript verifiers check offline against pinned keys."
+source_url: "https://github.com/Cygnux-Labs/Tracekit"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTracekit is an MIT-licensed signer that decides each agent tool call before it runs (allow, deny, or wait for a person) and records the call, the decision and the result.\n\n## Features\n\n- Decides each agent tool call before it runs (allow, deny, or wait for a person)\n- Records call, decision and result as Ed25519 signatures over RFC 8785 canonical JSON\n- RFC 6962 Merkle log\n- C2SP checkpoints for witnesses to cosign\n- Each run exports as a .tkb bundle\n- Independent Python and TypeScript verifiers check offline against pinned keys\n\n## Pricing\n\nOpen source under the MIT license. Repository: https://github.com/Cygnux-Labs/Tracekit\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/tracekit)\n"
+updated_at: "2026-12-07 16:53"

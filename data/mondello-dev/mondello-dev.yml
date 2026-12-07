@@ -1,0 +1,10 @@
+name: "mondello.dev"
+description: "Romy Mondello's blog on agent-era patterns: x402 endpoint design, agent-discoverable surfaces (llms.txt, OpenAPI 3.1 with x-x402-payment extensions, MCP), and consulting funnels for agent-native sites. Posts ship with worked examples — the site itself runs 9 paid x402 endpoints on Base mainnet with a 16-tool MCP server."
+source_url: "https://mondello.dev"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/mondello.dev.ico"
+markdown: "## Overview\n\nmondello.dev is Romy Mondello's blog on agent-era patterns covering x402 endpoint design, agent-discoverable surfaces, and consulting funnels for agent-native sites.\n\n## Features\n\n- x402 endpoint design\n- Agent-discoverable surfaces (llms.txt, OpenAPI 3.1 with x-x402-payment extensions, MCP)\n- Consulting funnels for agent-native sites\n- Worked examples with posts\n- Site runs 9 paid x402 endpoints on Base mainnet\n- 16-tool MCP server\n\n## Pricing\n\nPaid x402 endpoints on Base mainnet.\n\n## Deployment\n\nCloud-hosted at mondello.dev\n\n## Links\n\n- [llms.txt](https://mondello.dev/llms.txt)\n- [OpenAPI](https://mondello.dev/openapi.json)\n- [MCP](https://mondello.dev/api/mcp)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/mondellodev)\n"
+updated_at: "2026-12-07 16:53"

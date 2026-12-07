@@ -1,0 +1,10 @@
+name: "diagrams.net (draw.io)"
+description: "Online diagrams stored locally in Google Drive, OneDrive, or Dropbox. Free for all features and storage levels."
+source_url: "https://app.diagrams.net"
+category: "RMM"
+tags:
+  - "open-source"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/app.diagrams.net.ico"
+markdown: "## Overview\n\ndiagrams.net (formerly draw.io) is a free, open-source online diagramming tool.\n\n## Features\n\n- Online diagrams\n- Store locally in Google Drive, OneDrive, Dropbox\n- Free for all features and storage levels\n- Open source\n\n## Pricing\n\nCompletely free and open source.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/diagramsnet-drawio)\n"
+updated_at: "2026-12-07 16:53"

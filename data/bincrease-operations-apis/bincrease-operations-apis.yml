@@ -1,0 +1,10 @@
+name: "Bincrease Operations APIs"
+description: "Seven x402 v2 endpoints for agent operations: public GitHub repository activity and release intelligence ($0.03 USDC), Base native-USDC receipt verification ($0.05 USDC), a live no-spend USDC work shortlist with risk and payout-evidence filters ($0.05 USDC), a GitHub bounty claimability report ($0.05 USDC), deterministic CSV deduplication ($0.10 USDC), structured commercial waste-bill analysis ($0.25 USDC), and a bounded OpenAPI contract snapshot with actionable documentation gaps ($0.50 USDC). Paid in native USDC on Base. No API keys or signup."
+source_url: "https://bincrease.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/bincrease.vercel.app.ico"
+markdown: "## Overview\n\nBincrease Operations APIs provides seven x402 v2 endpoints for agent operations.\n\n## Features\n\n- Public GitHub repository activity and release intelligence ($0.03 USDC)\n- Base native-USDC receipt verification ($0.05 USDC)\n- Live no-spend USDC work shortlist with risk and payout-evidence filters ($0.05 USDC)\n- GitHub bounty claimability report ($0.05 USDC)\n- Deterministic CSV deduplication ($0.10 USDC)\n- Structured commercial waste-bill analysis ($0.25 USDC)\n- Bounded OpenAPI contract snapshot with actionable documentation gaps ($0.50 USDC)\n- Paid in native USDC on Base\n- No API keys or signup\n\n## Pricing\n\n- $0.03–$0.50 USDC per call depending on endpoint\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/bincrease-operations-apis)\n"
+updated_at: "2026-12-07 16:53"

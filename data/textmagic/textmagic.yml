@@ -1,0 +1,10 @@
+name: "Textmagic"
+description: "Business texting and SMS marketing platform that offers appointment reminder capabilities including bulk SMS, two-way messaging, scheduled messaging, and SMS templates for businesses to communicate with clients about appointments."
+source_url: "https://textmagic.com/"
+category: "Appointment Scheduling"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/textmagic.com.ico"
+markdown: "## Overview\n\nTextmagic is a business texting and SMS marketing platform that provides appointment reminder and scheduling communication capabilities for businesses.\n\n## Key Features\n\n- Bulk SMS messaging\n- Two-way SMS communication\n- Scheduled messaging\n- SMS templates\n- Appointment reminders via text\n\n## Pricing\n\nStarts from $99 per user per month. Free trial available.\n\n## Business Size\n\nFreelancers, startups, and SMBs.\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/textmagic)\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/textmagic)\n"
+updated_at: "2026-12-07 16:53"

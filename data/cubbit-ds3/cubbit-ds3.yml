@@ -1,0 +1,11 @@
+name: "Cubbit DS3"
+description: "Cubbit DS3 offers S3-compatible object storage with a distributed architecture. The service is accessible via s3.cubbit.eu."
+source_url: "https://cubbit.eu"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/cubbit.eu.ico"
+markdown: "## Overview\n\nCubbit DS3 provides S3-compatible object storage with a distributed, peer-to-peer architecture.\n\n## Endpoint Format\n\ns3.cubbit.eu\n\n## Addressing Style\n\nVirtual-hosted (bucket in subdomain).\n\n## Pricing Model\n\nPaid service.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/cubbit-ds3)\n"
+updated_at: "2026-12-07 16:53"

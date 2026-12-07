@@ -1,0 +1,9 @@
+name: "SEC Reg CF Raise Tracker"
+description: "Track US Regulation Crowdfunding (Form C) startup raises for AI agents: query live and historical offerings by issuer CIK, industry (SIC), state, security type, minimum size, or recency — returns parsed deal terms with honest open/closed/unknown statuses and index-freshness metadata. 1,200+ offerings indexed from SEC EDGAR (public domain). $0.02 USDC on Base via Coinbase CDP facilitator."
+source_url: "https://sec-regcf-tracker.xplowdiaka.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/sec-regcf-tracker.xplowdiaka.workers.dev.ico"
+markdown: "## Overview\n\nSEC Reg CF Raise Tracker tracks US Regulation Crowdfunding (Form C) startup raises for AI agents.\n\n## Features\n\n- Query live and historical offerings by issuer CIK, industry (SIC), state, security type, minimum size, or recency\n- Returns parsed deal terms (amount sought, max, raised-so-far, deadline, funding portal, issuer financials)\n- Honest open/closed/unknown statuses and index-freshness metadata\n- 1,200+ offerings indexed from SEC EDGAR (public domain)\n\n## Pricing\n\n- $0.02 USDC on Base via Coinbase CDP facilitator\n- No API key, no account\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/sec-reg-cf-raise-tracker)\n"
+updated_at: "2026-12-07 16:53"

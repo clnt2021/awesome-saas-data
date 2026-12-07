@@ -1,0 +1,11 @@
+name: "Ren API"
+description: "Seed-oil-free restaurant intelligence for AI agents with restaurant lookup and dish-swap endpoints. Data sourced from live restaurant calls. Priced at $0.01 USDC per call on Base."
+source_url: "https://ren-api-production.up.railway.app"
+category: "Agentic Payments"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/ren-api-production.up.railway.app.ico"
+markdown: "## Overview\n\nRen API provides seed-oil-free restaurant intelligence for AI agents with restaurant lookup and dish-swap endpoints.\n\n## Features\n\n- Restaurant lookup\n- Dish-swap endpoints\n- Data sourced from live restaurant calls\n\n## Pricing\n\n$0.01 USDC per call on Base mainnet.\n\n## Integrations\n\n- Discovery: `https://ren-api-production.up.railway.app/.well-known/x402.json`\n- Documentation: `https://ren-api-production.up.railway.app/llms.txt`\n- x402 payment protocol on Base (eip155:8453)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/ren-api)\n"
+updated_at: "2026-12-07 16:53"

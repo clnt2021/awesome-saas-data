@@ -1,0 +1,10 @@
+name: "TextWorld"
+description: "Text-based game environments for RL agents, developed by Microsoft Research for reinforcement learning agent testing in text-based games."
+source_url: "https://www.microsoft.com/en-us/research/project/textworld/"
+category: "AI Testing Tools"
+tags:
+  - "benchmark"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.microsoft.com.ico"
+markdown: "## Overview\n\nTextWorld is a text-based game environment platform for reinforcement learning agents, developed by Microsoft Research.\n\n## Features\n\n- Text-based game environments\n- Reinforcement learning agent testing\n- Microsoft Research project\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/textworld)\n"
+updated_at: "2026-12-07 16:53"

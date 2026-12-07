@@ -1,0 +1,9 @@
+name: "AISIX"
+description: "Single static binary from the creators of Apache APISIX that puts one OpenAI-compatible API in front of LLM providers and routes, secures, caches, and observes LLM and agent traffic. Open source under Apache-2.0, implemented in Rust."
+source_url: "https://github.com/api7/aisix"
+category: "LLM Gateways"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAISIX is a single static binary from the creators of Apache APISIX that puts one OpenAI-compatible API in front of LLM providers. It routes, secures, caches, and observes LLM and agent traffic.\n\n## Features\n\n- One OpenAI-compatible API in front of LLM providers\n- Routes, secures, caches, and observes LLM and agent traffic\n- Single static binary\n- Created by the Apache APISIX team\n\n## License\n\nApache-2.0\n\n## Implementation Language\n\nRust\n\n## Repository\n\nhttps://github.com/api7/aisix\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/aisix)\n"
+updated_at: "2026-12-07 16:53"

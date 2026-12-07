@@ -1,0 +1,11 @@
+name: "PunBB"
+description: "PunBB is an open-source Internet forum software package written in PHP. It supports MySQL, PostgreSQL, and SQLite databases and is released under the GNU General Public License (GPL)."
+source_url: "https://punbb.informer.com/"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/punbb.informer.com.ico"
+markdown: "## Overview\n\nPunBB is an open-source Internet forum software package written in PHP, designed to be fast and lightweight.\n\n## Technical Details\n\n- Programming language: PHP\n- Supported databases: MySQL, PostgreSQL, SQLite\n- License: GNU General Public License (GPL)\n- Creator: PunBB\n- Latest release: 1.4.6 (2021-03-09)\n\n## Deployment\n\nSelf-hosted.\n\n## Pricing\n\nFree and open-source under the GPL license.\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/punbb)\n"
+updated_at: "2026-12-07 16:53"

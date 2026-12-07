@@ -1,0 +1,9 @@
+name: "Universal Commerce Protocol (UCP)"
+description: "Vendor-neutral commerce protocol sponsored by the Tech Standards Council. Supports cart, checkout, order, catalog, refunds, and disputes with discovery via /.well-known/ucp business profile and RFC 9421 signed requests. Currently in draft status with active deployments."
+source_url: "https://github.com/Universal-Commerce-Protocol/ucp"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nUniversal Commerce Protocol (UCP) is a vendor-neutral commerce protocol for agentic commerce. It is sponsored by the Tech Standards Council and is currently in draft status.\n\n## Features\n\n- Cart, checkout, order, catalog, refunds, and disputes\n- Discovery via `/.well-known/ucp` business profile\n- Payment authorization: external (any rail)\n- Signed requests: RFC 9421 per spec\n- Discovery: `/.well-known/ucp` (business profile)\n- On-the-wire `version` is a YYYY-MM-DD date\n\n## Specification\n\n- Spec repo: https://github.com/Universal-Commerce-Protocol/ucp\n- Pinned version: active draft (date-versioned, e.g. `2026-05-18`)\n- Stability: draft with active deployments\n\n## Pricing\n\nOpen source specification. Implementation-dependent pricing for SDKs and tooling.\n\n## Deployment\n\nSelf-hosted or cloud, depending on implementation.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/universal-commerce-protocol-ucp)\n- [Awesome AI Governance](https://ai-governance.ever.works/item/universal-commerce-protocol-ucp)\n"
+updated_at: "2026-12-07 16:53"

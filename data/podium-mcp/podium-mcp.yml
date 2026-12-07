@@ -1,0 +1,10 @@
+name: "Podium MCP"
+description: "MCP server purpose-built for mobile app testing on Android/iOS simulators using Maestro, with deep Redux state inspection and CI pipeline integration."
+source_url: "https://github.com/hoainho/podium-mcp"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Podium MCP\n\n## Overview\n\nPodium MCP is an MCP server purpose-built for mobile app testing on Android/iOS simulators using Maestro, with deep Redux state inspection and CI pipeline integration.\n\n## Features\n\n- MCP server for mobile app testing\n- Android/iOS simulator support\n- Maestro integration\n- Redux state inspection\n- CI pipeline integration\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/podium-mcp)\n"
+updated_at: "2026-12-07 16:53"

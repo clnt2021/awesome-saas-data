@@ -1,0 +1,11 @@
+name: "MoltPe MCP Server"
+description: "MoltPe is an AI-native payment infrastructure MCP server with 11 MCP tools for autonomous USDC payments. It features non-custodial agent wallets with Shamir key splitting, programmable spending policies (daily caps, per-tx caps, allowlists), and tri-rail support: x402 (HTTP-native), MPP (session-based), and fiat. Sub-second settlement on Polygon PoS, Base, and Tempo. Free tier available, no credit card required."
+source_url: "https://github.com/umangbuilds/moltpe-agent-payments"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMoltPe is an AI-native payment infrastructure MCP server for autonomous USDC payments.\n\n## Features\n\n- 11 MCP tools for autonomous USDC payments\n- Non-custodial agent wallets\n- Shamir key splitting\n- Programmable spending policies (daily caps, per-tx caps, allowlists)\n- Tri-rail support: x402 (HTTP-native), MPP (session-based), fiat\n- Sub-second settlement on Polygon PoS, Base, and Tempo\n- Free tier\n- No credit card required\n- Site: https://moltpe.com\n\n## Pricing\n\nFree tier available; pricing details not specified.\n\n## Deployment\n\nnpm/GitHub package (MCP server).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/moltpe-mcp-server)\n"
+updated_at: "2026-12-07 16:53"

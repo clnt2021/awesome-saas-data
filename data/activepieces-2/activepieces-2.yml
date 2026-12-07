@@ -1,0 +1,12 @@
+name: "Activepieces"
+description: "Backend automation platform that lets you build flows to connect several apps together in your app's backend, such as sending a Slack message or adding a Google Sheet row when an event fires. Free tier allows up to 5,000 tasks per month. Self-hosted open-source option available under MIT license."
+source_url: "https://activepieces.com/"
+category: "Managed Databases"
+tags:
+  - "open-source"
+  - "automation"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/activepieces.com.ico"
+markdown: "## Overview\n\nActivepieces is an open-source backend automation platform for building integration flows between applications.\n\n## Features\n\n- Connect multiple apps and services together\n- Trigger-based automation (e.g., send Slack message when an event fires)\n- Free tier includes up to 5,000 tasks per month\n- Self-hosting available with open-source version\n- MIT licensed\n\n## Pricing\n\nFree plan includes up to 5,000 tasks per month. Paid plans available for higher task volumes. Open-source self-hosted version available under MIT license.\n\n## Repository\n\nhttps://github.com/activepieces/activepieces\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/activepieces)\n- [Awesome Webhooks](https://webhooks.ever.works/item/activepieces)\n"
+updated_at: "2026-12-07 16:53"

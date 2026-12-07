@@ -1,0 +1,10 @@
+name: "Framer AI"
+description: "A website builder that uses AI to generate and publish sites from text prompts. It includes design and prototyping capabilities."
+source_url: "https://www.framer.com/"
+category: "AI Design Tools"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.framer.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.framer.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome AI Design Tools](https://ai-design-tools.ever.works/item/framer-ai)\n- [Awesome Website Builders](https://website-builders.ever.works/item/framer)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Hookproof"
+description: "Stripe webhook reliability source kit delivered after a 5 USDC x402 v2 payment on Base; includes Next.js route templates, typed dispatch, Postgres and Upstash idempotency adapters, retry fixtures, and a deployment runbook."
+source_url: "https://hookproof-kit.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/hookproof-kit.vercel.app.ico"
+markdown: "## Overview\n\nHookproof is a Stripe webhook reliability source kit delivered after a 5 USDC x402 v2 payment on Base, including templates, adapters, fixtures, and deployment documentation.\n\n## Features\n\n- Next.js route templates\n- Typed dispatch\n- Postgres idempotency adapter\n- Upstash idempotency adapter\n- Retry fixtures\n- Deployment runbook\n- x402 v2 payment on Base\n\n## Pricing\n\n5 USDC x402 v2 payment on Base.\n\n## License\n\nOpen source. Repository: https://github.com/anxiety-design/hookproof\n\n## Deployment\n\nCloud-hosted source kit download. x402 endpoint: https://hookproof-kit.vercel.app/api/download\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/hookproof)\n"
+updated_at: "2026-12-07 16:53"

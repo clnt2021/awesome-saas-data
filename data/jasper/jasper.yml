@@ -1,0 +1,12 @@
+name: "Jasper"
+description: "Jasper is an AI content platform for marketing copy and long-form articles. It provides templates, brand voice customization, and campaign management tools. The service is subscription-based with plans for individuals and teams."
+source_url: "https://www.jasper.ai/"
+category: "AI Writing Tools"
+tags:
+  - "ai-powered"
+  - "paid"
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jasper.ai.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.jasper.ai/>\n\n## Listed in\n\n- [Awesome AI Writing Tools](https://ai-writing-tools.ever.works/item/jasper)\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/jasper)\n"
+updated_at: "2026-12-07 16:53"

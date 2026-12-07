@@ -1,0 +1,10 @@
+name: "SendPulse"
+description: "SendPulse is a multi-channel marketing platform that helps businesses send emails and SMS directly to customers' phones, trigger emails/SMS for projects, and send personalized Facebook messages. It includes international SMS, contact management, SMS automation, SMS analytics, short links, Unicode support, and opt-out management. Pricing includes a Free plan at $0/month, Standard at $8/month, and Pro at $10/month."
+source_url: "https://sendpulse.com/"
+category: "SMS APIs"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/sendpulse.com.ico"
+markdown: "## Overview\n\nSendPulse is a marketing platform enabling businesses to send emails, SMS, and Facebook messages to customers.\n\n## Features\n\n- International SMS\n- Contact Management\n- SMS Automation\n- SMS Marketing\n- SMS Analytics\n- Short Links\n- Unicode Support\n- Opt Out Management\n\n## Pricing\n\n- Free: $0/month\n- Standard: $8/month\n- Pro: $10/month\n\n## Deployment\n\nCloud-based (SaaS)\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/sendpulse)\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/sendpulse)\n"
+updated_at: "2026-12-07 16:53"

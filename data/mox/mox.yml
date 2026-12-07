@@ -1,0 +1,11 @@
+name: "Mox"
+description: "Mox is a modern, open-source mail server designed for simplicity and security. It is written in Rust and provides IMAP, SMTP, and submission services. Mox is released under the MIT license and focuses on easy setup with minimal configuration."
+source_url: "https://mox.email/"
+category: "Transactional Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/mox.email.ico"
+markdown: "## Overview\n\nMox is a modern, open-source mail server designed for simplicity and security.\n\n## License\n\nReleased under the MIT license.\n\n## Features\n\n- IMAP protocol support\n- SMTP protocol support\n- Submission service\n- Written in Rust\n- Minimal configuration required\n- Modern security practices\n\n## Repository\n\nSource code available at https://github.com/mox.\n\n## Pricing\n\nFree and open-source software.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/mox)\n"
+updated_at: "2026-12-07 16:53"

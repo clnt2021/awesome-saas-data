@@ -1,0 +1,12 @@
+name: "Recued"
+description: "Self-hosted server between AI agents and the owner's mail, calendar, files and CRM: each agent connects over MCP through a contract listing the tools it may use, every call passes one gate and is logged before it runs, and writes and deletes wait for the owner's approval (per call, batch or session) by default. AGPL-3.0."
+source_url: "https://github.com/recued/recued"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "agpl-3-0"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRecued is a self-hosted server between AI agents and personal data systems.\n\n## Features\n\n- Agent connections over MCP via contract\n- Tool allowlisting per agent\n- Every call gated and logged before execution\n- Writes and deletes wait for owner approval\n- Per call, batch or session approval\n- AGPL-3.0 licensed\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nAGPL-3.0\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/recued)\n"
+updated_at: "2026-12-07 16:53"

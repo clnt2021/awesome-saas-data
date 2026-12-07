@@ -1,0 +1,10 @@
+name: "MessageBird"
+description: "MessageBird is an omnichannel communications platform offering WhatsApp Business API access as part of its CPaaS suite. It supports WhatsApp messaging, chatbots, and shared inbox capabilities across multiple channels. Pricing includes a free tier and paid plans based on message volume."
+source_url: "https://www.messagebird.com/"
+category: "WhatsApp Business"
+tags:
+  - "freemium"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.messagebird.com.ico"
+markdown: "## Overview\n\nMessageBird is an omnichannel communications platform that provides WhatsApp Business API access alongside SMS, voice, and email channels.\n\n## Features\n\n- WhatsApp Business API access\n- Omnichannel messaging across WhatsApp, SMS, voice, and email\n- Shared team inbox for customer conversations\n- Chatbot and automation capabilities\n- Contact management and segmentation\n- Analytics and reporting\n\n## Pricing\n\nFree tier available; paid plans based on message volume and features.\n\n## Deployment\n\nCloud-hosted (SaaS).\n\n## Integrations\n\nCRM, helpdesk, and e-commerce platforms via API and pre-built connectors.\n\n## Listed in\n\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/messagebird)\n"
+updated_at: "2026-12-07 16:53"

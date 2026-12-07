@@ -1,0 +1,10 @@
+name: "Responsible AI Toolbox"
+description: "Open-source unified dashboard from Microsoft that combines Fairlearn, InterpretML, Error Analysis, and Counterfactual Analysis for assessing and improving AI system fairness, interpretability, and error analysis."
+source_url: "https://github.com/microsoft/responsible-ai-toolbox"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "interpretability"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThe Responsible AI Toolbox is an open-source repository from Microsoft that provides a unified set of tools for assessing and improving AI systems. It combines multiple libraries including Fairlearn, InterpretML, Error Analysis, and Counterfactual Analysis into a single dashboard.\n\n## Features\n\n- Unified dashboard for responsible AI assessment\n- Integration with Fairlearn for group fairness metrics\n- Integration with InterpretML for model interpretability\n- Error analysis capabilities\n- Counterfactual analysis for understanding model decisions\n- Python library with Jupyter notebook support\n\n## License\n\nMIT\n\n## Repository\n\nhttps://github.com/microsoft/responsible-ai-toolbox\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/responsible-ai-toolbox)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "rrweb"
+description: "rrweb is an open-source library for recording and replaying web interactions. It provides a framework for capturing DOM changes and rebuilding sessions in a browser. The project is MIT-licensed and can be self-hosted."
+source_url: "https://rrweb.io/"
+category: "Session Replay"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/rrweb.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://rrweb.io/>\n- Repository: <https://github.com/rrweb-io/rrweb>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome Session Replay](https://session-replay.ever.works/item/rrweb)\n"
+updated_at: "2026-12-07 16:53"

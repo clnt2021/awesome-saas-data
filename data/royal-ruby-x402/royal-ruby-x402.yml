@@ -1,0 +1,11 @@
+name: "Royal Ruby x402"
+description: "US consumer-rights law citation lookup (FCRA, FDCPA, TILA, state UDAP statutes, debt-collection rules, credit-reporting timelines). Information-only, no legal advice. Useful for paralegals, journalists, dispute-letter drafting bots, and consumer-rights AI agents. $0.05 USDC per call on Base mainnet."
+source_url: "https://royal-ruby-x402.fly.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/royal-ruby-x402.fly.dev.ico"
+markdown: "## Overview\n\nRoyal Ruby x402 is a US consumer-rights law citation lookup API covering FCRA, FDCPA, TILA, state UDAP statutes, debt-collection rules, and credit-reporting timelines.\n\n## Features\n\n- FCRA citations\n- FDCPA citations\n- TILA citations\n- State UDAP statutes\n- Debt-collection rules\n- Credit-reporting timelines\n- Information-only, no legal advice\n\n## Pricing\n\n$0.05 USDC per call on Base mainnet.\n\n## Deployment\n\nCloud-hosted API. Source: https://github.com/bshelby88/royal-ruby-x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/royal-ruby-x402)\n"
+updated_at: "2026-12-07 16:53"

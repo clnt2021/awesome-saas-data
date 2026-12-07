@@ -1,0 +1,13 @@
+name: "Agent Media Toolkit"
+description: "15 media & data tools for AI agents in one hosted MCP server: web search, news, page extraction, summarize, translate, moderate, script, text-to-voiceover, transcription, subtitles, and short-form video clip discovery/editing. Free tier over MCP for the lighter tools; premium media pay-per-call via x402 ($0.02–$3.00 USDC on Base). Streamable HTTP."
+source_url: "https://podcast-shorts-a2a-production.up.railway.app/"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+  - "free-plan"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/podcast-shorts-a2a-production.up.railway.app.ico"
+markdown: "## Overview\n\nAgent Media Toolkit is a hosted MCP server with 15 media and data tools for AI agents.\n\n## Features\n\n- 15 media & data tools: web search, news, page extraction, summarize, translate, moderate, script, text-to-voiceover, transcription, subtitles, short-form video clip discovery/editing\n- Free tier over MCP for lighter tools\n- Premium media pay-per-call via x402\n- $0.02–$3.00 USDC on Base\n- Streamable HTTP\n\n## Pricing\n\n- Free tier for lighter tools\n- Premium media: $0.02–$3.00 USDC per call on Base via x402\n\n## Deployment\n\nCloud-hosted MCP server (Streamable HTTP); self-hostable via GitHub.\n\n## Links\n\n- GitHub: https://github.com/krakonjac300-pixel/agent-media-toolkit-mcp\n- MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=agent-media-toolkit\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agent-media-toolkit)\n"
+updated_at: "2026-12-07 16:53"

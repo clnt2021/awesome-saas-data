@@ -1,0 +1,11 @@
+name: "Moss"
+description: "Moss provides corporate cards and spend management for businesses, primarily in Europe. It offers virtual cards, expense tracking, and integrations with accounting tools. Moss has a free plan and paid subscriptions."
+source_url: "https://getmoss.com/"
+category: "Expense Management"
+tags:
+  - "api"
+  - "freemium"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/getmoss.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://getmoss.com/>\n\n## Listed in\n\n- [Awesome Expense Management](https://expense-management.ever.works/item/moss)\n"
+updated_at: "2026-12-07 16:53"

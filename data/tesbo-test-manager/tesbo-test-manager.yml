@@ -1,0 +1,11 @@
+name: "Tesbo Test Manager"
+description: "Tesbo Test Manager is an open-source test case management system built for QA teams who want to self-host, manage test cases, organize test cycles, and bring AI into their QA workflow without vendor lock-in. The platform is developed in TypeScript and actively maintained. It is freely available as open-source software."
+source_url: "https://tesbo.com/"
+category: "Test Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/tesbo.com.ico"
+markdown: "## Overview\n\nTesbo Test Manager is an open-source test case management system designed for QA teams. It supports self-hosted deployment, test case organization, test cycle management, and AI-assisted QA workflows without vendor lock-in.\n\n## Features\n\n- Test case management\n- Test cycle organization\n- Self-hosted deployment\n- AI-assisted QA workflow\n- Open-source, no vendor lock-in\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted.\n\n## Integrations\n\nNot specified.\n\n## Listed in\n\n- [Awesome Test Management](https://test-management.ever.works/item/tesbo-test-manager)\n"
+updated_at: "2026-12-07 16:53"

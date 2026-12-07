@@ -1,0 +1,12 @@
+name: "GPTSEO"
+description: "Open-source AI SEO tool for generating articles and optimizing titles and meta descriptions."
+source_url: "https://github.com/gptseo/gptseo"
+category: "GEO Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGPTSEO is an open-source AI-powered SEO tool designed for generating articles and optimizing page titles and meta descriptions.\n\n## Features\n\n- AI-generated article creation\n- Title and meta description optimization\n- Open-source and self-hosted\n\n## License\n\nOpen-source. Repository: https://github.com/gptseo/gptseo\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/gptseo)\n"
+updated_at: "2026-12-07 16:53"

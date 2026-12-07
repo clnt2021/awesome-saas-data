@@ -1,0 +1,10 @@
+name: "Taskade"
+description: "Real-time collaborative task lists and team outlines. The free plan includes one workspace with unlimited tasks and projects, 1GB file storage, 1-week project history, and five attendees per video meeting."
+source_url: "https://taskade.com"
+category: "RMM"
+tags:
+  - "collaboration"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/taskade.com.ico"
+markdown: "## Overview\n\nTaskade is a real-time collaborative task list and team outlining tool.\n\n## Features\n\n- Real-time collaborative task lists\n- Team outlines\n- Free plan: 1 workspace, unlimited tasks and projects, 1GB file storage, 1-week history, 5 video attendees\n\n## Pricing\n\nFree plan available. Paid plans for additional workspaces and features.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/taskade)\n"
+updated_at: "2026-12-07 16:53"

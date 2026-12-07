@@ -1,0 +1,9 @@
+name: "Open Multilingual Construction Cost Database"
+description: "Open multilingual construction cost database for AI Agents with 55K+ work items, 27K+ resources, and 30 regions. Features semantic search via Qdrant vector database."
+source_url: "https://github.com/construction-cost-db/construction-cost-db"
+category: "Construction Software"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpen multilingual construction cost database for AI Agents containing 55K+ work items, 27K+ resources, and coverage of 30 regions. Provides semantic search via Qdrant vector database.\n\n## Features\n\n- 55K+ work items\n- 27K+ resources\n- 30 regions\n- Multilingual support\n- Semantic search via Qdrant vector database\n- AI agent focused\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nWeb-based, HTML.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/open-multilingual-construction-cost-database)\n"
+updated_at: "2026-12-07 16:53"

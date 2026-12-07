@@ -1,0 +1,10 @@
+name: "Docomotion"
+description: "Docomotion offers tools for designing and generating all types of transactional and operational business documents. It provides Salesforce integration, a user-friendly interface, customization, and automation capabilities. Pricing is paid, deployed via cloud (Salesforce-integrated)."
+source_url: "https://www.docomotion.com"
+category: "Document Management"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.docomotion.com.ico"
+markdown: "## Overview\n\nDocomotion offers tools for designing and generating all types of transactional and operational business documents.\n\n## Features\n\n- Integration with Salesforce\n- User-friendly Interface\n- Customization\n- Automation\n\n## Pricing\n\nPaid. Contact vendor for pricing details.\n\n## Deployment\n\nCloud-based (Salesforce-integrated).\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/docomotion)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Sweego"
+description: "Sweego is a European transactional emails API for developers, offering 100 emails per day free."
+source_url: "https://sweego.eu/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/sweego.eu.ico"
+markdown: "## Overview\n\nSweego is a European transactional email API.\n\n## Key Features\n\n- 100 emails per day free\n- European transactional email service\n\n## Pricing\n\nFree tier (100 emails/day). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/sweego)\n"
+updated_at: "2026-12-07 16:53"

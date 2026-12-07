@@ -1,0 +1,9 @@
+name: "AIREP (AI Runtime Evidence Protocol)"
+description: "An experimental, vendor-neutral runtime-evidence format for AI decisions, control delivery, execution, and observed effects, with signed/hash-linked artifacts and explicit missing or unevaluated states. It is an open specification but not a ratified standard."
+source_url: "https://github.com/halvrenofviryel/ai-runtime-evidence-protocol"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAIREP (AI Runtime Evidence Protocol) is an experimental, vendor-neutral runtime-evidence format for AI decisions, control delivery, execution, and observed effects. It uses signed/hash-linked artifacts and supports explicit missing or unevaluated states.\n\n## Category\n\nFrameworks & Standards\n\n## Pricing\n\nOpen specification, free to use. Not a ratified standard.\n\n## Source\n\nRepository: https://github.com/halvrenofviryel/ai-runtime-evidence-protocol\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/airep-ai-runtime-evidence-protocol)\n"
+updated_at: "2026-12-07 16:53"

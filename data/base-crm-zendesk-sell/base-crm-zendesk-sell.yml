@@ -1,0 +1,12 @@
+name: "Base CRM (Zendesk Sell)"
+description: "Base CRM, now known as Zendesk Sell, is a SaaS-based CRM platform first released in 2009. It is implemented in Ruby on Rails and Python, uses MySQL database, and offers mobile apps for iOS, Android, and Windows Phone."
+source_url: "https://www.zendesk.com/sell"
+category: "CRM"
+tags:
+  - "saas"
+  - "paid"
+  - "api"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zendesk.com.ico"
+markdown: "## Overview\n\nBase CRM, acquired by Zendesk and now marketed as Zendesk Sell, is a sales CRM platform launched in 2009. It helps sales teams manage leads, contacts, and deals through a web-based interface and mobile applications.\n\n## Features\n\n- Lead and contact management\n- Sales pipeline and deal tracking\n- Email integration\n- Mobile apps for iOS, Android, and Windows Phone\n- Multi-language support (de, en, es, fr, nl, pl, pt)\n- Web-based interface\n- Office integration\n- Desktop environment support\n- Global search\n- LDAP support\n\n## Pricing\n\nSaaS subscription model. Pricing varies by plan and number of users.\n\n## Deployment\n\nCloud-based (SaaS) deployment.\n\n## Integrations\n\n- Office integration\n- Email clients\n- LDAP directory services\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

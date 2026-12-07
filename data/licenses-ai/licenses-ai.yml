@@ -1,0 +1,8 @@
+name: "licenses.ai"
+description: "A resource for AI model licensing, addressing the complexity of licensing AI models including code, model weights, datasets, and outputs."
+source_url: "https://www.licenses.ai"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.licenses.ai.ico"
+markdown: "## Overview\n\nlicenses.ai addresses AI model licensing complexity beyond traditional software licenses. Models may have separate licenses for: (1) The code used to train the model, (2) The model weights after training, (3) The datasets used during training, and (4) The outputs generated when users interact with the model.\n\n## Category\n\nAI Licensing\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/licensesai)\n"
+updated_at: "2026-12-07 16:53"

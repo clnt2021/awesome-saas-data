@@ -1,0 +1,10 @@
+name: "ROCnGO"
+description: "An R package for ROC curve analysis and optimization of binary classifiers."
+source_url: "https://cran.r-project.org/web/packages/ROCnGO/index.html"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cran.r-project.org.ico"
+markdown: "## Overview\n\nROCnGO is an R package for ROC curve analysis and binary classifier optimization.\n\n## Features\n\n- ROC curve analysis\n- Binary classifier optimization\n\n## Pricing\n\nFree and open-source via CRAN.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/rocn-go-r-package)\n"
+updated_at: "2026-12-07 16:53"

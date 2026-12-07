@@ -1,0 +1,10 @@
+name: "CheapestInference"
+description: "LLM inference API (OpenAI- and Anthropic-compatible) with x402 pay-per-request in USDC on Base: keyless requests get a 402 with USDC pricing. Serves open-weights models (Kimi K2.7, GLM 5.2, MiniMax M3, DeepSeek V4 Flash), and agents can also purchase flat-monthly unlimited subscription pools autonomously."
+source_url: "https://cheapestinference.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/cheapestinference.com.ico"
+markdown: "## Overview\n\nCheapestInference is an LLM inference API with x402 pay-per-request in USDC on Base.\n\n## Features\n\n- OpenAI- and Anthropic-compatible API\n- x402 pay-per-request in USDC on Base\n- Keyless requests get a 402 with USDC pricing\n- Serves open-weights models: Kimi K2.7, GLM 5.2, MiniMax M3, DeepSeek V4 Flash\n- Agents can purchase flat-monthly unlimited subscription pools autonomously\n\n## Pricing\n\nPay-per-request via x402 in USDC on Base; flat-monthly unlimited subscription pools available.\n\n## Deployment\n\nWeb service at cheapestinference.com\n\n## Agent Card\n\nhttps://api.cheapestinference.com/.well-known/agent.json\n\n## MCP\n\nhttps://api.cheapestinference.com/mcp\n\n## llms.txt\n\nhttps://cheapestinference.com/llms.txt\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/cheapestinference)\n"
+updated_at: "2026-12-07 16:53"

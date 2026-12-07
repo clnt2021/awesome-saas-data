@@ -1,0 +1,10 @@
+name: "agent-security-harness"
+description: "agent-security-harness is an open-source adversarial testing framework for autonomous agents with EU AI Act crosswalks, supporting security assessment of AI agent systems."
+source_url: "https://github.com/msaleme/red-team-blue-team-agent-fabric"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nagent-security-harness is an open-source adversarial testing framework for autonomous agents, featuring EU AI Act crosswalks for security assessment.\n\n## Features\n\n- Adversarial testing for autonomous agents\n- EU AI Act crosswalks\n- Red team / blue team agent fabric\n- Security assessment\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/msaleme/red-team-blue-team-agent-fabric\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/agent-security-harness)\n"
+updated_at: "2026-12-07 16:53"

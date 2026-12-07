@@ -1,0 +1,8 @@
+name: "Pipeline-Aware Fairness"
+description: "A project focused on fairness in machine learning pipelines, providing resources and tools for pipeline-aware fairness assessment."
+source_url: "http://fairpipe.dssg.io"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/fairpipe.dssg.io.ico"
+markdown: "## Overview\n\nPipeline-Aware Fairness is a project dedicated to fairness considerations in machine learning pipelines, offering resources for assessing fairness across pipeline stages.\n\n## Key Features\n\n- Pipeline-aware fairness assessment\n- Machine learning pipeline fairness resources\n\n## Pricing\n\nResearch project, freely accessible.\n\n## Source\n\nReferenced in Awesome Responsible AI README under Academic Research > Collections.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/pipeline-aware-fairness)\n"
+updated_at: "2026-12-07 16:53"

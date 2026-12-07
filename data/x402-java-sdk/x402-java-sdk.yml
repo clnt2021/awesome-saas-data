@@ -1,0 +1,10 @@
+name: "x402 Java SDK"
+description: "Official Java implementation for the x402 protocol. Provides JVM services with client, server, and facilitator integration for x402 payments."
+source_url: "https://github.com/x402-foundation/x402/tree/main/java"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOfficial Java SDK for the x402 protocol from the x402 Foundation. Provides Java implementation for JVM services to integrate x402 payments.\n\n## Key Features\n\n- Official Java client for x402 payments\n- Server-side payment verification helpers\n- Facilitator integration utilities\n- JVM service integration\n- Part of the x402 Foundation monorepo\n\n## Deployment\n\nPublished as Maven/Gradle dependency, can be self-hosted.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-java-sdk)\n"
+updated_at: "2026-12-07 16:53"

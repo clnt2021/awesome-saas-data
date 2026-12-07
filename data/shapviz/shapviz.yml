@@ -1,0 +1,10 @@
+name: "shapviz"
+description: "An R package for SHAP value visualization, part of the Interpretability/Explicability subsection."
+source_url: "https://cran.r-project.org/web/packages/shapviz/index.html"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cran.r-project.org.ico"
+markdown: "## Overview\n\nshapviz is an R package for SHAP value visualization. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nR\n\n## Category\n\nInterpretability/Explicability\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/shapviz)\n"
+updated_at: "2026-12-07 16:53"

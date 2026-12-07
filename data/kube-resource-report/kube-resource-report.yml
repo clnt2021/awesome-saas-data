@@ -1,0 +1,11 @@
+name: "kube-resource-report"
+description: "Open-source tool that reports Kubernetes cluster and pod resource requests versus usage and generates static HTML reports for FinOps visibility."
+source_url: "https://codeberg.org/hjacobs/kube-resource-report"
+category: "FinOps"
+tags:
+  - "open-source"
+  - "kubernetes"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/codeberg.org.ico"
+markdown: "## Overview\n\nkube-resource-report is an open-source tool that reports Kubernetes cluster and pod resource requests versus usage and generates static HTML reports.\n\n## Features\n\n- Reports Kubernetes cluster and pod resource requests vs usage\n- Generates static HTML reports\n- Designed for Kubernetes cost visibility and FinOps reporting\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted; runs on Kubernetes clusters.\n\n## Listed in\n\n- [Awesome FinOps](https://finops.ever.works/item/kube-resource-report)\n"
+updated_at: "2026-12-07 16:53"

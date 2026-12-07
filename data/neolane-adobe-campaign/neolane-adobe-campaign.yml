@@ -1,0 +1,11 @@
+name: "Neolane (Adobe Campaign)"
+description: "Neolane is a proprietary marketing automation and campaign management platform by Adobe, first released in 2001. It is implemented in C++ and JavaScript, uses MS SQL, Oracle, PostgreSQL, and MySQL databases, and runs on Windows and Linux."
+source_url: "https://business.adobe.com/products/campaign/adobe-campaign.html"
+category: "CRM"
+tags:
+  - "proprietary"
+  - "enterprise"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/business.adobe.com.ico"
+markdown: "## Overview\n\nNeolane, now part of Adobe Campaign, is a proprietary marketing automation and campaign management platform first released in 2001. It enables organizations to manage cross-channel marketing campaigns, customer data, and delivery orchestration.\n\n## Features\n\n- Cross-channel campaign management\n- Customer data management\n- Email marketing\n- Mobile marketing\n- Direct mail management\n- Campaign orchestration\n- Audience segmentation\n- Personalization\n\n## Pricing\n\nProprietary or SaaS licensing model. Pricing available from Adobe sales.\n\n## Deployment\n\nCloud-based (SaaS) or on-premise deployment on Windows and Linux.\n\n## Integrations\n\n- Adobe Experience Cloud\n- Email service providers\n- Data management platforms\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "AgentScope"
+description: "Multi-agent platform with fault tolerance, agent-level monitoring, and configurable message validation."
+source_url: "https://github.com/modelscope/agentscope"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgentScope is a multi-agent platform developed by ModelScope that provides fault tolerance, agent-level monitoring, and configurable message validation for agent-based systems.\n\n## Features\n\n- Multi-agent platform architecture\n- Fault tolerance capabilities\n- Agent-level monitoring\n- Configurable message validation\n\n## Pricing\n\nOpen source. Repository: https://github.com/modelscope/agentscope\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/agentscope)\n"
+updated_at: "2026-12-07 16:53"

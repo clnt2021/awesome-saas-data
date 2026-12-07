@@ -1,0 +1,11 @@
+name: "monday sales CRM"
+description: "monday sales CRM is a sales-focused CRM platform offering lead management, contact management, pipeline management, and email integration for startups, SMBs, and enterprises. Pricing starts from $12 per seat per month with a free trial available."
+source_url: "https://monday.com"
+category: "CRM"
+tags:
+  - "freemium"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/monday.com.ico"
+markdown: "## Overview\n\nmonday sales CRM is a customizable sales CRM platform designed for lead and pipeline management, contact tracking, and team collaboration.\n\n## Key Features\n\n- Lead Management\n- Contact Management\n- Pipeline Management\n- Email Integration\n- Customizable workflows\n- Sales dashboards\n\n## Pricing\n\nStarts from $12 per seat per month. Free trial available.\n\n## Deployment\n\nCloud-based deployment.\n\n## Integrations\n\nNative integrations with email, calendar, and productivity tools. API-based integrations available.\n\n## Listed in\n\n- [Awesome Customer Feedback](https://customer-feedback.ever.works/item/monday-com)\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/monday-com)\n- [Awesome Project Management](https://project-management.ever.works/item/monday-com)\n- [Awesome RMM](https://rmm.ever.works/item/mondaycom)\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/monday-com)\n"
+updated_at: "2026-12-07 16:53"

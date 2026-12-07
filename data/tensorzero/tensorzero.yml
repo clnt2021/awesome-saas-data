@@ -1,0 +1,13 @@
+name: "TensorZero"
+description: "TensorZero is an open-source LLM gateway and control plane that unifies model access, observability, and optimization. It uses structured feedback to automatically improve prompts and model selection, targeting teams building production AI systems with continuous learning."
+source_url: "https://www.tensorzero.com/"
+category: "LLM Gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tensorzero.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.tensorzero.com/>\n- Repository: <https://github.com/tensorzero/tensorzero>\n\nLicense: Apache-2.0.\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/tensorzero)\n"
+updated_at: "2026-12-07 16:53"

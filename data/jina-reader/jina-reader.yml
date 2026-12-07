@@ -1,0 +1,12 @@
+name: "Jina Reader"
+description: "Jina Reader is an API that converts any URL into LLM-friendly text for retrieval and grounding. It strips ads and navigation to deliver clean page content. Free to use with rate limits and paid options."
+source_url: "https://jina.ai/"
+category: "AI Search APIs"
+tags:
+  - "api"
+  - "free-plan"
+  - "paid"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/jina.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://jina.ai/>\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/jina-reader)\n"
+updated_at: "2026-12-07 16:53"

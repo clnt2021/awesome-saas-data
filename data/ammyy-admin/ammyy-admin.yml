@@ -1,0 +1,9 @@
+name: "Ammyy Admin"
+description: "Ammyy Admin is remote desktop sharing and remote control software for connecting to remote computers. It allows users to remotely administer another computer, provide remote assistance, and transfer files between systems. The software uses built-in encryption for secure connections."
+source_url: "https://www.ammyy.com/"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ammyy.com.ico"
+markdown: "## Overview\n\nAmmyy Admin is remote desktop sharing and remote control software that enables users to connect to remote computers without complex configuration.\n\n## Features\n\n- Remote desktop sharing and control\n- File transfer between local and remote computers\n- Built-in encryption for data security\n- No installation required for the viewer\n- Supports unattended access\n\n## Pricing\n\nFree for personal use; commercial licenses available for business use.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/ammyy-admin)\n"
+updated_at: "2026-12-07 16:53"

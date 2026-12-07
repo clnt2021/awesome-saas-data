@@ -1,0 +1,10 @@
+name: "Glassbox"
+description: "Glassbox provides digital experience analytics including mobile session replay and customer journey mapping. It is aimed at enterprise customers in finance, insurance, and retail. Pricing is enterprise-focused with custom deployment options."
+source_url: "https://www.glassbox.com/"
+category: "Session Replay"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.glassbox.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.glassbox.com/>\n\n## Listed in\n\n- [Awesome Session Replay](https://session-replay.ever.works/item/glassbox)\n"
+updated_at: "2026-12-07 16:53"

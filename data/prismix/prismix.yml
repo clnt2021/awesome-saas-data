@@ -1,0 +1,11 @@
+name: "Prismix"
+description: "Prismix is a free REST API (GET /api/v1/statuses) returning real-time operational status for 75+ AI services including OpenAI, Anthropic, Gemini, Mistral, and more. No authentication required. Free tier available with Pro at $10/month. It is a freemium, cloud-hosted status API."
+source_url: "https://prismix.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/prismix.io.ico"
+markdown: "## Overview\n\nPrismix is a free REST API returning real-time operational status for AI services.\n\n## Features\n\n- REST API: GET /api/v1/statuses\n- 75+ AI services (OpenAI, Anthropic, Gemini, Mistral, etc.)\n- No authentication required\n\n## Pricing\n\nFreemium. Free tier available; Pro at $10/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/prismix)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/prismix)\n"
+updated_at: "2026-12-07 16:53"

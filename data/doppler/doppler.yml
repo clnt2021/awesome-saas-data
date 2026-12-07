@@ -1,0 +1,13 @@
+name: "Doppler"
+description: "Doppler is a cloud-native secrets manager that syncs secrets across environments and CI/CD pipelines. It offers a free tier for individuals and paid plans for teams with audit logs and SSO. Integrates with major cloud providers and Kubernetes."
+source_url: "https://doppler.com/"
+category: "Secrets Management"
+tags:
+  - "freemium"
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/doppler.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://doppler.com/>\n\n## Listed in\n\n- [Awesome Secrets Management](https://secrets-management.ever.works/item/doppler)\n"
+updated_at: "2026-12-07 16:53"

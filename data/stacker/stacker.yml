@@ -1,0 +1,9 @@
+name: "Stacker"
+description: "Creates clean portals on top of live spreadsheet data without requiring raw databases or APIs. Designed for tech-adjacent managers who understand spreadsheet formulas and want to avoid complex backend setup. Offers row-level permissions and built-in team access control."
+source_url: "https://stacker.ai/"
+category: "Internal Tools"
+tags:
+  - "no-code"
+icon_url: "https://icons.duckduckgo.com/ip3/stacker.ai.ico"
+markdown: "## Overview\n\nStacker creates clean portals on top of live spreadsheet data. It is designed for tech-adjacent managers who understand spreadsheet formulas and want to avoid raw databases or APIs. The platform offers row-level permissions and built-in team access control with no code required.\n\n## Key Features\n\n- No code required\n- Row-level permissions\n- Built-in team access control\n- Works on top of live spreadsheet data\n- Clean portal interfaces\n\n## Limitations\n\n- Layout components are rigid\n- Cannot build complex workflows\n- Per-user pricing scales aggressively\n\n## Pricing\n\nPer-user pricing model\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/stacker)\n"
+updated_at: "2026-12-07 16:53"

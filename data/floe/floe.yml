@@ -1,0 +1,9 @@
+name: "Floe"
+description: "Credit and payments for AI agent developers. x402 credit lines, fiat funding (card/bank/Apple Pay in 100+ countries), programmable spend controls. No crypto required. 3,000+ working capital lines issued, zero defaults."
+source_url: "https://floelabs.xyz"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/floelabs.xyz.ico"
+markdown: "# Floe\n\n## Overview\nCredit and payments for AI agent developers.\n\n## Features\n- x402 credit lines\n- Fiat funding (card/bank/Apple Pay in 100+ countries)\n- Programmable spend controls\n- No crypto required\n- 3,000+ working capital lines issued\n- Zero defaults\n\n## Pricing\nNot specified in source.\n\n## Deployment\nHosted service.\n\n## Integrations\n- npm: https://npmjs.com/package/floe-agent\n- Docs: https://floe-labs.gitbook.io/docs\n- MCP: https://github.com/Floe-Labs/floe-mcp-server\n- Website: https://floelabs.xyz\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/floe)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Vinktar"
+description: "Vinktar provides error tracking and product analytics in one tool, set up and queried by your coding agent over MCP. Free for 1M events and 50k errors per month, no card required. It is a freemium, cloud-hosted error tracking platform."
+source_url: "https://vinktar.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "analytics"
+  - "mcp"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/vinktar.com.ico"
+markdown: "## Overview\n\nVinktar provides error tracking and product analytics in one tool.\n\n## Features\n\n- Error tracking\n- Product analytics\n- MCP integration\n- Free for 1M events and 50k errors per month\n- No card required\n\n## Pricing\n\nFreemium. Free tier includes 1M events and 50k errors/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/vinktar)\n"
+updated_at: "2026-12-07 16:53"

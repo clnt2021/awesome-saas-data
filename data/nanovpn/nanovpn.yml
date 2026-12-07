@@ -1,0 +1,10 @@
+name: "NanoVPN"
+description: "Pay-per-request geo-located web egress for AI agents. The agent pays USDC via x402; a node in the chosen city fetches the target URL and returns HTTP status, bytes, and the node's egress IP (geo proof). Verify → fetch → settle, so a failed fetch is never charged. 17 nodes across 6 continents, ~$0.001/request or per-GB; settled as Circle Gateway nanopayments on Arc testnet."
+source_url: "https://nanovpn-web.vercel.app/use-with-agent"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/nanovpn-web.vercel.app.ico"
+markdown: "## Overview\n\nNanoVPN is a pay-per-request geo-located web egress service for AI agents that uses x402 for USDC payments.\n\n## Features\n\n- Agent pays USDC via x402\n- Node in chosen city fetches target URL\n- Returns HTTP status, bytes, and node's egress IP (geo proof)\n- Verify → fetch → settle model; failed fetch is never charged\n- 17 nodes across 6 continents\n- ~$0.001/request or per-GB\n- Settled as Circle Gateway nanopayments on Arc testnet\n\n## Pricing\n\n~$0.001 per request or per-GB via x402.\n\n## Deployment\n\nWeb application at nanovpn-web.vercel.app/use-with-agent\n\n## Nodes/Prices\n\nhttps://nanovpn-web.vercel.app/api/nodes\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/nanovpn)\n"
+updated_at: "2026-12-07 16:53"

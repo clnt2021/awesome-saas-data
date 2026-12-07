@@ -1,0 +1,11 @@
+name: "Fuga Cloud Object Store"
+description: "Fuga Cloud Object Store offers S3-compatible object storage with a core endpoint at fuga.cloud."
+source_url: "https://fuga.cloud"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/fuga.cloud.ico"
+markdown: "## Overview\n\nFuga Cloud Object Store provides S3-compatible object storage accessible via a core endpoint.\n\n## Endpoint Format\n\ncore.fuga.cloud\n\n## Addressing Style\n\nVirtual-hosted (bucket in subdomain).\n\n## Pricing Model\n\nPaid service.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/fuga-cloud-object-store)\n"
+updated_at: "2026-12-07 16:53"

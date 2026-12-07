@@ -1,0 +1,10 @@
+name: "Lowdefy"
+description: "An open-source low-code framework to build internal tools, web apps, admin panels, BI dashboards, workflows, and CRUD apps with ease by simply writing YAML."
+source_url: "https://lowdefy.com"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/lowdefy.com.ico"
+markdown: "## Overview\n\nLowdefy is an open-source low-code framework for building internal tools, web apps, admin panels, BI dashboards, workflows, and CRUD apps using YAML.\n\n## Features\n\n- Build internal tools, web apps, admin panels, BI dashboards, workflows, and CRUD apps\n- Write configuration in YAML\n- Open-source\n- Self-hostable\n\n## License\n\nOpen source.\n\n## Deployment\n\nSelf-hosted.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/lowdefy)\n"
+updated_at: "2026-12-07 16:53"

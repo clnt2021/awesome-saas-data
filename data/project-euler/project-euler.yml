@@ -1,0 +1,10 @@
+name: "Project Euler"
+description: "Project Euler is a series of challenging mathematical and computer programming problems that require mathematical insight and programming practice to solve. It is an open-source platform with a community of problem solvers. The problems range in difficulty and are designed to be solved with code."
+source_url: "https://projecteuler.net"
+category: "LMS"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/projecteuler.net.ico"
+markdown: "## Overview\n\nProject Euler is a collection of challenging mathematical and computer programming problems that require more than just mathematical insights to solve.\n\n## Features\n\n- Challenging mathematical and programming problems\n- Problem-solving skills development\n- Programming practice across multiple languages\n- Mathematical insight and algorithm design\n- Community of problem solvers\n\n## Pricing\n\nCompletely free.\n\n## License\n\nOpen source.\n\n## Deployment\n\nCloud-hosted (SaaS).\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/project-euler)\n"
+updated_at: "2026-12-07 16:53"

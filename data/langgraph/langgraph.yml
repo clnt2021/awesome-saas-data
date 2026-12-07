@@ -1,0 +1,9 @@
+name: "LangGraph"
+description: "Low-level framework for long-running, stateful agents with explicit control over the execution graph. License: MIT. Hosting: library for self-managed applications; vendor platform available."
+source_url: "https://github.com/langchain-ai/langgraph"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLangGraph is a low-level framework for building long-running, stateful AI agents with explicit control over the execution graph.\n\n## Features\n\n- Long-running agent support\n- Stateful agent management\n- Explicit execution graph control\n- Multi-agent orchestration\n\n## Deployment\n\n- Library for self-managed applications\n- Vendor platform available\n\n## License\n\nMIT License\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/langgraph)\n- [Awesome AI Governance](https://ai-governance.ever.works/item/langgraph)\n"
+updated_at: "2026-12-07 16:53"

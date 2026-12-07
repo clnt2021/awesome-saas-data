@@ -1,0 +1,10 @@
+name: "ERP5"
+description: "ERP5 is a Python, JavaScript and Zope-based GPL-licensed ERP based on a unified model for mid to large size organisations. It originates worldwide and had a release in 2014 (version 5.5)."
+source_url: "https://erp5.org/"
+category: "ERP"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/erp5.org.ico"
+markdown: "## Overview\n\nERP5 is an open-source ERP based on a unified model for mid to large size organisations.\n\n## License and Platform\n\n- Platform: Python, JavaScript, Zope, or MySQL\n- License: GPL\n- Origin: Worldwide\n- Last stable release: 2014 (5.5)\n\n## Pricing\n\nFree and open-source under the GPL license.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/erp5)\n"
+updated_at: "2026-12-07 16:53"

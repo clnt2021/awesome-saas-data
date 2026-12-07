@@ -1,0 +1,10 @@
+name: "Chaos Monkey"
+description: "Open-source resiliency tool from Netflix for random instance termination, service degradation, and network partition simulation. Licensed under Apache 2.0."
+source_url: "https://netflix.github.io/chaosmonkey/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/netflix.github.io.ico"
+markdown: "## Overview\n\nChaos Monkey is Netflix's open-source resiliency tool that randomly terminates instances and simulates failures in production environments.\n\n## Features\n\n- Random instance termination\n- Service degradation\n- Network partition simulation\n- Scheduled chaos events\n- AWS integration\n\n## Pricing\n\nFree and open-source under the Apache 2.0 license.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/chaos-monkey)\n"
+updated_at: "2026-12-07 16:53"

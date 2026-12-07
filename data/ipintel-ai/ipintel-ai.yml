@@ -1,0 +1,12 @@
+name: "IPIntel.ai"
+description: "Machine-payable IP threat intelligence lookup via x402 on Base. Returns JSON risk scoring, ASN/ISP context, hosting/proxy/Tor indicators, bot signals, and infrastructure metadata. Priced at $0.001 USDC per IP lookup, no account or API key required."
+source_url: "https://ipintel.ai/x402-api"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/ipintel.ai.ico"
+markdown: "## Overview\n\nIPIntel.ai provides machine-payable IP threat intelligence lookup via x402 on Base blockchain.\n\n## Features\n\n- JSON risk scoring for IP addresses\n- ASN/ISP context\n- Hosting/proxy/Tor indicators\n- Bot signals detection\n- Infrastructure metadata\n- No account or API key required\n- OpenAPI specification available\n\n## Pricing\n\n$0.001 USDC per IP lookup on Base mainnet.\n\n## Integrations\n\n- Endpoint: `https://api.ipintel.ai/x402/?ip={ip}`\n- OpenAPI: `https://api.ipintel.ai/openapi.json`\n- x402 payment protocol on Base (eip155:8453)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/ipintelai)\n"
+updated_at: "2026-12-07 16:53"

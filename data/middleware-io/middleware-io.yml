@@ -1,0 +1,11 @@
+name: "Middleware.io"
+description: "Middleware.io observability platform provides complete visibility into your apps & stack, so you can monitor & diagnose issues at scale. They have a free forever plan for Dev community use that allows Log monitoring for up to 1M log events, Infrastructure monitoring & APM for up to 2 hosts. It is a freemium, cloud-hosted observability platform."
+source_url: "https://middleware.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "observability"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/middleware.io.ico"
+markdown: "## Overview\n\nMiddleware.io is an observability platform for apps and stack visibility.\n\n## Features\n\n- Log monitoring up to 1M log events\n- Infrastructure monitoring & APM for up to 2 hosts\n- Free forever plan for Dev community\n\n## Pricing\n\nFreemium. Free forever plan for developers.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/middlewareio)\n"
+updated_at: "2026-12-07 16:53"

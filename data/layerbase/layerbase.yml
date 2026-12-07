@@ -1,0 +1,10 @@
+name: "Layerbase"
+description: "Layerbase offers free-tier PostgreSQL as a Service with 5 GB storage, 0.5 CPU, and 0.5 GB RAM. It includes 1 manual backup slot, supports 2 databases total, and features 7 other database engines besides PostgreSQL (MariaDB, SQLite, DuckDB, libSQL, Redis, Valkey, TypeDB). Databases sleep after 60 minutes idle and wake automatically on connect."
+source_url: "https://layerbase.com"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/layerbase.com.ico"
+markdown: "## Overview\n\nLayerbase provides a free-tier multi-engine database service including PostgreSQL as one of 7 supported database engines.\n\n## Core Specifications\n\n| Specification | Value |\n|---|---|\n| Storage | 5 GB |\n| CPU | 0.5 |\n| RAM | 0.5 GB |\n| Backups | 1 manual backup slot |\n\n## Limits\n\n| Limit | Value |\n|---|---|\n| Network | N/A |\n| Other Limits | 2 databases total |\n| Pause Policy | Sleeps after 60 min idle, wakes automatically on connect in ~1-5 s. Archived after 14 days asleep; restorable from dashboard. |\n\n## Registration\n\n- GitHub\n- Google\n\n## Locations\n\nUS\n\n## Supported Database Engines\n\nPostgreSQL, MariaDB, SQLite, DuckDB, libSQL, Redis, Valkey, TypeDB\n\n## Pricing Model\n\nFree tier available with no credit card required. Paid plans available for additional resources.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/layerbase)\n"
+updated_at: "2026-12-07 16:53"

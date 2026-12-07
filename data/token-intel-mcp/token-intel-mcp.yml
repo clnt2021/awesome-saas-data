@@ -1,0 +1,11 @@
+name: "token-intel MCP"
+description: "x402-paid MCP server (Streamable HTTP) for Solana token rug-risk intelligence. One tool (get_token_intel), $0.01 USDC on Solana mainnet: CLEAN→RUGGED verdict, LP-lock depth, holder locks, authority flags from RugCheck + GoPlus + on-chain. Payment travels in MCP _meta via @x402/mcp."
+source_url: "https://nexus-zero.xyz/mcp"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/nexus-zero.xyz.ico"
+markdown: "## Overview\n\ntoken-intel MCP is an x402-paid MCP server (Streamable HTTP) for Solana token rug-risk intelligence.\n\n## Features\n\n- One tool: get_token_intel\n- CLEAN→RUGGED verdict\n- LP-lock depth\n- Holder locks\n- Authority flags from RugCheck + GoPlus + on-chain\n- $0.01 USDC on Solana mainnet\n- Payment travels in MCP _meta via @x402/mcp\n\n## Pricing\n\n- $0.01 USDC per call on Solana mainnet\n- Pay per call via x402\n\n## Deployment\n\nCloud-hosted MCP server (Streamable HTTP).\n\n## Links\n\n- Site: https://nexus-zero.xyz\n- MCP: https://nexus-zero.xyz/mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/token-intel-mcp)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "VeraData"
+description: "Verified Latin American data for autonomous AI agents. 5 x402 endpoints: sanctions screening (OFAC SDN + SARLAFT Colombia + CNBV Mexico + COAF Brazil + UAF Chile, 20K+ entries, EU AI Act Art.13 audit hash), entity enrichment (RUES/CNPJ/RFC registries), real-time central bank rates (DTF/TIIE/Selic/TRM/UF for CO/MX/BR/CL/PE), business registry lookup, and AI-powered LATAM market context. $0.02–$0.10 USDC on Base and Solana. MCP server at /mcp. No API key. Open source on GitHub."
+source_url: "https://api.veradata.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/api.veradata.dev.ico"
+markdown: "## Overview\n\nVeraData provides verified Latin American data for autonomous AI agents through 5 x402 endpoints. It covers sanctions screening, entity enrichment, central bank rates, business registry lookup, and LATAM market context, with no API key required.\n\n## Features\n\n- Verified Latin American data for autonomous AI agents\n- 5 x402 endpoints\n- Sanctions screening: OFAC SDN + SARLAFT Colombia + CNBV Mexico + COAF Brazil + UAF Chile (20K+ entries, EU AI Act Art.13 audit hash)\n- Entity enrichment: RUES/CNPJ/RFC registries\n- Real-time central bank rates: DTF/TIIE/Selic/TRM/UF for CO/MX/BR/CL/PE\n- Business registry lookup\n- AI-powered LATAM market context\n- $0.02–$0.10 USDC on Base and Solana\n- MCP server at /mcp\n- No API key — any agent with a wallet can call it\n- Open source on GitHub\n\n## Pricing\n\n- $0.02–$0.10 USDC per call on Base and Solana\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nAPI at api.veradata.dev\n- MCP at /mcp\n\n## Integrations\n\n- x402 payment protocol\n- Base and Solana USDC\n- MCP server\n- GitHub repository: github.com/teodorofodocrispin-cmyk/veradata\n- llms.txt available\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/veradata)\n"
+updated_at: "2026-12-07 16:53"

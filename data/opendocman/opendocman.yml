@@ -1,0 +1,11 @@
+name: "OpenDocMan"
+description: "OpenDocMan is a free, open-source document management system (DMS) written in PHP. It is designed for small to medium businesses and provides document tracking, version control, role-based access control, and full-text search, with self-hosted deployment on a LAMP stack."
+source_url: "https://www.opendocman.com/"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/www.opendocman.com.ico"
+markdown: "## Overview\n\nOpenDocMan is a free, open-source document management system (DMS) written in PHP, designed for small to medium businesses.\n\n## Features\n\n- Document tracking and management\n- Version control\n- Role-based access control and permissions\n- Full-text search\n- Web-based installation and administration\n- Multi-language support\n- Check-in/check-out document locking\n\n## Deployment\n\nSelf-hosted; requires a LAMP stack (Linux, Apache, MySQL, PHP).\n\n## Pricing\n\nFree and open source under the GNU General Public License (GPL).\n\n## Repository\n\nSource code available on GitHub: https://github.com/opendocman/opendocman\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/opendocman)\n"
+updated_at: "2026-12-07 16:53"

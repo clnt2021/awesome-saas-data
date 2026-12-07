@@ -1,0 +1,11 @@
+name: "Invantive Cloud"
+description: "Access over 70 (cloud)platforms such as Exact Online, Twinfield, ActiveCampaign or Visma using Invantive SQL or OData4 (typically Power BI or Power Query). Includes data replication and exchange. Free plan for developers and implementation consultants. Free for specific platforms with limitations in data volumes."
+source_url: "https://www.invantive.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "cloud"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.invantive.com.ico"
+markdown: "## Overview\n\nInvantive Cloud provides access to cloud platforms using Invantive SQL or OData4.\n\n## Features\n\n- Access over 70 cloud platforms\n- Invantive SQL or OData4\n- Power BI or Power Query integration\n- Data replication and exchange\n- Free plan for developers and implementation consultants\n\n## Pricing\n\nFree plan for developers and implementation consultants.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/invantive-cloud)\n"
+updated_at: "2026-12-07 16:53"

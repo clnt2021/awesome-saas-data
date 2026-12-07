@@ -1,0 +1,12 @@
+name: "auto-geo"
+description: "Open-source CLI that audits pages for AI-citation readiness and measures whether ChatGPT, Claude, Gemini, Perplexity, and Grok cite a domain. Helps teams assess AI citation readiness across major generative AI search engines."
+source_url: "https://github.com/shadowresearch/auto-geo"
+category: "GEO Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nauto-geo is an open-source command-line tool that audits web pages for AI-citation readiness and measures whether major generative AI search engines cite a domain.\n\n## Features\n\n- Open-source CLI for AI-citation readiness auditing\n- Measures citation by ChatGPT, Claude, Gemini, Perplexity, and Grok\n- AI citation readiness assessment\n- Domain-level citation measurement\n\n## Pricing\n\nFree and open source. Repository: https://github.com/shadowresearch/auto-geo\n\n## License\n\nOpen source (license specified in repository).\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/auto-geo)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "MAKO"
+description: "x402 trust layer (Verifier $0.25 + Pulse $0.02 + Pricing Index $0.02 + Reputation Score $0.03) on Base. Live at mako.pollinateresearch.com."
+source_url: "https://mako.pollinateresearch.com"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "x402"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/mako.pollinateresearch.com.ico"
+markdown: "## Overview\n\nMAKO is an x402 trust layer on Base.\n\n## Features\n\n- Verifier: $0.25\n- Pulse: $0.02\n- Pricing Index: $0.02\n- Reputation Score: $0.03\n\n## Pricing\n\nPay-per-call via x402 USDC on Base.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/mako)\n"
+updated_at: "2026-12-07 16:53"

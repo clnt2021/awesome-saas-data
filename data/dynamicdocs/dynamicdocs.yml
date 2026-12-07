@@ -1,0 +1,11 @@
+name: "DynamicDocs"
+description: "Generate PDF documents with JSON to PDF API based on LaTeX templates. The free plan allows 50 API calls per month and access to a library of templates."
+source_url: "https://dynamicdocs.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "pdf"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/dynamicdocs.com.ico"
+markdown: "## Overview\n\nDynamicDocs generates PDF documents with JSON to PDF API based on LaTeX templates.\n\n## Features\n\n- Generate PDF documents\n- JSON to PDF API\n- LaTeX templates\n- Free plan: 50 API calls per month\n- Access to library of templates\n\n## Pricing\n\nFree plan allows 50 API calls per month and access to a library of templates.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/dynamicdocs)\n"
+updated_at: "2026-12-07 16:53"

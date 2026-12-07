@@ -1,0 +1,10 @@
+name: "QAD Enterprise Applications"
+description: "QAD Enterprise Applications (formerly MFG/Pro) is a proprietary ERP system from QAD Inc, designed for manufacturing companies in automotive, consumer products, food and beverage, industrial products, and life sciences. It is a paid commercial ERP for manufacturing."
+source_url: "https://www.qad.com/"
+category: "ERP"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.qad.com.ico"
+markdown: "## Overview\n\nQAD Enterprise Applications (formerly MFG/Pro) is a proprietary ERP system from QAD Inc for manufacturing companies.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/qad-enterprise-applications)\n"
+updated_at: "2026-12-07 16:53"

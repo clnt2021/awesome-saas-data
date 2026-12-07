@@ -1,0 +1,10 @@
+name: "SUNK (Slurm on Kubernetes)"
+description: "CoreWeave's Slurm-on-Kubernetes solution for running HPC and AI training workloads on the same cluster, combining Slurm scheduling with Kubernetes orchestration."
+source_url: "https://www.coreweave.com/products/slurm-on-kubernetes"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/www.coreweave.com.ico"
+markdown: "## Overview\n\nSUNK (Slurm on Kubernetes) is CoreWeave's solution for running HPC and AI training workloads on Kubernetes clusters using Slurm workload scheduling.\n\n## Features\n\n- Slurm workload scheduling on Kubernetes\n- HPC and AI training on the same cluster\n- Bare-metal GPU node support\n- InfiniBand networking integration\n- CoreWeave Kubernetes-native infrastructure\n\n## Pricing\n\nPaid. Pricing based on CoreWeave GPU instance usage and cluster configuration.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/sunk-slurm-on-kubernetes)\n"
+updated_at: "2026-12-07 16:53"

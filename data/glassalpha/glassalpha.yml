@@ -1,0 +1,10 @@
+name: "glassalpha"
+description: "A Python-based audit tool, part of the Audit subsection in the Responsible AI tools directory."
+source_url: "https://github.com/asibic/glassalpha"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nglassalpha is a Python-based audit tool included in the Audit subsection.\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/asibic/glassalpha\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/glassalpha)\n"
+updated_at: "2026-12-07 16:53"

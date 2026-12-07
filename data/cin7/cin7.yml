@@ -1,0 +1,11 @@
+name: "Cin7"
+description: "Cloud inventory and order management platform for retail and wholesale businesses, offering point-of-sale, warehouse, and B2B portal features. Paid subscription with tiered plans based on users and modules."
+source_url: "https://cin7.com/"
+category: "Inventory Management"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/cin7.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://cin7.com/>\n\n## Listed in\n\n- [Awesome Inventory Management](https://inventory.ever.works/item/cin7)\n"
+updated_at: "2026-12-07 16:53"

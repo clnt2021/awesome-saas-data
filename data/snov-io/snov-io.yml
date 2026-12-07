@@ -1,0 +1,10 @@
+name: "Snov.io"
+description: "Snov.io is a CRM focused on prospecting and cold outreach with email verification capabilities. The free plan includes 50 credits and 100 recipients per day. Paid plans are available for additional outreach features."
+source_url: "https://snov.io"
+category: "CRM"
+tags:
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/snov.io.ico"
+markdown: "## Overview\n\nSnov.io is a sales automation and CRM platform focused on prospecting, email outreach, and lead generation for sales teams and recruiters.\n\n## Key Features\n\n- **Prospecting**: Lead search and contact database\n- **Email Verification**: Verify email addresses before sending\n- **Cold Outreach**: Email campaigns and drip sequences\n- **CRM**: Contact and deal management\n- **Email Finder**: Find professional email addresses\n- **Domain Search**: Find emails by company domain\n- **Integrations**: Native integrations plus Zapier connectivity\n\n## Pricing\n\n- **Free Plan**: 50 credits, 100 recipients per day\n- **Paid Plans**: Additional credits, recipients, and outreach features\n\n## Deployment\n\nCloud-based (SaaS).\n\n## Listed in\n\n- [Awesome Lead Generation](https://lead-generation.ever.works/item/snov-io)\n- [Awesome Sales Engagement](https://sales-engagement.ever.works/item/snov-io)\n"
+updated_at: "2026-12-07 16:53"

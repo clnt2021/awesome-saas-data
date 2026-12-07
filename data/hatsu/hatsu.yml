@@ -1,0 +1,10 @@
+name: "Hatsu"
+description: "Bridge that interacts with the Fediverse on behalf of your static site. It is an open-source, self-hosted tool written in Rust, licensed under AGPL-3.0."
+source_url: "https://hatsu.rocks"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/hatsu.rocks.ico"
+markdown: "## Overview\n\nHatsu is a bridge that interacts with the Fediverse on behalf of your static site.\n\n## Features\n\n- Fediverse bridge\n- Static site integration\n- ActivityPub support\n- Self-hosted deployment\n- Rust-based backend\n- Docker support\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted via Docker or from source.\n\n## Repository\n\nhttps://github.com/jonasmadsen/hatsu\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/hatsu)\n"
+updated_at: "2026-12-07 16:53"

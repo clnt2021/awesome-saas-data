@@ -1,0 +1,10 @@
+name: "Datalore"
+description: "Python notebooks by Jetbrains. Includes 10 GB of storage and 120 hours of runtime each month."
+source_url: "https://datalore.jetbrains.com/"
+category: "AI Testing Tools"
+tags:
+  - "python"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/datalore.jetbrains.com.ico"
+markdown: "## Overview\n\nDatalore is Python notebooks by JetBrains.\n\n## Features\n\n- Python notebooks\n- By JetBrains\n- 10 GB of storage\n- 120 hours of runtime each month\n\n## Pricing\n\nFree tier includes 10 GB of storage and 120 hours of runtime each month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/datalore)\n"
+updated_at: "2026-12-07 16:53"

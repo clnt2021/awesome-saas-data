@@ -1,0 +1,10 @@
+name: "GraphQL Inspector"
+description: "GraphQL Inspector outputs a list of changes between two GraphQL schemas. Every difference is precisely explained and marked as breaking, non-breaking, or dangerous. It helps teams detect breaking changes before deploying schema updates."
+source_url: "https://graphql-inspector.com"
+category: "AI Testing Tools"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/graphql-inspector.com.ico"
+markdown: "## Overview\n\nGraphQL Inspector compares two GraphQL schemas and identifies all differences between them, classifying each change as breaking, non-breaking, or dangerous.\n\n## Key Features\n\n- Schema comparison between two GraphQL schemas\n- Breaking change detection with precise classification\n- Non-breaking change identification\n- Dangerous change flagging\n- Detailed explanations for every difference detected\n\n## Pricing\n\nFree plan available. Listed as a free tool in the free-for-dev testing section.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/graphql-inspector)\n- [Awesome RMM](https://rmm.ever.works/item/graphql-inspector)\n"
+updated_at: "2026-12-07 16:53"

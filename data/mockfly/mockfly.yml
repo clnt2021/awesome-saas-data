@@ -1,0 +1,11 @@
+name: "Mockfly"
+description: "Trusted development tool for API mocking and feature flag management. Quickly generate and control mock APIs with an intuitive interface. Free tier offers 500 requests per day."
+source_url: "https://mockfly.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "testing"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/mockfly.com.ico"
+markdown: "## Overview\n\nMockfly is a development tool for API mocking and feature flag management.\n\n## Features\n\n- API mocking\n- Feature flag management\n- Intuitive interface for generating and controlling mock APIs\n- Free tier: 500 requests per day\n\n## Pricing\n\nFree tier: 500 requests per day.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/mockfly)\n"
+updated_at: "2026-12-07 16:53"

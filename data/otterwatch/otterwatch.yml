@@ -1,0 +1,9 @@
+name: "Otterwatch"
+description: "Daily SSL/TLS certificate monitoring service that provides expiry alerts at 30/7/1 day intervals, chain and OCSP revocation checks, and certificate transparency issuance history. Free forever for 5 domains with no credit card required."
+source_url: "https://otterwatch.io/"
+category: "Uptime Monitoring"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/otterwatch.io.ico"
+markdown: "## Overview\n\nOtterwatch provides daily SSL/TLS certificate monitoring including expiry alerts (30/7/1 day), chain and OCSP revocation checks, and certificate transparency issuance history.\n\n## Features\n\n- Daily SSL/TLS certificate monitoring\n- Expiry alerts at 30/7/1 day intervals\n- Chain verification\n- OCSP revocation checks\n- Certificate transparency issuance history\n\n## Pricing\n\nFree forever plan: monitoring for 5 domains, no credit card required.\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/otterwatch)\n"
+updated_at: "2026-12-07 16:53"

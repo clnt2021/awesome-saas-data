@@ -1,0 +1,9 @@
+name: "KaneAI"
+description: "GenAI-native test agent for authoring, executing, and maintaining tests using natural language."
+source_url: "https://www.testmuai.com/kane-ai/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/www.testmuai.com.ico"
+markdown: "# KaneAI\n\n## Overview\n\nKaneAI is a GenAI-native test agent for authoring, executing, and maintaining tests using natural language.\n\n## Features\n\n- GenAI-native test agent\n- Natural language test authoring\n- Test execution\n- Test maintenance\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/kaneai)\n"
+updated_at: "2026-12-07 16:53"

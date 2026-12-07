@@ -1,0 +1,12 @@
+name: "Freshdesk"
+description: "Freshdesk is a cloud-based help desk software with ticketing, automation, knowledge base, and omnichannel support including email, phone, chat, and social media. It offers a free plan for small teams and paid tiers with advanced features. Targeted at SMBs and enterprises."
+source_url: "https://freshdesk.com/"
+category: "Help Desk"
+tags:
+  - "freemium"
+  - "api"
+  - "automation"
+  - "smb"
+icon_url: "https://icons.duckduckgo.com/ip3/freshdesk.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://freshdesk.com/>\n\n## Listed in\n\n- [Awesome Help Desk](https://help-desk.ever.works/item/freshdesk)\n"
+updated_at: "2026-12-07 16:53"

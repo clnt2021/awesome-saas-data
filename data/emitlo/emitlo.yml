@@ -1,0 +1,11 @@
+name: "Emitlo"
+description: "Emitlo is a free email API and SMTP service with SPF/DKIM/DMARC support, offering 12,000 emails per month free with no credit card required."
+source_url: "https://emitlo.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "smtp"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/emitlo.com.ico"
+markdown: "## Overview\n\nEmitlo is a free email API and SMTP service.\n\n## Key Features\n\n- Free: 12,000 emails per month\n- Email API and SMTP\n- SPF/DKIM/DMARC support\n- No credit card required\n\n## Pricing\n\nCompletely free (12,000 emails/month).\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/emitlo)\n"
+updated_at: "2026-12-07 16:53"

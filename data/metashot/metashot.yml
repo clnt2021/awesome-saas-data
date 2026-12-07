@@ -1,0 +1,10 @@
+name: "Metashot"
+description: "Open Graph (OG) social preview image generation API. Generate dynamic 1200×630 images for Twitter, LinkedIn and Facebook via URL params, edge-cached on Cloudflare Workers. Free tier: 1,000 renders/month. Paid plans from $12/month."
+source_url: "https://metashot.io/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/metashot.io.ico"
+markdown: "## Overview\n\nMetashot is an Open Graph (OG) social preview image generation API.\n\n## Features\n\n- Generate dynamic 1200×630 images\n- For Twitter, LinkedIn, and Facebook\n- URL params\n- Edge-cached on Cloudflare Workers\n- Free tier: 1,000 renders/month\n\n## Pricing\n\nFree tier: 1,000 renders/month. Paid plans from $12/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/metashot)\n"
+updated_at: "2026-12-07 16:53"

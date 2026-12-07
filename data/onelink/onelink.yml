@@ -1,0 +1,10 @@
+name: "Onelink"
+description: "An open-source link-in-bio project hosted on GitHub by fayazara. It is a self-hostable alternative to commercial link-in-bio services."
+source_url: "https://github.com/fayazara/onelink"
+category: "Link in Bio"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOnelink is an open-source link-in-bio project available on GitHub. It provides a self-hosted alternative to proprietary link-in-bio platforms.\n\n## Deployment\n\nSelf-hosted via GitHub repository.\n\n## License\n\nOpen source (license specified in the GitHub repository).\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/onelink)\n"
+updated_at: "2026-12-07 16:53"

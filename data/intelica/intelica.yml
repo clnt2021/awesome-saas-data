@@ -1,0 +1,11 @@
+name: "Intelica"
+description: "Competitive intelligence API for autonomous AI agents. Analyzes any URL or company description and returns structured JSON with market positioning, competitors, pain points, and executable Market Score. 10 context modes including regulatory_compliance, venture_screening, crypto_protocol, and sales_enablement."
+source_url: "https://api.intelica.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/api.intelica.dev.ico"
+markdown: "## Overview\n\nIntelica provides competitive intelligence API for autonomous AI agents via x402 USDC micropayments on Base and Solana mainnet.\n\n## Features\n\n- Analyzes any URL or company description\n- Returns structured JSON with market positioning, competitors, pain points, and executable Market Score\n- 10 context modes: regulatory_compliance, venture_screening, crypto_protocol, sales_enablement, and more\n- MCP server at /mcp\n- A2A protocol at /message/send\n\n## Deployment\n\nCloud-based on Base and Solana mainnet via x402.\n\n## Pricing\n\nStandard tier $0.05 USDC, Elite tier $1.00 USDC per call.\n\n## Resources\n\n- OpenAPI: https://api.intelica.dev/openapi.json\n- Discovery: https://api.intelica.dev/.well-known/x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/intelica)\n"
+updated_at: "2026-12-07 16:53"

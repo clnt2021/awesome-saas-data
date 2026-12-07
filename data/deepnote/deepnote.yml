@@ -1,0 +1,10 @@
+name: "Deepnote"
+description: "A new data science notebook. Jupyter is compatible with real-time collaboration and running in the cloud. The free tier includes unlimited personal projects, unlimited basic machines with 5GB RAM and 2vCPU, and teams with up to 3 editors."
+source_url: "https://deepnote.com/"
+category: "AI Testing Tools"
+tags:
+  - "collaboration"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/deepnote.com.ico"
+markdown: "## Overview\n\nDeepnote is a data science notebook compatible with Jupyter.\n\n## Features\n\n- Data science notebook\n- Jupyter compatible\n- Real-time collaboration\n- Runs in the cloud\n- Free tier: unlimited personal projects, unlimited basic machines (5GB RAM, 2vCPU), teams up to 3 editors\n\n## Pricing\n\nFree tier includes unlimited personal projects, unlimited basic machines with 5GB RAM and 2vCPU, and teams with up to 3 editors.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/deepnote)\n"
+updated_at: "2026-12-07 16:53"

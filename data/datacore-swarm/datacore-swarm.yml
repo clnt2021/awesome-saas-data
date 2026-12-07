@@ -1,0 +1,9 @@
+name: "DataCore Swarm"
+description: "DataCore Swarm is a software-defined, S3-compatible object storage solution that enables organizations to maximize storage investments by leveraging advanced data services while reducing costs across core, edge, and cloud storage. It provides reliable data governance and storage management with always-on availability, targeting startups, SMBs, mid-market, and enterprise customers."
+source_url: "https://www.datacore.com/products/swarm-object-storage/"
+category: "Object Storage"
+tags:
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.datacore.com.ico"
+markdown: "## Overview\n\nDataCore Swarm is a powerful software-defined storage solution for object storage workloads. It enables customers to leverage advanced data services while reducing costs across core, edge, and cloud storage environments. DataCore's solutions provide reliable data governance and storage management, ensuring always-on availability of data.\n\n## Key Features\n\n- High Availability\n- Data Replication\n- S3 Compatibility\n- Data Protection\n- Access Control\n- Policy Based Management\n- Scalability\n- Data Encryption\n\n## Target Segments\n\n- Startups\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Pricing\n\nPricing information is not publicly listed; contact DataCore for a quote.\n\n## Deployment\n\nSelf-hosted, software-defined storage deployable on commodity hardware.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/datacore-swarm)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "UptimeToolbox"
+description: "UptimeToolbox provides free monitoring for five websites, 3-minute intervals, public status page. It is a freemium, cloud-hosted uptime monitoring service."
+source_url: "https://uptimetoolbox.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/uptimetoolbox.com.ico"
+markdown: "## Overview\n\nUptimeToolbox provides free monitoring for websites.\n\n## Features\n\n- Free monitoring for five websites\n- 3-minute intervals\n- Public status page\n\n## Pricing\n\nFreemium. Free tier includes 5 websites with 3-minute intervals.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/uptimetoolbox)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/uptimetoolbox)\n"
+updated_at: "2026-12-07 16:53"

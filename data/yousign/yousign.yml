@@ -1,0 +1,10 @@
+name: "Yousign"
+description: "Yousign is a European e-signature provider offering simple and qualified electronic signatures compliant with eIDAS. It serves small businesses and enterprises with document workflows and audit trails. Subscription pricing."
+source_url: "https://www.yousign.com/"
+category: "E-Signature"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.yousign.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.yousign.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/yousign)\n"
+updated_at: "2026-12-07 16:53"

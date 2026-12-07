@@ -1,0 +1,11 @@
+name: "SE Visible"
+description: "SE Visible aggregates prompt-level outputs into standardized performance scores. It runs prompts across multiple LLMs to extract mentions and sentiment, then converts them into visibility and sentiment scores per brand. The platform also provides prompt and topic breakdowns behind those scores, so users can drill into which queries are driving performance changes. A distinguishing feature is its multi-client reporting layer, which allows agencies to track multiple brands and generate consistent reporting across them. It does not provide raw prompt-experimentation tools or attribution workflows, so it's mostly a reporting interface built on top of collected LLM data. Pricing is paid."
+source_url: "https://sevisible.ai"
+category: "GEO Tools"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/sevisible.ai.ico"
+markdown: "## Overview\n\nSE Visible aggregates prompt-level outputs into standardized performance scores. It runs prompts across multiple LLMs to extract mentions and sentiment, then converts them into visibility and sentiment scores per brand.\n\n## Key Features\n\n- Runs prompts across multiple LLMs to extract mentions and sentiment\n- Converts data into visibility and sentiment scores per brand\n- Prompt and topic breakdowns behind scores\n- Multi-client reporting layer for agencies tracking multiple brands\n- Consistent reporting across multiple brands\n\n## Limitations\n\n- Does not provide raw prompt-experimentation tools\n- No attribution workflows\n- Mostly a reporting interface built on top of collected LLM data\n\n## Best For\n\nAgencies that need standardized reporting across multiple brands.\n\n## Pricing Model\n\nPaid.\n\n## Deployment\n\nCloud\n\n## Integrations\n\nNot specified in source content.\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/se-visible)\n"
+updated_at: "2026-12-07 16:53"

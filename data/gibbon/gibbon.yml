@@ -1,0 +1,11 @@
+name: "Gibbon"
+description: "Gibbon is a flexible, open-source school management platform designed to make life better for teachers, students, parents, and leaders. It is released under the GPL-3.0 license and written in PHP."
+source_url: "https://gibbonedu.org/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/gibbonedu.org.ico"
+markdown: "## Overview\n\nGibbon is a flexible open-source school management platform designed to improve the experience for teachers, students, parents, and school leaders.\n\n## Features\n\n- School management platform for teachers, students, parents, and leaders\n- Flexible and modular architecture\n- Self-hosted deployment\n- Web-based interface\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nGPL-3.0\n\n## Technology\n\nPHP\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/gibbon)\n"
+updated_at: "2026-12-07 16:53"

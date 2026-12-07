@@ -1,0 +1,11 @@
+name: "SearXNG"
+description: "SearXNG is a free metasearch engine that aggregates results from multiple search engines while protecting privacy. It can be self-hosted and exposes a search API for custom integrations. Open source."
+source_url: "https://searxng.org/"
+category: "AI Search APIs"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/searxng.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://searxng.org/>\n- Repository: <https://github.com/searxng/searxng>\n\nLicense: AGPL-3.0.\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/searxng)\n"
+updated_at: "2026-12-07 16:53"

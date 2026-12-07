@@ -1,0 +1,10 @@
+name: "UCP Python SDK"
+description: "Official UCP Python SDK from the UCP Tech Standards Council. Enables Python-based agents and merchants to implement Universal Commerce Protocol."
+source_url: "https://github.com/Universal-Commerce-Protocol/python-sdk"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOfficial UCP Python SDK from the UCP Tech Standards Council.\n\n## Features\n\n- UCP SDK implementation\n- Python\n- Official UCP TSC project\n\n## Specification\n\n- Type: SDK\n- Protocols: UCP\n- Language: Python\n- Maintainer: UCP TSC (official)\n\n## Pricing\n\nOpen source.\n\n## Deployment\n\nSelf-hosted or cloud, depending on integration.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/ucp-python-sdk)\n"
+updated_at: "2026-12-07 16:53"

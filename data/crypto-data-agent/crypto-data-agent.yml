@@ -1,0 +1,10 @@
+name: "Crypto Data Agent"
+description: "Live crypto prices (up to 25 coins per call) and DeFi yield pools (APY/TVL with chain/stablecoin filters) for AI agents. Dual-rail payments on Base and Solana mainnet with gas sponsored by the facilitator — no ETH/SOL needed. Bazaar-listed with a free live sample at /api/sample."
+source_url: "https://x402-crypto-data.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "pay-per-call"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-crypto-data.vercel.app.ico"
+markdown: "## Overview\n\nCrypto Data Agent provides live crypto prices and DeFi yield pools for AI agents via x402 payments.\n\n## Features\n\n- Live crypto prices (up to 25 coins per call)\n- DeFi yield pools (APY/TVL with chain/stablecoin filters)\n- Dual-rail payments on Base and Solana mainnet\n- Gas sponsored by the facilitator — no ETH/SOL needed\n- Bazaar-listed\n- Free live sample at /api/sample\n\n## Pricing\n\n- ~$0.002 USDC per call\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/crypto-data-agent)\n"
+updated_at: "2026-12-07 16:53"

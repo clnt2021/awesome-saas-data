@@ -1,0 +1,11 @@
+name: "Amazon DynamoDB"
+description: "Amazon DynamoDB is a fully managed NoSQL database service offered by Amazon Web Services with a free tier that includes 25GB of storage. It is part of AWS's free tier offerings for developers."
+source_url: "https://aws.amazon.com/dynamodb/"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\n\nAmazon DynamoDB is a fully managed NoSQL database service provided by Amazon Web Services. It offers a free tier with 25GB of storage as part of AWS's always-free offerings.\n\n## Features\n\n- Fully managed NoSQL database\n- 25GB storage on free tier\n- Part of Amazon Web Services\n\n## Pricing\n\nFreemium model. Free tier includes 25GB of storage. Paid tiers available beyond free tier limits.\n\n## Deployment\n\nCloud (Amazon Web Services)\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/amazon-dynamodb)\n"
+updated_at: "2026-12-07 16:53"

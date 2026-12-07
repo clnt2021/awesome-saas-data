@@ -1,0 +1,9 @@
+name: "AgentLayer"
+description: "Open-source, local-first wallet for AI agents, with x402 payments and DeFi tools for Base, Solana, and Ethereum, including swaps, lending, and borrowing. Keys are stored in the macOS Keychain."
+source_url: "https://github.com/lopushok9/Agent-Layer"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# AgentLayer\n\n## Overview\nOpen-source, local-first wallet for AI agents.\n\n## Features\n- x402 payments\n- DeFi tools for Base, Solana, and Ethereum\n- Swaps\n- Lending\n- Borrowing\n- Keys stored in macOS Keychain\n- Local-first\n\n## Pricing\nFree and open source.\n\n## Deployment\nLocal-first wallet, runs on user's machine.\n\n## Integrations\n- GitHub: https://github.com/lopushok9/Agent-Layer\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentlayer)\n"
+updated_at: "2026-12-07 16:53"

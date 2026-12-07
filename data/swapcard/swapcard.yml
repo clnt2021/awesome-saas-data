@@ -1,0 +1,9 @@
+name: "Swapcard"
+description: "Event app and engagement platform for in-person, hybrid, and virtual events. Includes attendee networking, lead retrieval, and check-in features. Targets event organizers with paid subscriptions."
+source_url: "https://www.swapcard.com/"
+category: "Event Management"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.swapcard.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.swapcard.com/>\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/swapcard)\n"
+updated_at: "2026-12-07 16:53"

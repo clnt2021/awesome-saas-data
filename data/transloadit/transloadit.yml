@@ -1,0 +1,9 @@
+name: "Transloadit"
+description: "File upload and encoding service for video, audio, images, and documents. Free for open source, charities, and students via the GitHub Student Developer Pack. Commercial applications get 2 GB free for test driving."
+source_url: "https://transloadit.com"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/transloadit.com.ico"
+markdown: "## Overview\n\nTransloadit handles file uploads and encoding of video, audio, images, and documents.\n\n## Features\n\n- File upload handling\n- Video encoding\n- Audio encoding\n- Image processing\n- Document processing\n\n## Pricing\n\nFree for open source, charities, and students via the GitHub Student Developer Pack. Commercial applications get 2 GB free for test driving.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/transloadit)\n"
+updated_at: "2026-12-07 16:53"

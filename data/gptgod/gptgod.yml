@@ -1,0 +1,11 @@
+name: "GPTGOD"
+description: "A China/Asia AI API relay station of reverse type. Reverse-engineered service; among the cheapest options but stability is not guaranteed. Unverified status with reverse and no-entity flags. Supports Alipay payment."
+source_url: "https://gptgod.online"
+category: "LLM Gateways"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/gptgod.online.ico"
+markdown: "## Overview\n\nGPTGOD is a reverse-engineered AI API relay station serving the China/Asia region. It is among the cheapest options but stability is not guaranteed due to its reverse-engineered nature.\n\n## Features\n\n- Reverse-engineered relay station\n- Among the cheapest pricing options\n- Alipay payment support\n\n## Pricing\n\nPaid service with Alipay payment. Prices change frequently; verify on-site.\n\n## Deployment\n\nCloud-hosted relay service.\n\n## Trust Notes\n\nStatus: unverified · ⚠ reverse, no-entity. Listing does not constitute endorsement. Stability not guaranteed.\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/gptgod)\n"
+updated_at: "2026-12-07 16:53"

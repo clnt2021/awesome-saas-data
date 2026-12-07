@@ -1,0 +1,9 @@
+name: "Memgraph"
+description: "Memgraph is a scalable, in-memory graph database solution offering high-performance computing and Neo4j compatibility. It is designed for real-time graph analytics and high-performance graph computing. Pricing: open source, with commercial options."
+source_url: "https://memgraph.com"
+category: "Managed Databases"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/memgraph.com.ico"
+markdown: "## Overview\n\nMemgraph is an in-memory graph database solution designed for real-time graph analytics and high-performance graph computing.\n\n## Features\n\n- Scalable, in-memory graph database\n- High-performance computing\n- Neo4j compatibility (openCypher)\n- Real-time graph analytics\n- ACID transactions\n\n## Pricing\n\nOpen source. Commercial options available.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/memgraph)\n"
+updated_at: "2026-12-07 16:53"

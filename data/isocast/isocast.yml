@@ -1,0 +1,10 @@
+name: "Isocast"
+description: "Per-signal Polymarket weather-market data. Emits a signal the instant a city's daily-high temperature crosses into a new Polymarket temperature bucket, with the market URL, old/new reading, and live odds for every bucket, across 37 cities. From $0.01 USDC on Base. MCP server on npm (isocast-mcp)."
+source_url: "https://api.isocast.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/api.isocast.dev.ico"
+markdown: "## Overview\n\nIsocast provides per-signal Polymarket weather-market data, emitting signals when city temperatures cross into new Polymarket temperature buckets. It covers 37 cities and provides market URLs, readings, and live odds.\n\n## Features\n\n- Per-signal Polymarket weather-market data\n- Signal on temperature bucket crossing\n- Market URL, old/new reading, live odds for every bucket\n- 37 cities covered\n- From $0.01 USDC on Base\n- MCP server on npm (isocast-mcp)\n\n## Pricing\n\n- From $0.01 USDC per signal on Base\n\n## Deployment\n\nCloud-hosted at api.isocast.dev\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- MCP server via isocast-mcp npm package\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/isocast)\n"
+updated_at: "2026-12-07 16:53"

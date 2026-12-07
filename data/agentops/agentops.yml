@@ -1,0 +1,9 @@
+name: "AgentOps"
+description: "Agent observability SDK with session replay, LLM cost tracking, compliance monitoring, and failure detection."
+source_url: "https://github.com/AgentOps-AI/agentops"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgentOps is an agent observability SDK that provides session replay, LLM cost tracking, compliance monitoring, and failure detection.\n\n## Features\n\n- Agent observability SDK\n- Session replay\n- LLM cost tracking\n- Compliance monitoring\n- Failure detection\n\n## Pricing\n\nOpen source. Repository: https://github.com/AgentOps-AI/agentops\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/agentops)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Safety CLI"
+description: "A Python tool from PyUp for scanning Python dependencies for known security vulnerabilities, used for securing AI and ML codebases."
+source_url: "https://github.com/pyupio/safety"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSafety CLI is a Python tool from PyUp for scanning Python dependencies for known security vulnerabilities.\n\n## Features\n\n- Dependency scanning\n- Vulnerability detection\n- Security scanning\n- Python codebase security\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/safety-cli-pyupio)\n"
+updated_at: "2026-12-07 16:53"

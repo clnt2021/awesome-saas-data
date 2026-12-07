@@ -1,0 +1,9 @@
+name: "Hugging Face Model Cards"
+description: "Standardized model card format for the Hugging Face Hub, providing a structured way to document AI models including capabilities, limitations, training details, and ethical considerations."
+source_url: "https://huggingface.co/docs/hub/en/model-cards"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\nHugging Face Model Cards provide a standardized format for documenting AI models on the Hugging Face Hub. Model Cards include sections for model details, intended use, training data, evaluation results, and ethical considerations to promote transparency and responsible AI practices.\n\n## Features\n\n- Standardized model card template\n- Sections for model details, intended use, and limitations\n- Training and evaluation documentation\n- Ethical considerations and bias assessment\n- Integration with Hugging Face Hub model repository\n\n## License\n\nMIT (documentation and format specification)\n\n## Repository\n\nhttps://github.com/huggingface/huggingface_hub\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/hugging-face-model-cards)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "LIVCK"
+description: "Monitoring with private/public status page."
+source_url: "https://livck.com"
+category: "Uptime Monitoring"
+tags:
+  - "monitoring"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/livck.com.ico"
+markdown: "## Overview\n\nLIVCK provides monitoring with private and public status pages.\n\n## Features\n\n- Monitoring\n- Private and public status pages\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://livck.com\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/livck)\n"
+updated_at: "2026-12-07 16:53"

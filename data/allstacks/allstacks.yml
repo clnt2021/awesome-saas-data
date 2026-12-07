@@ -1,0 +1,12 @@
+name: "Allstacks"
+description: "Engineering intelligence platform that uses AI to predict delivery risk, track DORA metrics, and surface insights from Jira, GitHub, and other SDLC tools."
+source_url: "https://allstacks.com/"
+category: "Engineering Metrics"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/allstacks.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://allstacks.com/>\n\n## Listed in\n\n- [Awesome Engineering Metrics](https://engineering-metrics.ever.works/item/allstacks)\n"
+updated_at: "2026-12-07 16:53"

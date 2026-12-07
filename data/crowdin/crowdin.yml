@@ -1,0 +1,10 @@
+name: "Crowdin"
+description: "Crowdin is a localization platform offering unlimited projects, unlimited strings, and collaborators for Open Source. It is a freemium, cloud-hosted translation management platform."
+source_url: "https://crowdin.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/crowdin.com.ico"
+markdown: "## Overview\n\nCrowdin is a localization platform.\n\n## Features\n\n- Unlimited projects, unlimited strings, and collaborators for Open Source\n\n## Pricing\n\nFreemium. Free for Open Source projects.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/crowdin)\n- [Awesome Localization](https://localization.ever.works/item/crowdin)\n"
+updated_at: "2026-12-07 16:53"

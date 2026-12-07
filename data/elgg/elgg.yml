@@ -1,0 +1,11 @@
+name: "Elgg"
+description: "Powerful social networking engine for building social websites and applications. It is an open-source, self-hosted platform written in PHP, licensed under GPL-2.0."
+source_url: "https://elgg.org"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/elgg.org.ico"
+markdown: "## Overview\n\nElgg is a powerful social networking engine used to build social websites and applications.\n\n## Features\n\n- Social networking engine\n- Social website builder\n- Self-hosted deployment\n- PHP-based backend\n\n## Pricing\n\nFree and open-source under the GPL-2.0 license.\n\n## Deployment\n\nSelf-hosted from source.\n\n## Repository\n\nhttps://github.com/Elgg/Elgg\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/elgg)\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/elgg)\n"
+updated_at: "2026-12-07 16:53"

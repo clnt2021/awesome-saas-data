@@ -1,0 +1,10 @@
+name: "Repeato"
+description: "No-code mobile app test automation tool built on computer vision and AI. Works for native apps, Flutter, React Native, web, Ionic, and many more app frameworks. The free plan is limited to 10 tests for iOS and 10 for Android."
+source_url: "https://repeato.app/"
+category: "AI Testing Tools"
+tags:
+  - "ai-powered"
+  - "no-code"
+icon_url: "https://icons.duckduckgo.com/ip3/repeato.app.ico"
+markdown: "## Overview\n\nRepeato is a no-code mobile app test automation tool built on computer vision and AI. It enables teams to automate mobile app testing without writing code.\n\n## Features\n\n- No-code test automation\n- Computer vision-based testing\n- AI-powered test generation\n- Supports native apps, Flutter, React Native, web, Ionic\n- Free plan: 10 tests for iOS and 10 for Android\n- Unlimited test runs on free plan\n- Most features included in free plan\n\n## Pricing\n\nFree plan with limited test count. Paid plans available for higher usage.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/repeato)\n"
+updated_at: "2026-12-07 16:53"

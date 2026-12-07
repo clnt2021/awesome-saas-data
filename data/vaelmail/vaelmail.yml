@@ -1,0 +1,9 @@
+name: "VaelMail"
+description: "VaelMail is a privacy-first webmail with deterministic 16-digit account keys and zero phone verification. The free tier includes 50 MB receive-only mailbox storage, unlimited subaddressing, and persistent @vael.pw aliases with no credit card required."
+source_url: "https://vael.pw/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/vael.pw.ico"
+markdown: "## Overview\n\nVaelMail is a privacy-first webmail service.\n\n## Key Features\n\n- Deterministic 16-digit account keys\n- Zero phone verification\n- Free tier: 50 MB receive-only mailbox storage\n- Unlimited subaddressing\n- Persistent @vael.pw aliases\n- No credit card required\n\n## Pricing\n\nFree tier available. Paid plans for more storage.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/vaelmail)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "NVIDIA Run:ai"
+description: "Kubernetes-native GPU orchestration and workload scheduler for maximizing AI compute utilization across GPU clusters."
+source_url: "https://www.run.ai/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "api"
+  - "kubernetes"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.run.ai.ico"
+markdown: "## Overview\n\nNVIDIA Run:ai is a Kubernetes-native GPU orchestration and workload scheduler designed to maximize AI compute utilization.\n\n## Features\n\n- Kubernetes-native GPU orchestration\n- Workload scheduling for AI training and inference\n- GPU resource allocation and fragmentation management\n- Multi-cluster and multi-tenant support\n- Integration with NVIDIA AI Enterprise\n\n## Pricing\n\nPaid. Enterprise pricing based on cluster size and deployment scope.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/nvidia-runai)\n"
+updated_at: "2026-12-07 16:53"

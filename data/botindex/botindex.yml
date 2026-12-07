@@ -1,0 +1,12 @@
+name: "BotIndex"
+description: "AI-native signal intelligence API with 17 x402 endpoints across 7 domains: sports odds, crypto correlations, token graduations (Zora/Hyperliquid/Metaplex Genesis), DFS optimization, arbitrage detection, and agentic commerce comparison. 50 free premium requests per wallet, then $0.01–$0.50 USDC on Base. MCP server with 17 tools. Open source on GitHub with npm package."
+source_url: "https://king-backend.fly.dev/api/botindex/v1/"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/king-backend.fly.dev.ico"
+markdown: "## Overview\n\nBotIndex is an AI-native signal intelligence API with 17 x402 endpoints across 7 domains. It covers sports odds, crypto correlations, token graduations, DFS optimization, arbitrage detection, and agentic commerce comparison. It offers 50 free premium requests per wallet before paid tier.\n\n## Features\n\n- AI-native signal intelligence API\n- 17 x402 endpoints across 7 domains\n- Sports odds\n- Crypto correlations\n- Token graduations (Zora/Hyperliquid/Metaplex Genesis)\n- DFS optimization\n- Arbitrage detection\n- Agentic commerce comparison\n- 50 free premium requests per wallet\n- Then $0.01–$0.50 USDC on Base\n- MCP server with 17 tools\n- Open source on GitHub\n- npm package: botindex-mcp-server\n\n## Pricing\n\n- 50 free premium requests per wallet\n- $0.01–$0.50 USDC per call on Base\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted at king-backend.fly.dev\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- MCP server\n- GitHub repository: github.com/Cyberweasel777/King-Backend\n- npm package: botindex-mcp-server\n- Discovery at /.well-known/ai-plugin.json\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/botindex)\n"
+updated_at: "2026-12-07 16:53"

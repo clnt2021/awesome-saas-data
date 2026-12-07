@@ -1,0 +1,12 @@
+name: "Qovery"
+description: "Qovery is a managed PaaS that deploys applications on AWS, GCP, and Azure using Kubernetes. It automates infrastructure, CI/CD, and environment management for development teams. Pricing is paid with a free trial available."
+source_url: "https://www.qovery.com/"
+category: "PaaS"
+tags:
+  - "paid"
+  - "freemium"
+  - "api"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/www.qovery.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.qovery.com/>\n\n## Listed in\n\n- [Awesome PaaS](https://paas.ever.works/item/qovery)\n"
+updated_at: "2026-12-07 16:53"

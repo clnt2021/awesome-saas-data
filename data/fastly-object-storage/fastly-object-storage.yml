@@ -1,0 +1,11 @@
+name: "Fastly Object Storage"
+description: "Fastly Object Storage is an S3-compatible object storage service with storage at $0.012/GB/mo and egress included with CDN. It is a newer product with fewer features than mature providers; does not support object lock or versioning."
+source_url: "https://www.fastly.com/products/storage"
+category: "Object Storage"
+tags:
+  - "paid"
+  - "api"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/www.fastly.com.ico"
+markdown: "## Overview\n\nFastly Object Storage is an S3-compatible object storage service integrated with Fastly's CDN network. It offers full S3 API compatibility but does not support object lock or versioning. Egress is included with CDN usage.\n\n## Pricing\n\nPaid. Storage at $0.012/GB/mo. Egress is included with CDN.\n\n## Features\n\n- Full S3 compatibility\n- No object lock\n- No versioning\n- Egress included with CDN\n- Max object size: 5 TB\n- Newer product with fewer features than mature providers\n\n## Links\n\n- Website: <https://www.fastly.com/products/storage>\n- Docs: <https://docs.fastly.com/en/storage/>\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/fastly-object-storage)\n"
+updated_at: "2026-12-07 16:53"

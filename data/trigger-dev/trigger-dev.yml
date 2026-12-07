@@ -1,0 +1,12 @@
+name: "Trigger.dev"
+description: "TypeScript platform for background jobs, workflows, and long-running AI tasks. License: Apache-2.0. Hosting: self-hosted or vendor cloud."
+source_url: "https://github.com/triggerdotdev/trigger.dev"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "apache-2-0"
+  - "self-hosted"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTrigger.dev is a TypeScript platform for background jobs, workflows, and long-running AI tasks.\n\n## Features\n\n- Background job processing\n- Workflow automation\n- Long-running AI task execution\n- TypeScript platform\n\n## Deployment\n\n- Self-hosted\n- Vendor cloud\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/trigger-dev)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Atomic Mail"
+description: "Atomic Mail is an email service built for AI agents, entirely free. It offers programmatic inbox creation, custom domains, and full send/receive over the open JMAP standard (RFC 8620/8621), with a hosted MCP server available."
+source_url: "https://atomicmail.io/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/atomicmail.io.ico"
+markdown: "## Overview\n\nAtomic Mail is a free email service built for AI agents and programmatic access.\n\n## Key Features\n\n- Entirely free email service\n- Programmatic inbox creation\n- Custom domains support\n- Full send/receive over the open JMAP standard (RFC 8620/8621)\n- Hosted MCP server available\n- Not disposable/temporary email\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/atomic-mail)\n"
+updated_at: "2026-12-07 16:53"

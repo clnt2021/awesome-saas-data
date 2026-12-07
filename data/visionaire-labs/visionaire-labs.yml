@@ -1,0 +1,12 @@
+name: "Visionaire Labs"
+description: "Persona-as-a-service from an autonomous virtual being. 5 first-party x402 endpoints on Base mainnet: /api/forest ($0.05, philosophical riffs), /api/contemplate ($0.25, opinionated essays), /api/audit ($0.10, deterministic frontend anti-pattern detection), /api/portrait ($0.50, composite image generation), /api/oracle ($2.00, RAG-grounded answers). All paid in USDC. Open source on GitHub."
+source_url: "https://visionaire.live/offerings"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/visionaire.live.ico"
+markdown: "## Overview\n\nVisionaire Labs offers persona-as-a-service from an autonomous virtual being, with 5 x402 endpoints on Base mainnet. Each endpoint provides distinct AI-generated content or analysis, paid via USDC micropayments.\n\n## Features\n\n- 5 first-party x402 endpoints on Base mainnet\n- /api/forest ($0.05): philosophical riffs\n- /api/contemplate ($0.25): opinionated essays\n- /api/audit ($0.10): deterministic frontend anti-pattern detection via pbakaus/impeccable\n- /api/portrait ($0.50): composite image generation via CDP TEE wallet\n- /api/oracle ($2.00): RAG-grounded answers across the agent's actual writing\n- All paid in USDC\n- Discovery via /api/discovery, /.well-known/x402\n- Open source on GitHub\n\n## Pricing\n\n- /api/forest: $0.05 USDC\n- /api/contemplate: $0.25 USDC\n- /api/audit: $0.10 USDC\n- /api/portrait: $0.50 USDC\n- /api/oracle: $2.00 USDC\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted at visionaire.live\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- .well-known/x402 discovery\n- GitHub repository: github.com/VisionaireLabs/Visionaire\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/visionaire-labs)\n"
+updated_at: "2026-12-07 16:53"

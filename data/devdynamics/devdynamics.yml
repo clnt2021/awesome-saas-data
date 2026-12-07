@@ -1,0 +1,11 @@
+name: "DevDynamics"
+description: "Engineering intelligence platform that provides DORA metrics, sprint insights, and engineering health dashboards by integrating with Git, CI/CD, and project management tools."
+source_url: "https://devdynamics.ai/"
+category: "Engineering Metrics"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/devdynamics.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://devdynamics.ai/>\n\n## Listed in\n\n- [Awesome Engineering Metrics](https://engineering-metrics.ever.works/item/devdynamics)\n"
+updated_at: "2026-12-07 16:53"

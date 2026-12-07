@@ -1,0 +1,9 @@
+name: "Empower"
+description: "Empower (formerly Personal Capital) is a free net-worth and investment tracking app. It aggregates investment accounts, analyzes portfolio fees, and offers retirement planning tools. Paid wealth management is optional."
+source_url: "https://www.empower.com/"
+category: "Personal Finance"
+tags:
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/www.empower.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.empower.com/>\n\n## Listed in\n\n- [Awesome Personal Finance](https://personal-finance.ever.works/item/empower)\n"
+updated_at: "2026-12-07 16:53"

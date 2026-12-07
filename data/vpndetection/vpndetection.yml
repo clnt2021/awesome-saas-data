@@ -1,0 +1,11 @@
+name: "VPNDetection"
+description: "VPN, proxy and hosting detection API for any IP address. The free plan answers the VPN, Tor and relay flags, country and ASN, with no API key, signup or monthly cap."
+source_url: "https://vpndetection.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "security"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/vpndetection.com.ico"
+markdown: "## Overview\n\nVPNDetection is a VPN, proxy, and hosting detection API.\n\n## Features\n\n- VPN detection\n- Proxy detection\n- Hosting detection\n- VPN, Tor and relay flags\n- Country and ASN data\n- No API key, signup, or monthly cap\n\n## Pricing\n\nFree plan with no API key, signup or monthly cap.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/vpndetection)\n"
+updated_at: "2026-12-07 16:53"

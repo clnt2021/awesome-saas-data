@@ -1,0 +1,10 @@
+name: "microlink.io"
+description: "It turns any website into data such as metatags normalization, beauty link previews, scraping capabilities, or screenshots as a service. 50 requests per day, every day free."
+source_url: "https://microlink.io/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/microlink.io.ico"
+markdown: "## Overview\n\nmicrolink.io turns any website into data.\n\n## Features\n\n- Metatags normalization\n- Link previews\n- Scraping capabilities\n- Screenshots as a service\n- 50 requests per day, every day free\n\n## Pricing\n\n50 requests per day, every day free.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/microlinkio)\n"
+updated_at: "2026-12-07 16:53"

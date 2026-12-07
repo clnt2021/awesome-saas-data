@@ -1,0 +1,10 @@
+name: "TPOT"
+description: "A Python AutoML tool that optimizes machine learning pipelines using genetic programming, automating model selection and hyperparameter tuning."
+source_url: "http://epistasislab.github.io/tpot/"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/epistasislab.github.io.ico"
+markdown: "## Overview\n\nTPOT is a Python AutoML tool that optimizes machine learning pipelines using genetic programming.\n\n## Features\n\n- Pipeline optimization\n- Genetic programming\n- Model selection\n- Hyperparameter tuning\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/tpot-automl-python)\n"
+updated_at: "2026-12-07 16:53"

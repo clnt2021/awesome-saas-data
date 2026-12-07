@@ -1,0 +1,11 @@
+name: "Okto Nexus"
+description: "Local-first MCP coordination hub for teams of AI coding agents, with single-winner task claims, human-in-the-loop approval on risky actions, and durable handoff history for crash recovery."
+source_url: "https://github.com/OktoLabsAI/okto-nexus"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOkto Nexus is a local-first MCP coordination hub for teams of AI coding agents.\n\n## Features\n\n- Single-winner task claims\n- Human-in-the-loop approval on risky actions\n- Durable handoff history for crash recovery\n- MCP coordination\n\n## Deployment\n\nLocal-first (self-hosted)\n\n## License\n\nNot specified\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/okto-nexus)\n"
+updated_at: "2026-12-07 16:53"

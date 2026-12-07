@@ -1,0 +1,10 @@
+name: "Cardea"
+description: "SSH bastion server with access control, session recording, and optional TPM-backed key protection. Open-source project written in Go, released under the EUPL-1.2 license, designed for secure remote access to Linux systems."
+source_url: "https://github.com/cardea-io/cardea"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCardea is an SSH bastion server that provides access control, session recording, and optional TPM-backed key protection for remote management of computer systems.\n\n## Features\n\n- SSH bastion server functionality\n- Access control policies\n- Session recording capabilities\n- Optional TPM-backed key protection\n- Written in Go\n- Docker support\n\n## Pricing\n\nFree and open-source under the EUPL-1.2 license.\n\n## Deployment\n\nSelf-hosted via Docker.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/cardea)\n"
+updated_at: "2026-12-07 16:53"

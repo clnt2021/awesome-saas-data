@@ -1,0 +1,11 @@
+name: "Tebi"
+description: "Tebi offers S3-compatible object storage accessible via s3.tebi.io."
+source_url: "https://tebi.io"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/tebi.io.ico"
+markdown: "## Overview\n\nTebi provides S3-compatible object storage accessible via a single endpoint.\n\n## Endpoint Format\n\ns3.tebi.io\n\n## Addressing Style\n\nVirtual-hosted (bucket in subdomain).\n\n## Pricing Model\n\nPaid service.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/tebi)\n"
+updated_at: "2026-12-07 16:53"

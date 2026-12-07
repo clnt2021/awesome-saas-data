@@ -1,0 +1,8 @@
+name: "Postman"
+description: "AI-assisted API test generation and contract validation with Postbot assistant."
+source_url: "https://www.postman.com/"
+category: "AI Testing Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.postman.com.ico"
+markdown: "# Postman\n\n## Overview\n\nPostman provides AI-assisted API test generation and contract validation with the Postbot assistant.\n\n## Features\n\n- API test generation\n- AI-assisted\n- Contract validation\n- Postbot assistant\n\n## Pricing\n\nOpen core (free tier with paid features).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/postman)\n- [Awesome API Gateways](https://api-gateways.ever.works/item/postman)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/postman)\n"
+updated_at: "2026-12-07 16:53"

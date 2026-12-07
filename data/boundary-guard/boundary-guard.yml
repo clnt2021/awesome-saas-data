@@ -1,0 +1,10 @@
+name: "Boundary Guard"
+description: "Pre-action checkpoint API for agents. Returns allow, retry, or block plus a deterministic receipt before downstream writes, sends, or other actions. Live docs and x402 inventory are published on the public host."
+source_url: "https://boundary-guard.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/boundary-guard.vercel.app.ico"
+markdown: "## Overview\n\nBoundary Guard is a pre-action checkpoint API for agents that returns allow, retry, or block with a deterministic receipt before downstream actions.\n\n## Features\n\n- Returns allow, retry, or block plus deterministic receipt\n- Pre-action checkpoint before downstream writes, sends, or other actions\n- Live docs and x402 inventory published on public host\n\n## Pricing\n\nNot explicitly stated.\n\n## Deployment\n\nWeb application at boundary-guard.vercel.app\n\n## Repository\n\nhttps://github.com/LarryLemonBot/boundary-guard\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/boundary-guard)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "s3-orchestrator"
+description: "Storage orchestration layer presenting many cloud providers as a single S3 endpoint, keeping N copies across them with read failover, plus optional per-backend byte, request, ingress and egress limits, zstd compression and envelope encryption. Self-hosted, open-source project licensed under MIT."
+source_url: "https://github.com/s3-orchestrator/s3-orchestrator"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ns3-orchestrator is a storage orchestration layer that presents multiple cloud providers as a single S3 endpoint. It maintains N copies across different backends with read failover, and supports optional per-backend limits for bytes, requests, ingress, and egress. Additional features include zstd compression and envelope encryption.\n\n## Deployment\n\nSelf-hosted. Built with Go, supports Docker, deb packages, and Kubernetes.\n\n## License\n\nMIT License. Source code available on GitHub.\n\n## Features\n\n- Single S3 endpoint for multiple cloud providers\n- N-copy replication across backends\n- Read failover\n- Per-backend byte, request, ingress, and egress limits\n- zstd compression\n- Envelope encryption\n- Go, Docker, deb, and Kubernetes support\n\n## Pricing\n\nFree and open-source under the MIT license.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/s3-orchestrator)\n"
+updated_at: "2026-12-07 16:53"

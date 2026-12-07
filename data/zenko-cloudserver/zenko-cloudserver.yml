@@ -1,0 +1,11 @@
+name: "Zenko CloudServer"
+description: "Implementation of the Amazon S3 protocol on the front-end with backend storage capabilities to multiple clouds, including Azure and Google. Self-hosted, open-source project licensed under Apache-2.0, with Docker and Node.js support."
+source_url: "https://zenko.io/"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/zenko.io.ico"
+markdown: "## Overview\n\nZenko CloudServer is an implementation of the Amazon S3 protocol on the front-end, with backend storage capabilities that connect to multiple clouds including Azure and Google Cloud. It provides an S3-compatible interface for multi-cloud storage.\n\n## Deployment\n\nSelf-hosted via Docker. Built with Node.js.\n\n## License\n\nApache-2.0 License. Source code available on GitHub.\n\n## Features\n\n- Amazon S3 protocol implementation\n- Multi-cloud backend support (Azure, Google Cloud, and others)\n- Docker deployment\n- Node.js based\n\n## Pricing\n\nFree and open-source under the Apache-2.0 license.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/zenko-cloudserver)\n"
+updated_at: "2026-12-07 16:53"

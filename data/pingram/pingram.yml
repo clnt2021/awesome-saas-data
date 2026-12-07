@@ -1,0 +1,11 @@
+name: "Pingram"
+description: "Pingram is communication infrastructure in 5 minutes. The free tier includes 100 SMS and calls, 3,000 Emails, Push, Slack, MS Teams, WhatsApp, and more. It is a freemium, cloud-hosted communication API platform."
+source_url: "https://pingram.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/pingram.io.ico"
+markdown: "## Overview\n\nPingram is communication infrastructure set up in 5 minutes.\n\n## Features\n\n- Free tier: 100 SMS and calls, 3,000 Emails\n- Push, Slack, MS Teams, WhatsApp, and more\n\n## Pricing\n\nFreemium. Free tier includes 100 SMS and calls, 3,000 Emails, Push, Slack, MS Teams, WhatsApp.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pingram)\n"
+updated_at: "2026-12-07 16:53"

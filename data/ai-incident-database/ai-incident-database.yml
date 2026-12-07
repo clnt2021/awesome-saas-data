@@ -1,0 +1,10 @@
+name: "AI Incident Database"
+description: "A database that tracks real-world AI incidents and harms, providing a centralized repository for AI safety research and risk analysis."
+source_url: "https://incidentdatabase.ai"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "database"
+icon_url: "https://icons.duckduckgo.com/ip3/incidentdatabase.ai.ico"
+markdown: "## Overview\n\nThe AI Incident Database is a centralized repository that tracks real-world AI incidents and harms, providing data for AI safety research and risk analysis.\n\n## Features\n\n- Tracking of real-world AI incidents\n- Centralized incident repository\n- Support for AI safety research\n\n## Pricing\n\nFree and open access.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ai-incident-database)\n"
+updated_at: "2026-12-07 16:53"

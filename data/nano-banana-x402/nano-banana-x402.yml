@@ -1,0 +1,11 @@
+name: "Nano Banana x402"
+description: "Paid Gemini image generation. Wraps gemini-3.1-flash-image-preview with x402 micropayments. Generate from prompt OR edit an existing image. Returns base64 PNG. Supports 10 aspect ratios. $0.02 USDC per call on Base mainnet."
+source_url: "https://nanobanana-x402.fly.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/nanobanana-x402.fly.dev.ico"
+markdown: "## Overview\n\nNano Banana x402 is a paid Gemini image generation API that wraps gemini-3.1-flash-image-preview with x402 micropayments on Base mainnet.\n\n## Features\n\n- Generate images from prompt\n- Edit existing images\n- Returns base64 PNG\n- Supports 10 aspect ratios\n- x402 micropayments\n\n## Pricing\n\n$0.02 USDC per call on Base mainnet.\n\n## Deployment\n\nCloud-hosted API. Source: https://github.com/bshelby88/nanobanana-x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/nano-banana-x402)\n"
+updated_at: "2026-12-07 16:53"

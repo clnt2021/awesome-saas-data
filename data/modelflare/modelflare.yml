@@ -1,0 +1,12 @@
+name: "Modelflare"
+description: "Modelflare is a hosted OpenAI-compatible API gateway that connects products and agents to GPT, Claude, Gemini, and image and video models with one API key, provider routing, ordered fallback, and per-request usage and cost. It is for developers who want a single pay-as-you-go integration instead of managing multiple provider accounts."
+source_url: "https://modelflare.dev/"
+category: "LLM Gateways"
+tags:
+  - "managed"
+  - "proprietary"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/modelflare.dev.ico"
+markdown: "## Pricing\n\nPay-as-you-go. Public pricing: <https://modelflare.dev/>\n\n## Links\n\n- Website: <https://modelflare.dev/>\n- Docs: <https://docs.modelflare.dev>\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/modelflare)\n"
+updated_at: "2026-12-07 16:53"

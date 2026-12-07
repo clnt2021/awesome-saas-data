@@ -1,0 +1,9 @@
+name: "Primev FastRPC"
+description: "Fee-free facilitator on Ethereum mainnet with sub-200ms settlement via mev-commit preconfirmations. ERC-8004 registered (Agent #23175)."
+source_url: "https://facilitator.primev.xyz"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/facilitator.primev.xyz.ico"
+markdown: "# Primev FastRPC\n\n## Overview\nFee-free x402 facilitator on Ethereum mainnet.\n\n## Features\n- Fee-free facilitator\n- Ethereum mainnet\n- Sub-200ms settlement via mev-commit preconfirmations\n- ERC-8004 registered (Agent #23175)\n\n## Pricing\nFee-free.\n\n## Deployment\nHosted service.\n\n## Integrations\n- Website: https://facilitator.primev.xyz\n- mev-commit: https://mev-commit.xyz\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/primev-fastrpc)\n"
+updated_at: "2026-12-07 16:53"

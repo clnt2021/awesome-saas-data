@@ -1,0 +1,11 @@
+name: "Traq"
+description: "A project management and issue tracking system written in PHP. Provides issue tracking, project organization, and user management for software development teams. Licensed under GPL-3.0."
+source_url: "https://traq.io/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/traq.io.ico"
+markdown: "## Overview\n\nTraq is a project management and issue tracking system written in PHP.\n\n## Features\n\n- Issue tracking\n- Project management\n- User management\n- Milestone tracking\n- Email notifications\n\n## License\n\nGPL-3.0\n\n## Deployment\n\nSelf-hosted, PHP, Nodejs\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/traq)\n"
+updated_at: "2026-12-07 16:53"

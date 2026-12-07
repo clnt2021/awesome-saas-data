@@ -1,0 +1,11 @@
+name: "LogicManager"
+description: "LogicManager is an all-in-one Enterprise Risk Management software offering comprehensive risk management, customizability, integrations, and a user-friendly interface. It is a commercial paid product, enterprise-focused, and cloud-deployed."
+source_url: "https://www.logicmanager.com/"
+category: "AI Governance"
+tags:
+  - "enterprise"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.logicmanager.com.ico"
+markdown: "## Overview\n\nLogicManager is an enterprise risk management (ERM) platform that provides a comprehensive solution for identifying, assessing, and managing organizational risk.\n\n## Features\n\n- Comprehensive Risk Management\n- Customizability\n- Integrations\n- User-Friendly Interface\n\n## Pricing\n\nPaid (enterprise pricing, contact vendor for details)\n\n## Deployment\n\nCloud-based\n\n## Integrations\n\nThird-party integrations available\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/logicmanager)\n"
+updated_at: "2026-12-07 16:53"

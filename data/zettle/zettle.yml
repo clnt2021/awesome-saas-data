@@ -1,0 +1,10 @@
+name: "Zettle"
+description: "Zettle by PayPal is a mobile POS and card reader solution for small sellers. The app is free, with revenue from hardware sales and transaction fees."
+source_url: "https://www.zettle.com/"
+category: "POS Systems"
+tags:
+  - "freemium"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zettle.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.zettle.com/>\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/zettle)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Docusaurus"
+description: "Open-source static site generator for documentation websites, self-hosted and commonly used to publish llms.txt files. Maintained by Meta with MIT license. Open source."
+source_url: "https://docusaurus.io/"
+category: "GEO Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/docusaurus.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://docusaurus.io/>\n- Repository: <https://github.com/facebook/docusaurus>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/docusaurus)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "temp-mail.io"
+description: "temp-mail.io is a free disposable temporary email service with multiple emails at once and forwarding."
+source_url: "https://temp-mail.io/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/temp-mail.io.ico"
+markdown: "## Overview\n\ntemp-mail.io provides free disposable temporary email addresses.\n\n## Key Features\n\n- Multiple emails at once\n- Forwarding available\n- Disposable email service\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/temp-mail-io)\n"
+updated_at: "2026-12-07 16:53"

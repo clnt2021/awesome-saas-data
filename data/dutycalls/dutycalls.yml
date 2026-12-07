@@ -1,0 +1,11 @@
+name: "DutyCalls"
+description: "DutyCalls is a software solution from Cesbit that helps businesses make better decisions faster by providing reliable and scalable data solutions. It offers escalation policies, custom alert rules, mobile access, voice alerts, snooze alerts, team collaboration, and automated reminders. Pricing is not publicly listed; contact the vendor for pricing details."
+source_url: "https://www.cesbit.com"
+category: "Incident Management"
+tags:
+  - "api"
+  - "paid"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cesbit.com.ico"
+markdown: "## Overview\n\nDutyCalls is a software solution from Cesbit that provides reliable and scalable data solutions to help businesses make better decisions faster.\n\n## Features\n\n- Escalation Policies\n- Custom Alert Rules\n- Mobile Access\n- Reporting And Analytics\n- Voice Alerts\n- Snooze Alerts\n- Team Collaboration\n- Automated Reminders\n\n## Deployment\n\nDeployment details not specified; contact the vendor.\n\n## Pricing\n\nPricing not publicly listed; contact the vendor for pricing details.\n\n## Integrations\n\nMobile access, voice alerts, reporting and analytics, and team collaboration channels.\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/dutycalls)\n"
+updated_at: "2026-12-07 16:53"

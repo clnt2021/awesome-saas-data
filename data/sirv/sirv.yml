@@ -1,0 +1,9 @@
+name: "Sirv"
+description: "Smart Image CDN with on-the-fly image optimization and resizing. The free tier includes 500 MB of storage and 2 GB of bandwidth."
+source_url: "https://sirv.com"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/sirv.com.ico"
+markdown: "## Overview\n\nSirv is a smart Image CDN with on-the-fly image optimization and resizing.\n\n## Features\n\n- Image CDN\n- On-the-fly image optimization\n- Image resizing\n\n## Pricing\n\nFree tier includes 500 MB of storage and 2 GB of bandwidth.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/sirv)\n"
+updated_at: "2026-12-07 16:53"

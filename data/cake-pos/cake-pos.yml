@@ -1,0 +1,10 @@
+name: "CAKE POS"
+description: "CAKE POS is a cloud-based point-of-sale system built for independent restaurants and bars. It streamlines ordering, payments, and table management while offering online ordering, guest engagement tools, and real-time reporting, helping owners speed up service, reduce errors, and grow revenue efficiently. Pricing model: paid, with tiered monthly plans starting at $69 per month. Deployment: cloud."
+source_url: "https://www.cake.com/"
+category: "POS Systems"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cake.com.ico"
+markdown: "## Overview\n\nCAKE POS is a cloud-based point-of-sale system built for independent restaurants and bars. It streamlines ordering, payments, and table management while offering online ordering, guest engagement tools, and real-time reporting, helping owners speed up service, reduce errors, and grow revenue efficiently.\n\n## Key Features\n\n- Split Billing\n- Payment Management\n- Inventory Management\n- Offline Mode\n- Employee Management\n- Real-time reporting\n- Multi-location support\n- Reservations Management\n- Online ordering\n- Guest engagement tools\n- Order management\n\n## Pricing\n\n- Essentials: $69 per month\n- Plus: $125 per month\n- Pro: $295 per month\n\n## Deployment\n\nCloud-based (SaaS).\n\n## Target Segments\n\nStartups, SMBs, mid-market, and enterprises in the restaurant and bar space.\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/cake-pos)\n"
+updated_at: "2026-12-07 16:53"

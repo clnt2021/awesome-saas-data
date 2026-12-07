@@ -1,0 +1,11 @@
+name: "SkyScrm"
+description: "SkyScrm is a chat translation platform that provides high-quality, two-way real-time translation services for WhatsApp, Telegram, LINE, Facebook Messenger, and other instant messaging apps, with multi-account support. It is positioned as a CRM-aligned communication tool for managing customer conversations across messaging channels. Pricing is paid with a free trial, starting at $30/month for a five-port version."
+source_url: "https://skyscrm.com/"
+category: "CRM"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/skyscrm.com.ico"
+markdown: "# SkyScrm\n\n## Overview\nSkyScrm is a chat translation platform that provides high-quality, two-way real-time translation services for WhatsApp, Telegram, LINE, Facebook Messenger, and other instant messaging apps. It also offers multi-account support, allowing teams to manage multiple messaging accounts from one place.\n\n## Key Features\n- Two-way real-time translation across WhatsApp, Telegram, LINE, Facebook Messenger, and other instant messaging apps\n- Multi-account support for managing several messaging accounts simultaneously\n- CRM-aligned communication for customer conversations across channels\n\n## Pricing\nPaid with a free trial. $30/month for the port version (5 ports, starting monthly).\n\n## Deployment\nCloud (SaaS).\n\n## Integrations\n- WhatsApp\n- Telegram\n- LINE\n- Facebook Messenger\n"
+updated_at: "2026-12-07 16:53"

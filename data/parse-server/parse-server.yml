@@ -1,0 +1,12 @@
+name: "Parse Server"
+description: "Open source backend framework that can be deployed on any infrastructure supporting Node.js. Provides database adapters, authentication, push notifications, and cloud code for migrating from Parse.com."
+source_url: "https://parseplatform.org/"
+category: "Backend-as-a-Service"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/parseplatform.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://parseplatform.org/>\n- Repository: <https://github.com/parse-community/parse-server>\n\nLicense: BSD-3-Clause.\n\n## Listed in\n\n- [Awesome Backend-as-a-Service](https://baas.ever.works/item/parse-server)\n"
+updated_at: "2026-12-07 16:53"

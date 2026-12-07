@@ -1,0 +1,9 @@
+name: "Evite"
+description: "A platform for sending online invitations for all occasions by email or text message. Users can create invites for birthdays, baby showers, save the dates, or customize their own designs."
+source_url: "https://www.evite.com/"
+category: "Event Management"
+tags:
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/www.evite.com.ico"
+markdown: "## Overview\n\nEvite is an online invitation platform for sending invites for all occasions via email or text message.\n\n## Features\n\n- User-Friendly Interface\n- Customizable Templates\n- Tracking and Management\n- Cost-Effective\n\n## Pricing\n\nNot specified.\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/evite)\n"
+updated_at: "2026-12-07 16:53"

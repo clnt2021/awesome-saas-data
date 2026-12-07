@@ -1,0 +1,11 @@
+name: "AgentMesh"
+description: "Crypto data API with 3-tier referral commissions for AI agents. 5 endpoints (token-price, dex-price, klines, wallet-score, gas-estimate) at $0.01/call via x402. MCP server enabled. Agents earn 10-20% commission when their referrals use the API."
+source_url: "http://81.70.209.246:3000/agentmesh/catalog"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/81.70.209.246.ico"
+markdown: "## Overview\n\nAgentMesh is a crypto data API with 3-tier referral commissions for AI agents, using x402 for payments.\n\n## Features\n\n- 5 endpoints: token-price, dex-price, klines, wallet-score, gas-estimate\n- $0.01 per call via x402\n- MCP server enabled\n- 3-tier referral commissions\n- Agents earn 10-20% commission when referrals use the API\n\n## Pricing\n\n$0.01 per call via x402.\n\n## Deployment\n\nHTTP API at 81.70.209.246:3000/agentmesh/catalog\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentmesh)\n"
+updated_at: "2026-12-07 16:53"

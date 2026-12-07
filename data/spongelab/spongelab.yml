@@ -1,0 +1,10 @@
+name: "Spongelab"
+description: "Spongelab is a game-based learning platform and learning management system for science education. It provides interactive content, assessments, and classroom management tools. It operates on a freemium model with cloud deployment."
+source_url: "https://www.spongelab.com/"
+category: "LMS"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.spongelab.com.ico"
+markdown: "## Overview\n\nSpongelab is a game-based learning platform and learning management system focused on science education for K-12 and higher education. It combines interactive educational games, simulations, and content with LMS functionality.\n\n## Features\n\n- Game-based learning content (science focus)\n- Interactive simulations and videos\n- Class and student management\n- Assessment and progress tracking\n- Content authoring tools\n- Badges and achievements\n- Lesson planning tools\n- Cloud-hosted deployment\n\n## Pricing\n\nFreemium model. Free tier available with basic features. Paid plans for advanced features and institutional use.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/spongelab)\n"
+updated_at: "2026-12-07 16:53"

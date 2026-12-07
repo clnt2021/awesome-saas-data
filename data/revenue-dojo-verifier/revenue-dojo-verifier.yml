@@ -1,0 +1,13 @@
+name: "Revenue Dojo Verifier"
+description: "Agent payment receipt and mandate verification API with a 22-check fail-closed matrix: settlement predicate (payer≠payee sybil defense), binding resource (receipt bound to specific endpoint), delivery truth (request/response hash binding), identity anchor (payer wallet signature matching), and replay protection. 10 paid routes on Base mainnet via CDP facilitator."
+source_url: "https://x402.167-172-95-184.nip.io"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "security"
+  - "x402"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.167-172-95-184.nip.io.ico"
+markdown: "## Overview\n\nRevenue Dojo Verifier provides agent payment receipt and mandate verification with a 22-check fail-closed matrix.\n\n## Features\n\n- Settlement predicate (payer≠payee sybil defense)\n- Binding resource (receipt bound to specific endpoint)\n- Delivery truth (request/response hash binding)\n- Identity anchor (payer wallet signature matching)\n- Replay protection\n- 10 paid routes on Base mainnet via CDP facilitator\n\n## Paid Routes\n\n- /receipt/verify ($0.05)\n- /mandate/verify ($0.25)\n- /audit/x402 ($1.00)\n- /mcp/call ($0.05)\n- Plus price/portfolio/opportunities/briefing/research feeds\n\n## Integrations\n\n- OpenAPI 3.0.3 spec: https://x402.167-172-95-184.nip.io/openapi.json\n- llms.txt: https://x402.167-172-95-184.nip.io/llms.txt\n- Discovery: https://x402.167-172-95-184.nip.io/.well-known/x402\n- Offers: https://x402.167-172-95-184.nip.io/offers\n\n## Pricing\n\nPay-per-call via x402 on Base mainnet. Routes range from $0.05 to $1.00.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/revenue-dojo-verifier)\n"
+updated_at: "2026-12-07 16:53"

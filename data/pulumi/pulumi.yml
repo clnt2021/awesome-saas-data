@@ -1,0 +1,9 @@
+name: "Pulumi"
+description: "Pulumi is a modern infrastructure as code platform that enables teams to build, deploy, and manage cloud infrastructure using familiar programming languages and tools. It supports multiple cloud providers and integrates with existing CI/CD workflows. Pulumi offers both open source and commercial editions for infrastructure management."
+source_url: "https://www.pulumi.com"
+category: "FinOps"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pulumi.com.ico"
+markdown: "## Overview\n\nPulumi is an infrastructure as code platform that allows developers to use general-purpose programming languages to define and manage cloud infrastructure.\n\n## Features\n\n- Infrastructure as code using familiar programming languages\n- Multi-cloud support (AWS, Azure, GCP, Kubernetes, and more)\n- CI/CD integration\n- State management\n- Policy as code\n- Open source core with commercial offerings\n\n## Pricing\n\n- Open source edition available under Apache 2.0 license\n- Commercial tiers available for teams and enterprises\n\n## Deployment\n\nCloud-based SaaS with self-managed options via Pulumi CLI.\n\n## Listed in\n\n- [Awesome FinOps](https://finops.ever.works/item/pulumi)\n"
+updated_at: "2026-12-07 16:53"

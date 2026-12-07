@@ -1,0 +1,11 @@
+name: "Base Token Safety Scanner"
+description: "Free API that analyzes Base chain ERC-20 tokens for rug pull risks, honeypots, ownership issues, and security flags. Returns risk score with detailed flag breakdown. Built for AI agents and DeFi traders."
+source_url: "https://base-token-scanner.onrender.com"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "ai-powered"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/base-token-scanner.onrender.com.ico"
+markdown: "## Overview\n\nBase Token Safety Scanner is a free API that analyzes Base chain ERC-20 tokens for security risks.\n\n## Features\n\n- Analyzes Base chain ERC-20 tokens\n- Rug pull risk detection\n- Honeypot detection\n- Ownership issue detection\n- Security flag analysis\n- Risk score with detailed flag breakdown\n- Built for AI agents and DeFi traders\n\n## Pricing\n\nFree API.\n\n## Deployment\n\nCloud-hosted at base-token-scanner.onrender.com\n\n## Links\n\n- [GitHub](https://github.com/0xVarius/base-token-scanner)\n- [Guide](https://base-token-scanner.onrender.com/guide)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/base-token-safety-scanner)\n"
+updated_at: "2026-12-07 16:53"

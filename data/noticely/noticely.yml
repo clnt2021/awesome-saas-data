@@ -1,0 +1,9 @@
+name: "Noticely"
+description: "Hosted status pages with multi-region support – EU hosted."
+source_url: "https://noticely.io/"
+category: "Uptime Monitoring"
+tags:
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/noticely.io.ico"
+markdown: "## Overview\n\nNoticely provides hosted status pages with multi-region support, EU hosted.\n\n## Features\n\n- Hosted status pages\n- Multi-region support\n- EU hosting\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://noticely.io/\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/noticely)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "OnlyOffice"
+description: "OnlyOffice is an open-source office suite with CRM functionality by Ascensio System SIA, first released in 2010. It is released under GPLv3 license with SaaS options, implemented in ASP.NET, and uses Microsoft SQL Server database."
+source_url: "https://www.onlyoffice.com"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/www.onlyoffice.com.ico"
+markdown: "## Overview\n\nOnlyOffice is an open-source office suite that includes CRM functionality, first released in 2010. It provides document editing, spreadsheets, presentations, and customer relationship management capabilities.\n\n## Features\n\n- Document editing and collaboration\n- Spreadsheets and presentations\n- Customer relationship management\n- Web-based interface\n- Multi-language support (en, de, fr, es, it, ru, lat)\n- Office integration\n- Time tracking\n- Email attachment to business objects\n\n## Pricing\n\nGPLv3 open-source edition available free; SaaS and commercial editions available.\n\n## Deployment\n\nSelf-hosted on Windows or SaaS/cloud deployment.\n\n## Integrations\n\n- Microsoft SQL Server\n- Various cloud storage platforms\n- Office document formats\n\n## Repository\n\nSource code available under GPLv3 license from OnlyOffice project.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/onlyoffice)\n"
+updated_at: "2026-12-07 16:53"

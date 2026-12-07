@@ -1,0 +1,10 @@
+name: "ExecLayer"
+description: "Deterministic execution governance kernel that evaluates AI-proposed actions against policy before execution, refuses out-of-bounds actions, and emits an Ed25519-signed receipt for every decision. Closed-source kernel; public live kernel at kernel.execlayer.io and DOI-registered architecture papers including the Governed Execution Artifact Standard."
+source_url: "https://www.execlayer.io"
+category: "AI Governance"
+tags:
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.execlayer.io.ico"
+markdown: "## Overview\n\nExecLayer is a deterministic execution governance kernel for AI-proposed actions.\n\n## Features\n\n- Policy evaluation before execution\n- Refuses out-of-bounds actions\n- Ed25519-signed receipt for every decision\n- Public live kernel\n- DOI-registered architecture papers\n- Governed Execution Artifact Standard\n\n## Deployment\n\nHosted (cloud)\n\n## License\n\nClosed-source (proprietary kernel)\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/execlayer)\n"
+updated_at: "2026-12-07 16:53"

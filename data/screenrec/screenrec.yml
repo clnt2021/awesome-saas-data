@@ -1,0 +1,9 @@
+name: "ScreenRec"
+description: "Instant screen recording and screenshot tool that enables remote teams to quickly capture, annotate, and share video messages with automatic shareable links, supporting clear visual communication without watermarks."
+source_url: "https://screenrec.com/"
+category: "Remote Team Tools"
+tags:
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/screenrec.com.ico"
+markdown: "## Overview\n\nScreenRec is a productivity tool designed for instant video messaging and screenshot sharing, enabling teams to clearly show what's on their screen to teammates or AI. With over 700,000 active users and 16 million screen recordings created, it's a popular choice for remote collaboration.\n\n## Features\n\n- **1-Click Screen Capture** - Record screen, microphone, audio, and webcam simultaneously with a single click\n- **Annotated Screenshots** - Add comments and highlight important elements in screenshots\n- **Instant Sharing** - Automatic shareable link generation for quick distribution\n- **Privacy Controls** - Encrypted content with customizable access permissions\n- **Analytics** - Track who viewed videos, when, and for how long\n- **Content Management** - Tag files, create collections, and publish web-ready content\n- **No Watermarks** - Free version includes no watermarks on recordings\n- **Cross-Platform** - Available for Windows, macOS, and Linux\n\n## Use Cases\n\n- Software development and bug reporting\n- Customer support demonstrations\n- Design feedback and reviews\n- eLearning and training materials\n- Sales presentations\n- Employee onboarding\n- Project management updates\n- Business communication\n\n## Platform Availability\n\n- Windows (10, 8, 7, Vista, XP)\n- macOS (Apple Silicon and Intel)\n- Linux (Ubuntu-based systems)\n\n## Pricing\n\nScreenRec offers a free forever version with no credit card required. Paid plans are available with additional features.\n"
+updated_at: "2026-12-07 16:53"

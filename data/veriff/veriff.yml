@@ -1,0 +1,11 @@
+name: "Veriff"
+description: "Automated identity verification service using AI to validate government IDs and match biometric selfies. Serves fintech, gaming, and e-commerce markets with global document coverage. Pricing is paid per verification with volume discounts."
+source_url: "https://veriff.com/"
+category: "Identity Verification"
+tags:
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/veriff.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://veriff.com/>\n\n## Listed in\n\n- [Awesome Identity Verification](https://identity-verification.ever.works/item/veriff)\n"
+updated_at: "2026-12-07 16:53"

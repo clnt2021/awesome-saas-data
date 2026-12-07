@@ -1,0 +1,10 @@
+name: "Asset Panda"
+description: "Mobile-first asset tracking platform for managing equipment, inventory, and maintenance using customizable fields and barcode scanning. Paid subscription; no permanent free plan."
+source_url: "https://www.assetpanda.com/"
+category: "Inventory Management"
+tags:
+  - "paid"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/www.assetpanda.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.assetpanda.com/>\n\n## Listed in\n\n- [Awesome Inventory Management](https://inventory.ever.works/item/asset-panda)\n"
+updated_at: "2026-12-07 16:53"

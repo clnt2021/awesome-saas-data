@@ -1,0 +1,10 @@
+name: "Keploy"
+description: "Keploy is an open-source API testing platform that generates test cases and mocks from real user traffic. It captures API calls and creates regression tests without manual scripting."
+source_url: "https://keploy.io/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/keploy.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://keploy.io/>\n- Repository: <https://github.com/keploy/keploy>\n\nLicense: Apache-2.0.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/keploy)\n- [Awesome Test Management](https://test-management.ever.works/item/keploy)\n"
+updated_at: "2026-12-07 16:53"

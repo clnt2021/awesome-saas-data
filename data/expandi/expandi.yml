@@ -1,0 +1,10 @@
+name: "Expandi"
+description: "Expandi is a LinkedIn automation tool for sending connection requests, messages, and InMail campaigns safely. It targets sales and recruitment teams running LinkedIn outreach. Pricing is paid monthly."
+source_url: "https://expandi.io/"
+category: "Sales Engagement"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/expandi.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://expandi.io/>\n\n## Listed in\n\n- [Awesome Sales Engagement](https://sales-engagement.ever.works/item/expandi)\n"
+updated_at: "2026-12-07 16:53"

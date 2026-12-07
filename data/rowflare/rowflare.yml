@@ -1,0 +1,11 @@
+name: "Rowflare"
+description: "Open source Airtable alternative with views, formulas, automations and an MCP server; self-hosts on your own Cloudflare account. Repository: https://github.com/rowflare/rowflare"
+source_url: "https://rowflare.com"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/rowflare.com.ico"
+markdown: "## Overview\n\nRowflare is an open source Airtable alternative with views, formulas, automations and an MCP server.\n\n## Key Features\n\n- Spreadsheet-like views and formulas\n- Automations\n- MCP server integration\n- Self-hosts on Cloudflare\n- Open source\n\n## Pricing\n\nOpen source, free to self-host.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/rowflare)\n"
+updated_at: "2026-12-07 16:53"

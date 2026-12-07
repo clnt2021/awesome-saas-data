@@ -1,0 +1,11 @@
+name: "Jeeves-DeepSeek"
+description: "Pay-per-call DeepSeek chat completions API via x402 micropayments on Base mainnet. Provides an OpenAI-compatible endpoint at /v1/chat/completions with no signup or API keys required. Priced at $0.01 USDC per request."
+source_url: "https://jeeves.originaltorrent.com"
+category: "Agentic Payments"
+tags:
+  - "free-plan"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/jeeves.originaltorrent.com.ico"
+markdown: "## Overview\n\nJeeves-DeepSeek is a pay-per-call DeepSeek chat completions API accessed via x402 micropayments on Base mainnet.\n\n## Features\n\n- OpenAI-compatible chat completions endpoint\n- DeepSeek model access via x402 micropayments\n- No signup required\n- No API keys required\n- Pay-per-call pricing model\n\n## Pricing\n\n$0.01 USDC per request on Base mainnet.\n\n## Integrations\n\n- Endpoint: `/v1/chat/completions`\n- x402 payment protocol on Base (eip155:8453)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/jeeves-deepseek)\n"
+updated_at: "2026-12-07 16:53"

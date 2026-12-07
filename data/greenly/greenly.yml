@@ -1,0 +1,11 @@
+name: "Greenly"
+description: "Carbon accounting platform for SMEs and mid-market companies to measure emissions, reduce carbon footprint, and comply with regulations. Offers automated data collection and reduction recommendations. Freemium and paid plans."
+source_url: "https://greenly.earth/"
+category: "Carbon Accounting"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/greenly.earth.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://greenly.earth/>\n\n## Listed in\n\n- [Awesome Carbon Accounting](https://carbon-accounting.ever.works/item/greenly)\n"
+updated_at: "2026-12-07 16:53"

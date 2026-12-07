@@ -1,0 +1,12 @@
+name: "Snapforce CRM"
+description: "Snapforce CRM is a SaaS-based customer relationship management platform first released in 2011. It is implemented in PHP, uses MySQL database, and offers cloud computing deployment."
+source_url: "https://www.snapforce.com"
+category: "CRM"
+tags:
+  - "saas"
+  - "paid"
+  - "api"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/www.snapforce.com.ico"
+markdown: "## Overview\n\nSnapforce CRM is a customer relationship management platform first released in 2011. It provides sales force automation, contact management, and task management for small and medium-sized businesses.\n\n## Features\n\n- Contact and account management\n- Sales pipeline tracking\n- Task and activity management\n- Email integration\n- Web-based interface\n- Cloud computing deployment\n- Multi-language support (de, en, es, et, fi, fr, it, nl, pl, pt, tr, ko, ja, ru)\n- Office integration\n- Email attachment to business objects\n- Global search\n- LDAP support\n\n## Pricing\n\nSaaS subscription model with tiered pricing based on features and users.\n\n## Deployment\n\nCloud-based (SaaS) deployment.\n\n## Integrations\n\n- Office integration\n- Email clients\n- Various third-party integrations\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

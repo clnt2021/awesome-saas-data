@@ -1,0 +1,10 @@
+name: "I, Librarian"
+description: "Organize PDF papers and office documents with extra features for students and research groups both in industry and academia. Licensed under GPL-3.0."
+source_url: "https://i-librarian.github.io/"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/i-librarian.github.io.ico"
+markdown: "## Overview\n\nI, Librarian organizes PDF papers and office documents, providing extra features for students and research groups in both industry and academia.\n\n## Features\n\n- Organize PDF papers\n- Office document management\n- Research group features\n- Academic document management\n\n## Deployment\n\nSelf-hosted via PHP\n\n## License\n\nGPL-3.0\n\n## Repository\n\nhttps://github.com/rsmaxwell/i-librarian\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/i-librarian)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "PIC Standard (Provenance & Intent Contracts)"
+description: "Open, local-first protocol for pre-execution action gating in AI agents: the agent declares intent, provenance, and evidence before a high-impact tool call; the verifier returns allow or block, failing closed on missing or invalid evidence, under a Trust Axiom that trust is verifier-derived, not producer-asserted. Apache-2.0. Pre-v1.0 draft."
+source_url: "https://github.com/madeinplutofabio/pic-standard"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPIC Standard (Provenance & Intent Contracts) is an open, local-first protocol for pre-execution action gating in AI agents.\n\n## Features\n\n- Pre-execution action gating\n- Agent declares intent, provenance, and evidence before high-impact tool calls\n- Verifier returns allow or block\n- Fails closed on missing or invalid evidence\n- Trust Axiom: trust is verifier-derived, not producer-asserted\n- Apache-2.0 licensed\n- Pre-v1.0 draft\n\n## Pricing\n\nOpen source under the Apache-2.0 license. Repository: https://github.com/madeinplutofabio/pic-standard\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/pic-standard-provenance-intent-contracts)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Edsby"
+description: "Edsby is a cloud-based learning management system and social learning platform designed for K-12 school districts. It integrates with student information systems and provides gradebooks, attendance, parent engagement, and analytics. It is a commercial/paid product with no free tier."
+source_url: "https://edsby.com/"
+category: "LMS"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/edsby.com.ico"
+markdown: "## Overview\n\nEdsby is a cloud-based learning management system (LMS) and data platform purpose-built for K-12 school districts. It connects teachers, students, parents, and administrators in a unified system.\n\n## Features\n\n- Gradebook and assessment management\n- Attendance tracking\n- Parent portal and engagement tools\n- Student information system (SIS) integration\n- Course and class management\n- Persistent groups and communities\n- Analytics and reporting for administrators\n- Mobile apps for iOS and Android\n- Timetable and scheduling integration\n- Cloud-hosted deployment\n\n## Pricing\n\nCommercial/paid product. Pricing is based on district size and student count. Contact vendor for quotes.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/edsby)\n"
+updated_at: "2026-12-07 16:53"

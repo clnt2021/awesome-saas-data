@@ -1,0 +1,10 @@
+name: "metrica: Prediction performance metrics"
+description: "An R package providing prediction performance metrics for evaluating machine learning models across classification and regression tasks."
+source_url: "https://adriancorrendo.github.io/metrica/"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/adriancorrendo.github.io.ico"
+markdown: "## Overview\n\nmetrica is an R package providing prediction performance metrics for machine learning model evaluation.\n\n## Features\n\n- Prediction performance metrics\n- Classification evaluation\n- Regression evaluation\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/metrica-r-performance-metrics)\n"
+updated_at: "2026-12-07 16:53"

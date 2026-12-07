@@ -1,0 +1,10 @@
+name: "Economize"
+description: "Economize helps demystify cloud infrastructure costs by organizing cloud resources to optimize and report the same. Free for up to $5,000 spent on Google Cloud Platform every month. It is a freemium, cloud-hosted cost management service."
+source_url: "https://economize.cloud"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/economize.cloud.ico"
+markdown: "## Overview\n\nEconomize helps organize cloud resources to optimize and report cloud infrastructure costs.\n\n## Features\n\n- Cloud cost optimization and reporting\n- Free for up to $5,000 spent on GCP per month\n\n## Pricing\n\nFreemium. Free tier covers up to $5,000 GCP spend/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/economize)\n- [Awesome FinOps](https://finops.ever.works/item/economize)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/economize)\n"
+updated_at: "2026-12-07 16:53"

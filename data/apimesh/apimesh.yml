@@ -1,0 +1,11 @@
+name: "APIMesh"
+description: "14 x402-payable web analysis APIs for AI agents. SEO audit, security headers, Core Web Vitals, domain availability, email security, email verify, tech stack detection, redirect chains, and more. $0.001–$0.01 per call, USDC on Base. MCP server: npx @mbeato/apimesh-mcp-server. Open source on GitHub."
+source_url: "https://apimesh.xyz"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/apimesh.xyz.ico"
+markdown: "## Overview\n\nAPIMesh provides 14 x402-payable web analysis APIs for AI agents. It covers SEO audit, security headers, Core Web Vitals, domain availability, email security, tech stack detection, and more, with MCP server support.\n\n## Features\n\n- 14 x402-payable web analysis APIs for AI agents\n- SEO audit\n- Security headers\n- Core Web Vitals\n- Domain availability\n- Email security\n- Email verify\n- Tech stack detection\n- Redirect chains\n- $0.001–$0.01 per call, USDC on Base\n- MCP server: npx @mbeato/apimesh-mcp-server\n- Open source on GitHub\n\n## Pricing\n\n- $0.001–$0.01 per call, USDC on Base\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted at apimesh.xyz\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- MCP server via @mbeato/apimesh-mcp-server npm package\n- GitHub repository: github.com/mbeato/conway\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/apimesh-xyz)\n"
+updated_at: "2026-12-07 16:53"

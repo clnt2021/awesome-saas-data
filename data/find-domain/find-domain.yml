@@ -1,0 +1,10 @@
+name: "Find Domain"
+description: "Domain research API for AI agents. Generates candidates from keywords with stemming, IDN normalization, and geo/registrar filtering, then checks availability via DNS estimate or registry lookup. $0.002–$0.01 USDC per query on Base. skill.md available."
+source_url: "https://finddomain.io"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/finddomain.io.ico"
+markdown: "## Overview\n\nFind Domain is a domain research API for AI agents. It generates domain candidates from keywords and checks availability via DNS estimate or registry lookup, settled via USDC on Base.\n\n## Features\n\n- Domain research API for AI agents\n- Generates candidates from keywords\n- Stemming, IDN normalization\n- Geo/registrar filtering\n- Availability check via DNS estimate or registry lookup\n- $0.002–$0.01 USDC per query on Base\n- skill.md available\n\n## Pricing\n\n- $0.002–$0.01 USDC per query on Base\n\n## Deployment\n\nCloud-hosted at finddomain.io\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/find-domain-io)\n"
+updated_at: "2026-12-07 16:53"

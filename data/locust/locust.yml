@@ -1,0 +1,9 @@
+name: "Locust"
+description: "Scalable load testing framework for testing agent performance under load, using Python-based test scenarios with distributed testing support."
+source_url: "https://locust.io/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/locust.io.ico"
+markdown: "## Overview\n\nLocust is a scalable load testing framework for testing agent performance under load, using Python-based test scenarios with distributed testing support.\n\n## Features\n\n- Scalable load testing\n- Python-based test scenarios\n- Distributed testing\n- Real-time metrics\n- Web UI\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/locust)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "SuprSend"
+description: "SuprSend is a notification infrastructure that streamlines product notifications with an API-first approach. It creates and delivers transactional, crons, and engagement notifications on multiple channels with a single notification API. The free plan includes 10,000 notifications per month, including different workflow nodes such as digests, batches, multi-channels, preferences, tenants, broadcasts and more. It is a freemium, cloud-hosted notification API platform."
+source_url: "https://suprsend.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/suprsend.com.ico"
+markdown: "## Overview\n\nSuprSend is a notification infrastructure that streamlines product notifications with an API-first approach.\n\n## Features\n\n- Transactional, crons, and engagement notifications\n- Multiple channels with a single notification API\n- Workflow nodes: digests, batches, multi-channels, preferences, tenants, broadcasts\n- Free plan: 10,000 notifications per month\n\n## Pricing\n\nFreemium. Free plan includes 10,000 notifications/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/suprsend)\n- [Awesome Notification Infrastructure](https://notifications.ever.works/item/suprsend)\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/suprsend)\n"
+updated_at: "2026-12-07 16:53"

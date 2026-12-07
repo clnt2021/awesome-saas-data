@@ -1,0 +1,13 @@
+name: "anchor-x402-mcp"
+description: "anchor-x402-mcp is a 16-tool MCP server for anchor-x402 on Base + Solana. It provides 9 commodity primitives (anchor, screen, attest, decode/tx, resolve/name, price/token, decode/calldata, parse/datetime, intel/wallet), 1 async due-diligence investigator (/v1/investigate, $7.77), 1 verifiable signed RNG (/v1/roll), plus 5 universal LLM endpoints (roast, oracle with on-chain anchored verdict, tldr, aura, grade). Auto-pays from the agent's Base wallet via x402-fetch + viem. No prepay, no API key, no account."
+source_url: "https://www.npmjs.com/package/anchor-x402-mcp"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+  - "solana"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "## Overview\n\nanchor-x402-mcp is an MCP server providing agent payment and utility tools for anchor-x402 on Base and Solana.\n\n## Features\n\n- 16 MCP tools\n- 9 commodity primitives: anchor, screen, attest, decode/tx, resolve/name, price/token, decode/calldata, parse/datetime, intel/wallet\n- 1 async due-diligence investigator (/v1/investigate, $7.77)\n- 1 verifiable signed RNG (/v1/roll)\n- 5 universal LLM endpoints: roast, oracle (on-chain anchored verdict), tldr, aura, grade\n- Auto-pays from agent's Base wallet via x402-fetch + viem\n- No prepay, no API key, no account\n- Works with Claude Desktop, Claude Code, Codex CLI, ChatGPT Desktop, Cursor, OpenAI Agents SDK\n- Usage: `npx -y anchor-x402-mcp`\n\n## Pricing\n\n- /v1/investigate: $7.77\n- Other tools: x402 payments via Base wallet\n\n## Deployment\n\nnpm package (MCP server).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/anchor-x402-mcp)\n"
+updated_at: "2026-12-07 16:53"

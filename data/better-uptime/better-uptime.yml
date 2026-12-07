@@ -1,0 +1,9 @@
+name: "Better Uptime"
+description: "Modern monitoring platform with beautiful status pages and incident management. Offers phone call alerts, on-call scheduling, status page customization, and heartbeat monitoring."
+source_url: "https://betteruptime.com"
+category: "Uptime Monitoring"
+tags:
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/betteruptime.com.ico"
+markdown: "## Overview\n\nBetter Uptime is a modern monitoring platform with beautiful status pages and incident management.\n\n## Key Features\n\n- Phone call alerts\n- On-call scheduling\n- Status page customization\n- Heartbeat monitoring\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/better-uptime)\n"
+updated_at: "2026-12-07 16:53"

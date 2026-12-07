@@ -1,0 +1,10 @@
+name: "Browser MCP"
+description: "Popular MCP server that automates the user's own local browser, preserving logged-in sessions and avoiding bot detection."
+source_url: "https://github.com/browsermcp/mcp"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Browser MCP\n\n## Overview\n\nBrowser MCP is a popular MCP server that automates the user's own local browser, preserving logged-in sessions and avoiding bot detection.\n\n## Features\n\n- MCP server for browser automation\n- Preserves logged-in sessions\n- Avoids bot detection\n- 6.5k+ stars on GitHub\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/browser-mcp)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Taiga"
+description: "Open source project management software for agile teams. Supports Kanban, Scrum, and issue tracking with backlog management and sprint planning capabilities."
+source_url: "https://taiga.io/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/taiga.io.ico"
+markdown: "## Overview\n\nTaiga is an open-source project management platform for agile development teams. It supports Kanban and Scrum methodologies with backlog management, issue tracking, sprint planning, and collaboration features.\n\n## Key Features\n\n- Kanban and Scrum boards\n- Product backlog management\n- Issue tracking\n- Sprint planning\n- Epics and user stories\n- Open source (self-hosted option available)\n\n## Pricing\n\nFree and open-source. Cloud and self-hosted deployment options available.\n\n## License\n\nOpen source\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/taiga)\n- [Awesome Project Management](https://project-management.ever.works/item/taiga)\n- [Awesome RMM](https://rmm.ever.works/item/taiga)\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/taiga)\n"
+updated_at: "2026-12-07 16:53"

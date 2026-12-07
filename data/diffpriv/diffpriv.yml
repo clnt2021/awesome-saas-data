@@ -1,0 +1,10 @@
+name: "diffpriv"
+description: "An R package for differential privacy, providing tools for privacy-preserving data analysis and statistical computations."
+source_url: "https://github.com/brubinstein/diffpriv"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ndiffpriv is an R package for differential privacy.\n\n## Features\n\n- Differential privacy\n- Privacy-preserving data analysis\n- Statistical computations\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/diffpriv-r-package)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Nscale"
+description: "GPU cloud built for large-scale AI training and sovereign AI deployments, offering GPU clusters for enterprise and research workloads."
+source_url: "https://www.nscale.com/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nscale.com.ico"
+markdown: "## Overview\n\nNscale is a GPU cloud platform built for large-scale AI training and sovereign AI deployments.\n\n## Features\n\n- GPU clusters for large-scale AI training\n- Sovereign AI deployments\n- Enterprise-grade GPU infrastructure\n- Reserved cluster capacity\n\n## Pricing\n\nPaid. Pricing varies by GPU type, cluster size, and commitment term.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/nscale)\n"
+updated_at: "2026-12-07 16:53"

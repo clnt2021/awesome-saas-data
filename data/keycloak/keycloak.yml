@@ -1,0 +1,11 @@
+name: "Keycloak"
+description: "Open-source identity and access management solution for single sign-on, user federation, and identity brokering. Self-hosted and supports OpenID Connect and SAML protocols. Licensed under Apache 2.0."
+source_url: "https://www.keycloak.org/"
+category: "Identity Verification"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/www.keycloak.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.keycloak.org/>\n- Repository: <https://github.com/keycloak/keycloak>\n\nLicense: Apache-2.0.\n\n## Listed in\n\n- [Awesome Identity Verification](https://identity-verification.ever.works/item/keycloak)\n"
+updated_at: "2026-12-07 16:53"

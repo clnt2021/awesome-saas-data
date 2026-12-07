@@ -1,0 +1,11 @@
+name: "Base Intel Search"
+description: "Web search MCP tool for AI agents: ranked, de-duplicated results + top news, with recency/site/count filters. Auto-pays the upstream /search API per query (~$0.015 USDC on Base via x402) from the agent's own wallet — no API key."
+source_url: "https://github.com/jakemaxsigal-creator/base-intel-search-mcp"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBase Intel Search is a web search MCP tool for AI agents that provides ranked, de-duplicated results plus top news.\n\n## Features\n\n- Ranked, de-duplicated search results\n- Top news results\n- Filters: recency, site, count\n- Auto-pays the upstream /search API per query\n- ~$0.015 USDC on Base via x402\n- Payment from the agent's own wallet\n- No API key required\n- npx -y base-intel-search-mcp\n\n## Pricing\n\n- ~$0.015 USDC per query on Base via x402\n\n## Deployment\n\nCloud-hosted MCP server; npx package available.\n\n## Links\n\n- GitHub: https://github.com/jakemaxsigal-creator/base-intel-search-mcp\n- Live: https://base-intel-api.jakemaxsigal.workers.dev/search\n- npm: https://www.npmjs.com/package/base-intel-search-mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/base-intel-search)\n"
+updated_at: "2026-12-07 16:53"

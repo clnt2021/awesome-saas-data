@@ -1,0 +1,9 @@
+name: "KeyBank Touch"
+description: "KeyBank Touch by Morse Watchmans is key management software featuring key revocation, key generation, tokenization, disaster recovery, multi-factor authentication, key storage, secure backup, and real-time monitoring. It is suitable for startups, SMBs, mid-market, and enterprises. Pricing is not publicly listed; contact the vendor for details."
+source_url: "https://www.morsewatchmans.com"
+category: "Secrets Management"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.morsewatchmans.com.ico"
+markdown: "## Overview\n\nKeyBank Touch is key management software by Morse Watchmans designed for key lifecycle management and security.\n\n## Features\n\n- Key Revocation\n- Key Generation\n- Tokenization\n- Disaster Recovery\n- Multi Factor Authentication\n- Key Storage\n- Secure Backup\n- Real Time Monitoring\n\n## Deployment\n\nSuitable for StartUps, SMBs, Mid-Market, and Enterprises.\n\n## Pricing\n\nPricing is not publicly listed. Contact Morse Watchmans for details.\n\n## Listed in\n\n- [Awesome Secrets Management](https://secrets-management.ever.works/item/keybank-touch)\n"
+updated_at: "2026-12-07 16:53"

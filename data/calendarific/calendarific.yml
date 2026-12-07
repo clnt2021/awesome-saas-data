@@ -1,0 +1,10 @@
+name: "Calendarific"
+description: "Enterprise-grade Public holiday API service for over 200 countries. The free plan includes 500 calls per month."
+source_url: "https://calendarific.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/calendarific.com.ico"
+markdown: "## Overview\n\nCalendarific is an enterprise-grade public holiday API service.\n\n## Features\n\n- Public holiday data for over 200 countries\n- Free plan: 500 calls per month\n\n## Pricing\n\nFree plan includes 500 calls per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/calendarific)\n"
+updated_at: "2026-12-07 16:53"

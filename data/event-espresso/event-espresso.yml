@@ -1,0 +1,10 @@
+name: "Event Espresso"
+description: "Event Espresso is a WordPress plugin for building event ticketing websites. The core plugin enables users to sell event tickets and manage event registrations directly from a WordPress site."
+source_url: "https://eventespresso.com/"
+category: "Event Management"
+tags:
+  - "php"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/eventespresso.com.ico"
+markdown: "## Overview\n\nEvent Espresso 4 Core is a WordPress plugin for building event ticketing websites. It enables users to sell event tickets and manage event registrations directly from their WordPress site.\n\n## Features\n\n- WordPress plugin for event ticketing\n- Sell event tickets directly from WordPress\n- Event registration management\n- Core plugin for Event Espresso platform\n\n## Deployment\n\nSelf-hosted (WordPress plugin)\n\n## Pricing\n\nPaid (WordPress plugin with core and add-on options)\n\n## Official Website\n\nhttps://eventespresso.com/\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/event-espresso)\n"
+updated_at: "2026-12-07 16:53"

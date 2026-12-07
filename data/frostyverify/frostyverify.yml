@@ -1,0 +1,10 @@
+name: "FrostyVerify"
+description: "FrostyVerify provides email verification usable through a web app, REST API, and MCP server, with 1,000 free email verifications per month and no card required."
+source_url: "https://frostyverify.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/frostyverify.com.ico"
+markdown: "## Overview\n\nFrostyVerify verifies email addresses via web app, API, and MCP server.\n\n## Key Features\n\n- Email verification via web app, REST API, and MCP server\n- 1,000 free email verifications per month\n- No card required\n\n## Pricing\n\nFree tier (1,000 verifications/month). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/frostyverify)\n"
+updated_at: "2026-12-07 16:53"

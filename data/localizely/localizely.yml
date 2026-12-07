@@ -1,0 +1,10 @@
+name: "Localizely"
+description: "Localizely is a translation management platform. It is free for Open Source. It is a freemium, cloud-hosted translation management platform."
+source_url: "https://localizely.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/localizely.com.ico"
+markdown: "## Overview\n\nLocalizely is a translation management platform.\n\n## Features\n\n- Free for Open Source\n\n## Pricing\n\nFreemium. Free for Open Source projects.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/localizely)\n"
+updated_at: "2026-12-07 16:53"

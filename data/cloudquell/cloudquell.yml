@@ -1,0 +1,10 @@
+name: "CloudQuell"
+description: "CloudQuell brings AWS, OpenAI, Anthropic, and Snowflake costs together in one view, attributing them to teams via cost centers, rules, and tags. It offers anomaly detection, budgets, rightsizing recommendations, cost visualization, and showback. A free plan is available, with Starter at $99/month and Growth at $199/month."
+source_url: "https://www.cloudquell.com"
+category: "FinOps"
+tags:
+  - "free-plan"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cloudquell.com.ico"
+markdown: "## Overview\n\nBring AWS, OpenAI, Anthropic, and Snowflake costs together in one ledger. Attribute costs to the teams behind them with cost centers, rules, and tags, and stay ahead of spend using anomaly detection, budgets, and a ranked set of savings opportunities.\n\n## Features\n\n- Activity Dashboard\n- Cost Comparison\n- Spending Alerts\n- Rightsizing Recommendations\n- Cost Alerts\n- Cost Visualization\n- Showback\n- Cost Tagging\n\n## Pricing\n\n- Free: $0 Monthly Flat\n- Starter: $99 Monthly (14-day)\n- Growth: $199 Monthly (14-day)\n\n## Listed in\n\n- [Awesome FinOps](https://finops.ever.works/item/cloudquell)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,13 @@
+name: "measure.sh"
+description: "measure.sh provides mobile app monitoring with errors, performance tracking and session replays. 5 GB data per month free. No limits if self-hosted. It is a freemium, cloud-hosted mobile monitoring platform."
+source_url: "https://measure.sh"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "mobile"
+  - "monitoring"
+  - "cloud"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/measure.sh.ico"
+markdown: "## Overview\n\nmeasure.sh provides mobile app monitoring with errors, performance tracking and session replays.\n\n## Features\n\n- Mobile app monitoring\n- Error tracking\n- Performance tracking\n- Session replays\n- 5 GB data per month free\n- No limits if self-hosted\n\n## Pricing\n\nFreemium. 5 GB data/month free; unlimited if self-hosted.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/measuresh)\n"
+updated_at: "2026-12-07 16:53"

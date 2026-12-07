@@ -1,0 +1,10 @@
+name: "Langfuse"
+description: "Langfuse is an open-source and commercial LLM engineering platform that natively supports OpenTelemetry via OTLP. It provides tracing, evaluation, and observability for LLM applications. Mixed OSS/commercial model."
+source_url: "https://langfuse.com/"
+category: "Log Management"
+tags:
+  - "open-source"
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/langfuse.com.ico"
+markdown: "# Langfuse\n\n## Overview\nLangfuse is an open-source LLM engineering platform that natively supports OpenTelemetry via OTLP. It provides tracing, observability, and evaluation for large language model applications.\n\n## Features\n- Native OpenTelemetry support via OTLP\n- LLM tracing and observability\n- Evaluation and testing\n- Prompt management\n- Usage and cost tracking\n- Open-source core with commercial cloud\n\n## Pricing\nMixed open-source and commercial; self-hosted open-source version available.\n\n## Deployment\nSelf-hosted or cloud (Langfuse Cloud).\n\n## Repository\nhttps://github.com/langfuse/langfuse\n\n## Documentation\nhttps://langfuse.com/docs\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/langfuse)\n"
+updated_at: "2026-12-07 16:53"

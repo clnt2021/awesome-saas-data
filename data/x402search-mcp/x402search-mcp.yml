@@ -1,0 +1,12 @@
+name: "x402search MCP"
+description: "x402search MCP searches 14,000+ x402-enabled HTTP APIs by keyword. It is the largest x402 API index available. Agents pay $0.01 USDC per search on Base mainnet with no API keys required. Available on npm and PyPI; also live as an ACP agent on Virtuals Protocol (ID 22531)."
+source_url: "https://github.com/x402-index/x402search-mcp"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nx402search MCP is an MCP server for searching x402-enabled HTTP APIs.\n\n## Features\n\n- Search 14,000+ x402-enabled HTTP APIs by keyword\n- Largest x402 API index available\n- Agents pay $0.01 USDC per search on Base mainnet\n- No API keys required\n- Available on npm and PyPI\n- Also live as ACP agent on Virtuals Protocol (ID 22531)\n\n## Pricing\n\n$0.01 USDC per search on Base mainnet.\n\n## Deployment\n\nnpm/PyPI package (MCP server).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402search-mcp)\n"
+updated_at: "2026-12-07 16:53"

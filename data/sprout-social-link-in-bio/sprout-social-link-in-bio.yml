@@ -1,0 +1,10 @@
+name: "Sprout Social Link in Bio"
+description: "Sprout Social's link-in-bio feature for managing bio links across social profiles as part of its social media management suite. It includes analytics and publishing capabilities."
+source_url: "https://sproutsocial.com/features/link-in-bio/"
+category: "Link in Bio"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/sproutsocial.com.ico"
+markdown: "## Overview\n\nSprout Social Link in Bio is a feature within the Sprout Social social media management platform. It enables users to manage bio links and track link performance with analytics.\n\n## Pricing Model\n\nPaid, as part of Sprout Social's enterprise social media plans.\n\n## Deployment\n\nCloud-hosted SaaS.\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/sproutsocial-link-in-bio)\n"
+updated_at: "2026-12-07 16:53"

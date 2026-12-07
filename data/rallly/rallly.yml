@@ -1,0 +1,11 @@
+name: "Rallly"
+description: "Rallly is an open-source polling tool for voting on dates and times, serving as an alternative to Doodle. It is built with Node.js and Docker, released under the AGPL-3.0 license, and supports self-hosted deployment."
+source_url: "https://rallly.co/"
+category: "Appointment Scheduling"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "agpl-3-0"
+icon_url: "https://icons.duckduckgo.com/ip3/rallly.co.ico"
+markdown: "# Rallly\n\n## Overview\n\nRallly is an open-source date and time polling application that allows users to create polls for voting on meeting dates and times. It is an alternative to Doodle.\n\n## Features\n\n- Create polls to vote on dates and times\n- Alternative to Doodle\n- Self-hosted deployment\n\n## Technology\n\n- Language: Node.js\n- Container: Docker\n- License: AGPL-3.0\n- Repository: https://github.com/rallly/rallly\n\n## Deployment\n\nSelf-hosted\n\n## Pricing\n\nFree and open-source under AGPL-3.0.\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/rallly)\n"
+updated_at: "2026-12-07 16:53"

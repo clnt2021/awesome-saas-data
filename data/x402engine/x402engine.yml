@@ -1,0 +1,11 @@
+name: "x402engine"
+description: "Pay-per-call API gateway with 74 endpoints covering 44 LLMs, image/video generation, crypto data, web search, code execution, TTS, travel, and IPFS. Multi-chain: USDC on Base, USDm on MegaETH, USDC on Solana."
+source_url: "https://x402engine.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/x402engine.app.ico"
+markdown: "## Overview\n\nx402engine is a pay-per-call API gateway offering 74 endpoints across multiple categories including LLMs, media generation, crypto data, web search, code execution, TTS, travel, and IPFS.\n\n## Features\n\n- 74 pay-per-call endpoints\n- 44 LLM endpoints\n- Image/video generation\n- Crypto data\n- Web search\n- Code execution\n- TTS (text-to-speech)\n- Travel data\n- IPFS\n- Multi-chain support: USDC on Base, USDm on MegaETH, USDC on Solana\n- Discovery: /.well-known/x402.json and /.well-known/agent.json\n- MCP package available\n\n## Pricing\n\nPay-per-call in USDC on Base, USDm on MegaETH, or USDC on Solana.\n\n## Deployment\n\nCloud-hosted API gateway.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402engine)\n"
+updated_at: "2026-12-07 16:53"

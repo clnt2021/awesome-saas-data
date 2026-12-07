@@ -1,0 +1,10 @@
+name: "Firezone"
+description: "Secure remote access gateway that supports the WireGuard protocol. It offers a Web GUI, 1-line install script, multi-factor auth (MFA), and SSO. Open-source project written in Elixir, released under the Apache-2.0 license."
+source_url: "https://www.firez.io/"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.firez.io.ico"
+markdown: "## Overview\n\nFirezone is a secure remote access gateway that supports the WireGuard protocol, providing secure connectivity for remote teams and devices.\n\n## Features\n\n- WireGuard protocol support\n- Web GUI\n- 1-line install script\n- Multi-factor authentication (MFA)\n- Single sign-on (SSO)\n- Written in Elixir\n- Docker support\n\n## Pricing\n\nFree and open-source under the Apache-2.0 license.\n\n## Deployment\n\nSelf-hosted via Docker.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/firezone)\n"
+updated_at: "2026-12-07 16:53"

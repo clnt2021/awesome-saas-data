@@ -1,0 +1,11 @@
+name: "Stakao Agent Allocation Analysis"
+description: "Informational Bittensor allocation analysis API for AI agents, paid with x402 v2 USDC on Base. Supports walletless model portfolio snapshots, wallet-specific preflight flows, OpenAPI, read-only MCP, and llms.txt discovery."
+source_url: "https://api.stakao.com/agent"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/api.stakao.com.ico"
+markdown: "## Overview\n\nStakao Agent Allocation Analysis provides informational Bittensor allocation analysis API for AI agents, paid with x402 v2 USDC on Base.\n\n## Features\n\n- Walletless model portfolio snapshots\n- Wallet-specific preflight flows\n- OpenAPI\n- Read-only MCP\n- llms.txt discovery\n\n## Deployment\n\nCloud-based on Base mainnet via x402 v2 USDC.\n\n## Resources\n\n- OpenAPI: https://api.stakao.com/agent/openapi.json\n- Docs: https://stakao.com/docs/ai-agents.md\n- llms.txt: https://stakao.com/llms.txt\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/stakao-agent-allocation)\n"
+updated_at: "2026-12-07 16:53"

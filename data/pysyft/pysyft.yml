@@ -1,0 +1,10 @@
+name: "PySyft"
+description: "Open-source library from OpenMined for secure and private deep learning. Supports federated learning, secure computation, and differential privacy for privacy-preserving machine learning."
+source_url: "https://github.com/OpenMined/PySyft"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPySyft is an open-source library from OpenMined for secure and private deep learning. It enables federated learning, secure multi-party computation, and differential privacy for training machine learning models on distributed data without sharing raw data.\n\n## Features\n\n- Federated learning for distributed model training\n- Secure multi-party computation (SMPC)\n- Differential privacy integration\n- Encrypted computation and remote execution\n- Support for PyTorch, TensorFlow, and other frameworks\n- Python library with PyGrid and PyNode infrastructure\n\n## License\n\nBSD 3-Clause\n\n## Repository\n\nhttps://github.com/OpenMined/PySyft\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/pysyft)\n"
+updated_at: "2026-12-07 16:53"

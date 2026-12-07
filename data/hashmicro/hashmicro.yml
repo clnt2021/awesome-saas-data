@@ -1,0 +1,11 @@
+name: "HashMicro"
+description: "HashMicro is a proprietary cloud ERP system for small and medium businesses, offering accounting, inventory, procurement, and HR management functionality. It is a paid commercial ERP with cloud deployment."
+source_url: "https://hashmicro.com/"
+category: "ERP"
+tags:
+  - "paid"
+  - "cloud"
+  - "smb"
+icon_url: "https://icons.duckduckgo.com/ip3/hashmicro.com.ico"
+markdown: "## Overview\n\nHashMicro is a proprietary cloud ERP system for small and medium businesses, offering accounting, inventory, procurement, and HR management functionality.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/hashmicro)\n"
+updated_at: "2026-12-07 16:53"

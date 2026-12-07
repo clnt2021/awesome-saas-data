@@ -1,0 +1,11 @@
+name: "TextAI API"
+description: "Pay-per-use text AI API (summarize, extract keywords, translate) with USDC micropayments on Solana. Credit-based: 100 free credits, then $0.001–$0.015 per call. No subscription, no KYC. x402 protocol support on roadmap."
+source_url: "https://textai-api.overtek.deno.net/"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/textai-api.overtek.deno.net.ico"
+markdown: "## Overview\n\nTextAI API is a pay-per-use text AI API offering summarize, extract keywords, and translate functions with USDC micropayments on Solana. It uses a credit-based model with 100 free credits, then pay-per-call.\n\n## Features\n\n- Text summarization\n- Keyword extraction\n- Translation\n- USDC micropayments on Solana\n- Credit-based: 100 free credits, then pay-per-call\n- No subscription\n- No KYC\n- x402 protocol support on roadmap\n\n## Pricing\n\n- 100 free credits\n- $0.001–$0.015 per call after free credits\n- USDC on Solana\n\n## Deployment\n\nCloud API at textai-api.overtek.deno.net/\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/textai-api)\n"
+updated_at: "2026-12-07 16:53"

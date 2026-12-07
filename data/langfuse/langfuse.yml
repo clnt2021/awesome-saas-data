@@ -1,0 +1,9 @@
+name: "Langfuse"
+description: "Open-source LLM engineering platform with tracing, prompt management, evaluations, and cost tracking."
+source_url: "https://github.com/langfuse/langfuse"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLangfuse is an open-source LLM engineering platform that provides tracing, prompt management, evaluations, and cost tracking.\n\n## Features\n\n- Open-source LLM engineering platform\n- Tracing\n- Prompt management\n- Evaluations\n- Cost tracking\n\n## Pricing\n\nOpen source. Repository: https://github.com/langfuse/langfuse\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/langfuse)\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/langfuse)\n"
+updated_at: "2026-12-07 16:53"

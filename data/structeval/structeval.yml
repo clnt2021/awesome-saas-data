@@ -1,0 +1,10 @@
+name: "StructEval"
+description: "Benchmark for structured-output generation and cross-format conversion across text and renderable formats, with syntax, structural, and visual-fidelity checks. Open-source project hosted on GitHub under the TIGER-AI-Lab organization."
+source_url: "https://github.com/TIGER-AI-Lab/StructEval"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "benchmark"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nStructEval is an open-source benchmark for evaluating structured-output generation and cross-format conversion across text and renderable formats.\n\n## Features\n\n- Syntax checks for structured outputs\n- Structural validation across formats\n- Visual-fidelity checks for renderable formats\n- Cross-format conversion evaluation\n\n## License\n\nOpen-source (GitHub repository)\n\n## Repository\n\nhttps://github.com/TIGER-AI-Lab/StructEval\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/structeval)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Bitnami"
+description: "Bitnami deploys prepared apps on IaaS and offers management of one AWS micro instance free. It is a cloud application deployment and management platform with a free tier for a single micro instance."
+source_url: "https://bitnami.com"
+category: "AI Testing Tools"
+tags:
+  - "free"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/bitnami.com.ico"
+markdown: "## Overview\n\nBitnami deploys prepared applications on IaaS infrastructure.\n\n## Features\n\n- Deploy prepared apps on IaaS\n- Management of 1 AWS micro instance free\n\n## Pricing\n\nFree tier for one AWS micro instance; paid tiers beyond that.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/bitnami)\n"
+updated_at: "2026-12-07 16:53"

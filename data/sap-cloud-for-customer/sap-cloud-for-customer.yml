@@ -1,0 +1,12 @@
+name: "SAP Cloud for Customer"
+description: "SAP Cloud for Customer is a proprietary cloud-based CRM platform by SAP SE, first released in 2009. It is implemented in ABAP, uses SAP HANA database, and runs on Linux with cloud deployment."
+source_url: "https://www.sap.com/products/customer-relationship-management/cloud-crm.html"
+category: "CRM"
+tags:
+  - "proprietary"
+  - "enterprise"
+  - "saas"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sap.com.ico"
+markdown: "## Overview\n\nSAP Cloud for Customer is a cloud-based customer relationship management platform by SAP SE, first released in 2009. It provides sales, service, and marketing capabilities delivered as a cloud service.\n\n## Features\n\n- Sales cloud\n- Service cloud\n- Marketing cloud\n- Social media engagement\n- Analytics and reporting\n- Multi-language support\n- Web-based interface\n- Office integration\n- Email attachment to business objects\n- Global search\n- Time tracking\n- LDAP support\n\n## Pricing\n\nProprietary SaaS licensing model. Enterprise pricing available from SAP sales.\n\n## Deployment\n\nCloud-based (SaaS) deployment.\n\n## Integrations\n\n- SAP HANA\n- SAP Cloud Platform\n- SAP ERP\n- LDAP directory services\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

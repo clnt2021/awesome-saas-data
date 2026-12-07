@@ -1,0 +1,10 @@
+name: "EmailGuard"
+description: "EmailGuard blocks disposable emails, catches typos, and validates MX records via a simple API, with 100 free requests per month."
+source_url: "https://emailguard.io/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/emailguard.io.ico"
+markdown: "## Overview\n\nEmailGuard validates email addresses and blocks disposable emails via API.\n\n## Key Features\n\n- Block disposable emails\n- Catch typos\n- Validate MX records\n- Simple API\n- 100 free requests per month\n\n## Pricing\n\nFree tier (100 requests/month). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/emailguard)\n"
+updated_at: "2026-12-07 16:53"

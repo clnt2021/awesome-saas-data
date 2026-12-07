@@ -1,0 +1,12 @@
+name: "Perplexity Sonar API"
+description: "Perplexity Sonar is an API for real-time answer generation grounded in live web search. It enables LLM applications to cite sources and retrieve current information. Usage-based paid pricing with a free trial."
+source_url: "https://www.perplexity.ai/"
+category: "AI Search APIs"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.perplexity.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.perplexity.ai/>\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/perplexity-sonar-api)\n"
+updated_at: "2026-12-07 16:53"

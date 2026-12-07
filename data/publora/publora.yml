@@ -1,0 +1,10 @@
+name: "Publora"
+description: "Publishing API: post or schedule to 10 social networks with one HTTPS call, or from an AI agent over MCP. Free forever: 15 posts/month, 3 connected accounts, all networks except X."
+source_url: "https://publora.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/publora.com.ico"
+markdown: "## Overview\n\nPublora is a publishing API for social networks.\n\n## Features\n\n- Post or schedule to 10 social networks with one HTTPS call\n- AI agent integration over MCP\n- Free forever: 15 posts/month, 3 connected accounts\n- All networks except X\n\n## Pricing\n\nFree forever: 15 posts/month, 3 connected accounts, all networks except X.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/publora)\n"
+updated_at: "2026-12-07 16:53"

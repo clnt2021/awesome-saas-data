@@ -1,0 +1,9 @@
+name: "Azimuth"
+description: "Radio-frequency positioning DePIN for AI agents. Pay-per-call location APIs — estimate a position from cellular observations — plus receiver-node registration and status. USDC on Solana and Base (x402 v2), no API keys, $0.001-$0.10 per call."
+source_url: "https://azimuth.day"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/azimuth.day.ico"
+markdown: "## Overview\n\nAzimuth is a radio-frequency positioning DePIN for AI agents.\n\n## Features\n\n- Pay-per-call location APIs — estimate position from cellular observations\n- Receiver-node registration and status\n- USDC on Solana and Base (x402 v2)\n- Machine-readable discovery\n- Bazaar extension on every route\n- No API keys\n\n## Pricing\n\n- $0.001–$0.10 per call\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/azimuth)\n"
+updated_at: "2026-12-07 16:53"

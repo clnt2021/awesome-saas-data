@@ -1,0 +1,8 @@
+name: "Briefmatic"
+description: "AI-powered scheduling assistant that automatically organizes meetings, manages calendar conflicts, and sends follow-up reminders for busy professionals managing complex calendars. Key features include smart calendar syncing, automated scheduling suggestions, and email integration, focusing on optimizing existing scheduled meetings rather than external booking links like Calendly."
+source_url: "https://briefmatic.com"
+category: "Remote Team Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/briefmatic.com.ico"
+markdown: "## Overview\n\nBriefmatic unifies tasks from Google Tasks, Slack, Gmail, Figma, and Microsoft calendars into one centralized interface. This helps remote teams avoid fragmented workflows by providing visibility across all their tools.\n\n## Key Features\n- Visual task boards with drag-and-drop interface\n- Integration with 50+ task management and communication tools\n- Smart time-blocking and calendar alignment\n- Collaboration features for task delegation and feedback\n- Email and chat alerts for task updates\n\n## Pricing\nFree plan available with all core features. Paid plans start at $9.99/month for advanced integrations and team collaboration features.\n"
+updated_at: "2026-12-07 16:53"

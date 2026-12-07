@@ -1,0 +1,9 @@
+name: "Fantastical"
+description: "Mac calendar app with natural language input for quickly creating events, offering a polished user interface, integrations, and reminders."
+source_url: "https://fantastical.com/"
+category: "Appointment Scheduling"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/fantastical.com.ico"
+markdown: "## Overview\n\nFantastical is a calendar application for Mac (and iOS) known for quick event creation using natural language input.\n\n## Key Features\n\n- Natural language parsing for event creation\n- Polished user interface\n- Integrations with calendar services\n- Reminders and notifications\n\n## Pricing Model\n\nPaid application (one-time purchase or subscription, depending on platform).\n\n## Deployment\n\nNative macOS and iOS application.\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/fantastical)\n"
+updated_at: "2026-12-07 16:53"

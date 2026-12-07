@@ -1,0 +1,10 @@
+name: "VoiceGate"
+description: "Voice/telephony layer for autonomous agents: the agent places a real PSTN phone call and pays per minute itself in USDC over x402, with no card and no human in the billing loop. Model-agnostic (bring your own LLM via webhook); each agent authenticates with a verifiable credential (KYA, aligned with ERC-8004). Open-source MIT SDK for Python and Node; hosted call API in private beta."
+source_url: "https://aivoicegate.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/aivoicegate.com.ico"
+markdown: "## Overview\n\nVoiceGate is a voice/telephony layer for autonomous agents that enables PSTN phone calls with x402 USDC payments.\n\n## Features\n\n- Agent places real PSTN phone calls\n- Pay per minute in USDC over x402\n- No card, no human in billing loop\n- Model-agnostic (bring your own LLM via webhook)\n- Agent authenticates with verifiable credential (KYA, aligned with ERC-8004)\n- Open-source MIT SDK for Python and Node\n- Hosted call API in private beta\n\n## Pricing\n\nPer-minute USDC payment over x402.\n\n## Deployment\n\nHosted API at aivoicegate.com; SDKs on GitHub, PyPI, and npm\n\n## Repository\n\nhttps://github.com/CallsFlow/voicegate-sdk\n\n## PyPI Package\n\nhttps://pypi.org/project/voicegate/\n\n## npm Package\n\nhttps://www.npmjs.com/package/voicegate\n\n## Comparison\n\nhttps://aivoicegate.com/compare.html\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/voicegate)\n"
+updated_at: "2026-12-07 16:53"

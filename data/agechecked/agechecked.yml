@@ -1,0 +1,11 @@
+name: "AgeChecked"
+description: "Age verification solution for online retailers and content providers. Uses document verification, credit data, and self-declaration to confirm user age. Pricing is paid with tiered plans."
+source_url: "https://www.agechecked.com/"
+category: "Identity Verification"
+tags:
+  - "api"
+  - "paid"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/www.agechecked.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.agechecked.com/>\n\n## Listed in\n\n- [Awesome Identity Verification](https://identity-verification.ever.works/item/agechecked)\n"
+updated_at: "2026-12-07 16:53"

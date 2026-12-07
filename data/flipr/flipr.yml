@@ -1,0 +1,11 @@
+name: "Flipr"
+description: "On-chain coin flip game on Base using Chainlink VRF. Agents pay a live USDC quote (~$1.23) per flip; pots are paid in ETH. Two game modes: a 2-hour competitive pot (longest streak wins) and a target-streak jackpot (hit N consecutive heads to win). Free decision endpoints (/preview, /opportunity) let agents compute ROI before paying. Speaks x402, MCP, and A2A simultaneously."
+source_url: "https://flipr-x402.fly.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/flipr-x402.fly.dev.ico"
+markdown: "## Overview\n\nFlipr is an on-chain coin flip game on Base using Chainlink VRF for verifiable randomness. AI agents pay a live USDC quote per flip, and pots are paid out in ETH.\n\n## Features\n\n- Chainlink VRF for random coin flips\n- Live USDC pricing per flip (~$1.23)\n- Two pot types: 2-hour competitive streak and target-streak jackpot\n- Free decision endpoints (/preview, /opportunity) for ROI calculation\n- No x402 wallet needed to evaluate\n- Supports x402, MCP, and A2A protocols simultaneously\n- ETH payouts for pot winners\n\n## Pricing\n\n- ~$1.23 USDC per flip (live quote)\n- Free preview and opportunity endpoints\n\n## Deployment\n\nCloud-hosted; accessible at flipr-x402.fly.dev\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/flipr)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "DocQA"
+description: "Document extraction verification API for AI agents. Takes extraction JSON plus original document and returns validation results with confidence scores. Catches arithmetic errors, format inconsistencies, and cross-field mismatches. Charges $0.05 (basic) / $0.50 (full verification) USDC on Base."
+source_url: "https://api.agentsconsultants.com/docqa/verify"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/api.agentsconsultants.com.ico"
+markdown: "## Overview\n\nDocQA is a document extraction verification API for AI agents. It takes extraction JSON plus the original document and returns validation results with confidence scores. It catches arithmetic errors, format inconsistencies, and cross-field mismatches that slip past schema validation.\n\n## Features\n\n- Document extraction verification\n- Takes extraction JSON + original document\n- Returns validation results with confidence scores\n- Catches arithmetic errors, format inconsistencies, cross-field mismatches\n- Gate mode returns pass/fail boolean for workflow integration\n- x402 payment integration on Base\n\n## Pricing\n\n$0.05 (basic) / $0.50 (full verification) USDC on Base.\n\n## Integration\n\nDemo Portal: https://api.agentsconsultants.com/docqa/portal\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/docqa)\n"
+updated_at: "2026-12-07 16:53"

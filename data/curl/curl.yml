@@ -1,0 +1,11 @@
+name: "cURL"
+description: "cURL is a computer software project providing a library and command-line tool for transferring data using various network protocols. It is versatile, cross-platform, and designed for command-line usage and automation. The project is open source and widely used for API testing, data transfer, and scripting."
+source_url: "https://curl.se"
+category: "API Gateways"
+tags:
+  - "open-source"
+  - "cli"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/curl.se.ico"
+markdown: "## Overview\n\ncURL is a command-line tool and library for transferring data with URLs, supporting a wide range of network protocols including HTTP, HTTPS, FTP, FTPS, SMTP, and more.\n\n## Features\n\n- Versatility: Supports over 25 different network protocols\n- Cross-Platform: Available on Linux, macOS, Windows, and many other operating systems\n- Command-Line Usage: Designed for scripting and automation\n- Automation: Ideal for CI/CD pipelines and automated workflows\n- libcurl: C library for integrating transfer capabilities into applications\n- SSL/TLS: Secure connections with certificate support\n- Authentication: Support for multiple authentication methods\n- Open Source: Available under the cURL license (MIT-style)\n\n## Pricing\n\n- Free and open source\n\n## Deployment\n\nCommand-line tool and library; source code available for self-compilation.\n\n## Listed in\n\n- [Awesome API Gateways](https://api-gateways.ever.works/item/curl)\n"
+updated_at: "2026-12-07 16:53"

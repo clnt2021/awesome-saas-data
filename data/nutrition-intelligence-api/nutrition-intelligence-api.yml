@@ -1,0 +1,11 @@
+name: "Nutrition Intelligence API"
+description: "A USDA FoodData Central nutrition data API for AI agents. It enables searching 350K+ foods with full nutrient profiles and %DV, plus side-by-side comparison. Macros, vitamins, and minerals are categorized. Priced at $0.01 USDC per call on Base."
+source_url: "https://nutrition.hugen.tokyo"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/nutrition.hugen.tokyo.ico"
+markdown: "## Overview\n\nNutrition Intelligence API provides USDA FoodData Central nutrition data for AI agents, supporting search across 350K+ foods.\n\n## Pricing\n\n- $0.01 USDC per call on Base\n\n## Features\n\n- Search 350K+ foods\n- Full nutrient profiles with %DV\n- Side-by-side comparison\n- Macros, vitamins, minerals categorized\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/nutrition-intelligence-api)\n"
+updated_at: "2026-12-07 16:53"

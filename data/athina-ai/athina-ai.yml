@@ -1,0 +1,11 @@
+name: "Athina AI"
+description: "Specialized platform for LLM and agent evaluation with production monitoring, regression testing, quality assurance workflows, team collaboration features, automated test generation, continuous evaluation, performance benchmarking, and CI/CD integration. Freemium and paid plans."
+source_url: "https://www.athina.ai/"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "paid"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.athina.ai.ico"
+markdown: "## Overview\n\nAthina AI is a specialized platform for LLM and agent evaluation with production monitoring and QA workflows.\n\n## Features\n\n- Production monitoring\n- Regression testing\n- Quality assurance workflows\n- Team collaboration features\n- Automated test generation\n- Continuous evaluation\n- Performance benchmarking\n- Integration with CI/CD\n\n## Pricing\n\nFreemium and paid plans. Free tier available; paid plans for teams and enterprises.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/athina-ai)\n"
+updated_at: "2026-12-07 16:53"

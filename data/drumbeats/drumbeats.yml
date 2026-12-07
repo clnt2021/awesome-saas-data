@@ -1,0 +1,11 @@
+name: "Drumbeats"
+description: "Drumbeats provides cron, heartbeat, and uptime monitoring with incident management and status pages. Free for up to 50 monitors with 1-min interval and unlimited team seats. It is a freemium, cloud-hosted monitoring platform."
+source_url: "https://drumbeats.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/drumbeats.io.ico"
+markdown: "## Overview\n\nDrumbeats provides cron, heartbeat, and uptime monitoring with incident management and status pages.\n\n## Features\n\n- Cron, heartbeat, and uptime monitoring\n- Incident management\n- Status pages\n- Free: up to 50 monitors with 1-min interval and unlimited team seats\n\n## Pricing\n\nFreemium. Free tier supports up to 50 monitors.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/drumbeats)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/drumbeats-io)\n"
+updated_at: "2026-12-07 16:53"

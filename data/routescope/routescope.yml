@@ -1,0 +1,11 @@
+name: "RouteScope"
+description: "An aggregator-type unified gateway mapping 100+ models to OpenAI/Claude/Gemini-compatible APIs. Offers pay-as-you-go credits. Card and Crypto payment accepted."
+source_url: "https://www.routescope.ai"
+category: "LLM Gateways"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.routescope.ai.ico"
+markdown: "## Overview\n\nRouteScope is an aggregator-type unified gateway mapping 100+ models to OpenAI/Claude/Gemini-compatible APIs.\n\n## Features\n\n- Aggregator-type gateway\n- Maps 100+ models to OpenAI/Claude/Gemini-compatible APIs\n- Pay-as-you-go credits\n- Card and Crypto payment accepted\n\n## Pricing\n\nPaid service with pay-as-you-go credits. Prices change frequently; verify on-site.\n\n## Deployment\n\nCloud-hosted aggregator service.\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/routescope)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Cloudinary"
+description: "Image upload, powerful manipulations, storage, and delivery for websites and apps with SDKs for Ruby, Python, Java, PHP, Objective-C, and more. The free tier includes 25 monthly credits (one credit equals 1,000 image transformations, 1 GB of storage, or 1 GB of CDN usage)."
+source_url: "https://cloudinary.com"
+category: "Object Storage"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudinary.com.ico"
+markdown: "## Overview\n\nCloudinary provides image upload, manipulation, storage, and delivery for websites and applications with libraries for Ruby, Python, Java, PHP, Objective-C, and more.\n\n## Features\n\n- Image upload and storage\n- Powerful image manipulations and transformations\n- CDN delivery\n- SDKs for multiple programming languages\n\n## Pricing\n\nFreemium model. The free tier includes 25 monthly credits. One credit equals 1,000 image transformations, 1 GB of storage, or 1 GB of CDN usage.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/cloudinary)\n"
+updated_at: "2026-12-07 16:53"

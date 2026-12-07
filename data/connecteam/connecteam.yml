@@ -1,0 +1,12 @@
+name: "Connecteam"
+description: "Connecteam is a mobile-first workforce management app for deskless teams, providing scheduling, time tracking, communication, and training. It offers a free plan for up to 10 users and paid plans with advanced features."
+source_url: "https://connecteam.com/"
+category: "Employee Scheduling"
+tags:
+  - "cloud"
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/connecteam.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://connecteam.com/>\n\n## Listed in\n\n- [Awesome Employee Scheduling](https://shift-scheduling.ever.works/item/connecteam)\n"
+updated_at: "2026-12-07 16:53"

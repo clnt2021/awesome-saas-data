@@ -1,0 +1,9 @@
+name: "Uploadcare"
+description: "Media pipeline platform providing file uploading API and UI, image CDN and origin services, adaptive delivery, and smart compression. The free tier includes 3000 uploads, 3 GB traffic, and 3 GB storage."
+source_url: "https://uploadcare.com"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/uploadcare.com.ico"
+markdown: "## Overview\n\nUploadcare provides a media pipeline with file uploading API and UI, image CDN and origin services, adaptive delivery, and smart compression.\n\n## Features\n\n- File Uploading API and UI\n- Image CDN and Origin Services\n- Adaptive Delivery\n- Smart Compression\n\n## Pricing\n\nFree tier includes 3000 uploads, 3 GB traffic, and 3 GB storage.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/uploadcare)\n"
+updated_at: "2026-12-07 16:53"

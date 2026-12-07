@@ -1,0 +1,12 @@
+name: "HyperDX"
+description: "HyperDX is an open-source and commercial observability platform that natively supports OpenTelemetry via OTLP. It unifies logs, metrics, traces, and session replay in a single platform. Mixed OSS/commercial model."
+source_url: "https://www.hyperdx.io/"
+category: "Log Management"
+tags:
+  - "open-source"
+  - "commercial"
+  - "self-hosted"
+  - "observability"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hyperdx.io.ico"
+markdown: "# HyperDX\n\n## Overview\nHyperDX is an open-source observability platform that natively supports OpenTelemetry via OTLP. It unifies logs, metrics, traces, and session replay in a single interface for debugging distributed systems.\n\n## Features\n- Native OpenTelemetry support via OTLP\n- Unified logs, metrics, traces, and session replay\n- Log search and analytics\n- Distributed tracing\n- Session replay\n- Self-hosted and cloud options\n\n## Pricing\nMixed open-source and commercial; open-source core available free.\n\n## Deployment\nSelf-hosted or cloud.\n\n## Repository\nhttps://github.com/hyperdxio/hyperdx\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/hyperdx)\n"
+updated_at: "2026-12-07 16:53"

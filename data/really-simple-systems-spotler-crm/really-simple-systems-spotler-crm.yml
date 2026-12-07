@@ -1,0 +1,12 @@
+name: "Really Simple Systems / Spotler CRM"
+description: "Really Simple Systems, now Spotler CRM, is a SaaS-based CRM platform first released in 2006. It is implemented in VBScript, JavaScript, and ASP, uses MySQL database, and offers cloud computing deployment."
+source_url: "https://www.spotlercrm.com"
+category: "CRM"
+tags:
+  - "saas"
+  - "paid"
+  - "api"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/www.spotlercrm.com.ico"
+markdown: "## Overview\n\nReally Simple Systems, now Spotler CRM, is a customer relationship management platform first released in 2006. It provides sales and marketing automation functionality for small and medium-sized businesses.\n\n## Features\n\n- Contact and account management\n- Sales pipeline tracking\n- Email marketing\n- Marketing automation\n- Web-based interface\n- Cloud computing deployment\n- Single language support (en)\n- Office integration\n\n## Pricing\n\nSaaS subscription model with tiered pricing based on features and users.\n\n## Deployment\n\nCloud-based (SaaS) deployment.\n\n## Integrations\n\n- Email marketing platforms\n- Various third-party integrations\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

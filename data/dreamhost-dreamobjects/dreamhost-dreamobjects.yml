@@ -1,0 +1,11 @@
+name: "DreamHost DreamObjects"
+description: "DreamHost DreamObjects offers S3-compatible object storage with regional endpoints under dream.io. Supports both virtual-hosted and path-style addressing."
+source_url: "https://dreamhost.com"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/dreamhost.com.ico"
+markdown: "## Overview\n\nDreamHost DreamObjects provides S3-compatible object storage accessible through regional endpoints.\n\n## Endpoint Format\n\ns3.<region>.dream.io\n\n## Addressing Style\n\nSupports both virtual-hosted and path-style addressing.\n\n## Pricing Model\n\nPaid service.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/dreamhost-dreamobjects)\n"
+updated_at: "2026-12-07 16:53"

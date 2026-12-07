@@ -1,0 +1,10 @@
+name: "Searchly"
+description: "Searchly is a hosted search service. Free 2 indices and 20 MB storage. It is a freemium, cloud-hosted search service."
+source_url: "https://searchly.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/searchly.com.ico"
+markdown: "## Overview\n\nSearchly is a hosted search service.\n\n## Features\n\n- Hosted search\n- Free: 2 indices and 20 MB storage\n\n## Pricing\n\nFreemium. Free tier includes 2 indices and 20 MB storage.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/searchly)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/searchly)\n"
+updated_at: "2026-12-07 16:53"

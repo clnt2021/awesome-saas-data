@@ -1,0 +1,10 @@
+name: "FlexPoint"
+description: "Payments and receivables platform for MSPs, with client financing and accounting sync."
+source_url: "https://www.getflexpoint.com/"
+category: "RMM"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.getflexpoint.com.ico"
+markdown: "## Overview\n\nFlexPoint is a payments and receivables platform for MSPs, with client financing and accounting sync.\n\n## Features\n\n- Payments processing\n- Receivables management\n- Client financing\n- Accounting sync\n- Payment portal\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/flexpoint)\n"
+updated_at: "2026-12-07 16:53"

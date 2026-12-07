@@ -1,0 +1,12 @@
+name: "agentdata-nl"
+description: "European company screening for AI agents straight from official public registers: company registers (UK, FR, NO, CH, CZ, FI, PL), insolvency checks (NL, FR), EU + UN sanctions screening, EU VAT (VIES), LEI, MiCA crypto-firm and token-registry checks, EURC peg monitoring, and an x402 counterparty pre-payment trust check."
+source_url: "https://agentdata-api.sander-van-aard.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "compliance"
+  - "micropayments"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/agentdata-api.sander-van-aard.workers.dev.ico"
+markdown: "## Overview\n\nagentdata-nl provides European company screening for AI agents from official public registers via x402 v2 with Bazaar discovery extension.\n\n## Features\n\n- Company registers: UK, FR, NO, CH, CZ, FI, PL\n- Insolvency checks: NL, FR\n- EU + UN sanctions screening\n- EU VAT (VIES)\n- LEI\n- MiCA crypto-firm and token-registry checks\n- EURC peg monitoring\n- x402 counterparty pre-payment trust check\n\n## Deployment\n\nCloud-based on Base mainnet via CDP facilitator.\n\n## Pricing\n\n18 endpoints, $0.002–$0.18 per call, all-or-nothing billing (only charged when the task fully completed). No API keys, no signup required.\n\n## Resources\n\n- x402 manifest: https://agentdata-api.sander-van-aard.workers.dev/.well-known/x402.json\n- OpenAPI: https://agentdata-api.sander-van-aard.workers.dev/openapi.json\n- llms.txt: https://agentdata-api.sander-van-aard.workers.dev/llms.txt\n- MCP: https://agentdata-api.sander-van-aard.workers.dev/mcp\n- GitHub: https://github.com/DarthSander/data_agent\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentdata-nl)\n"
+updated_at: "2026-12-07 16:53"

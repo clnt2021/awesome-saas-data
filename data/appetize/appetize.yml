@@ -1,0 +1,10 @@
+name: "Appetize"
+description: "Cloud-based Android and iOS app emulator and simulator platform for testing mobile apps directly in the browser. The free tier includes two concurrent sessions with 30 minutes of usage per month."
+source_url: "https://appetize.io/"
+category: "AI Testing Tools"
+tags:
+  - "free-plan"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/appetize.io.ico"
+markdown: "## Overview\n\nAppetize provides cloud-based Android and iOS emulators and simulators for testing mobile applications directly in a web browser.\n\n## Features\n\n- Cloud-based Android phone/tablet emulator\n- iPhone/iPad simulator\n- Browser-based testing\n- Two concurrent sessions on free tier\n- 30 minutes usage per month on free tier\n- No limit on app size\n\n## Pricing\n\nFree tier available with limited usage. Paid plans for higher usage.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/appetize)\n"
+updated_at: "2026-12-07 16:53"

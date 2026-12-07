@@ -1,0 +1,11 @@
+name: "Servervana"
+description: "Servervana provides advanced uptime monitoring with support for large projects and teams. Provides HTTP monitoring, Browser based monitoring, DNS monitoring, domain monitoring, status pages and more. The free tier includes 10 HTTP monitors, 1 DNS monitor and one status page. It is a freemium, cloud-hosted uptime monitoring service."
+source_url: "https://servervana.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/servervana.com.ico"
+markdown: "## Overview\n\nServervana provides advanced uptime monitoring for large projects and teams.\n\n## Features\n\n- HTTP, browser-based, DNS, domain monitoring\n- Status pages\n- Free tier: 10 HTTP monitors, 1 DNS monitor, one status page\n\n## Pricing\n\nFreemium. Free tier includes 10 HTTP monitors and 1 DNS monitor.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/servervana)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/servervana)\n"
+updated_at: "2026-12-07 16:53"

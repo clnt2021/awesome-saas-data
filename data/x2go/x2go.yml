@@ -1,0 +1,9 @@
+name: "X2Go"
+description: "X2Go is an open source remote desktop solution for Linux that uses NX technology to provide fast and secure access to remote desktops. It allows users to access graphical desktops and applications over low-bandwidth connections, with support for session suspension and resumption. The software includes both server and client components."
+source_url: "https://www.x2go.org/"
+category: "RMM"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.x2go.org.ico"
+markdown: "## Overview\n\nX2Go is an open source remote desktop solution for Linux systems, based on NX technology, that provides fast and secure access to remote graphical desktops and applications.\n\n## Features\n\n- Remote desktop access for Linux\n- Session suspension and resumption\n- Low-bandwidth optimization\n- SSH tunneling for security\n- File transfer\n- Audio support\n- Printing support\n- Client support for Windows, macOS, Linux\n\n## Pricing\n\nFree and open source software.\n\n## Repository\n\nhttps://github.com/X2Go\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/x2go)\n"
+updated_at: "2026-12-07 16:53"

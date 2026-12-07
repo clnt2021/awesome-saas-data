@@ -1,0 +1,10 @@
+name: "HoundCI"
+description: "Comments on GitHub commits about code quality, free for Open Source. Provides automated code review comments on GitHub pull requests and commits."
+source_url: "https://houndci.com/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/houndci.com.ico"
+markdown: "## Overview\n\nHoundCI comments on GitHub commits about code quality. It provides automated code review comments on GitHub pull requests and commits.\n\n## Features\n\n- Code quality comments on GitHub commits\n- Automated code review\n- Free for Open Source\n- GitHub integration\n- Pull request comments\n\n## Pricing\n\nFree for Open Source projects.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/houndci)\n"
+updated_at: "2026-12-07 16:53"

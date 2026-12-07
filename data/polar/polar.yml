@@ -1,0 +1,10 @@
+name: "Polar"
+description: "Merchant of record built for developers selling APIs, SaaS, and digital products. Handles global tax, invoicing, and checkout integration. Pricing is transaction-based with no monthly subscription."
+source_url: "https://polar.sh/"
+category: "Merchant of Record"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/polar.sh.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://polar.sh/>\n\n## Listed in\n\n- [Awesome Merchant of Record](https://merchant-of-record.ever.works/item/polar)\n"
+updated_at: "2026-12-07 16:53"

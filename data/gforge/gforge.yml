@@ -1,0 +1,13 @@
+name: "GForge"
+description: "Project Management and issue Tracking toolset for complex projects with self-premises and SaaS options. SaaS free plan offers the first five users free and free for Open Source Projects."
+source_url: "https://gforge.com"
+category: "RMM"
+tags:
+  - "project-management"
+  - "self-hosted"
+  - "saas"
+  - "free-plan"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/gforge.com.ico"
+markdown: "## Overview\n\nGForge is a project management and issue tracking toolset for complex projects.\n\n## Features\n\n- Project management\n- Issue tracking\n- Self-premises and SaaS options\n- SaaS free plan: first 5 users free\n- Free for Open Source Projects\n\n## Pricing\n\nSaaS free plan offers first 5 users free and free for Open Source Projects. Paid plans available.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/gforge)\n"
+updated_at: "2026-12-07 16:53"

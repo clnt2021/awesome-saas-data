@@ -1,0 +1,10 @@
+name: "Solvador"
+description: "Multi-network, multi-scheme x402 facilitator: 10 EVM chains (Base, Arbitrum, Optimism, Polygon, Avalanche, Celo, Linea, Unichain, World Chain, Monad) plus Solana and NEAR mainnet. Supports `exact`, `upto` (Permit2), and `batch-settlement` schemes. Settled-transaction dashboard with API keys."
+source_url: "https://solvador.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "solana"
+icon_url: "https://icons.duckduckgo.com/ip3/solvador.com.ico"
+markdown: "# Solvador\n\n## Overview\nMulti-network, multi-scheme x402 facilitator.\n\n## Features\n- 10 EVM chains: Base, Arbitrum, Optimism, Polygon, Avalanche, Celo, Linea, Unichain, World Chain, Monad\n- Solana mainnet support\n- NEAR mainnet support\n- Supports `exact` scheme\n- Supports `upto` (Permit2) scheme\n- Supports `batch-settlement` scheme\n- Settled-transaction dashboard\n- API keys\n\n## Pricing\nNot specified in source.\n\n## Deployment\nHosted service.\n\n## Integrations\n- Supported networks & schemes: https://api.solvador.com/supported\n- Blog: https://blog.solvador.com\n- Website: https://solvador.com\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/solvador)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "HP Remote Graphics Software"
+description: "HP Remote Graphics Software (RGS) is a remote desktop solution for high-performance workstations, enabling users to remotely access graphics-intensive applications. It supports remote access to HP Z Workstations and is designed for professionals working with 3D modeling, CAD, and other visually demanding workloads. The software is developed by Hewlett Packard."
+source_url: "https://www.hp.com/us-en/workstations/remote-access.html"
+category: "RMM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hp.com.ico"
+markdown: "## Overview\n\nHP Remote Graphics Software (RGS) enables remote access to high-performance workstations, allowing users to run graphics-intensive applications from remote locations.\n\n## Features\n\n- Remote access to HP Z Workstations\n- High-performance graphics transmission\n- Support for 3D modeling and CAD applications\n- File transfer between client and host\n- Audio support\n- Multi-monitor support\n\n## Pricing\n\nCommercial software; sender is free on HP Z Workstations, receiver is a free download.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/hp-remote-graphics-software)\n"
+updated_at: "2026-12-07 16:53"

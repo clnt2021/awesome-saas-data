@@ -1,0 +1,9 @@
+name: "Happo"
+description: "Cross-browser screenshot testing with Playwright, Cypress, and Storybook integrations."
+source_url: "https://happo.io/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/happo.io.ico"
+markdown: "# Happo\n\n## Overview\n\nHappo provides cross-browser screenshot testing with Playwright, Cypress, and Storybook integrations.\n\n## Features\n\n- Cross-browser screenshot testing\n- Playwright integration\n- Cypress integration\n- Storybook integration\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/happo)\n"
+updated_at: "2026-12-07 16:53"

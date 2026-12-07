@@ -1,0 +1,10 @@
+name: "Canva Magic Studio"
+description: "A suite of AI tools integrated into Canva for graphic design, image editing, and content generation. It supports teams and individuals."
+source_url: "https://www.canva.com/"
+category: "AI Design Tools"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.canva.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.canva.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome AI Design Tools](https://ai-design-tools.ever.works/item/canva-magic-studio)\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/canva)\n- [Awesome Presentation Tools](https://presentation-tools.ever.works/item/canva)\n"
+updated_at: "2026-12-07 16:53"

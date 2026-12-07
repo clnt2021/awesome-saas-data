@@ -1,0 +1,11 @@
+name: "AnnounceKit"
+description: "AnnounceKit is an in-app announcement and changelog solution for web and mobile apps. It features a notification widget, changelog page, and integrations with popular tools. Plans include a free tier and paid subscriptions."
+source_url: "https://announcekit.app/"
+category: "Changelog Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/announcekit.app.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://announcekit.app/>\n\n## Listed in\n\n- [Awesome Changelog Tools](https://changelog-tools.ever.works/item/announcekit)\n"
+updated_at: "2026-12-07 16:53"

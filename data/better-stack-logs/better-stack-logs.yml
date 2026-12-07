@@ -1,0 +1,10 @@
+name: "Better Stack Logs"
+description: "Better Stack Logs is a ClickHouse-based SQL-compatible log management service. The free plan includes 3 GB of logs retained for three days. It is a freemium, cloud-hosted log management platform."
+source_url: "https://betterstack.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/betterstack.com.ico"
+markdown: "## Overview\n\nBetter Stack Logs is a ClickHouse-based SQL-compatible log management service.\n\n## Features\n\n- ClickHouse-based, SQL-compatible log management\n- Free plan: 3 GB of logs retained for three days\n\n## Pricing\n\nFreemium. Free plan includes 3 GB of logs retained for 3 days.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/better-stack-logs)\n- [Awesome Incident Management](https://incident-management.ever.works/item/better-stack)\n- [Awesome Log Management](https://log-management.ever.works/item/better-stack-logs)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/better-stack)\n"
+updated_at: "2026-12-07 16:53"

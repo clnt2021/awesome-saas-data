@@ -1,0 +1,11 @@
+name: "Sortly"
+description: "Visual inventory and asset tracking app for small teams, using QR codes and barcodes to check items in and out. Free tier for limited items; paid plans for larger databases."
+source_url: "https://sortly.com/"
+category: "Inventory Management"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/sortly.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://sortly.com/>\n\n## Listed in\n\n- [Awesome Inventory Management](https://inventory.ever.works/item/sortly)\n"
+updated_at: "2026-12-07 16:53"

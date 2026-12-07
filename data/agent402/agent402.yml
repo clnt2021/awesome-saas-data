@@ -1,0 +1,12 @@
+name: "Agent402"
+description: "500+ pay-per-call web tools + 100 skill packs for AI agents: live web search & answers with citations, headless-browser rendering & screenshots, PDF extraction & OCR, URL-to-markdown, live financial/crypto/macro data (Yahoo, CoinGecko, FRED, ECB, World Bank), SEC EDGAR filings, DNS/TLS/WHOIS, wallet-keyed durable memory, and 200+ pure-CPU utilities. $0.001–$0.05/call — USDC on Base, Solana, Polygon, Arbitrum, Monad, Celo, Avalanche, Stellar, Algorand, or USDG on Robinhood Chain (10 chains); 200+ pure-CPU tools also free via proof-of-work. Open source (MIT), self-hostable, MCP-native."
+source_url: "https://agent402.tools"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/agent402.tools.ico"
+markdown: "## Overview\n\nAgent402 provides 500+ pay-per-call web tools + 100 skill packs for AI agents.\n\n## Features\n\n- 500+ pay-per-call web tools\n- 100 skill packs\n- Live web search & answers with citations\n- Headless-browser rendering & screenshots\n- PDF extraction & OCR\n- URL-to-markdown\n- Live financial/crypto/macro data (Yahoo, CoinGecko, FRED, ECB, World Bank)\n- SEC EDGAR filings\n- DNS/TLS/WHOIS\n- Wallet-keyed durable memory\n- 200+ pure-CPU utilities\n\n## Pricing\n\n- $0.001–$0.05 per call\n- USDC on Base, Solana, Polygon, Arbitrum, Monad, Celo, Avalanche, Stellar, Algorand, or USDG on Robinhood Chain (10 chains)\n- 200+ pure-CPU tools free via proof-of-work\n- Open source (MIT), self-hostable, MCP-native\n- Runs an x402 Index + Smart Order Router\n\n## Deployment\n\nSelf-hostable, Cloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agent402)\n"
+updated_at: "2026-12-07 16:53"

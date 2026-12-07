@@ -1,0 +1,8 @@
+name: "Dropbox"
+description: "Dropbox is a cloud-based file storage and sharing platform featuring Smart Sync, shared folders, version history, and integrations with Slack and Microsoft Office. It is essential for teams that need reliable file synchronization and collaboration across all devices. Compared to Google Drive, Dropbox excels at handling large files and syncing speed, though it offers fewer built-in collaboration tools."
+source_url: "https://www.dropbox.com"
+category: "Remote Team Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.dropbox.com.ico"
+markdown: "## Overview\nDropbox provides remote teams with centralized cloud storage for files, enabling real-time collaboration, version control, and secure sharing.\n\n## Features\n- File syncing across devices\n- Real-time document collaboration\n- Secure file sharing with links\n- Version history and recovery\n- Integration with Zoom, Slack, and Google Workspace\n\n## Pricing\n- Free plan (2 GB storage)\n- Plus plan ($9.99/month) with advanced collaboration tools\n- Business plans (custom pricing)\n"
+updated_at: "2026-12-07 16:53"

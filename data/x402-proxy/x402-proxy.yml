@@ -1,0 +1,11 @@
+name: "x402-proxy"
+description: "curl for x402 paid APIs. Auto-pays HTTP 402 responses with USDC on Base and Solana, with MCP stdio proxy for AI agents. Installable via npx."
+source_url: "https://github.com/cascade-protocol/x402-proxy"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "mcp"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nx402-proxy is a CLI tool that acts as curl for x402 paid APIs. It auto-pays HTTP 402 responses with USDC on Base and Solana, and includes an MCP stdio proxy for AI agents.\n\n## Features\n\n- Auto-pays HTTP 402 responses with USDC\n- Supports Base and Solana networks\n- MCP stdio proxy for AI agents\n- Installable via `npx x402-proxy`\n\n## Pricing\n\nOpen source, free to use.\n\n## Deployment\n\nLocal CLI tool via npm\n\n## Links\n\n- [npm](https://www.npmjs.com/package/x402-proxy)\n- [GitHub](https://github.com/cascade-protocol/x402-proxy)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-proxy)\n"
+updated_at: "2026-12-07 16:53"

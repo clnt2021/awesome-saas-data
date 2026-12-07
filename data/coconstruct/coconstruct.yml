@@ -1,0 +1,11 @@
+name: "CoConstruct"
+description: "CoConstruct is a cloud platform for custom home builders and remodelers. It combines project scheduling, client communication, estimating, and budget tracking. Access is via paid monthly subscription."
+source_url: "https://www.coconstruct.com/"
+category: "Construction Software"
+tags:
+  - "paid"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.coconstruct.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.coconstruct.com/>\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/coconstruct)\n"
+updated_at: "2026-12-07 16:53"

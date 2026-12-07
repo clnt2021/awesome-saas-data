@@ -1,0 +1,9 @@
+name: "Calendify"
+description: "An event community where users can share, publish, and subscribe to event calendars to stay informed about interests and upcoming events."
+source_url: "https://calendify.com/"
+category: "Event Management"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/calendify.com.ico"
+markdown: "## Overview\n\nCalendify is an event community platform for sharing, publishing, and subscribing to event calendars.\n\n## Features\n\n- Clean UI\n- Easy to Set-up and use\n- Events as RSS Feed\n- Events as iCal\n\n## Pricing\n\nFreemium.\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/calendify)\n"
+updated_at: "2026-12-07 16:53"

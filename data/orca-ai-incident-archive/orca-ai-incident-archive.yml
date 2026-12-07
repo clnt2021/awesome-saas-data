@@ -1,0 +1,11 @@
+name: "Orca AI Incident Archive"
+description: "Orca AI Incident Archive is an open database of real-world AI agent security incidents with JSON/CSV exports, covering agent-specific policy and regulation."
+source_url: "https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "database"
+  - "security"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOrca AI Incident Archive is an open database of real-world AI agent security incidents with JSON/CSV exports, covering agent-specific policy and regulation.\n\n## Features\n\n- 354+ AI agent security incident records\n- Primary source verification\n- JSON/CSV exports\n- Open data (CC BY 4.0)\n\n## License\n\nCC BY 4.0\n\n## Repository\n\nhttps://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/orca-ai-incident-archive)\n"
+updated_at: "2026-12-07 16:53"

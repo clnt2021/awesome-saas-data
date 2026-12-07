@@ -1,0 +1,9 @@
+name: "StackBy"
+description: "StackBy combines spreadsheets' flexibility, databases' power, and built-in integrations with popular business apps. The free plan includes unlimited users, ten stacks, and a 2GB attachment per stack."
+source_url: "https://stackby.com"
+category: "Internal Tools"
+tags:
+  - "database"
+icon_url: "https://icons.duckduckgo.com/ip3/stackby.com.ico"
+markdown: "## Overview\n\nStackBy is one tool that combines spreadsheets' flexibility, databases' power, and built-in integrations with favorite business apps.\n\n## Features\n\n- Spreadsheet-like interface with database power\n- Built-in integrations with business apps\n- Ten stacks\n- 2GB attachment per stack\n\n## Pricing\n\nFree plan includes:\n- Unlimited users\n- Ten stacks\n- 2GB attachment per stack\n\n## Deployment\n\nCloud-hosted.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/stackby)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/stackby)\n"
+updated_at: "2026-12-07 16:53"

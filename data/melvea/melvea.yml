@@ -1,0 +1,12 @@
+name: "Melvea"
+description: "Citation-backed honey intelligence API providing structured varietal data and verifiable research provenance for 150+ honey varieties, including obscure long-tail varieties that foundation models get wrong. Every compositional datum is resolvable to a real published source (DOI/PMID). Endpoints include variety catalog, per-variety research citations, and grounded flavor/use recommendations at $0.02–$0.10 USDC per call on Base."
+source_url: "https://api.melvea.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/api.melvea.com.ico"
+markdown: "## Overview\n\nMelvea provides citation-backed honey intelligence with structured varietal data and verifiable research provenance for 150+ honey varieties.\n\n## Features\n\n- Structured varietal data for 150+ honey varieties\n- Verifiable research provenance (DOI/PMID)\n- Variety catalog endpoint\n- Per-variety research citations\n- Grounded flavor/use recommendations\n- Every compositional datum resolvable to a real published source\n- $0.02–$0.10 USDC per call on Base\n\n## Pricing\n\n- $0.02–$0.10 USDC per call on Base\n\n## Deployment\n\nCloud-hosted on Base mainnet via x402 payment rail.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/melvea)\n"
+updated_at: "2026-12-07 16:53"

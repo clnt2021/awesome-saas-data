@@ -1,0 +1,10 @@
+name: "LibreChat"
+description: "Multi-model AI workspace with agents, tools, memory, code execution, and shared access controls. License: MIT. Hosting: self-hosted."
+source_url: "https://github.com/danny-avila/LibreChat"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLibreChat is a multi-model AI workspace that provides agents, tools, memory, code execution, and shared access controls for teams.\n\n## Features\n\n- Multi-model AI support\n- Agent integration\n- Tool and function calling\n- Memory management\n- Code execution environment\n- Shared access controls\n\n## Deployment\n\n- Self-hosted\n\n## License\n\nMIT License\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/librechat)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "template-incident-management"
+description: "template-incident-management is a template for managing incidents using the Slack API, created by Slack. It provides a starting point for teams building Slack-native incident management workflows. The project is open source and hosted on GitHub under the slackapi organization."
+source_url: "https://github.com/slackapi/template-incident-management"
+category: "Incident Management"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ntemplate-incident-management is a template for managing incidents using the Slack API, created by Slack.\n\n## Key Features\n\n- Slack API-based incident management template\n- Starting point for Slack-native incident workflows\n- Created and maintained by Slack\n- Open-source project hosted on GitHub\n\n## Pricing\n\nFree and open-source. Source code available at https://github.com/slackapi/template-incident-management\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/template-incident-management)\n"
+updated_at: "2026-12-07 16:53"

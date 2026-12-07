@@ -1,0 +1,11 @@
+name: "Square Appointments"
+description: "Square Appointments is an appointment scheduling app with built-in point-of-sale functionality for brick-and-mortar businesses. It supports online and in-person booking, staff management, client database, resource management, and commission tracking. Free for a single location; paid plans start at $49/month per location."
+source_url: "https://squareup.com/appointments"
+category: "Appointment Scheduling"
+tags:
+  - "free-plan"
+  - "paid"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/squareup.com.ico"
+markdown: "## Overview\n\nSquare Appointments is an appointment scheduling app with built-in point-of-sale (POS) functionality, designed for businesses with a physical location.\n\n## Key Features\n\n- Built-in point-of-sale (POS) functionality\n- Online and in-person booking\n- Staff management tools\n- Client management database\n- Resource management\n- Commission tracking\n- Waitlist functionality\n- Automated confirmations (paid plan)\n- Multi-location support (paid plan)\n- Multi-staff appointments (paid plan)\n- Mobile-first interface for iOS and Android\n\n## Supported Payment Systems\n\n- Square (only supported payment processor)\n\n## Supported Calendars\n\n- Google Calendar (requires paid plan)\n\n## Pricing\n\n- Free: For a single location\n- Paid: Starting at $49/month per location for Google Calendar sync, automated confirmations, and waitlist functionality\n\n## Listed in\n\n- [Awesome Appointment Scheduling](https://appointments.ever.works/item/square-appointments)\n"
+updated_at: "2026-12-07 16:53"

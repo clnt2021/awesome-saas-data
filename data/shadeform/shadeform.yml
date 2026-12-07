@@ -1,0 +1,10 @@
+name: "Shadeform"
+description: "GPU cloud marketplace deploying across 30+ clouds with one console, API, and unified bill for finding and managing GPU capacity."
+source_url: "https://shadeform.com/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/shadeform.com.ico"
+markdown: "## Overview\n\nShadeform is a GPU cloud marketplace that aggregates GPU capacity across 30+ cloud providers through a single console, API, and bill.\n\n## Features\n\n- Access to 30+ cloud providers\n- Unified console and API\n- Single bill across multiple providers\n- GPU capacity search and deployment\n\n## Pricing\n\nPaid. Pricing varies by underlying provider and GPU type.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/shadeform)\n"
+updated_at: "2026-12-07 16:53"

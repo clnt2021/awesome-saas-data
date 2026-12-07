@@ -1,0 +1,9 @@
+name: "Salesmate"
+description: "Customizable CRM with a drag-and-drop interface and customizable modules. Designed for teams that need flexibility in their CRM structure. Pricing starts from $29/user/month."
+source_url: "https://www.salesmate.io/"
+category: "CRM"
+tags:
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.salesmate.io.ico"
+markdown: "# Salesmate\n\n## Overview\nSalesmate is a CRM platform focused on customization. It features a drag-and-drop interface and customizable modules that allow teams to adapt the CRM to their specific processes.\n\n## Key Features\n- **Drag-and-drop interface**: easy customization of the CRM layout\n- **Customizable modules**: adapt the CRM to your business processes\n- **Flexible structure**: CRM adapts to you, not the other way around\n\n## Pricing\nFrom $29/user/month.\n\n## Deployment\nCloud (SaaS).\n\n## Integrations\n- API available\n- Zapier integration\n"
+updated_at: "2026-12-07 16:53"

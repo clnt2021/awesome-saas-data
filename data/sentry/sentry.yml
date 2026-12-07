@@ -1,0 +1,11 @@
+name: "Sentry"
+description: "Sentry tracks app exceptions in real-time and has a small free plan. Free for 5k errors per month/ 1 user, unrestricted use if self-hosted. It is open-source and cloud-hosted."
+source_url: "https://sentry.io"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/sentry.io.ico"
+markdown: "## Overview\n\nSentry tracks app exceptions in real-time.\n\n## Features\n\n- Real-time exception tracking\n- Free for 5k errors per month/1 user\n- Unrestricted use if self-hosted\n\n## Pricing\n\nOpen-source; free for 5k errors/month/1 user; unrestricted when self-hosted.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/sentry)\n- [Awesome Error Tracking](https://error-tracking.ever.works/item/sentry)\n- [Awesome Session Replay](https://session-replay.ever.works/item/sentry-session-replay)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/sentry)\n"
+updated_at: "2026-12-07 16:53"

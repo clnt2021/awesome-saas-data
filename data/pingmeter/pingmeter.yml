@@ -1,0 +1,11 @@
+name: "Pingmeter"
+description: "Pingmeter offers 5 uptime monitors with 10-minute interval. Monitor SSH, HTTP, HTTPS, and any custom TCP ports. It is a freemium, cloud-hosted uptime monitoring service."
+source_url: "https://pingmeter.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/pingmeter.com.ico"
+markdown: "## Overview\n\nPingmeter provides uptime monitoring.\n\n## Features\n\n- 5 uptime monitors with 10-minute interval\n- Monitor SSH, HTTP, HTTPS, custom TCP ports\n\n## Pricing\n\nFreemium. Free tier includes 5 monitors.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pingmeter)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/pingmeter)\n"
+updated_at: "2026-12-07 16:53"

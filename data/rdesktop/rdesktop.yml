@@ -1,0 +1,9 @@
+name: "rdesktop"
+description: "rdesktop is an open source Remote Desktop Protocol (RDP) client for Linux and Unix systems. It allows users to connect to Windows computers running Remote Desktop Services from a Linux or Unix desktop. The software is released under the GNU General Public License."
+source_url: "https://www.rdesktop.org/"
+category: "RMM"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.rdesktop.org.ico"
+markdown: "## Overview\n\nrdesktop is an open source Remote Desktop Protocol (RDP) client for Linux and Unix systems that enables connections to Windows computers running Remote Desktop Services.\n\n## Features\n\n- RDP client for Linux and Unix\n- Connect to Windows Remote Desktop Services\n- Fullscreen and windowed modes\n- Audio redirection\n- File system redirection\n- Smart card support\n- Printer redirection\n\n## Pricing\n\nFree and open source software released under the GNU General Public License (GPL).\n\n## Repository\n\nhttps://github.com/rdesktop/rdesktop\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/rdesktop)\n"
+updated_at: "2026-12-07 16:53"

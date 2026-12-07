@@ -1,0 +1,12 @@
+name: "Cornerstone OnDemand"
+description: "Cornerstone OnDemand is a cloud-based talent management and learning management system for enterprises. It provides learning, performance, recruitment, and HR capabilities. It is a commercial/paid enterprise product with API integrations."
+source_url: "https://www.cornerstoneondemand.com/"
+category: "LMS"
+tags:
+  - "paid"
+  - "enterprise"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cornerstoneondemand.com.ico"
+markdown: "## Overview\n\nCornerstone OnDemand is a cloud-based human capital management (HCM) and learning management system (LMS) platform for enterprises. It combines learning management with talent management, performance, and recruitment capabilities.\n\n## Features\n\n- Learning management and course delivery\n- Content management and curation\n- Performance management\n- Recruitment and onboarding\n- HR and workforce analytics\n- Compliance training\n- Mobile learning\n- AI-powered recommendations\n- API and integrations\n- Enterprise-grade security and scalability\n- Cloud-hosted deployment\n\n## Pricing\n\nCommercial/paid enterprise product. Pricing is customized based on organization size and modules selected. Contact vendor for quotes.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/cornerstone-ondemand)\n"
+updated_at: "2026-12-07 16:53"

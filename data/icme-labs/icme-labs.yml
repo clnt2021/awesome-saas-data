@@ -1,0 +1,12 @@
+name: "ICME Labs"
+description: "Formal verification for AI agent actions using the ARc paper approach. Natural language policies compile to SMT-LIB formal logic, checked by an SMT solver — SAT = allowed, UNSAT = blocked. Wrapped in zero knowledge proofs for sub-1s verification, private policies, and cryptographic audit trails per decision. 99%+ soundness under adversarial pressure."
+source_url: "https://docs.icme.io"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "security"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.icme.io.ico"
+markdown: "## Overview\n\nICME Labs provides formal verification for AI agent actions using the ARc paper approach.\n\n## Features\n\n- Natural language policies compile to SMT-LIB formal logic\n- Checked by an SMT solver — SAT = allowed, UNSAT = blocked\n- Wrapped in zero knowledge proofs for sub-1s verification\n- Private policies\n- Cryptographic audit trails per decision\n- 99%+ soundness under adversarial pressure\n\n## Pricing\n\n$0.10 USDC per check on Base, no account needed. Live demo policy available.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/icme-labs)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "LangWatch"
+description: "Open-source LLM evaluation and AI agent testing platform combining end-to-end scenario simulation, observability, and prompt management in a single unified loop."
+source_url: "https://github.com/langwatch/langwatch"
+category: "AI Testing Tools"
+tags:
+  - "observability"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# LangWatch\n\n## Overview\n\nLangWatch is an open-source LLM evaluation and AI agent testing platform combining end-to-end scenario simulation, observability, and prompt management in a single unified loop.\n\n## Features\n\n- LLM evaluation\n- AI agent testing\n- End-to-end scenario simulation\n- Observability\n- Prompt management\n- Open source\n\n## Pricing\n\nOpen core (free tier with paid features).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/langwatch)\n"
+updated_at: "2026-12-07 16:53"

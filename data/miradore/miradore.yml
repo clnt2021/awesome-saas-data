@@ -1,0 +1,10 @@
+name: "Miradore"
+description: "Miradore is a device management service to keep device fleets up-to-date and secure. The free plan offers basic features and secures unlimited devices for free. It is a freemium, cloud-hosted endpoint management platform."
+source_url: "https://miradore.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/miradore.com.ico"
+markdown: "## Overview\n\nMiradore is a device management service for securing and updating device fleets.\n\n## Features\n\n- Device fleet management and security\n- Free plan: basic features, unlimited devices secured for free\n\n## Pricing\n\nFreemium. Free plan includes basic features and unlimited devices.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/miradore)\n- [Awesome RMM](https://rmm.ever.works/item/miradore)\n"
+updated_at: "2026-12-07 16:53"

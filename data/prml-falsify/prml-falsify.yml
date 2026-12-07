@@ -1,0 +1,9 @@
+name: "PRML / falsify"
+description: "Pre-Registered ML Manifest specification (CC BY 4.0) that commits evaluation claims (metric, comparator, threshold, dataset hash, seed, producer identity) to a SHA-256 hash before the experiment runs. Provides tamper-evident audit trails with subcategory crosswalks for EU AI Act Article 12, NIST AI RMF, and ISO/IEC 42001."
+source_url: "https://github.com/studio-11-co/falsify"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPRML / falsify is a Pre-Registered ML Manifest specification (CC BY 4.0) that commits an evaluation claim (metric, comparator, threshold, dataset hash, seed, producer identity) to a SHA-256 hash before the experiment runs.\n\n## Features\n\n- Pre-registered ML manifest specification\n- Tamper-evident audit trail\n- Subcategory crosswalks for EU AI Act Article 12\n- Subcategory crosswalks for NIST AI RMF\n- Subcategory crosswalks for ISO/IEC 42001\n- Four byte-equivalent reference implementations across 21 conformance vectors\n\n## License\n\nCC BY 4.0\n\n## Languages\n\nPython, JS, Go, Rust\n\n## Conformance\n\nZenodo DOI: 10.5281/zenodo.20177839\n\n## Schema\n\nIncluded in SchemaStore catalog\n\n## Repository\n\nhttps://github.com/studio-11-co/falsify\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/prml-falsify)\n"
+updated_at: "2026-12-07 16:53"

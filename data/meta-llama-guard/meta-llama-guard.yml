@@ -1,0 +1,10 @@
+name: "Meta Llama Guard"
+description: "Safety classifier models for filtering unsafe LLM inputs and outputs. Part of Meta's Purple Llama safety suite."
+source_url: "https://github.com/meta-llama/PurpleLlama"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMeta Llama Guard provides safety classifier models for filtering unsafe LLM inputs and outputs.\n\n## Features\n\n- Safety classifier models\n- Filters unsafe LLM inputs\n- Filters unsafe LLM outputs\n- Part of Meta's Purple Llama safety suite\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nNot specified\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/meta-llama-guard)\n"
+updated_at: "2026-12-07 16:53"

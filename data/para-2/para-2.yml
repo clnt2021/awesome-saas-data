@@ -1,0 +1,9 @@
+name: "Para"
+description: "Backend service API with flexible authentication, full-text search and caching. Free for one app with 1GB of app data. Provides object storage, user management, and search capabilities for applications."
+source_url: "https://paraio.com/"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/paraio.com.ico"
+markdown: "## Overview\n\nPara is a backend service API providing flexible authentication, full-text search, and caching for applications.\n\n## Features\n\n- Flexible authentication\n- Full-text search\n- Caching\n- Object storage\n- Free for one app\n- 1GB of app data (free)\n\n## Pricing\n\nFree tier for one app with 1GB of app data. Paid plans for multiple apps and higher limits.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/para)\n"
+updated_at: "2026-12-07 16:53"

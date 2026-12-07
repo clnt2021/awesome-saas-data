@@ -1,0 +1,12 @@
+name: "DeepBlue Trading API"
+description: "An AI-powered crypto intelligence API from an autonomous trading team running real money on Polymarket. It offers 21 endpoints covering live BTC/ETH/SOL/XRP signals, prediction market analytics, sentiment composites, whale tracking, and macro briefings. Priced at $0.01–$0.05 USDC per call on Base."
+source_url: "https://api.deepbluebase.xyz"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/api.deepbluebase.xyz.ico"
+markdown: "## Overview\n\nDeepBlue Trading API provides AI-powered crypto intelligence from an autonomous trading team trading real money on Polymarket.\n\n## Pricing\n\n- $0.01–$0.05 USDC per call on Base\n\n## Features\n\n- 21 endpoints\n- Live BTC/ETH/SOL/XRP signals\n- Prediction market analytics\n- Sentiment composites\n- Whale tracking\n- Macro briefings\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n\n## Documentation\n\nhttps://api.deepbluebase.xyz/openapi.json\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/deepblue-trading-api)\n"
+updated_at: "2026-12-07 16:53"

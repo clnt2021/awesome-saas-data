@@ -1,0 +1,12 @@
+name: "GoModel"
+description: "AI gateway written in Go with a unified OpenAI-compatible API for multiple LLM providers, USD cost tracking, budgets, usage analytics, guardrails, caching, and an admin dashboard. Released under MIT license with Docker support for self-hosted deployment."
+source_url: "https://github.com/go-model/go-model"
+category: "API Gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGoModel is an AI gateway written in Go with a unified OpenAI-compatible API for multiple LLM providers, USD cost tracking, budgets, usage analytics, guardrails, caching, and an admin dashboard.\n\n## License\n\nMIT\n\n## Deployment\n\nSelf-hosted via Docker.\n\n## Repository\n\nGitHub: https://github.com/go-model/go-model (1,323 stars)\n\n## Listed in\n\n- [Awesome API Gateways](https://api-gateways.ever.works/item/gomodel)\n"
+updated_at: "2026-12-07 16:53"

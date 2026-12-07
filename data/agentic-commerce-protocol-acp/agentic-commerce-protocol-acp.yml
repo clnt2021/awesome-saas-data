@@ -1,0 +1,11 @@
+name: "Agentic Commerce Protocol (ACP)"
+description: "Open standard for agentic commerce, enabling AI agents to discover, negotiate, and pay for goods and services. Supports interoperable agent checkout flows."
+source_url: "https://acp.org/"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/acp.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://acp.org/>\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentic-commerce-protocol-acp)\n"
+updated_at: "2026-12-07 16:53"

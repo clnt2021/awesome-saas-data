@@ -1,0 +1,9 @@
+name: "RouteLLM"
+description: "An open-source model router from LMSYS that intelligently routes LLM requests between capable and cheaper models based on query complexity, reducing costs while maintaining response quality. Research-backed and community-maintained."
+source_url: "https://github.com/lm-sys/RouteLLM"
+category: "LLM Gateways"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nRouteLLM is an open-source model router from LMSYS that intelligently routes LLM requests between more capable (and expensive) models and cheaper models based on query complexity. It uses router models to predict which queries need expensive models, reducing costs while maintaining response quality.\n\n## Features\n\n- Intelligent model routing\n- Cost-based model selection\n- Query complexity analysis\n- Router model for prediction\n- Cost optimization\n- Open-source research project\n\n## Pricing\n\nFree and open-source under the MIT license. Self-hosted; users pay only for model API costs.\n\n## Deployment\n\nSelf-hosted\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/routellm)\n"
+updated_at: "2026-12-07 16:53"

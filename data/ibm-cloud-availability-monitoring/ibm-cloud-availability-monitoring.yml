@@ -1,0 +1,10 @@
+name: "IBM Cloud Availability Monitoring"
+description: "IBM Cloud Availability Monitoring is a monitoring service that tracks data points for resource availability. The free tier provides 3 million data points per month."
+source_url: "https://www.ibm.com/cloud/availability-monitoring/"
+category: "Uptime Monitoring"
+tags:
+  - "free-tier"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ibm.com.ico"
+markdown: "## Overview\n\nIBM Cloud Availability Monitoring provides monitoring capabilities for tracking the availability of cloud resources and services. It is part of IBM Cloud's free tier offerings.\n\n## Free Tier\n\n- 3 million data points per month\n\n## Source\n\nListed under IBM Cloud in the free-for-dev repository: https://github.com/ripienaar/free-for-dev#monitoring\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/ibm-cloud-availability-monitoring)\n"
+updated_at: "2026-12-07 16:53"

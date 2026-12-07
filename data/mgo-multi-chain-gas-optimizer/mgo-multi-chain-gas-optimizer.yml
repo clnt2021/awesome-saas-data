@@ -1,0 +1,9 @@
+name: "MGO — Multi-chain Gas Optimizer"
+description: "Compares real-time gas prices across EVM chains and returns a cheapest-chain recommendation so agents can pick the cheapest chain before executing. Two tiers on Base via Coinbase CDP facilitator: basic $0.001 (4 chains), premium $0.002 (9 chains). x402 v2 with Bazaar discovery extension. Free demo, no API keys."
+source_url: "https://api.mgo.chain-ops.xyz"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/api.mgo.chain-ops.xyz.ico"
+markdown: "## Overview\n\nMGO — Multi-chain Gas Optimizer compares real-time gas prices across EVM chains.\n\n## Features\n\n- Compares real-time gas prices across EVM chains\n- Returns cheapest-chain recommendation\n- Two tiers on Base via Coinbase CDP facilitator\n- Basic: $0.001 (4 chains — ETH, Base, Arbitrum, Optimism)\n- Premium: $0.002 (9 chains — adds BNB, Polygon, Avalanche, zkSync, Hyperliquid)\n- x402 v2 with Bazaar discovery extension\n- Free demo, no API keys\n\n## Pricing\n\n- $0.001–$0.002 USDC per call\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/mgo-multi-chain-gas-optimizer)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Asterisk"
+description: "Open-source framework for building communications applications. Powers IP PBX systems, VoIP gateways, and contact center solutions. Released under the GPL license and self-hosted."
+source_url: "https://www.asterisk.org/"
+category: "Contact Center"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.asterisk.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.asterisk.org/>\n- Repository: <https://github.com/asterisk/asterisk>\n\nLicense: GPLv2.\n\n## Listed in\n\n- [Awesome Contact Center](https://contact-center.ever.works/item/asterisk)\n- [Awesome VoIP](https://voip.ever.works/item/asterisk)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Activepieces"
+description: "Visual automation platform with integrations, AI steps, and a TypeScript extension framework. License: MIT core, separately licensed enterprise features. Hosting: self-hosted or vendor cloud."
+source_url: "https://github.com/activepieces/activepieces"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nActivepieces is a visual automation platform with integrations, AI steps, and a TypeScript extension framework for building automated workflows.\n\n## Features\n\n- Visual automation builder\n- Integration library\n- AI steps in workflows\n- TypeScript extension framework\n- Workflow automation\n\n## Deployment\n\n- Self-hosted\n- Vendor cloud\n\n## License\n\nMIT core, separately licensed enterprise features\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/activepieces)\n"
+updated_at: "2026-12-07 16:53"

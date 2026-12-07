@@ -1,0 +1,11 @@
+name: "centrol"
+description: "Local flight recorder for AI coding agents, with a hash-chained ledger of tool calls and file mutations, rollback with provenance, and offline verification. Zero Dependency Go binaries (core tool and separate standalone verifier), no daemon. Apache-2.0."
+source_url: "https://github.com/baitelmal/centrol"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ncentrol is a local flight recorder for AI coding agents.\n\n## Features\n\n- Hash-chained ledger of tool calls and file mutations\n- Rollback with provenance\n- Offline verification\n- Zero Dependency Go binaries\n- Separate standalone verifier\n- No daemon\n\n## Deployment\n\nSelf-hosted (local)\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/centrol)\n"
+updated_at: "2026-12-07 16:53"

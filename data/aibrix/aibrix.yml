@@ -1,0 +1,10 @@
+name: "AIBrix"
+description: "A Kubernetes-native open-source platform for large-scale LLM inference and serving, providing disaggregated inference architecture and gateway-style API access. Designed for high-throughput LLM deployments."
+source_url: "https://github.com/aibrix"
+category: "LLM Gateways"
+tags:
+  - "kubernetes"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAIBrix is a Kubernetes-native open-source platform for large-scale LLM inference and serving. It provides disaggregated inference architecture and gateway-style API access for high-throughput LLM deployments.\n\n## Features\n\n- Kubernetes-native LLM inference\n- Disaggregated inference architecture\n- High-throughput model serving\n- Gateway-style API access\n- Scalable for large models\n- Open-source\n\n## Pricing\n\nFree and open-source. Self-hosted; infrastructure costs borne by the operator.\n\n## Deployment\n\nSelf-hosted (Kubernetes)\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/aibrix)\n"
+updated_at: "2026-12-07 16:53"

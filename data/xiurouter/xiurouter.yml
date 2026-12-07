@@ -1,0 +1,11 @@
+name: "XiuRouter"
+description: "An aggregator-type hosted usage-based gateway exposing OpenAI Chat Completions and Responses, Anthropic Messages, and Gemini GenerateContent. Offers scoped API keys and per-request usage and cost records."
+source_url: "https://router.xiu.ai"
+category: "LLM Gateways"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/router.xiu.ai.ico"
+markdown: "## Overview\n\nXiuRouter is an aggregator-type hosted usage-based gateway exposing multiple LLM APIs.\n\n## Features\n\n- Aggregator-type gateway\n- Hosted usage-based gateway\n- OpenAI Chat Completions and Responses\n- Anthropic Messages\n- Gemini GenerateContent\n- Scoped API keys\n- Per-request usage and cost records\n\n## Pricing\n\nPaid service with usage-based pricing. Prices change frequently; verify on-site.\n\n## Deployment\n\nCloud-hosted gateway service.\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/xiurouter)\n"
+updated_at: "2026-12-07 16:53"

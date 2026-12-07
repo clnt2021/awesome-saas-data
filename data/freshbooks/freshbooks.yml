@@ -1,0 +1,11 @@
+name: "FreshBooks"
+description: "FreshBooks is cloud accounting software designed for service-based small businesses and freelancers, featuring time tracking and invoicing."
+source_url: "https://www.freshbooks.com/"
+category: "Accounting Software"
+tags:
+  - "paid"
+  - "api"
+  - "smb"
+icon_url: "https://icons.duckduckgo.com/ip3/www.freshbooks.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.freshbooks.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Accounting Software](https://accounting.ever.works/item/freshbooks)\n- [Awesome Invoicing](https://invoicing.ever.works/item/freshbooks)\n"
+updated_at: "2026-12-07 16:53"

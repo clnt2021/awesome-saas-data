@@ -1,0 +1,9 @@
+name: "Folderit"
+description: "Folderit is an electronic file management system known for its user-friendliness with no learning curve. It is made for Windows, includes Docusign integration for electronic signatures, multiple file-sharing options, and offline access. Pricing starts from $55/month including up to 5 users."
+source_url: "https://www.folderit.com/"
+category: "Document Management"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.folderit.com.ico"
+markdown: "## Overview\n\nFolderit is an electronic file management system widely known for its user-friendliness. Made for Windows, the platform is easy to set up and includes standard DMS features expected of any document management system.\n\n## Features\n\n- User-friendly interface with no learning curve\n- Powerful search with advanced filtering options\n- Docusign integration for electronic signatures\n- Multiple file-sharing options\n- Offline access\n- Easy setup for Windows\n\n## Pricing\n\nFrom $55/month with monthly billing; includes up to 5 users.\n\n## Deployment\n\nCloud-based platform.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/folderit)\n"
+updated_at: "2026-12-07 16:53"

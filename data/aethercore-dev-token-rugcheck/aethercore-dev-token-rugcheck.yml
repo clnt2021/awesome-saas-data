@@ -1,0 +1,12 @@
+name: "AetherCore-Dev/token-rugcheck"
+description: "AetherCore-Dev/token-rugcheck is a Solana token safety audit MCP server for AI agents. It provides three-layer risk analysis (machine verdict + LLM analysis + raw on-chain evidence) from RugCheck.xyz, DexScreener, and GoPlus Security. Live on mainnet with USDC micropayments ($0.02/audit) via x402 protocol."
+source_url: "https://github.com/AetherCore-Dev/token-rugcheck"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "solana"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAetherCore-Dev/token-rugcheck provides Solana token safety auditing for AI agents via the Model Context Protocol.\n\n## Features\n\n- Solana token safety audit\n- Three-layer risk analysis: machine verdict + LLM analysis + raw on-chain evidence\n- Data from RugCheck.xyz, DexScreener, and GoPlus Security\n- Live on mainnet\n- USDC micropayments ($0.02/audit) via x402 protocol\n- Available on Glama MCP registry\n\n## Pricing\n\n$0.02 per audit (USDC via x402).\n\n## Deployment\n\nMCP server (available on Glama).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/aethercore-devtoken-rugcheck)\n"
+updated_at: "2026-12-07 16:53"

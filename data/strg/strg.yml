@@ -1,0 +1,11 @@
+name: "STRG"
+description: "STRG is an S3-compatible object storage service with storage at $0.0068/GB/mo and unlimited free egress. Versioning is always on, meaning old versions stay billed until removed. Max object size not published."
+source_url: "https://strg.com"
+category: "Object Storage"
+tags:
+  - "paid"
+  - "api"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/strg.com.ico"
+markdown: "## Overview\n\nSTRG is an S3-compatible object storage service offering full S3 API compatibility with unlimited free egress. Versioning is always on, so old object versions remain billed until explicitly removed. Storage is priced at $0.0068/GB/mo.\n\n## Pricing\n\nPaid. Storage at $0.0068/GB/mo. Egress is unlimited and free.\n\n## Features\n\n- Full S3 compatibility\n- Versioning always on\n- Object lock\n- Unlimited free egress\n- Max object size: not published\n\n## Links\n\n- Website: <https://strg.com>\n- Pricing: <https://strg.com/pricing>\n- Docs: <https://docs.strg.com/s3-api/overview>\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/strg)\n"
+updated_at: "2026-12-07 16:53"

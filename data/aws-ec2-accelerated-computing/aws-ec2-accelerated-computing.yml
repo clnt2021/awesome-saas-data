@@ -1,0 +1,11 @@
+name: "AWS EC2 Accelerated Computing"
+description: "Amazon Web Services EC2 instance types for GPU-accelerated computing including P5/P5e (H100/H200), P4d (A100), G6e (L40S), and Trainium/Inferentia accelerators. Offers EFA networking and UltraClusters for large-scale distributed training. Pricing models include on-demand, spot, reserved, and capacity blocks."
+source_url: "https://aws.amazon.com/ec2/instance-types/accelerated-computing/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Overview\n\nAWS EC2 Accelerated Computing provides GPU-accelerated instance types for machine learning, HPC, and graphics workloads.\n\n## GPU Instance Families\n\n- P5/P5e: NVIDIA H100/H200 GPUs\n- P4d: NVIDIA A100 GPUs\n- G6e: NVIDIA L40S GPUs\n- Trn1/Trn2: AWS Trainium accelerators\n- Inf1/Inf2: AWS Inferentia accelerators\n\n## Features\n\n- Elastic Fabric Adapter (EFA) networking for low-latency multi-node training\n- EC2 UltraClusters for large-scale distributed training\n- Multiple purchasing options: on-demand, spot, reserved, and capacity blocks\n- Integration with AWS ecosystem including SageMaker, ECS, and EKS\n\n## Pricing\n\nPaid. On-demand, spot, reserved instances, and capacity blocks available. Pricing varies by instance type, region, and commitment term.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/aws-ec2-accelerated-computing)\n"
+updated_at: "2026-12-07 16:53"

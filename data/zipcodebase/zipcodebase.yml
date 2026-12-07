@@ -1,0 +1,10 @@
+name: "Zipcodebase"
+description: "Free Zip Code API, access to Worldwide Postal Code Data. 5,000 free requests/month."
+source_url: "https://www.zipcodebase.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zipcodebase.com.ico"
+markdown: "## Overview\n\nZipcodebase is a free Zip Code API for worldwide postal code data.\n\n## Features\n\n- Zip code API\n- Worldwide postal code data\n- 5,000 free requests per month\n\n## Pricing\n\n5,000 free requests per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/zipcodebase)\n"
+updated_at: "2026-12-07 16:53"

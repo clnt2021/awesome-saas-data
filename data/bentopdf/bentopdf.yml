@@ -1,0 +1,11 @@
+name: "BentoPDF"
+description: "Privacy-first, client-side PDF toolkit that allows you to manipulate, edit, merge, and process PDF files directly in your browser. Open-source document management tool licensed under AGPL-3.0."
+source_url: "https://github.com/AdamWojtasik/BentoPDF"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "pdf"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBentoPDF is a powerful, privacy-first, client-side PDF toolkit that allows users to manipulate, edit, merge, and process PDF files directly in their browser without uploading documents to a server.\n\n## Features\n\n- Client-side PDF processing (privacy-first)\n- Edit, merge, and process PDF files\n- Browser-based operation\n\n## Deployment\n\nSelf-hosted via Docker\n\n## License\n\nAGPL-3.0\n\n## Repository\n\nhttps://github.com/AdamWojtasik/BentoPDF\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/bentopdf)\n"
+updated_at: "2026-12-07 16:53"

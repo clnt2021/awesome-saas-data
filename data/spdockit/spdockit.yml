@@ -1,0 +1,10 @@
+name: "SPDocKit"
+description: "SPDocKit is a SharePoint Admin Tool to manage permissions and compare farms. It offers comprehensive SharePoint administration, automated documentation, permissions management, and automated reports & alerts. Pricing is paid, deployed via cloud or on-premises."
+source_url: "https://spdockit.com"
+category: "Document Management"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/spdockit.com.ico"
+markdown: "## Overview\n\nSPDocKit is a SharePoint Admin Tool to manage permissions and compare farms.\n\n## Features\n\n- Comprehensive SharePoint Administration\n- Automated Documentation\n- Permissions Management\n- Automated Reports & Alerts\n\n## Pricing\n\nPaid. Contact vendor for pricing details.\n\n## Deployment\n\nCloud or on-premises (Windows).\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/spdockit)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "LogicalDOC"
+description: "LogicalDOC is a document management system designed to manage, index, and share business documents. It is available in both a community edition (open source, GNU LGPL) and commercial editions, supporting self-hosted deployment with features including full-text search, version control, workflow automation, and role-based access control."
+source_url: "https://www.logicaldoc.com/"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.logicaldoc.com.ico"
+markdown: "## Overview\n\nLogicalDOC is a document management system (DMS) for managing, indexing, and sharing business documents. It is offered in both a free community edition and commercial editions.\n\n## Features\n\n- Full-text search across documents\n- Version control and document history\n- Workflow automation\n- Role-based access control and permissions\n- Document indexing and metadata management\n- Multi-language support\n- Web-based user interface\n\n## Deployment\n\nSelf-hosted; available as a community edition and commercial editions.\n\n## Pricing\n\nCommunity edition is open source (GNU LGPL); commercial editions are paid with licensing based on deployment scale.\n\n## Repository\n\nSource code available on GitHub: https://github.com/logicaldoc\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/logicaldoc)\n"
+updated_at: "2026-12-07 16:53"

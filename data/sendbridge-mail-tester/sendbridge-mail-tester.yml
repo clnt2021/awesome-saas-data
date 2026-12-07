@@ -1,0 +1,10 @@
+name: "SendBridge Mail Tester"
+description: "SendBridge Mail Tester is a free email deliverability test with no signup. It generates a unique inbox address, then analyzes SPF, DKIM, DMARC, Rspamd spam score, 23+ RBL blacklists, reverse DNS, and content quality. Unlimited tests with results in seconds and shareable report pages."
+source_url: "https://sendbridge.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "testing"
+icon_url: "https://icons.duckduckgo.com/ip3/sendbridge.com.ico"
+markdown: "## Overview\n\nSendBridge Mail Tester provides free email deliverability testing.\n\n## Key Features\n\n- Free email deliverability test, no signup\n- Generates unique inbox address\n- Analyzes SPF, DKIM, DMARC, Rspamd spam score\n- Checks 23+ RBL blacklists, reverse DNS, content quality\n- Unlimited tests, results in seconds\n- Shareable report pages\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/sendbridge-mail-tester)\n"
+updated_at: "2026-12-07 16:53"

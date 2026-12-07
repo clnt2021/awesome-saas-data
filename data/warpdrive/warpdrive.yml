@@ -1,0 +1,11 @@
+name: "Warpdrive"
+description: "Business development CRM modeled on Pipedrive, with pipelines, a deal workspace and two-way Gmail sync. Open-source business CRM, self-hostable via GitHub repository."
+source_url: "https://github.com/sneg55/warpdrive"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWarpdrive is an open-source business development CRM modeled on Pipedrive. It features pipelines, a deal workspace, and two-way Gmail sync.\n\n## Features\n\n- Pipelines\n- Deal workspace\n- Two-way Gmail sync\n- Modeled on Pipedrive\n- Self-hostable\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted via GitHub repository: https://github.com/sneg55/warpdrive\n\n## Repository\n\nhttps://github.com/sneg55/warpdrive\n"
+updated_at: "2026-12-07 16:53"

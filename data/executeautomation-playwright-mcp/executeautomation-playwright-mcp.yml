@@ -1,0 +1,10 @@
+name: "ExecuteAutomation Playwright MCP"
+description: "Community Playwright MCP server with API testing support and 143 device emulation profiles."
+source_url: "https://github.com/executeautomation/mcp-playwright"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# ExecuteAutomation Playwright MCP\n\n## Overview\n\nExecuteAutomation Playwright MCP is a community Playwright MCP server with API testing support and 143 device emulation profiles.\n\n## Features\n\n- MCP server for Playwright\n- API testing support\n- 143 device emulation profiles\n- Community project\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/executeautomation-playwright-mcp)\n"
+updated_at: "2026-12-07 16:53"

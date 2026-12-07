@@ -1,0 +1,11 @@
+name: "DJD AgentScore"
+description: "On-chain reputation scoring API for AI agent wallets. Returns a 0–100 trust score across 5 dimensions (identity, behavior, reliability, viability, capability) from x402 settlement history on Base. Free tier, no signup. Open source on GitHub."
+source_url: "https://github.com/djd-agent-score/djd-agent-score"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDJD AgentScore is an on-chain reputation scoring API for AI agent wallets. It returns a 0-100 trust score across 5 dimensions based on x402 settlement history on Base.\n\n## Features\n\n- On-chain reputation scoring API for AI agent wallets\n- 0–100 trust score\n- 5 dimensions: identity, behavior, reliability, viability, capability\n- Based on x402 settlement history on Base\n- Free tier\n- No signup required\n- Open source on GitHub\n\n## Pricing\n\n- Free tier available\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nSelf-hostable or cloud-hosted\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet\n- GitHub repository: github.com/djd-agent-score/djd-agent-score\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/djd-agentscore)\n"
+updated_at: "2026-12-07 16:53"

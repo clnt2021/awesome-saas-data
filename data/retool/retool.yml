@@ -1,0 +1,13 @@
+name: "Retool"
+description: "Low-code platform for building internal tools and admin panels by connecting to databases and APIs. It offers a drag-and-drop UI, pre-built components, and self-hosted deployment for engineering teams."
+source_url: "https://retool.com/"
+category: "Internal Tools"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+  - "self-hosted"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/retool.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://retool.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/retool)\n"
+updated_at: "2026-12-07 16:53"

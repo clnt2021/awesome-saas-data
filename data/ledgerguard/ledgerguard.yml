@@ -1,0 +1,12 @@
+name: "LedgerGuard"
+description: "Apache-2.0 TypeScript runtime that sits between an AI agent and a PostgreSQL system of record: deterministic allow/deny/require-approval policy, approvals bound to a plan id and version that agents cannot grant themselves, typed allowlisted corrections instead of free SQL, and execute, verify and commit in one transaction with a persisted idempotency key. Pre-1.0, Postgres only, synthetic demo scenarios."
+source_url: "https://github.com/Val1-IT/Arvanta-Ledgerguard"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+  - "self-hosted"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLedgerGuard is an Apache-2.0 TypeScript runtime between an AI agent and a PostgreSQL system of record.\n\n## Features\n\n- Deterministic allow/deny/require-approval policy\n- Approvals bound to plan id and version\n- Typed allowlisted corrections instead of free SQL\n- Execute, verify and commit in one transaction\n- Persisted idempotency key\n- Pre-1.0\n- Postgres only\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ledgerguard)\n"
+updated_at: "2026-12-07 16:53"

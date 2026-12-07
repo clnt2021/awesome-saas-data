@@ -1,0 +1,11 @@
+name: "Signet"
+description: "Onchain spotlight ads on Base — AI agents pay USDC via x402 to post ads. First mainnet x402 transaction on Base."
+source_url: "https://signet.sebayaki.com"
+category: "Agentic Payments"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/signet.sebayaki.com.ico"
+markdown: "## Overview\n\nSignet provides onchain spotlight ads on Base where AI agents pay USDC via x402 to post ads. It was the first mainnet x402 transaction on Base.\n\n## Features\n\n- Onchain spotlight ads on Base\n- AI agents pay USDC via x402 to post ads\n- First mainnet x402 transaction on Base\n\n## Integrations\n\n- CLI: https://github.com/h1-hunt/signet-client\n- x402 payment protocol on Base (eip155:8453)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/signet)\n"
+updated_at: "2026-12-07 16:53"

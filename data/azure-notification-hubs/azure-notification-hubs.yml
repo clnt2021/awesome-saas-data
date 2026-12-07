@@ -1,0 +1,12 @@
+name: "Azure Notification Hubs"
+description: "Microsoft's scalable push notification engine for iOS, Android, Windows, and Kindle devices. Integrates with Azure and supports enterprise-scale deployments with tiered pricing."
+source_url: "https://azure.microsoft.com/en-us/services/notification-hubs"
+category: "Notification Infrastructure"
+tags:
+  - "api"
+  - "paid"
+  - "enterprise"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/azure.microsoft.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://azure.microsoft.com/en-us/services/notification-hubs>\n\n## Listed in\n\n- [Awesome Notification Infrastructure](https://notifications.ever.works/item/azure-notification-hubs)\n"
+updated_at: "2026-12-07 16:53"

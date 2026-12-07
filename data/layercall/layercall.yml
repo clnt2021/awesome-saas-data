@@ -1,0 +1,10 @@
+name: "LayerCall"
+description: "Fraud and trust scoring for an IP, email, phone, domain or device in one call, plus authorization and Web Bot Auth verification for AI agents. 1,000 lookups/month free, no card required."
+source_url: "https://layercall.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/layercall.com.ico"
+markdown: "## Overview\n\nLayerCall provides fraud and trust scoring for IP, email, phone, domain, or device.\n\n## Features\n\n- Fraud and trust scoring\n- IP, email, phone, domain, device scoring\n- Authorization and Web Bot Auth verification for AI agents\n- Free: 1,000 lookups/month\n- No card required\n\n## Pricing\n\n1,000 lookups/month free, no card required.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/layercall)\n"
+updated_at: "2026-12-07 16:53"

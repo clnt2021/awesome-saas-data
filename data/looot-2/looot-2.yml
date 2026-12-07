@@ -1,0 +1,10 @@
+name: "looot"
+description: "Hosted gateway that gives AI agents one MCP endpoint and one prepaid balance for paid business-data APIs, with provider fallback, a price shown before each run, and a per-run cost cap. Proprietary commercial product."
+source_url: "https://docs.looot.ai"
+category: "LLM Gateways"
+tags:
+  - "managed"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.looot.ai.ico"
+markdown: "## Overview\n\nlooot is a hosted gateway that gives AI agents one MCP endpoint and one prepaid balance for paid business-data APIs. It includes provider fallback, a price shown before each run, and a per-run cost cap.\n\n## Features\n\n- One MCP endpoint for AI agents\n- Prepaid balance for paid business-data APIs\n- Provider fallback\n- Price shown before each run\n- Per-run cost cap\n\n## Pricing Model\n\nPrepaid.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://docs.looot.ai\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/looot)\n"
+updated_at: "2026-12-07 16:53"

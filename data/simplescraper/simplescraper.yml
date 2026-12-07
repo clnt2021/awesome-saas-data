@@ -1,0 +1,10 @@
+name: "Simplescraper"
+description: "Trigger your webhook after each operation. The free plan includes 100 cloud scrape credits."
+source_url: "https://simplescraper.io/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/simplescraper.io.ico"
+markdown: "## Overview\n\nSimplescraper is a web scraping tool.\n\n## Features\n\n- Trigger webhook after each operation\n- Cloud scraping\n- Free plan: 100 cloud scrape credits\n\n## Pricing\n\nFree plan includes 100 cloud scrape credits.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/simplescraper)\n"
+updated_at: "2026-12-07 16:53"

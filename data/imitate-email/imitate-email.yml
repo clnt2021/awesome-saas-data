@@ -1,0 +1,11 @@
+name: "Imitate Email"
+description: "Imitate Email is a sandbox email server for testing email functionality across build/QA and CI/CD. Free accounts get 15 emails a day forever."
+source_url: "https://imitate.email/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "testing"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/imitate.email.ico"
+markdown: "## Overview\n\nImitate Email is a sandbox email server for testing.\n\n## Key Features\n\n- Sandbox email server for build/QA and CI/CD testing\n- Free accounts: 15 emails a day forever\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/imitate-email)\n"
+updated_at: "2026-12-07 16:53"

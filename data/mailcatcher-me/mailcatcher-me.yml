@@ -1,0 +1,11 @@
+name: "mailcatcher.me"
+description: "mailcatcher.me catches mail and serves it through a web interface, useful for testing email during development."
+source_url: "https://mailcatcher.me/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "testing"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/mailcatcher.me.ico"
+markdown: "## Overview\n\nmailcatcher.me catches email and serves it through a web interface for testing.\n\n## Key Features\n\n- Catches mail\n- Serves through a web interface\n- For development testing\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/mailcatcher-me)\n"
+updated_at: "2026-12-07 16:53"

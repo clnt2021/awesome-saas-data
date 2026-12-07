@@ -1,0 +1,11 @@
+name: "Hook0"
+description: "Open-source Webhooks-as-a-service (WaaS) that makes it easy for online products to provide webhooks. Dispatch up to 100 events/day with seven days of history retention for free."
+source_url: "https://hook0.net/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/hook0.net.ico"
+markdown: "## Overview\n\nHook0 is an open-source Webhooks-as-a-service (WaaS) that makes it easy for online products to provide webhooks.\n\n## Features\n\n- Open-source Webhooks-as-a-service\n- Dispatch up to 100 events/day for free\n- Seven days of history retention\n- Easy integration for online products\n\n## Pricing\n\nFree tier: up to 100 events/day with seven days of history retention.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/hook0)\n"
+updated_at: "2026-12-07 16:53"

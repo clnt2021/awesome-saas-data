@@ -1,0 +1,11 @@
+name: "Docker MCP Gateway"
+description: "Docker CLI plugin behind the MCP Toolkit in Docker Desktop that runs and deploys MCP servers from the Docker MCP Catalog and serves them to clients through one gateway. Open source under MIT, implemented in Go."
+source_url: "https://github.com/docker/mcp-gateway"
+category: "LLM Gateways"
+tags:
+  - "open-source"
+  - "mit"
+  - "docker"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nDocker MCP Gateway is a Docker CLI plugin behind the MCP Toolkit in Docker Desktop that runs and deploys MCP servers from the Docker MCP Catalog and serves them to clients through one gateway.\n\n## Features\n\n- Runs and deploys MCP servers from the Docker MCP Catalog\n- Serves MCP servers to clients through one gateway\n- Docker CLI plugin\n- Part of MCP Toolkit in Docker Desktop\n\n## License\n\nMIT\n\n## Implementation Language\n\nGo\n\n## Repository\n\nhttps://github.com/docker/mcp-gateway\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/docker-mcp-gateway)\n"
+updated_at: "2026-12-07 16:53"

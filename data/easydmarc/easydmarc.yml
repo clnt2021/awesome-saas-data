@@ -1,0 +1,9 @@
+name: "EasyDMARC"
+description: "DMARC monitoring, SPF and DKIM management, and reporting with an MSP program."
+source_url: "https://easydmarc.com/"
+category: "RMM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/easydmarc.com.ico"
+markdown: "## Overview\n\nEasyDMARC is DMARC monitoring, SPF and DKIM management, and reporting with an MSP program.\n\n## Features\n\n- DMARC monitoring\n- SPF management\n- DKIM management\n- Reporting\n- MSP program\n- Domain protection\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/easydmarc)\n"
+updated_at: "2026-12-07 16:53"

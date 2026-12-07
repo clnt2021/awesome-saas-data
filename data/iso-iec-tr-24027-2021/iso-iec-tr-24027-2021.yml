@@ -1,0 +1,8 @@
+name: "ISO/IEC TR 24027:2021"
+description: "International standard for Bias in AI systems and AI aided decision making, published by ISO/IEC. It addresses bias considerations in AI systems."
+source_url: "https://www.iso.org/standard/77607.html"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.iso.org.ico"
+markdown: "## Overview\n\nISO/IEC TR 24027:2021 is an international standard on Information technology — Artificial intelligence (AI) — Bias in AI systems and AI aided decision making, published by ISO/IEC.\n\n## Status\n\nPublished\n\n## Scope\n\nBiases in AI — bias in AI systems and AI aided decision making.\n\n## Availability\n\nAvailable through the ISO standards catalog.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/iso-iec-tr-24027-2021)\n"
+updated_at: "2026-12-07 16:53"

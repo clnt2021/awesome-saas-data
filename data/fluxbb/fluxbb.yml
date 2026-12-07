@@ -1,0 +1,11 @@
+name: "FluxBB"
+description: "FluxBB is an open-source Internet forum software package written in PHP, developed by FluxBB.org Developers. It supports MySQL, PostgreSQL, and SQLite databases and is released under the GNU General Public License (GPL)."
+source_url: "https://fluxbb.org/"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/fluxbb.org.ico"
+markdown: "## Overview\n\nFluxBB is an open-source, lightweight Internet forum software package written in PHP.\n\n## Technical Details\n\n- Programming language: PHP\n- Supported databases: MySQL, PostgreSQL, SQLite\n- License: GNU General Public License (GPL)\n- Creator: FluxBB.org Developers\n- Latest release: 1.5.11 (2018-12-31)\n\n## Deployment\n\nSelf-hosted.\n\n## Pricing\n\nFree and open-source under the GPL license.\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/fluxbb)\n"
+updated_at: "2026-12-07 16:53"

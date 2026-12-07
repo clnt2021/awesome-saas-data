@@ -1,0 +1,10 @@
+name: "Squelette"
+description: "Repository-level governance for AI coding agents: work items declare the file paths they may touch and a pre-commit gate refuses anything outside them, human decisions are recorded in the repo, and a task cannot close without evidence verified against its artifacts."
+source_url: "https://github.com/JyMinet/squelette"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSquelette is repository-level governance for AI coding agents.\n\n## Features\n\n- Work items declare file paths they may touch\n- Pre-commit gate refuses out-of-scope changes\n- Human decisions recorded in repo\n- Task cannot close without evidence verified against artifacts\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nNot specified\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/squelette)\n"
+updated_at: "2026-12-07 16:53"

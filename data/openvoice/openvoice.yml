@@ -1,0 +1,12 @@
+name: "OpenVoice"
+description: "Open-source voice cloning approach by MyShell that enables flexible voice color cloning and style control from short audio clips. MIT license."
+source_url: "https://github.com/myshell-ai/OpenVoice"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/myshell-ai/OpenVoice>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/openvoice)\n"
+updated_at: "2026-12-07 16:53"

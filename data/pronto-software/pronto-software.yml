@@ -1,0 +1,9 @@
+name: "Pronto Software"
+description: "Pronto Software is a proprietary ERP vendor from Australia, offering Pronto Xi for manufacturing, distribution, and retail businesses. It is a paid commercial ERP with cloud and on-premise deployment options."
+source_url: "https://www.pronto.net/"
+category: "ERP"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pronto.net.ico"
+markdown: "## Overview\n\nPronto Software is a proprietary ERP vendor from Australia offering Pronto Xi for manufacturing, distribution, and retail businesses.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/pronto-software)\n"
+updated_at: "2026-12-07 16:53"

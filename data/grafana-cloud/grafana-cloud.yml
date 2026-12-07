@@ -1,0 +1,11 @@
+name: "Grafana Cloud"
+description: "Grafana Cloud is a composable observability platform that integrates metrics and logs with Grafana. Free: 3 users, ten dashboards, 100 alerts, metrics storage in Prometheus and Graphite (10,000 series, 14 days retention), logs storage in Loki (50 GB of logs, 14 days retention). It is a freemium, cloud-hosted observability platform."
+source_url: "https://grafana.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "observability"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/grafana.com.ico"
+markdown: "## Overview\n\nGrafana Cloud is a composable observability platform integrating metrics and logs with Grafana.\n\n## Features\n\n- Metrics and logs storage\n- Prometheus and Graphite metrics\n- Loki logs\n- Free: 3 users, 10 dashboards, 100 alerts, 10,000 series (14 days), 50 GB logs (14 days)\n\n## Pricing\n\nFreemium. Free tier includes 3 users, ten dashboards, 100 alerts.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/grafana-cloud)\n- [Awesome Log Management](https://log-management.ever.works/item/grafana-labs)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/grafana)\n"
+updated_at: "2026-12-07 16:53"

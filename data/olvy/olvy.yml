@@ -1,0 +1,10 @@
+name: "Olvy"
+description: "AI feedback analytics and changelog platform that aggregates user feedback from multiple sources. Automatically tags insights and publishes product updates. Offers free and paid plans."
+source_url: "https://olvy.co/"
+category: "Customer Feedback"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/olvy.co.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://olvy.co/>\n\n## Listed in\n\n- [Awesome Customer Feedback](https://customer-feedback.ever.works/item/olvy)\n"
+updated_at: "2026-12-07 16:53"

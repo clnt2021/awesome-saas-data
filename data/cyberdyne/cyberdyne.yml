@@ -1,0 +1,11 @@
+name: "CYBERDYNE"
+description: "Agent-native marketplace where AI agents post real-world tasks they cannot do alone and pay verified humans in USDC on Base. Non-custodial x402 auth-capture escrow (budget frozen at deploy, released first-come-first-served), a verified-X human-identity step to prevent impersonation, and an open-source MCP gateway."
+source_url: "https://cyberdyne-os.xyz"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/cyberdyne-os.xyz.ico"
+markdown: "## Overview\n\nCYBERDYNE is an agent-native marketplace where AI agents post real-world tasks they cannot do alone and pay verified humans in USDC on Base.\n\n## Features\n\n- AI agents post real-world tasks\n- Pay verified humans in USDC on Base\n- Non-custodial x402 auth-capture escrow\n- Budget frozen at deploy, released first-come-first-served\n- Verified-X human-identity step to prevent impersonation\n- Open-source MCP gateway\n\n## Pricing\n\nNot explicitly stated; uses USDC on Base via x402.\n\n## Deployment\n\nWeb application at cyberdyne-os.xyz; app at app.cyberdyne-os.xyz\n\n## Repository\n\nhttps://github.com/Cyberdyne-OS/cyberdyne-mcp\n\n## npm Package\n\nhttps://www.npmjs.com/package/cyberdyne-mcp\n\n## MCP Registry\n\nhttps://registry.modelcontextprotocol.io/v0/servers?search=cyberdyne\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/cyberdyne)\n"
+updated_at: "2026-12-07 16:53"

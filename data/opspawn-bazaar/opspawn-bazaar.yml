@@ -1,0 +1,11 @@
+name: "OpSpawn Bazaar"
+description: "Suite of seven AI-powered x402 microservices including screenshot capture, sentiment analysis, summarization, translation, fact-checking, and entity extraction on Base network."
+source_url: "https://a2a.opspawn.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/a2a.opspawn.com.ico"
+markdown: "## Overview\n\nOpSpawn Bazaar is a suite of seven AI-powered x402 microservices for AI agents. It covers screenshot capture, sentiment analysis, summarization, translation, fact-checking, and entity extraction on the Base network.\n\n## Features\n\n- Seven AI-powered x402 microservices\n- Screenshot capture\n- Sentiment analysis\n- Summarization\n- Translation\n- Fact-checking\n- Entity extraction\n- Base network\n\n## Pricing\n\n- Pay-per-use via x402 USDC\n\n## Deployment\n\nCloud-hosted at a2a.opspawn.com\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/opspawn-bazaar)\n"
+updated_at: "2026-12-07 16:53"

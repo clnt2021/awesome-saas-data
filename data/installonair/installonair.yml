@@ -1,0 +1,10 @@
+name: "InstallOnAir"
+description: "InstallOnAir distributes iOS and Android apps over the air. The free plan includes unlimited uploads, private links, 2-day expiration for guests, and 60 days for registered users. It is a freemium, cloud-hosted over-the-air distribution service."
+source_url: "https://installonair.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/installonair.com.ico"
+markdown: "## Overview\n\nInstallOnAir distributes iOS and Android apps over the air (OTA).\n\n## Features\n\n- iOS and Android OTA distribution\n- Free plan: unlimited uploads, private links, 2-day expiration for guests, 60 days for registered users\n\n## Pricing\n\nFreemium. Free tier includes unlimited uploads and private links with time-limited expiration.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/installonair)\n"
+updated_at: "2026-12-07 16:53"

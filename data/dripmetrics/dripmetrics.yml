@@ -1,0 +1,11 @@
+name: "DripMetrics"
+description: "Crypto market microstructure and options metrics for AI agents: VPIN, Kyle's lambda, roll spread, order-flow imbalance, BTC options (GEX, expected move, variance risk premium), Polymarket, Hyperliquid, and on-chain activity, plus an AI-written BTC market summary."
+source_url: "https://dripmetrics.ai"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/dripmetrics.ai.ico"
+markdown: "## Overview\n\nDripMetrics provides crypto market microstructure and options metrics for AI agents via x402 v2 with Bazaar discovery on every 402.\n\n## Metrics\n\n- VPIN\n- Kyle's lambda\n- Roll spread\n- Order-flow imbalance\n- BTC options (GEX, expected move, variance risk premium)\n- Polymarket\n- Hyperliquid\n- On-chain activity\n- AI-written BTC market summary\n\n## Deployment\n\nCloud-based on Base via the Coinbase CDP facilitator.\n\n## Pricing\n\n$0.05–$0.25 USDC per call. No API keys, no signup required.\n\n## Resources\n\n- OpenAPI: https://api.dripmetrics.ai/openapi.json\n- MCP Server: https://mcp.dripmetrics.ai/mcp\n- GitHub: https://github.com/DripMetricsAI/dripmetrics-mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/dripmetrics)\n"
+updated_at: "2026-12-07 16:53"

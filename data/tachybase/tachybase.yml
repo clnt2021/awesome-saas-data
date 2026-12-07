@@ -1,0 +1,10 @@
+name: "Tachybase"
+description: "Free & Open Source Airtable Alternative that turns any SQL databases into web apps. Open source under GNU AGPLv3, self-hostable. Repository: https://github.com/tachybase/tachybase"
+source_url: "https://github.com/tachybase/tachybase"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTachybase is a free & open source Airtable alternative that turns any SQL database into a web application.\n\n## Key Features\n\n- Turns SQL databases into web apps\n- Airtable alternative interface\n- Open source under GNU AGPLv3\n- Self-hostable\n- Extensible plugin system\n\n## Pricing\n\nFree and open source under GNU AGPLv3 license.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/tachybase)\n"
+updated_at: "2026-12-07 16:53"

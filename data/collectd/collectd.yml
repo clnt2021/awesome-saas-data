@@ -1,0 +1,9 @@
+name: "collectd"
+description: "collectd is an open-source daemon that collects system and application performance statistics and writes them to RRD files. It uses a push model with optional multicast, supports SNMP, syslog, plugins, and triggers, and is released under the GNU GPL license."
+source_url: "https://collectd.org"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/collectd.org.ico"
+markdown: "## Overview\n\ncollectd is an open-source Unix daemon that collects, transfers, and stores performance data from computers and network devices.\n\n## Features\n\n- Push model with optional multicast\n- SNMP and syslog support\n- Plugin-based architecture\n- Triggers and alerts\n- Web-based viewing frontend\n- RRDtool data storage\n- Apache access control\n- IPv6 support\n\n## License\n\nReleased under the GNU General Public License (GPL).\n\n## Repository\n\nhttps://github.com/collectd/collectd\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/collectd)\n"
+updated_at: "2026-12-07 16:53"

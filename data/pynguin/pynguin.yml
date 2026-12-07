@@ -1,0 +1,10 @@
+name: "Pynguin"
+description: "Open source automated unit test generation for Python via evolutionary algorithms, from Saarland University."
+source_url: "https://github.com/se2p/pynguin"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Pynguin\n\n## Overview\n\nPynguin is automated unit test generation for Python via evolutionary algorithms, from Saarland University.\n\n## Features\n\n- Automated unit test generation for Python\n- Evolutionary algorithm-based test generation\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pynguin)\n"
+updated_at: "2026-12-07 16:53"

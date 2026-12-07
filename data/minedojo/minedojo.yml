@@ -1,0 +1,9 @@
+name: "MineDojo"
+description: "Minecraft-based agent environment for testing AI agents in open-ended environments, providing a framework for embodied agent research in Minecraft."
+source_url: "https://minedojo.org/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/minedojo.org.ico"
+markdown: "## Overview\n\nMineDojo is a Minecraft-based agent environment for testing AI agents in open-ended environments, providing a framework for embodied agent research in Minecraft.\n\n## Features\n\n- Minecraft-based agent environment\n- Open-ended environment testing\n- Embodied agent research\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/minedojo)\n"
+updated_at: "2026-12-07 16:53"

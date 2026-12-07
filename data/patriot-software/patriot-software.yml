@@ -1,0 +1,10 @@
+name: "Patriot Software"
+description: "Patriot Software provides online payroll and accounting software for small businesses in the United States. Its payroll service includes tax filing, direct deposit, and a customer support portal. Pricing is a monthly base fee plus a per-employee rate."
+source_url: "https://www.patriotsoftware.com/"
+category: "Payroll"
+tags:
+  - "paid"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/www.patriotsoftware.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.patriotsoftware.com/>\n\n## Listed in\n\n- [Awesome Payroll](https://payroll.ever.works/item/patriot-software)\n"
+updated_at: "2026-12-07 16:53"

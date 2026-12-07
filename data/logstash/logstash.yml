@@ -1,0 +1,9 @@
+name: "Logstash"
+description: "Logstash is an open-source server-side data processing pipeline that ingests, transforms, and transports logs, events, and other data from a wide variety of sources to a wide variety of sinks. It is part of the Elastic Stack and is licensed under the Apache 2.0 license."
+source_url: "https://www.elastic.co/logstash"
+category: "Log Management"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.elastic.co.ico"
+markdown: "## Overview\n\nLogstash is a free and open server-side data processing pipeline that ingests data from a multitude of sources simultaneously, transforms it, and then sends it to your favorite stash.\n\n## Features\n\n- Ingest data from a multitude of sources simultaneously\n- Transform data with a wide range of filters\n- Send data to a wide variety of destinations\n- Plugin architecture for inputs, filters, and codecs, and outputs\n- Apache 2.0 licensed\n\n## Pricing\n\nFree and open source under the Apache 2.0 license. Source code available at https://github.com/elastic/logstash\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/logstash)\n"
+updated_at: "2026-12-07 16:53"

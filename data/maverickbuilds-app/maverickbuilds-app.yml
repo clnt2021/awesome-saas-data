@@ -1,0 +1,11 @@
+name: "maverickbuilds.app"
+description: "Build planning, analytics and data management apps with multidimensional models, workflows, automations, integrations and dashboards, with an AI developer inside. Includes an MCP server for Claude and ChatGPT. Free hosted Playground, or self-host the source-available Community Edition with unlimited users."
+source_url: "https://maverickbuilds.app"
+category: "Internal Tools"
+tags:
+  - "ai-powered"
+  - "self-hosted"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/maverickbuilds.app.ico"
+markdown: "## Overview\n\nmaverickbuilds.app is a platform for building planning, analytics and data management apps with multidimensional models, workflows, automations, integrations and dashboards.\n\n## Features\n\n- Multidimensional models\n- Workflows and automations\n- Integrations and dashboards\n- AI developer inside\n- MCP server for Claude and ChatGPT\n- Free hosted Playground\n- Self-host source-available Community Edition with unlimited users\n\n## Pricing\n\nFree hosted Playground available. Self-hosted Community Edition available.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/maverickbuildsapp)\n"
+updated_at: "2026-12-07 16:53"

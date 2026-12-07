@@ -1,0 +1,9 @@
+name: "Middleware"
+description: "Track performance of API and webpages with real-time alerts and uptime monitoring."
+source_url: "https://middleware.io/product/synthetic-monitoring/"
+category: "Uptime Monitoring"
+tags:
+  - "uptime-monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/middleware.io.ico"
+markdown: "## Overview\n\nMiddleware tracks performance of APIs and webpages with real-time alerts and uptime monitoring.\n\n## Features\n\n- API performance tracking\n- Webpage performance tracking\n- Real-time alerts\n- Uptime monitoring\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://middleware.io/product/synthetic-monitoring/\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/middleware-synthetic)\n"
+updated_at: "2026-12-07 16:53"

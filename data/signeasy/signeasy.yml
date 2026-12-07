@@ -1,0 +1,12 @@
+name: "Signeasy"
+description: "Signeasy is a mobile-first electronic signature app for small businesses and individuals. It allows signing documents on iOS, Android, and web with cloud storage integrations. Freemium and paid plans."
+source_url: "https://signeasy.com/"
+category: "E-Signature"
+tags:
+  - "freemium"
+  - "paid"
+  - "mobile"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/signeasy.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://signeasy.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome E-Signature](https://e-signature.ever.works/item/signeasy)\n"
+updated_at: "2026-12-07 16:53"

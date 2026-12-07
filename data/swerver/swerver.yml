@@ -1,0 +1,10 @@
+name: "swerver"
+description: "High-performance x402 gateway proxy. Point it at any upstream API, set per-route USDC pricing, and swerver handles 402 negotiation, payment verification, and settlement. Built in Zig (3.4M rps on 64 cores). Dashboard for gateway management, API directory for agent discovery, direct wallet settlement (0% fee) or managed Stripe payouts (2%). Base network, USDC."
+source_url: "https://x402.swerver.net"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.swerver.net.ico"
+markdown: "# swerver\n\n## Overview\nHigh-performance x402 gateway proxy for accepting x402 payments.\n\n## Features\n- Point at any upstream API\n- Per-route USDC pricing\n- 402 negotiation, payment verification, and settlement\n- Built in Zig (3.4M rps on 64 cores)\n- Dashboard for gateway management\n- API directory for agent discovery\n- Direct wallet settlement (0% fee)\n- Managed Stripe payouts (2%)\n- Base network, USDC\n\n## Pricing\nDirect wallet settlement: 0% fee. Managed Stripe payouts: 2% fee.\n\n## Deployment\nSelf-hosted gateway proxy.\n\n## Integrations\n- Docs: https://x402.swerver.net/docs\n- Directory: https://x402.swerver.net/directory\n- Website: https://x402.swerver.net\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/swerver)\n"
+updated_at: "2026-12-07 16:53"

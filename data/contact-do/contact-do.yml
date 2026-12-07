@@ -1,0 +1,9 @@
+name: "Contact.do"
+description: "Contact.do provides a contact form in a link, described as bitly for contact forms."
+source_url: "https://contact.do/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/contact.do.ico"
+markdown: "## Overview\n\nContact.do provides a simple contact form service via a shareable link.\n\n## Key Features\n\n- Contact form in a link\n- Simple URL-based contact forms\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/contact-do)\n"
+updated_at: "2026-12-07 16:53"

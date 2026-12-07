@@ -1,0 +1,10 @@
+name: "Scribus"
+description: "Fully featured, free and open-source desktop publishing tool. Provides professional page layout, typesetting, and print-ready document creation for nonprofit publications and materials."
+source_url: "https://www.scribus.net/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.scribus.net.ico"
+markdown: "## Overview\n\nScribus is a fully featured, free and open-source desktop publishing tool. It provides professional page layout, typesetting, and print-ready document creation for nonprofit publications and materials.\n\n## Key Features\n\n- Professional page layout\n- Typesetting and typography\n- CMYK color support\n- PDF export\n- Open source (desktop)\n\n## Pricing\n\nFree and open-source under the GNU General Public License.\n\n## License\n\nGNU General Public License (GPL)\n\n## Repository\n\nhttps://github.com/scribusproject/scribus\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/scribus)\n"
+updated_at: "2026-12-07 16:53"

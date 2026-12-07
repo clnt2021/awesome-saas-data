@@ -1,0 +1,9 @@
+name: "restdb.io"
+description: "restdb.io is a fast and straightforward NoSQL cloud database service with schema, relations, automatic REST API (with MongoDB-like queries), and a multi-user admin UI. The free plan allows 3 users, 2,500 records, and 1 API request per second."
+source_url: "https://restdb.io"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/restdb.io.ico"
+markdown: "## Overview\n\nrestdb.io is a fast and straightforward NoSQL cloud database service.\n\n## Features\n\n- Schema and relations\n- Automatic REST API with MongoDB-like queries\n- Multi-user admin UI\n- Efficient data management\n\n## Pricing\n\nFree plan allows:\n- 3 users\n- 2,500 records\n- 1 API request per second\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/restdbio)\n"
+updated_at: "2026-12-07 16:53"

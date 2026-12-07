@@ -1,0 +1,11 @@
+name: "Udemy"
+description: "Udemy is an online learning and teaching marketplace with over 210,000 courses and 62 million students. It offers courses on programming, business, design, and more, taught by independent instructors. Courses are sold individually with lifetime access, and the platform includes a free plan with select free courses."
+source_url: "https://www.udemy.com"
+category: "LMS"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.udemy.com.ico"
+markdown: "## Overview\n\nUdemy is an online learning platform that enables instructors to create and sell courses on a wide range of topics, while learners can purchase courses for lifetime access.\n\n## Features\n\n- Over 210,000 courses across business, technology, design, and personal development\n- Courses taught by independent instructors\n- Lifetime access to purchased courses\n- Mobile and TV apps for learning on the go\n- Certificate of completion for paid courses\n- Free courses available\n\n## Pricing\n\nCourses are priced individually, typically ranging from free to several hundred dollars. Udemy frequently offers discounts. Instructors receive a revenue share based on how the student was acquired.\n\n## Deployment\n\nCloud-hosted (SaaS).\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/udemy)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Invoice Ninja"
+description: "Invoice Ninja is a free and open-source ERP software platform for invoicing, accounting, and business management. It is written in PHP and offers self-hosted deployment for small businesses and freelancers."
+source_url: "https://invoiceninja.com/"
+category: "ERP"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/invoiceninja.com.ico"
+markdown: "## Overview\n\nInvoice Ninja is a free and open-source ERP software platform designed for invoicing, accounting, and business management. It is written in PHP and supports self-hosted deployment.\n\n## Features\n\n- Invoicing and billing\n- Accounting and expense tracking\n- Client management\n- Payment gateway integrations\n- Recurring invoices\n- Self-hosted deployment\n- Open-source\n\n## Pricing\n\nFree and open-source self-hosted version. Cloud-hosted plans available (pricing on website).\n\n## Repository\n\nhttps://github.com/invoiceninja/invoiceninja\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/invoice-ninja)\n- [Awesome Invoicing](https://invoicing.ever.works/item/invoice-ninja)\n"
+updated_at: "2026-12-07 16:53"

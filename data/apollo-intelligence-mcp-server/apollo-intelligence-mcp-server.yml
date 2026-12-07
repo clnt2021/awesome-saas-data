@@ -1,0 +1,9 @@
+name: "Apollo Intelligence MCP Server"
+description: "Apollo Intelligence MCP Server is a 26-tool MCP server covering intelligence feeds, crypto, OSINT, DeFi, proxy, and search. Accessible via npx @apollo_ai/mcp-proxy."
+source_url: "https://www.npmjs.com/package/@apollo_ai/mcp-proxy"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "## Overview\n\nApollo Intelligence MCP Server provides 26 MCP tools for intelligence-related data access.\n\n## Features\n\n- 26 MCP tools\n- Intelligence feeds\n- Crypto data\n- OSINT\n- DeFi data\n- Proxy tools\n- Search\n- Usage: `npx @apollo_ai/mcp-proxy`\n\n## Pricing\n\nNot specified.\n\n## Deployment\n\nnpm package (MCP server).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/apollo-intelligence-mcp-server)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Layeredy Uptime"
+description: "Uptime monitoring and status-pages."
+source_url: "https://layeredy.com/uptime"
+category: "Uptime Monitoring"
+tags:
+  - "uptime-monitoring"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/layeredy.com.ico"
+markdown: "## Overview\n\nLayeredy Uptime provides uptime monitoring and status pages.\n\n## Features\n\n- Uptime monitoring\n- Status pages\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://layeredy.com/uptime\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/layeredy-uptime)\n"
+updated_at: "2026-12-07 16:53"

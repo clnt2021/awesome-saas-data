@@ -1,0 +1,9 @@
+name: "Wildbook"
+description: "Wildbook is an open source wildlife conservation platform that supports researchers by enabling global collaboration and automation of photo ID matching. It uses computer vision and machine learning to identify individual animals from photographs, helping track populations of whales, sharks, giraffes, and other species."
+source_url: "https://www.wildbook.org/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.wildbook.org.ico"
+markdown: "## Overview\n\nWildbook is Wild Me's first product, an open source software platform that supports wildlife researchers by allowing collaboration across the globe and automation of photo ID matching. The platform uses computer vision to identify individual animals from photographs, enabling population tracking and conservation research.\n\n## Key Features\n\n- Photo identification and individual animal recognition\n- Global researcher collaboration tools\n- Computer vision and machine learning for animal ID matching\n- Population tracking and analytics\n- Open source codebase\n- Multi-species support (whales, sharks, giraffes, zebras, and more)\n\n## Deployment\n\nCloud-based platform with open source deployment options.\n\n## Integrations\n\n- Wild Me computer vision APIs\n- Research partner platforms\n- Conservation data repositories\n\n## Pricing\n\nFree and open source for research and conservation use.\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/wildbook)\n"
+updated_at: "2026-12-07 16:53"

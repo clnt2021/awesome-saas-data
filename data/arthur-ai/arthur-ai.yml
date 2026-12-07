@@ -1,0 +1,12 @@
+name: "Arthur AI"
+description: "Arthur AI offers model monitoring and observability for ML models in production. It helps teams detect drift, bias, and performance issues. Pricing is enterprise paid."
+source_url: "https://www.arthur.ai/"
+category: "AI Governance"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "observability"
+icon_url: "https://icons.duckduckgo.com/ip3/www.arthur.ai.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.arthur.ai/>\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/arthur-ai)\n"
+updated_at: "2026-12-07 16:53"

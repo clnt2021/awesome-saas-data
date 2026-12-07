@@ -1,0 +1,10 @@
+name: "Powerspring"
+description: "OpenAI-compatible API for open-weight models, including gpt-oss, DeepSeek, GLM, Qwen and Gemma; every request runs on EU infrastructure owned by EU companies, Powerspring does not store prompts or outputs, and billing is from prepaid credits in euros. Proprietary commercial product."
+source_url: "https://powerspring.eu"
+category: "LLM Gateways"
+tags:
+  - "managed"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/powerspring.eu.ico"
+markdown: "## Overview\n\nPowerspring is an OpenAI-compatible API for open-weight models, including gpt-oss, DeepSeek, GLM, Qwen and Gemma. Every request runs on EU infrastructure owned by EU companies, Powerspring does not store prompts or outputs, and billing is from prepaid credits in euros.\n\n## Features\n\n- OpenAI-compatible API\n- Open-weight models (gpt-oss, DeepSeek, GLM, Qwen, Gemma)\n- EU infrastructure owned by EU companies\n- No prompt or output storage\n- Prepaid credits in euros\n\n## Pricing Model\n\nPrepaid credits in euros.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://powerspring.eu\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/powerspring)\n"
+updated_at: "2026-12-07 16:53"

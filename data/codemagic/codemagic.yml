@@ -1,0 +1,10 @@
+name: "Codemagic"
+description: "CI/CD platform for mobile apps with 500 free build minutes/month. Automates building, testing, and publishing mobile applications."
+source_url: "https://codemagic.io/"
+category: "AI Testing Tools"
+tags:
+  - "free-plan"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/codemagic.io.ico"
+markdown: "## Overview\n\nCodemagic is a CI/CD platform for mobile apps that automates building, testing, and publishing mobile applications.\n\n## Features\n\n- CI/CD for mobile apps\n- 500 free build minutes/month\n- Automated testing\n- App store publishing\n- Mobile build environment\n\n## Pricing\n\nFree tier: 500 build minutes/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/codemagic)\n"
+updated_at: "2026-12-07 16:53"

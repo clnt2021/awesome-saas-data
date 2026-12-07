@@ -1,0 +1,9 @@
+name: "MLflow"
+description: "Open-source ML lifecycle platform with experiment tracking, model registry, and LLM evaluation tools."
+source_url: "https://github.com/mlflow/mlflow"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMLflow is an open-source ML lifecycle platform that provides experiment tracking, model registry, and LLM evaluation tools.\n\n## Features\n\n- Open-source ML lifecycle platform\n- Experiment tracking\n- Model registry\n- LLM evaluation tools\n\n## Pricing\n\nOpen source. Repository: https://github.com/mlflow/mlflow\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/mlflow)\n"
+updated_at: "2026-12-07 16:53"

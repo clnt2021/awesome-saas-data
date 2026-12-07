@@ -1,0 +1,10 @@
+name: "GATEWAY"
+description: "Canonical Algorand x402 discovery router (Exact AVM, dual-accept testnet+mainnet). Free cleaned `/registry` + paid `/discover` / `/probe` / `/batch` / `/diff` via GoPlausible facilitator. MCP + `agents.txt` / `llms.txt` / Agentverse. Challenge tag `x402-global-challenge`."
+source_url: "https://gateway-x402.vercel.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/gateway-x402.vercel.app.ico"
+markdown: "# GATEWAY\n\n## Overview\nCanonical Algorand x402 discovery router.\n\n## Features\n- Exact AVM\n- Dual-accept testnet+mainnet\n- Free cleaned `/registry`\n- Paid `/discover` / `/probe` / `/batch` / `/diff`\n- GoPlausible facilitator\n- MCP support\n- `agents.txt` / `llms.txt` / Agentverse\n- Challenge tag: `x402-global-challenge`\n\n## Pricing\nFree registry; paid discovery endpoints.\n\n## Deployment\nHosted service on Vercel.\n\n## Integrations\n- agents.txt: https://gateway-x402.vercel.app/agents.txt\n- MCP: https://gateway-x402.vercel.app/mcp\n- Discovery: https://gateway-x402.vercel.app/.well-known/x402.json\n- Skill: https://github.com/henrysammarfo/gateway/blob/main/SKILL.md\n- GitHub: https://github.com/henrysammarfo/gateway\n- Website: https://gateway-x402.vercel.app\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/gateway)\n"
+updated_at: "2026-12-07 16:53"

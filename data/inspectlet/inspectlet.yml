@@ -1,0 +1,9 @@
+name: "Inspectlet"
+description: "Inspectlet records visitor sessions and provides heatmaps for form and click analysis. It supports web applications with features like conversion funnels and error tracking. Offers a free plan and paid tiers based on recordings."
+source_url: "https://www.inspectlet.com/"
+category: "Session Replay"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.inspectlet.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.inspectlet.com/>\n\n## Listed in\n\n- [Awesome Session Replay](https://session-replay.ever.works/item/inspectlet)\n"
+updated_at: "2026-12-07 16:53"

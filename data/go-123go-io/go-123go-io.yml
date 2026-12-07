@@ -1,0 +1,11 @@
+name: "Go (123Go.io)"
+description: "Low-code platform for enterprise databases. Enables building internal tools and applications on top of enterprise data sources without extensive coding. Pricing: paid enterprise platform."
+source_url: "https://www.123Go.io"
+category: "Internal Tools"
+tags:
+  - "low-code"
+  - "enterprise"
+  - "database"
+icon_url: "https://icons.duckduckgo.com/ip3/www.123go.io.ico"
+markdown: "## Overview\n\nGo (123Go.io) is a low-code platform for enterprise databases.\n\n## Key Features\n\n- Low-code development for enterprise databases\n- Build internal tools on top of enterprise data sources\n- Enterprise-grade features\n\n## Pricing\n\nPaid enterprise platform.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/go-123goio)\n"
+updated_at: "2026-12-07 16:53"

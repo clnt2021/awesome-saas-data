@@ -1,0 +1,11 @@
+name: "ZOT OCI Registry"
+description: "Production-ready vendor-neutral OCI-native container image registry. Self-hosted, open-source project licensed under Apache-2.0, with Go and Docker support."
+source_url: "https://zotregistry.io/"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/zotregistry.io.ico"
+markdown: "## Overview\n\nZOT is a production-ready, vendor-neutral OCI-native container image registry. It provides a complete implementation of the OCI distribution specification for storing and distributing container images.\n\n## Deployment\n\nSelf-hosted. Built with Go, supports Docker deployment.\n\n## License\n\nApache-2.0 License. Source code available on GitHub.\n\n## Features\n\n- OCI-native container image registry\n- Vendor-neutral\n- Production-ready\n- Go-based implementation\n- Docker support\n\n## Pricing\n\nFree and open-source under the Apache-2.0 license.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/zot-oci-registry)\n"
+updated_at: "2026-12-07 16:53"

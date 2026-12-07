@@ -1,0 +1,9 @@
+name: "DomainCanary"
+description: "DomainCanary is a DMARC enforcement service that protects your domain from email spoofing. The first domain is free with 90 days of report detail and step-by-step policies you publish yourself."
+source_url: "https://domaincanary.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/domaincanary.com.ico"
+markdown: "## Overview\n\nDomainCanary enforces DMARC policies to protect domains from email spoofing.\n\n## Key Features\n\n- DMARC enforcement\n- Protects domains from email spoofing\n- First domain free with 90 days of report detail\n- Step-by-step policies you publish yourself\n\n## Pricing\n\nFree tier (first domain free). Paid plans for additional domains.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/domaincanary)\n"
+updated_at: "2026-12-07 16:53"

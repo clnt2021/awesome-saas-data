@@ -1,0 +1,11 @@
+name: "Smallest.ai (Waves)"
+description: "Smallest.ai offers a lightning-fast TTS API with sub-100ms latency, designed for real-time conversational agents and voice bots. It is optimized for speed in voice-based AI interactions."
+source_url: "https://smallest.ai/"
+category: "Text-to-Speech"
+tags:
+  - "api"
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/smallest.ai.ico"
+markdown: "## Overview\n\nSmallest.ai (Waves) delivers lightning-fast TTS with sub-100ms latency for real-time conversational agents and voice bots.\n\n## Pricing\n\nFree (10k chars/mo) / PAYG ($0.08/1k chars)\n\n## Deployment\n\nCloud\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/smallestai-waves)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "proofbundle"
+description: "Signed, portable receipts for AI evaluation and review results, verifiable offline with the public key alone: Ed25519 over canonical JSON (RFC 8785), RFC 6962 Merkle inclusion for samples, optional SD-JWT selective disclosure and in-toto statement export, a verifier with a fixed exit-code contract and a 130-case conformance corpus. Establishes evidence integrity, not whether the result is correct. MIT."
+source_url: "https://github.com/b7n0de/proofbundle"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nproofbundle provides signed, portable receipts for AI evaluation and review results, verifiable offline with the public key alone.\n\n## Features\n\n- Signed, portable receipts for AI evaluation and review results\n- Offline verification with public key\n- Ed25519 over canonical JSON (RFC 8785)\n- RFC 6962 Merkle inclusion for samples\n- Optional SD-JWT selective disclosure\n- in-toto statement export\n- Verifier with fixed exit-code contract\n- 130-case conformance corpus\n- Establishes evidence integrity\n\n## Pricing\n\nOpen source under the MIT license. Repository: https://github.com/b7n0de/proofbundle\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/proofbundle)\n"
+updated_at: "2026-12-07 16:53"

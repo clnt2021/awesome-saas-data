@@ -1,0 +1,10 @@
+name: "CrewAI"
+description: "Open-source framework for orchestrating role-playing autonomous AI agents, offering role-based testing scenarios, team collaboration testing, process validation tools, and performance metrics tracking. Licensed under MIT."
+source_url: "https://github.com/joaomdmoura/crewAI"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCrewAI is an open-source framework for orchestrating role-playing autonomous AI agents with role-based testing and collaboration features.\n\n## Features\n\n- Role-based testing scenarios\n- Team collaboration testing\n- Process validation tools\n- Performance metrics tracking\n- Agent role definition and assignment\n\n## Pricing\n\nFree and open-source under the MIT license. Repository: https://github.com/joaomdmoura/crewAI\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/crewai)\n"
+updated_at: "2026-12-07 16:53"

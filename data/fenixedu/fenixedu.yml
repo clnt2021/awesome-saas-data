@@ -1,0 +1,11 @@
+name: "FenixEdu"
+description: "FenixEdu is an open-source academic management system and learning management system developed by Portuguese universities. It provides student information, course management, and academic administration capabilities. Released under the Apache License 2.0, it supports self-hosted deployment."
+source_url: "https://fenixedu.org/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/fenixedu.org.ico"
+markdown: "## Overview\n\nFenixEdu is an open-source academic management system (AMS) and learning management system developed collaboratively by Portuguese universities, including Instituto Superior Técnico and Universidade de Aveiro.\n\n## Features\n\n- Open-source under the Apache License 2.0\n- Student information system (SIS) capabilities\n- Course and curriculum management\n- Enrollment and registration\n- Grade management\n- Academic calendar\n- Self-hosted deployment\n- Modular architecture\n- Multi-institution support\n\n## Pricing\n\nFree and open-source under Apache License 2.0. Self-hosted deployment with no licensing fees.\n\n## Repository\n\nSource code available on GitHub at github.com/FenixEdu\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/fenixedu)\n"
+updated_at: "2026-12-07 16:53"

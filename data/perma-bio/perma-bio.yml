@@ -1,0 +1,10 @@
+name: "Perma.bio"
+description: "A flat-price link-in-bio service offering Evergreen at $18/yr and Pro at $39/yr with 0% platform fees. It is a closed-source SaaS for creators who want a simple bio link page."
+source_url: "https://perma.bio/"
+category: "Link in Bio"
+tags:
+  - "paid"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/perma.bio.ico"
+markdown: "## Overview\n\nPerma.bio is a closed-source link-in-bio SaaS with flat annual pricing. It offers an Evergreen plan at $18/year and a Pro plan at $39/year, both with 0% platform fees.\n\n## Pricing Model\n\nPaid subscription with two tiers: Evergreen ($18/yr) and Pro ($39/yr). No platform fees on transactions.\n\n## Deployment\n\nCloud-hosted SaaS.\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/perma-bio)\n"
+updated_at: "2026-12-07 16:53"

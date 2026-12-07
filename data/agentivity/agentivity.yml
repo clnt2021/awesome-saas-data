@@ -1,0 +1,10 @@
+name: "Agentivity"
+description: "Build teams of AI agents and workflows without code. Each agent has its own role, information, and tools, with a manager agent that can split work and a person who can approve before anything goes out. Can be hosted or self-hosted with Docker."
+source_url: "https://www.agentivity.io"
+category: "Internal Tools"
+tags:
+  - "ai-powered"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.agentivity.io.ico"
+markdown: "## Overview\n\nAgentivity is a platform for building teams of AI agents and workflows without code.\n\n## Features\n\n- Each agent has its own role, information, and tools\n- Manager agent can split work among agents\n- Human approval step before anything goes out\n- Hosted or self-hosted with Docker\n\n## Deployment\n\nCloud-hosted or self-hosted via Docker.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/agentivity)\n"
+updated_at: "2026-12-07 16:53"

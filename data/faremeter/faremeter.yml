@@ -1,0 +1,11 @@
+name: "Faremeter"
+description: "TypeScript facilitator, middleware, and examples for x402 payments. Community project providing facilitator implementation and middleware for x402 payment flows."
+source_url: "https://github.com/faremeter/faremeter"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "typescript"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFaremeter is a TypeScript facilitator, middleware, and examples project for x402 payments. It provides facilitator implementation and middleware for x402 payment flows.\n\n## Key Features\n\n- TypeScript facilitator for x402 payments\n- Middleware for x402 payment flows\n- Example implementations\n- Community-driven open source project\n\n## Deployment\n\nSelf-hostable from GitHub repository.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/faremeter)\n"
+updated_at: "2026-12-07 16:53"

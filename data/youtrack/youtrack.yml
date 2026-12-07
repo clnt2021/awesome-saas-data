@@ -1,0 +1,9 @@
+name: "YouTrack"
+description: "Free hosted YouTrack (InCloud) for FOSS projects and private projects (free for three users). Includes time tracking and agile boards."
+source_url: "https://www.jetbrains.com/youtrack"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jetbrains.com.ico"
+markdown: "## Overview\n\nYouTrack is an issue tracking and agile project management tool from JetBrains, with free hosting for FOSS and small private projects.\n\n## Features\n\n- Issue tracking\n- Agile boards\n- Time tracking\n- Free hosted YouTrack (InCloud)\n- Free for FOSS projects and private projects (up to 3 users)\n\n## Pricing\n\nFree for FOSS projects and up to 3 users for private projects. Paid plans for larger teams.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/youtrack)\n"
+updated_at: "2026-12-07 16:53"

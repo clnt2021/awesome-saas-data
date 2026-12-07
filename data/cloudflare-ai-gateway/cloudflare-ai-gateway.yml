@@ -1,0 +1,13 @@
+name: "Cloudflare AI Gateway"
+description: "Cloudflare AI Gateway is a managed edge service that sits between applications and AI providers to provide caching, rate limiting, request retries, fallback models, and analytics. It operates on Cloudflare's global network with a generous free tier for observability and control."
+source_url: "https://developers.cloudflare.com/ai-gateway"
+category: "LLM Gateways"
+tags:
+  - "free-plan"
+  - "managed"
+  - "api"
+  - "ai-powered"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.cloudflare.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://developers.cloudflare.com/ai-gateway>\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/cloudflare-ai-gateway)\n"
+updated_at: "2026-12-07 16:53"

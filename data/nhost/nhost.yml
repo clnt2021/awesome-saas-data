@@ -1,0 +1,12 @@
+name: "Nhost"
+description: "Managed backend built on Hasura and Supabase stack offering GraphQL API, PostgreSQL, authentication, storage, and serverless functions. Focuses on rapid development with Git-based deployments."
+source_url: "https://nhost.io/"
+category: "Backend-as-a-Service"
+tags:
+  - "managed"
+  - "free-plan"
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/nhost.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://nhost.io/>\n\n## Listed in\n\n- [Awesome Backend-as-a-Service](https://baas.ever.works/item/nhost)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/nhost)\n"
+updated_at: "2026-12-07 16:53"

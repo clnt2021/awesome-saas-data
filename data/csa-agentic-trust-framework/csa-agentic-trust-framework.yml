@@ -1,0 +1,10 @@
+name: "CSA Agentic Trust Framework"
+description: "Cloud Security Alliance / MassiveScale framework defining 5 Core Elements (Identity, Behavior, Data Governance, Segmentation, Incident Response) with 25 requirements across a 4-tier maturity model (Intern, Junior, Senior, Principal). Public Review Draft v0.9.1 (April 2026). Two conformance tiers: ATF Compatible / ATF Certified."
+source_url: "https://github.com/massivescale-ai/agentic-trust-framework"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThe CSA Agentic Trust Framework is a Cloud Security Alliance / MassiveScale framework defining 5 Core Elements (Identity, Behavior, Data Governance, Segmentation, Incident Response) with 25 requirements across a 4-tier maturity model (Intern, Junior, Senior, Principal). It is a Public Review Draft v0.9.1 (April 2026) with two conformance tiers: ATF Compatible and ATF Certified.\n\n## Category\n\nFrameworks & Standards\n\n## Pricing\n\nOpen source, free to use.\n\n## License\n\nApache-2.0.\n\n## Source\n\nRepository: https://github.com/massivescale-ai/agentic-trust-framework\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/csa-agentic-trust-framework)\n"
+updated_at: "2026-12-07 16:53"

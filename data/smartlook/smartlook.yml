@@ -1,0 +1,10 @@
+name: "Smartlook"
+description: "Smartlook offers qualitative analytics for websites and mobile apps, including session recordings and heatmaps. It supports iOS, Android, and web platforms with event tracking and funnels. Provides free and paid plans based on session volume."
+source_url: "https://www.smartlook.com/"
+category: "Session Replay"
+tags:
+  - "freemium"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/www.smartlook.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.smartlook.com/>\n\n## Listed in\n\n- [Awesome Session Replay](https://session-replay.ever.works/item/smartlook)\n"
+updated_at: "2026-12-07 16:53"

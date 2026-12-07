@@ -1,0 +1,9 @@
+name: "Commit"
+description: "Supply chain trust scoring for npm, PyPI, Cargo, and Go packages. Scores maintainer concentration, OIDC publisher gaps, and release consistency to surface high-risk dependency patterns that vulnerability databases miss. CLI, GitHub Action, IDE hooks, REST API, and MCP server."
+source_url: "https://getcommit.dev"
+category: "AI Governance"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/getcommit.dev.ico"
+markdown: "## Overview\n\nCommit is a supply chain trust scoring tool for npm, PyPI, Cargo, and Go packages.\n\n## Features\n\n- Supply chain trust scoring\n- Scores maintainer concentration\n- OIDC publisher gap detection\n- Release consistency checking\n- CLI, GitHub Action, IDE hooks, REST API, and MCP server\n\n## Pricing\n\nCommercial. Website: https://getcommit.dev\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/commit)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "A2 Hosting"
+description: "Web hosting provider offering shared, VPS, and dedicated server plans. Emphasizes speed and developer-friendly features like SSH and Git. Paid plans with money-back guarantee."
+source_url: "https://www.a2hosting.com/"
+category: "VPS Hosting"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.a2hosting.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.a2hosting.com/>\n\n## Listed in\n\n- [Awesome VPS Hosting](https://vps-hosting.ever.works/item/a2-hosting)\n"
+updated_at: "2026-12-07 16:53"

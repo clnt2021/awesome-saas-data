@@ -1,0 +1,9 @@
+name: "Temp-Mail.org"
+description: "Temp-Mail.org provides temporary/disposable mail utilizing a range of domains. Email addresses refresh every time the page is reloaded. It is entirely free and does not include any pricing for their services."
+source_url: "https://temp-mail.org/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/temp-mail.org.ico"
+markdown: "## Overview\n\nTemp-Mail.org provides temporary/disposable email addresses.\n\n## Key Features\n\n- Range of domains\n- Email address refreshes on page reload\n- Entirely free\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/temp-mail-org)\n"
+updated_at: "2026-12-07 16:53"

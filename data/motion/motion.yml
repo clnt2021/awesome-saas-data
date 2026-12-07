@@ -1,0 +1,9 @@
+name: "Motion"
+description: "AI-driven time blocking and task scheduling tool that integrates tasks with calendar views. Best for individuals and managers needing automated prioritization and rescheduling."
+source_url: "https://motion.com"
+category: "Remote Team Tools"
+tags:
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/motion.com.ico"
+markdown: "## Overview\n\nMotion is an AI-powered productivity platform that merges task management with intelligent time blocking. It automatically schedules tasks based on priority and availability, offering dynamic rescheduling and prioritization.\n\n## Key Features\n\n- AI task scheduling and time blocking\n- Integrations with Google Calendar and Outlook\n- Automatic rescheduling based on new tasks\n- Personal and team-level planning views\n- Priority-based task recommendations\n\n## Pricing\n\nFree plan for individuals. Paid plans start at $9.99/user/month for advanced features and team collaboration.\n\n## Listed in\n\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/motion)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "FairRankTune"
+description: "A Python tool for fairness-aware ranking tuning, part of the Fairness subsection in the Responsible AI tools directory."
+source_url: "https://kcachel.github.io/fairranktune/"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/kcachel.github.io.ico"
+markdown: "## Overview\n\nFairRankTune is a Python tool for fairness-aware ranking tuning. Part of the Fairness subsection.\n\n## Language\n\nPython\n\n## Category\n\nFairness\n\n## Website\n\nhttps://kcachel.github.io/fairranktune/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/fairranktune)\n"
+updated_at: "2026-12-07 16:53"

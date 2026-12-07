@@ -1,0 +1,9 @@
+name: "Browser wallet example"
+description: "React + Hono full-stack browser wallet example for x402."
+source_url: "https://github.com/coinbase/x402"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Browser wallet example\n\n## Overview\nReact + Hono full-stack browser wallet example for x402.\n\n## Pricing\nFree and open source.\n\n## Deployment\nClient-side React + Hono full-stack.\n\n## Integrations\n- GitHub: https://github.com/coinbase/x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/browser-wallet-example)\n"
+updated_at: "2026-12-07 16:53"

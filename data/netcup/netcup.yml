@@ -1,0 +1,9 @@
+name: "netcup"
+description: "German hosting provider specializing in VPS, dedicated servers, and domain registration. Known for low prices and high hardware specifications. Paid plans primarily targeting the EU market."
+source_url: "https://www.netcup.eu/"
+category: "VPS Hosting"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.netcup.eu.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.netcup.eu/>\n\n## Listed in\n\n- [Awesome VPS Hosting](https://vps-hosting.ever.works/item/netcup)\n"
+updated_at: "2026-12-07 16:53"

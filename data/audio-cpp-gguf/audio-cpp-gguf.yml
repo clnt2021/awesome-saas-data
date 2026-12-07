@@ -1,0 +1,11 @@
+name: "audio.cpp-GGUF"
+description: "audio.cpp-GGUF is an open-source text-to-speech model by audio-cpp, hosted on Hugging Face. It is a 16.6M parameter GGUF-quantized model for speech synthesis."
+source_url: "https://huggingface.co/audio-cpp/audio.cpp-gguf"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "model-weights"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Overview\n\naudio.cpp-GGUF is an open-source text-to-speech model developed by audio-cpp and hosted on Hugging Face.\n\n## Details\n\n- Task: Text-to-Speech\n- Parameters: 16.6M\n- Format: GGUF\n- Platform: Hugging Face Hub\n- Updated: about 17 hours ago\n- Downloads: 10M\n- Likes: 343\n\n## License\n\nLicense information is available on the Hugging Face model page.\n\n## Repository\n\nhttps://huggingface.co/audio-cpp/audio.cpp-gguf\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/audio-cpp-gguf)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Cyrus IMAP"
+description: "Cyrus IMAP is an open-source IMAP and POP3 mail server developed by Carnegie Mellon University. It is designed for scalability and efficiency in large-scale email environments. The server is released under a BSD-style license and supports RFC standards for email protocols."
+source_url: "https://www.cyrusimap.org/"
+category: "Transactional Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cyrusimap.org.ico"
+markdown: "## Overview\n\nCyrus IMAP is an open-source IMAP and POP3 mail server developed by Carnegie Mellon University. It is designed for scalability and efficiency in large-scale email environments.\n\n## License\n\nReleased under a BSD-style license.\n\n## Features\n\n- IMAP and POP3 protocols\n- Designed for large-scale deployment\n- RFC standards compliance\n- Scalable mailbox storage\n- Efficient message delivery\n\n## Repository\n\nSource code available at https://github.com/cyrusimap/cyrus-imapd\n\n## Pricing\n\nFree and open-source software.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/cyrus-imap)\n"
+updated_at: "2026-12-07 16:53"

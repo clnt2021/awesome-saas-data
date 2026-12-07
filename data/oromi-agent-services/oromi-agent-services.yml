@@ -1,0 +1,9 @@
+name: "Oromi Agent Services"
+description: "25 pay-per-call endpoints for AI agents: Companies House lookups & business-name availability checks, HM Land Registry property price trends & sold prices by postcode, EPC ratings, current UK statutory rates (Bank Rate, tax/NI/VAT thresholds, minimum wage), PDF & page text extraction, JSON Schema validation, URL liveness, street-level crime context, food hygiene ratings, email/domain/EU-VAT/IBAN verification, web extract & robots.txt checks, and crypto market context. $0.002–$0.05 USDC on Base via CDP facilitator."
+source_url: "https://agents.oromi.co.uk"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/agents.oromi.co.uk.ico"
+markdown: "## Overview\n\nOromi Agent Services provides 25 pay-per-call endpoints for AI agents.\n\n## Features\n\n- Companies House lookups & business-name availability checks\n- HM Land Registry property price trends & sold prices by postcode\n- EPC ratings\n- Current UK statutory rates (Bank Rate, tax/NI/VAT thresholds, minimum wage)\n- PDF & page text extraction\n- JSON Schema validation\n- URL liveness\n- Street-level crime context\n- Food hygiene ratings\n- Email/domain/EU-VAT/IBAN verification\n- Web extract & robots.txt checks\n- Crypto market context\n\n## Pricing\n\n- $0.002–$0.05 USDC on Base via CDP facilitator\n- No API keys, no signup\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/oromi-agent-services)\n"
+updated_at: "2026-12-07 16:53"

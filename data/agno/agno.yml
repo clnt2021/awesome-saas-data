@@ -1,0 +1,11 @@
+name: "Agno"
+description: "Python framework and runtime for building agents, serving them through an API, and managing them in a web interface. License: Apache-2.0. Hosting: self-hosted; vendor cloud available."
+source_url: "https://github.com/agno-agi/agno"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgno is a Python framework and runtime for building AI agents, serving them through an API, and managing them in a web interface.\n\n## Features\n\n- Agent building framework\n- API serving for agents\n- Web interface management\n- Python runtime\n\n## Deployment\n\n- Self-hosted\n- Vendor cloud available\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/agno)\n"
+updated_at: "2026-12-07 16:53"

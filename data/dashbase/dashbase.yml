@@ -1,0 +1,10 @@
+name: "Dashbase"
+description: "Build collaborative KPI dashboards from your SQL database. Provides dashboard creation and collaboration features for teams working with SQL data. Pricing: freemium with paid plans."
+source_url: "https://www.dashbase.ai"
+category: "Internal Tools"
+tags:
+  - "collaboration"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.dashbase.ai.ico"
+markdown: "## Overview\n\nDashbase enables building collaborative KPI dashboards from SQL databases.\n\n## Key Features\n\n- KPI dashboard builder\n- SQL database connectivity\n- Team collaboration features\n- Data visualization\n\n## Pricing\n\nFreemium model with paid plans.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/dashbase)\n"
+updated_at: "2026-12-07 16:53"

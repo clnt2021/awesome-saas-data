@@ -1,0 +1,10 @@
+name: "OpenNMS"
+description: "OpenNMS is an open-source enterprise network monitoring and management platform written in Java. It supports JRobin/RRDTool, Apache Cassandra, and PostgreSQL backends, offers auto-discovery, SNMP, syslog, plugins, trending, trend prediction, triggers, a full-control web app, distributed monitoring, and inventory under the AGPLv3 license."
+source_url: "https://www.opennms.org"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.opennms.org.ico"
+markdown: "## Overview\n\nOpenNMS is an open-source enterprise-grade network monitoring and management platform. It is written in Java and provides fault management, performance monitoring, and event management for networks and IT infrastructure.\n\n## Features\n\n- Auto-discovery of hosts and network devices\n- Agentless monitoring\n- SNMP, Syslog, and plugin support\n- Trending and trend prediction\n- Threshold triggers and alerts\n- MIB compiler\n- Full-control web application\n- Distributed monitoring and inventory\n- Access control and IPv6 support\n- Network maps\n- JRobin / RRDTool / Apache Cassandra, PostgreSQL data storage\n\n## License\n\nReleased under the Affero General Public License v3 (AGPLv3).\n\n## Repository\n\nhttps://github.com/OpenNMS/opennms\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/opennms)\n"
+updated_at: "2026-12-07 16:53"

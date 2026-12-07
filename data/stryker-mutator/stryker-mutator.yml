@@ -1,0 +1,11 @@
+name: "Stryker Mutator"
+description: "Mutation testing framework that pairs well with AI test generators."
+source_url: "https://github.com/stryker-mutator/stryker-js"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "javascript"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Stryker Mutator\n\n## Overview\n\nStryker Mutator is a mutation testing framework that pairs well with AI test generators.\n\n## Features\n\n- Mutation testing\n- JavaScript/TypeScript support\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/stryker-mutator)\n"
+updated_at: "2026-12-07 16:53"

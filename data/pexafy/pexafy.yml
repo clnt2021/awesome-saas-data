@@ -1,0 +1,10 @@
+name: "Pexafy"
+description: "Semantic image search API across 9 free photo sources (Unsplash, Pexels, Pixabay, Kaboompics & more), 9M+ photos under one JSON schema instead of one integration per source. Plain-language queries, reverse image search, filters on color, orientation and license. CORS is open on read endpoints. The free plan includes 5,000 API requests/month and 1 key, no app review."
+source_url: "https://pexafy.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/pexafy.com.ico"
+markdown: "## Overview\n\nPexafy is a semantic image search API across multiple free photo sources.\n\n## Features\n\n- Semantic image search API\n- 9 free photo sources (Unsplash, Pexels, Pixabay, Kaboompics & more)\n- 9M+ photos under one JSON schema\n- Plain-language queries\n- Reverse image search\n- Filters on color, orientation and license\n- CORS open on read endpoints\n- Free plan: 5,000 API requests/month and 1 key\n- No app review\n\n## Pricing\n\nFree plan includes 5,000 API requests/month and 1 key, no app review.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pexafy)\n"
+updated_at: "2026-12-07 16:53"

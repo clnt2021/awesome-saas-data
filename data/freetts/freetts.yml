@@ -1,0 +1,10 @@
+name: "FreeTTS"
+description: "FreeTTS is an open-source text-to-speech system written in Java, first released on December 14, 2001, with the latest version from March 9, 2009. It is cross-platform and supports English with several voices under a BSD license."
+source_url: "https://freetts.sourceforge.io/"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "cross-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/freetts.sourceforge.io.ico"
+markdown: "## Overview\n\nFreeTTS is an open-source text-to-speech system written in Java.\n\n## Technical Details\n\n- **First public release date**: 2001, December 14\n- **Latest stable version**: 2009, March 9\n- **License**: BSD\n- **Available languages**: English...\n- **Available voices**: Several\n- **Programming language**: Java\n- **Operating system(s)**: Cross-platform\n\n## Creators\n\nPaul Lamere, Philip Kwok, Dirk Schnelle-Walka, Willie Walker and others\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/freetts)\n"
+updated_at: "2026-12-07 16:53"

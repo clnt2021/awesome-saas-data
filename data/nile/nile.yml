@@ -1,0 +1,11 @@
+name: "Nile"
+description: "Postgres platform designed for multi-tenant applications with virtual tenant databases and tenant-aware scaling. Offers a free tier and paid plans for SaaS developers."
+source_url: "https://nile.dev/"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/nile.dev.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://nile.dev/>\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/nile)\n"
+updated_at: "2026-12-07 16:53"

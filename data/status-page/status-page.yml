@@ -1,0 +1,11 @@
+name: "status-page"
+description: "Mountable status page for your Rails application, to check Cache, Redis, Sidekiq."
+source_url: "https://github.com/rails-engine/status-page"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nstatus-page is a mountable status page for Rails applications.\n\n## Features\n\n- Mountable Rails engine\n- Check Cache, Redis, Sidekiq status\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/rails-engine/status-page\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/status-page-rails)\n"
+updated_at: "2026-12-07 16:53"

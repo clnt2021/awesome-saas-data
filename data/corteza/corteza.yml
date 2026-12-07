@@ -1,0 +1,12 @@
+name: "Corteza"
+description: "Corteza is an open-source CRM platform that includes a unified workspace, enterprise messaging, and a low-code environment for rapidly and securely delivering records-based management solutions. It is licensed under Apache-2.0 and can be self-hosted. The project is written in Go and has over 2,100 stars on GitHub."
+source_url: "https://corteza.io"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "low-code"
+  - "agpl-3-0"
+icon_url: "https://icons.duckduckgo.com/ip3/corteza.io.ico"
+markdown: "## Overview\n\nCorteza is an open-source CRM platform that includes a unified workspace, enterprise messaging, and a low-code environment for rapidly and securely delivering records-based management solutions.\n\n## Features\n\n- Unified workspace for customer relationship management\n- Enterprise messaging capabilities\n- Low-code environment for rapid application development\n- Records-based management\n- Self-hosted deployment\n\n## Technical Details\n\n- Language: Go\n- License: Apache-2.0\n- Repository: https://github.com/cortezaproject/corteza\n\n## Pricing\n\nFree and open-source under the Apache-2.0 license. Self-hosted deployment.\n"
+updated_at: "2026-12-07 16:53"

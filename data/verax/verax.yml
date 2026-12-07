@@ -1,0 +1,12 @@
+name: "Verax"
+description: "MCP server that sits between an agent and its tools: a policy gate decides tool calls and writes signed decision records to a local ledger before execution; calls the policy will not decide alone are held for an operator on the same machine. verax verify reads the ledger back with nothing on the network. Apache-2.0."
+source_url: "https://github.com/verax-ai/verax"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "apache-2-0"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nVerax is an MCP server that acts as a policy gate between agents and their tools.\n\n## Features\n\n- Policy gate for tool calls\n- Signed decision records to local ledger\n- Calls held for operator when policy cannot decide\n- verax verify reads ledger offline\n- Apache-2.0 licensed\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/verax)\n"
+updated_at: "2026-12-07 16:53"

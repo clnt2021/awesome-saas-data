@@ -1,0 +1,10 @@
+name: "Metabase"
+description: "Easy, open source way for everyone in your company to ask questions and learn from data. Provides business intelligence and data visualization with a user-friendly query builder. Open source under AGPLv3, with cloud and self-hosted options."
+source_url: "https://www.metabase.com/"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.metabase.com.ico"
+markdown: "## Overview\n\nMetabase is an open source business intelligence tool that lets everyone in a company ask questions and learn from data without writing SQL.\n\n## Key Features\n\n- User-friendly query builder without SQL\n- Data visualization and dashboards\n- SQL editor for advanced users\n- Scheduled pulses and alerts\n- Open source under AGPLv3\n- Cloud and self-hosted deployment\n\n## Pricing\n\nOpen source (AGPLv3); paid cloud and enterprise plans available.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/metabase)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Apache JMeter"
+description: "Comprehensive testing tool for load testing and performance measurement, supporting GUI and CLI modes with extensive protocol support."
+source_url: "https://jmeter.apache.org/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/jmeter.apache.org.ico"
+markdown: "## Overview\n\nApache JMeter is a comprehensive testing tool for load testing and performance measurement, supporting GUI and CLI modes with extensive protocol support.\n\n## Features\n\n- GUI and CLI modes\n- Protocol support\n- Distributed testing\n- Extensive plugins\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/apache-jmeter)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "GUESTPIX"
+description: "The leading photo and video sharing platform for events, offering unlimited uploads, private galleries, live slideshows, and video guestbooks to help hosts preserve and share memories effortlessly. Suitable for weddings and special events."
+source_url: "https://www.guestpix.com/"
+category: "Event Management"
+tags:
+  - "freemium"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/www.guestpix.com.ico"
+markdown: "## Overview\n\nGUESTPIX is a photo and video sharing platform for events that offers unlimited uploads, private galleries, live slideshows, and video guestbooks.\n\n## Features\n\n- Private Galleries\n- Event Templates\n- Unlimited Uploads\n- Albums\n\n## Pricing\n\nFreemium.\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/guestpix)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "explabox"
+description: "A Python explainability tool created by National Police Lab AI, part of the Interpretability/Explicability subsection."
+source_url: "https://explabox.readthedocs.io/en/latest/index.html"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/explabox.readthedocs.io.ico"
+markdown: "## Overview\n\nexplabox is a Python explainability tool created by National Police Lab AI. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nPython\n\n## Creator\n\nNational Police Lab AI\n\n## Website\n\nhttps://explabox.readthedocs.io/en/latest/index.html\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/explabox)\n"
+updated_at: "2026-12-07 16:53"

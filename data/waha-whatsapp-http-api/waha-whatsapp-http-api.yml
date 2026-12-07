@@ -1,0 +1,11 @@
+name: "WAHA - WhatsApp HTTP API"
+description: "WAHA is a WhatsApp HTTP API (REST API) that can be configured in a click. It supports multiple engines: WEBJS (browser based), NOWEB (websocket nodejs), GOWS (websocket go), and WPP (browser). Written in TypeScript, it is open source and self-hosted."
+source_url: "https://github.com/devlikeapro/waha"
+category: "WhatsApp Business"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWAHA - WhatsApp HTTP API is a REST API for WhatsApp that can be configured in a click. It supports multiple engines including WEBJS (browser based), NOWEB (websocket nodejs), GOWS (websocket go), and WPP (browser).\n\n## Features\n\n- WhatsApp HTTP API (REST API)\n- Multiple engine support: WEBJS, NOWEB, GOWS, WPP\n- Browser-based and websocket options\n- Session management\n- Self-hosted deployment\n\n## Pricing\n\nFree and open source.\n\n## Deployment\n\nSelf-hosted.\n\n## Repository\n\nhttps://github.com/devlikeapro/waha\n\n## Listed in\n\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/waha)\n"
+updated_at: "2026-12-07 16:53"

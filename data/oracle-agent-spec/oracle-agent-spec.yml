@@ -1,0 +1,10 @@
+name: "Oracle Agent Spec"
+description: "Enterprise agent interoperability specification with governance and management capabilities."
+source_url: "https://github.com/oracle/agent-spec"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThe Oracle Agent Spec is an enterprise agent interoperability specification with governance and management capabilities.\n\n## Category\n\nFrameworks & Standards\n\n## Pricing\n\nOpen source, free to use.\n\n## License\n\nApache-2.0.\n\n## Source\n\nRepository: https://github.com/oracle/agent-spec\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/oracle-agent-spec)\n"
+updated_at: "2026-12-07 16:53"

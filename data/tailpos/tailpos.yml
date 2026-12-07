@@ -1,0 +1,10 @@
+name: "TailPOS"
+description: "TailPOS an Offline First Open Source POS for ERPNext using JavaScript. Designed for offline-first retail operations with ERPNext integration."
+source_url: "https://github.com/tailpos/tailpos"
+category: "POS Systems"
+tags:
+  - "open-source"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTailPOS is an offline-first open source Point of Sale system for ERPNext, built with JavaScript.\n\n## Features\n\n- Offline-first POS\n- ERPNext integration\n- Built with JavaScript\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted.\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/tailpos-erpnext)\n"
+updated_at: "2026-12-07 16:53"

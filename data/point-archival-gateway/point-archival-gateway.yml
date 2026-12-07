@@ -1,0 +1,9 @@
+name: "PoINT Archival Gateway"
+description: "PoINT Archival Gateway is a solution that integrates tape storage with Veeam Backup & Replication, providing cost-effective, ransomware-resistant, and eco-friendly on-premises data archiving. It offers true immutable storage and eliminates cloud-related transaction costs, supporting data integrity, deduplication, worm (write once read many), replication, and disaster recovery."
+source_url: "https://www.point.de"
+category: "Object Storage"
+tags:
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.point.de.ico"
+markdown: "## Overview\n\nPoINT Archival Gateway integrates tape storage with Veeam Backup & Replication for on-premises data archiving.\n\n## Key Features\n\n- Data Integrity\n- Data Deduplication\n- Access Control\n- Replication\n- Snapshot Support\n- Data Migration\n- WORM (Write Once Read Many)\n- Disaster Recovery\n\n## Target Segments\n\nStartUps, SMBs, Mid-Market, Enterprises\n\n## Pricing Model\n\nStarting price information not publicly listed; contact vendor for pricing.\n\n## Deployment\n\nSelf-hosted / on-premises\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/point-archival-gateway)\n"
+updated_at: "2026-12-07 16:53"

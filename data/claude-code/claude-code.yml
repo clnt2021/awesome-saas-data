@@ -1,0 +1,10 @@
+name: "Claude Code"
+description: "Anthropic's terminal-based agentic coding assistant, useful for test suite generation and refactoring."
+source_url: "https://claude.com/product/claude-code"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/claude.com.ico"
+markdown: "# Claude Code\n\n## Overview\n\nClaude Code is Anthropic's terminal-based agentic coding assistant, useful for test suite generation and refactoring.\n\n## Features\n\n- Terminal-based agentic coding assistant\n- Test suite generation\n- Refactoring support\n- Agentic AI\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/claude-code)\n"
+updated_at: "2026-12-07 16:53"

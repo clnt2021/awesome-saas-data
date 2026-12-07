@@ -1,0 +1,10 @@
+name: "EuConform"
+description: "A Python tool for EU AI Act compliance, part of the EU AI Act Compliance subsection in the Responsible AI tools directory."
+source_url: "https://euconform.eu"
+category: "AI Governance"
+tags:
+  - "python"
+  - "compliance"
+icon_url: "https://icons.duckduckgo.com/ip3/euconform.eu.ico"
+markdown: "## Overview\n\nEuConform is a Python tool for EU AI Act compliance, included in the EU AI Act Compliance subsection.\n\n## Language\n\nPython\n\n## Category\n\nEU AI Act Compliance\n\n## Website\n\nhttps://euconform.eu\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/euconform)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "RoboSuite"
+description: "Open-source robot learning benchmark with standardized robot tasks, multi-robot coordination testing, and physics-based simulation. Licensed under MIT."
+source_url: "https://robosuite.ai/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/robosuite.ai.ico"
+markdown: "## Overview\n\nRoboSuite is an open-source robot learning benchmark with standardized robot tasks and physics-based simulation.\n\n## Features\n\n- Standardized robot tasks\n- Multi-robot coordination testing\n- Physics-based simulation\n- Robot manipulation benchmarks\n- Gym-compatible interface\n\n## Pricing\n\nFree and open-source under the MIT license.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/robosuite)\n"
+updated_at: "2026-12-07 16:53"

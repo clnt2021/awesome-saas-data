@@ -1,0 +1,10 @@
+name: "Hyland OnBase"
+description: "Hyland OnBase is an enterprise content management (ECM) platform used by large organizations to manage documents, records, and business processes. It provides document imaging, records management, workflow automation, and case management capabilities, and is deployed on-premise or in the cloud."
+source_url: "https://www.hyland.com/en/products/onbase"
+category: "Document Management"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hyland.com.ico"
+markdown: "## Overview\n\nHyland OnBase is an enterprise content management (ECM) platform for managing documents, records, and business processes at scale.\n\n## Features\n\n- Document imaging and capture\n- Records management and retention\n- Workflow and business process automation\n- Case management\n- Full-text search and retrieval\n- Role-based access control\n- Integrations with ERP, CRM, and line-of-business systems\n\n## Deployment\n\nAvailable as on-premise and cloud-hosted deployment options.\n\n## Pricing\n\nCommercial, enterprise-grade software with pricing based on deployment scope and user count.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/onbase)\n"
+updated_at: "2026-12-07 16:53"

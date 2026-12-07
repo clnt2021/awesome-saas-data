@@ -1,0 +1,10 @@
+name: "Mixpanel"
+description: "Event-based product analytics platform for tracking user behavior and funnels. Includes data pipelines and audience export capabilities. Offers a free tier and paid usage-based plans."
+source_url: "https://mixpanel.com/"
+category: "Customer Data Platforms"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/mixpanel.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://mixpanel.com/>\n\n## Listed in\n\n- [Awesome Customer Data Platforms](https://cdp.ever.works/item/mixpanel)\n"
+updated_at: "2026-12-07 16:53"

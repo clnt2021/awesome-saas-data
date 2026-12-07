@@ -1,0 +1,10 @@
+name: "eWay-CRM"
+description: "eWay-CRM is a Microsoft Outlook desktop add-on that adds CRM features for contact, project, deal, and note management within Outlook. The free plan includes unlimited users and contacts. Paid plans start at $18/user/month."
+source_url: "https://www.eway-crm.com"
+category: "CRM"
+tags:
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.eway-crm.com.ico"
+markdown: "## Overview\n\neWay-CRM is a Microsoft Outlook desktop add-on that extends Outlook with CRM capabilities for managing contacts, projects, deals, and notes directly from the email client.\n\n## Key Features\n\n- **Outlook Integration**: Desktop add-on for Microsoft Outlook (not available for Outlook on the web)\n- **Contact Management**: Excel-like contact list with customizable columns\n- **Company View**: Link contacts to their respective employers\n- **Pipeline**: Board view with color-coded categories\n- **Right-Click Conversion**: Convert emails to contacts, tasks, projects, or notes\n- **Export**: Export data to Excel\n- **Word Integration**: Document generation\n- **Teams Integration**: Start Teams chats with right-click\n- **Offline Mode**: Work without internet connection\n- **Reports**: Group by, sort, filter for custom reporting\n\n## Pricing\n\n- **Free Plan**: Unlimited users and contacts\n- **Paid Plans**: Start at $18/user/month (more storage, deeper project management, more customization)\n\n## Deployment\n\nDesktop add-on for Microsoft Outlook (Windows).\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Sonix.ai"
+description: "Sonix.ai automatically converts audio and video to text in minutes. It provides accuracy, speed, multi-language support, and a user-friendly interface for automated transcription."
+source_url: "https://sonix.ai/"
+category: "AI Meeting Assistants"
+tags:
+  - "ai-powered"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/sonix.ai.ico"
+markdown: "## Overview\n\nSonix.ai is an automated transcription platform that converts audio and video files into text using AI-powered speech recognition.\n\n## Key Features\n\n- Accuracy - high-precision automated transcription\n- Speed - converts audio and video to text in minutes\n- Multi-language Support - transcribes in multiple languages\n- User-Friendly Interface\n\n## Pricing Model\n\nFreemium model with free transcription minutes and paid plans for additional usage.\n\n## Listed in\n\n- [Awesome AI Meeting Assistants](https://meeting-assistants.ever.works/item/sonixai)\n"
+updated_at: "2026-12-07 16:53"

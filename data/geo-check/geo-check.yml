@@ -1,0 +1,12 @@
+name: "geo-check"
+description: "Open source CLI tool that scores a site's AI crawler access and readability from robots.txt, sitemap, llms.txt, and sampled pages. Does not use an LLM in the scoring path, providing deterministic AI crawlability assessment."
+source_url: "https://github.com/vasco-branco06/geo-check"
+category: "GEO Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\ngeo-check is an open-source command-line interface tool that evaluates a website's AI crawler access and readability by analyzing robots.txt, sitemap, llms.txt, and sampled pages without using an LLM in the scoring path.\n\n## Features\n\n- Open-source CLI for AI crawler access scoring\n- Analyzes robots.txt, sitemap, llms.txt, and sampled pages\n- Deterministic scoring (no LLM in scoring path)\n- AI crawlability and readability assessment\n\n## Pricing\n\nFree and open source. Repository: https://github.com/vasco-branco06/geo-check\n\n## License\n\nOpen source (license specified in repository).\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/geo-check)\n"
+updated_at: "2026-12-07 16:53"

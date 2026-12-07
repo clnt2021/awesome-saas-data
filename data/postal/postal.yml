@@ -1,0 +1,11 @@
+name: "Postal"
+description: "Postal v3 is a complete, fully featured open-source mail delivery platform for websites and web servers, designed to be self-hosted on your own infrastructure as an alternative to SendGrid, Mailgun, or Postmark. It offers a comprehensive web interface for managing mail servers and viewing mail logs, horizontal scaling, webhooks for delivery notifications, development mode for testing, IP pools for reputation management, and integrations with SpamAssassin, rspamd, and ClamAV for spam and antivirus scanning. Licensed under the MIT license, Postal is freely available to deploy and run independently."
+source_url: "https://docs.postalserver.io"
+category: "Transactional Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.postalserver.io.ico"
+markdown: "## Overview\n\nPostal is an open-source, self-hosted mail delivery platform for websites and web servers. Positioned as an alternative to commercial services like SendGrid, Mailgun, or Postmark, it enables organizations to run their own mail infrastructure.\n\n## Key Features\n\n- **Comprehensive Web Interface**: Manage mail servers and view mail logs through an easy-to-use web interface.\n- **Scalable**: Horizontally scale your mail service up and down as needed.\n- **Webhooks**: Set up webhooks to notify HTTP endpoints when messages are delivered or encounter issues.\n- **Development Mode**: Automatically hold messages in Postal as needed to handle testing during development.\n- **IP Pools**: Send mail from different IP addresses to help build and maintain good IP reputation.\n- **Spam & Anti-Virus Integrations**: Integrate with SpamAssassin, rspamd, and ClamAV to have incoming and outgoing messages checked for threats and spam.\n\n## Deployment\n\nSelf-hosted; deploy on your own servers.\n\n## License\n\nMIT License.\n\n## Support\n\nThe Postal project is community-supported. Contact the team via Discord or team@postalserver.io for support inquiries.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/postal)\n"
+updated_at: "2026-12-07 16:53"

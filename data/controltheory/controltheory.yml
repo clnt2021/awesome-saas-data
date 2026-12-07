@@ -1,0 +1,11 @@
+name: "ControlTheory"
+description: "ControlTheory is a mixed open-source and commercial observability platform that natively supports OpenTelemetry via OTLP. It provides observability pipelines and data management. Commercial with open-source components."
+source_url: "https://docs.controltheory.com/"
+category: "Log Management"
+tags:
+  - "open-source"
+  - "commercial"
+  - "observability"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.controltheory.com.ico"
+markdown: "# ControlTheory\n\n## Overview\nControlTheory is an observability platform that natively supports OpenTelemetry via OTLP. It offers observability pipelines and data management capabilities with a mixed open-source and commercial model.\n\n## Features\n- Native OpenTelemetry support via OTLP\n- Observability pipelines\n- Data management and routing\n- Mixed open-source and commercial offering\n\n## Pricing\nMixed open-source and commercial.\n\n## Deployment\nSelf-hosted or cloud.\n\n## Documentation\nhttps://docs.controltheory.com/\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/controltheory)\n"
+updated_at: "2026-12-07 16:53"

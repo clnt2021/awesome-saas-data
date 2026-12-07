@@ -1,0 +1,11 @@
+name: "OpenObserve"
+description: "OpenObserve is an observability platform offering 200 GB ingestion per month free, with 15 days retention. It is a freemium, cloud-hosted observability and log management service."
+source_url: "https://openobserve.ai"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "observability"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/openobserve.ai.ico"
+markdown: "## Overview\n\nOpenObserve is an observability platform.\n\n## Features\n\n- 200 GB ingestion/month free\n- 15 days retention\n\n## Pricing\n\nFreemium. Free tier includes 200 GB ingestion/month with 15 days retention.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/openobserve)\n- [Awesome Log Management](https://log-management.ever.works/item/openobserve)\n"
+updated_at: "2026-12-07 16:53"

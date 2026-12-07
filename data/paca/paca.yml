@@ -1,0 +1,12 @@
+name: "Paca"
+description: "An AI-native project management platform where AI agents and humans collaborate as Scrum teammates on the same board and sprints. Configurable via config files and WASM plugins, positioned as an alternative to Jira, Trello, and ClickUp. Licensed under Apache-2.0."
+source_url: "https://paca.dev/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/paca.dev.ico"
+markdown: "## Overview\n\nPaca is an AI-native project management platform where AI agents and humans collaborate as Scrum teammates on the same board and sprints.\n\n## Features\n\n- AI agents as Scrum teammates\n- Board and sprint management\n- Configurable via config files\n- WASM plugins\n- Alternative to Jira, Trello, ClickUp\n\n## License\n\nApache-2.0\n\n## Deployment\n\nSelf-hosted, Docker, K8S\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/paca)\n"
+updated_at: "2026-12-07 16:53"

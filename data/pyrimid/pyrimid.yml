@@ -1,0 +1,9 @@
+name: "Pyrimid"
+description: "Agent commerce protocol for x402-style USDC payments on Base. Includes on-chain vendor/product registry, payment router, affiliate attribution, MCP endpoint, and live catalog API for agent-discoverable paid services."
+source_url: "https://pyrimid.ai"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/pyrimid.ai.ico"
+markdown: "## Overview\n\nPyrimid is an agent commerce protocol for x402-style USDC payments on Base.\n\n## Features\n\n- On-chain vendor/product registry\n- Payment router\n- Affiliate attribution\n- MCP endpoint\n- Live catalog API for agent-discoverable paid services\n\n## Pricing\n\nNot specified.\n\n## Deployment\n\nOn-chain on Base network.\n\n## Integrations\n\n- x402 payment protocol\n- Base network (USDC)\n- MCP (Model Context Protocol)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/pyrimid)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Deep Lake"
+description: "Deep Lake is an open-source database for storing, querying and managing complex AI data like images, audio, and embeddings. It serves as a tensor database for AI workloads. Pricing: open source (Apache-2.0)."
+source_url: "https://deeplake.ai"
+category: "Managed Databases"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/deeplake.ai.ico"
+markdown: "## Overview\n\nDeep Lake is an open-source database built for storing, querying, and managing complex AI data such as images, audio, video, and embeddings.\n\n## Features\n\n- Open-source database for complex AI data\n- Store, query, and manage images, audio, and embeddings\n- Tensor database for AI workloads\n- Versioning and querying of unstructured data\n- Integration with popular AI frameworks\n\n## Pricing\n\nOpen source under the Apache-2.0 license.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/deep-lake)\n"
+updated_at: "2026-12-07 16:53"

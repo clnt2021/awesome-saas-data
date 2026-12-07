@@ -1,0 +1,11 @@
+name: "Knock"
+description: "Knock is notifications infrastructure for developers. It sends to multiple channels like in-app, email, SMS, Slack, and push with a single API call. The free plan includes 10,000 messages per month. It is a freemium, cloud-hosted notification infrastructure service."
+source_url: "https://knock.app"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/knock.app.ico"
+markdown: "## Overview\n\nKnock is notifications infrastructure for developers.\n\n## Features\n\n- Send to multiple channels: in-app, email, SMS, Slack, push\n- Single API call\n- Free plan: 10,000 messages/month\n\n## Pricing\n\nFreemium. Free plan includes 10,000 messages/mo.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/knock)\n- [Awesome Notification Infrastructure](https://notifications.ever.works/item/knock)\n- [Awesome Webhooks](https://webhooks.ever.works/item/knock)\n"
+updated_at: "2026-12-07 16:53"

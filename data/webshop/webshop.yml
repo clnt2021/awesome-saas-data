@@ -1,0 +1,10 @@
+name: "WebShop"
+description: "E-commerce environment for grounded language agents, providing a simulated web shopping environment for testing agent capabilities."
+source_url: "https://webshop-pnlp.github.io/"
+category: "AI Testing Tools"
+tags:
+  - "benchmark"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/webshop-pnlp.github.io.ico"
+markdown: "## Overview\n\nWebShop is an e-commerce environment designed for grounded language agents, providing a simulated web shopping environment for testing agent capabilities.\n\n## Features\n\n- E-commerce simulation environment\n- Grounded language agent testing\n- Web shopping scenario simulation\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/webshop)\n"
+updated_at: "2026-12-07 16:53"

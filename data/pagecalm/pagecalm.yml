@@ -1,0 +1,10 @@
+name: "PageCalm"
+description: "Hosted status pages for small teams with AI-written incident updates."
+source_url: "https://pagecalm.com"
+category: "Uptime Monitoring"
+tags:
+  - "status-pages"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/pagecalm.com.ico"
+markdown: "## Overview\n\nPageCalm provides hosted status pages for small teams with AI-written incident updates.\n\n## Features\n\n- Hosted status pages\n- AI-written incident updates\n- Small teams focus\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://pagecalm.com\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/pagecalm)\n"
+updated_at: "2026-12-07 16:53"

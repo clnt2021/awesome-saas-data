@@ -1,0 +1,8 @@
+name: "ImageNet Replacement for Self-Supervised Pretraining"
+description: "An ImageNet replacement dataset for self-supervised pretraining without human annotation, maintained by Oxford University's Visual Geometry Group."
+source_url: "https://www.robots.ox.ac.uk/~vgg/research/pass/"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.robots.ox.ac.uk.ico"
+markdown: "## Overview\n\nAn ImageNet replacement dataset for self-supervised pretraining without human annotation, maintained by Oxford University's Visual Geometry Group.\n\n## Features\n\n- Self-supervised pretraining dataset\n- ImageNet alternative\n- No human annotation required\n\n## Pricing\n\nFree access.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/imagenet-replacement-for-self-supervised-pretraining)\n"
+updated_at: "2026-12-07 16:53"

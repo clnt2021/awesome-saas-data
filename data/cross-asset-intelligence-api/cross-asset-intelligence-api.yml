@@ -1,0 +1,11 @@
+name: "Cross-Asset Intelligence API"
+description: "AI-powered cross-market financial analysis (crypto × traditional finance). 10 x402-paid endpoints on Base covering BTC-equity correlation, risk scores, token safety, macro reports, crypto news, and daily briefings. Two tiers: quick ($0.001-$0.002) and insight ($0.03-$0.06) USDC. Powered by Claude Haiku."
+source_url: "https://x402.bankr.bot/0x98ee945dfa6bb8e9ed9f9b6ae56eb82bcc82f0aa/"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.bankr.bot.ico"
+markdown: "## Overview\n\nCross-Asset Intelligence API provides AI-powered financial analysis bridging crypto and traditional markets. It offers 10 x402-paid endpoints on Base with two pricing tiers, powered by Claude Haiku.\n\n## Features\n\n- AI-powered cross-market financial analysis (crypto × traditional finance)\n- 10 x402-paid endpoints on Base\n- BTC-equity correlation, risk scores, token safety\n- Macro reports, crypto news, daily briefings\n- Two tiers: quick ($0.001-$0.002) and insight ($0.03-$0.06) USDC\n- Powered by Claude Haiku\n\n## Pricing\n\n- Quick tier: $0.001-$0.002 USDC per call\n- Insight tier: $0.03-$0.06 USDC per call\n\n## Deployment\n\nCloud-hosted at x402.bankr.bot\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- Claude Haiku\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/cross-asset-intelligence-api)\n"
+updated_at: "2026-12-07 16:53"

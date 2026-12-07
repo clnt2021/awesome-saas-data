@@ -1,0 +1,12 @@
+name: "Gapup MCP"
+description: "Gapup MCP is an 183-tool MCP server with 100+ board-ready C-suite expertises, including competitive intel, SEC filing decoder, sanctions screener, KYC, clinical evidence, real estate, NAICS classifier, sentiment news, and research paper Q&A. Pay-per-call x402 USDC/EURC on Base + Optimism. Free tier: 100 calls/mo, no credit card."
+source_url: "https://github.com/getgapup/gapup-mcp-public"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGapup MCP is a comprehensive MCP server with 183 tools for C-suite intelligence and business data access via x402 micropayments.\n\n## Features\n\n- 183 MCP tools\n- 100+ board-ready C-suite expertises\n- Competitive intel (EDGAR + Yahoo + Wayback)\n- SEC filing decoder\n- 8-list sanctions screener (OFAC + EU + UK + UN + SECO + SEMA + DFAT)\n- KYC\n- Pentest scope\n- Clinical evidence GRADE-graded (PubMed + ClinicalTrials.gov + OpenFDA)\n- EU-first real estate (DVF Cerema + Géorisques)\n- NAICS classifier\n- Sentiment news (GDELT)\n- Research paper Q&A (OpenAlex 45M)\n- Pay-per-call x402 USDC/EURC on Base + Optimism\n- Free tier: 100 calls/mo, no credit card\n- Dual-audience format (human/agent — Cerebras-backed)\n\n## Pricing\n\nPay-per-call x402 USDC/EURC on Base + Optimism. Free tier: 100 calls/month, no credit card.\n\n## Deployment\n\nRemote MCP at https://mcp.gapup.io/mcp.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/gapup-mcp)\n"
+updated_at: "2026-12-07 16:53"

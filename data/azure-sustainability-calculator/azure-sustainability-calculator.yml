@@ -1,0 +1,8 @@
+name: "Azure Sustainability Calculator"
+description: "A Microsoft Power BI tool for measuring carbon emissions from Azure cloud usage, helping organizations track and reduce their cloud carbon footprint."
+source_url: "https://appsource.microsoft.com/en-us/product/power-bi/coi-sustainability.sustainability_dashboard"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/appsource.microsoft.com.ico"
+markdown: "## Overview\n\nAzure Sustainability Calculator is a Microsoft Power BI tool for measuring carbon emissions from Azure cloud usage.\n\n## Features\n\n- Carbon emission measurement\n- Azure cloud usage tracking\n- Carbon footprint analysis\n- Power BI integration\n\n## Pricing\n\nCommercial product from Microsoft.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/azure-sustainability-calculator-microsoft)\n"
+updated_at: "2026-12-07 16:53"

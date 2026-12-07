@@ -1,0 +1,13 @@
+name: "Ceridian Dayforce"
+description: "Ceridian Dayforce is a unified HCM platform that combines payroll, workforce management, and talent management in a single cloud application for enterprise clients."
+source_url: "https://www.ceridian.com/products/dayforce"
+category: "Employee Scheduling"
+tags:
+  - "cloud"
+  - "enterprise"
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ceridian.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.ceridian.com/products/dayforce>\n\n## Listed in\n\n- [Awesome Employee Scheduling](https://shift-scheduling.ever.works/item/ceridian-dayforce)\n"
+updated_at: "2026-12-07 16:53"

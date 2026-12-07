@@ -1,0 +1,11 @@
+name: "Sendmail"
+description: "Sendmail is a message transfer agent (MTA) originally developed at the University of California, Berkeley. It is written in C and released under the Sendmail license."
+source_url: "https://sendmail.org/"
+category: "Transactional Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/sendmail.org.ico"
+markdown: "## Overview\n\nSendmail is a message transfer agent (MTA).\n\n## Deployment\n\nSelf-hosted.\n\n## License\n\nSendmail\n\n## Source Code\n\nSource code repository available from the project website.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/sendmail)\n"
+updated_at: "2026-12-07 16:53"

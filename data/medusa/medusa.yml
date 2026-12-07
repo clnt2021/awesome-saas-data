@@ -1,0 +1,11 @@
+name: "Medusa"
+description: "Medusa is an open-source headless commerce engine built with Node.js. It provides backend commerce logic and APIs for custom storefronts, with a plugin system for payments and fulfillment. It is self-hosted and free to use."
+source_url: "https://medusajs.com/"
+category: "E-commerce Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/medusajs.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://medusajs.com/>\n- Repository: <https://github.com/medusajs/medusa>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome E-commerce Platforms](https://ecommerce-platforms.ever.works/item/medusa)\n- [Awesome Merchant of Record](https://merchant-of-record.ever.works/item/medusa)\n- [Awesome Review Management](https://review-management.ever.works/item/medusa)\n"
+updated_at: "2026-12-07 16:53"

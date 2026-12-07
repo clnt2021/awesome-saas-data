@@ -1,0 +1,11 @@
+name: "x402-analytics"
+description: "Analytics wrapper for x402 payments with monitoring and insights. Available as an NPM package for tracking x402 payment transactions."
+source_url: "https://www.npmjs.com/package/x402-analytics"
+category: "Agentic Payments"
+tags:
+  - "analytics"
+  - "x402"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "## Overview\n\nx402-analytics is an NPM package that provides analytics wrapper for x402 payments with monitoring and insights.\n\n## Key Features\n\n- Analytics wrapper for x402 payments\n- Monitoring and insights\n- NPM package for easy integration\n- Payment tracking capabilities\n\n## Deployment\n\nPublished as npm package.\n\n## Pricing\n\nPricing details available on npm.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-analytics)\n"
+updated_at: "2026-12-07 16:53"

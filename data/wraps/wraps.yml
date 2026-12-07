@@ -1,0 +1,10 @@
+name: "Wraps"
+description: "Wraps is email infrastructure deployed to your own AWS account (SES), with a dashboard. You pay AWS directly for sending. The free plan covers 1 AWS account, unlimited domains and contacts."
+source_url: "https://wraps.so/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/wraps.so.ico"
+markdown: "## Overview\n\nWraps deploys email infrastructure to your own AWS account using SES.\n\n## Key Features\n\n- Deployed to your own AWS account (SES)\n- Dashboard included\n- Pay AWS directly for sending\n- Free plan: 1 AWS account, unlimited domains and contacts\n\n## Pricing\n\nFree tier (1 AWS account). Pay AWS directly for sending.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/wraps)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Apache ShenYu"
+description: "Apache ShenYu is a Java-native API Gateway for service proxy, protocol conversion, and API governance. It is an open-source project under the Apache License 2.0, with source hosted at github.com/apache/shenyu, and is designed for self-hosted deployment."
+source_url: "https://shenyu.apache.org/"
+category: "API Gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/shenyu.apache.org.ico"
+markdown: "## Overview\n\nApache ShenYu is a Java-native API Gateway designed for service proxy, protocol conversion, and API governance. It sits between clients and backend services, handling routing, traffic control, and protocol adaptation.\n\n## Features\n\n- Service proxy and routing for REST, RPC, and other protocols\n- Protocol conversion between different backend protocols\n- API governance and policy management\n- Dynamic configuration and hot updates\n- Plugin system for extensibility (authentication, rate limiting, monitoring, etc.)\n- Service discovery integration\n- Dashboard for management and monitoring\n\n## Pricing\n\nFree and open-source under the Apache License 2.0.\n\n## Deployment\n\nSelf-hosted. Source repository: https://github.com/apache/shenyu\n\n## Listed in\n\n- [Awesome API Gateways](https://api-gateways.ever.works/item/apache-shenyu)\n"
+updated_at: "2026-12-07 16:53"

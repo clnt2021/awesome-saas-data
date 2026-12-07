@@ -1,0 +1,12 @@
+name: "Kinde"
+description: "Authentication and user management platform with identity provider integrations, MFA, and permissions. Designed for B2B SaaS applications with generous free tier and embedded login components."
+source_url: "https://kinde.com/"
+category: "Backend-as-a-Service"
+tags:
+  - "managed"
+  - "free-plan"
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/kinde.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://kinde.com/>\n\n## Listed in\n\n- [Awesome Backend-as-a-Service](https://baas.ever.works/item/kinde)\n"
+updated_at: "2026-12-07 16:53"

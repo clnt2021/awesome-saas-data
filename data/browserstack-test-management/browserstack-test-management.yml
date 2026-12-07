@@ -1,0 +1,13 @@
+name: "BrowserStack Test Management"
+description: "BrowserStack Test Management is a commercial cloud-based QA platform that combines test case management with test automation capabilities. It offers AI-powered test case suggestions generated from requirements documents and integrates with CI/CD pipelines for automated test result ingestion. The platform supports test case repositories, execution tracking, defect linking, and reporting for modern QA teams. Pricing is commercial/paid."
+source_url: "https://www.browserstack.com/test-management"
+category: "Test Management"
+tags:
+  - "paid"
+  - "commercial"
+  - "ai-powered"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.browserstack.com.ico"
+markdown: "## Overview\n\nBrowserStack Test Management is a commercial cloud-based QA platform that combines test case management with test automation capabilities. It is designed for QA teams that need test case repositories, execution tracking, defect linking, and reporting in a single SaaS solution.\n\n## Features\n\n- Test case repository with search and version control\n- Execution tracking with real-time status visibility\n- Defect linking to issue trackers\n- CI/CD integration for automated test result ingestion\n- AI-powered test case suggestions from requirements documents\n- Combines test management and test automation functions\n- Real-time test coverage insights\n- Cloud-native architecture\n\n## Pricing\n\nCommercial/paid platform. Specific pricing tiers are not detailed in the source content.\n\n## Deployment\n\nCloud-hosted (SaaS).\n\n## Integrations\n\n- CI/CD pipelines (GitHub Actions, Jenkins, GitLab CI)\n- Issue trackers and defect management tools\n- Requirements management systems\n\n## Listed in\n\n- [Awesome Test Management](https://test-management.ever.works/item/browserstack-test-management)\n"
+updated_at: "2026-12-07 16:53"

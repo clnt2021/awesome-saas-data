@@ -1,0 +1,10 @@
+name: "Factool"
+description: "A Python tool for factuality evaluation in AI models, used for detecting hallucinations and verifying factual correctness in LLM outputs."
+source_url: "https://github.com/GAIR-NLP/factool"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFactool is a Python tool for factuality evaluation in AI models.\n\n## Features\n\n- Factuality evaluation\n- Hallucination detection\n- Factual correctness verification\n- LLM output assessment\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/factool-gair-nlp)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Warpgate"
+description: "Fully transparent SSH, HTTPS, Kubernetes, MySQL and Postgres bastion/PAM that doesn't need additional client-side software. Open-source project written in Rust, released under the Apache-2.0 license, with Docker support."
+source_url: "https://warpgate.org/"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/warpgate.org.ico"
+markdown: "## Overview\n\nWarpgate is a fully transparent SSH, HTTPS, Kubernetes, MySQL, and Postgres bastion/PAM (Privileged Access Management) solution that doesn't require additional client-side software.\n\n## Features\n\n- SSH bastion/PAM\n- HTTPS bastion/PAM\n- Kubernetes bastion/PAM\n- MySQL bastion/PAM\n- Postgres bastion/PAM\n- No client-side software required\n- Written in Rust\n- Docker support\n\n## Pricing\n\nFree and open-source under the Apache-2.0 license.\n\n## Deployment\n\nSelf-hosted via Docker.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/warpgate)\n"
+updated_at: "2026-12-07 16:53"

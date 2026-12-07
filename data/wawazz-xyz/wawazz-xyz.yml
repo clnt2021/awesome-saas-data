@@ -1,0 +1,11 @@
+name: "wawazz.xyz"
+description: "A China/Asia AI API relay station of mixed type offering OpenAI-compatible API at /v1 with WeChat pay. Operator-claimed GPT pricing as low as 0.07x official pricing. Unverified status with operator-self and cheap-trap flags."
+source_url: "https://wawazz.xyz"
+category: "LLM Gateways"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/wawazz.xyz.ico"
+markdown: "## Overview\n\nwawazz.xyz is a mixed-type AI API relay station offering OpenAI-compatible API at /v1 with WeChat payment. It claims GPT pricing as low as 0.07x official pricing.\n\n## Features\n\n- Mixed-type relay station\n- OpenAI-compatible API at /v1\n- WeChat payment support\n- Operator-claimed GPT pricing as low as 0.07x official\n\n## Pricing\n\nPaid service with WeChat payment. Prices change frequently; verify on-site.\n\n## Deployment\n\nCloud-hosted relay service.\n\n## Trust Notes\n\nStatus: unverified · ⚠ operator-self, cheap-trap. Listing does not constitute endorsement.\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/wawazz-xyz)\n"
+updated_at: "2026-12-07 16:53"

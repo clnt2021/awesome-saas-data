@@ -1,0 +1,11 @@
+name: "Fat Free CRM"
+description: "Ruby on Rails CRM for contacts, leads, accounts and opportunities. Open-source business CRM, self-hostable via GitHub repository."
+source_url: "https://github.com/fatfreecrm/fat_free_crm"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFat Free CRM is an open-source Ruby on Rails CRM for managing contacts, leads, accounts, and opportunities.\n\n## Features\n\n- Contact management\n- Lead management\n- Account management\n- Opportunity tracking\n- Built on Ruby on Rails\n- Self-hostable\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted via GitHub repository: https://github.com/fatfreecrm/fat_free_crm\n\n## Repository\n\nhttps://github.com/fatfreecrm/fat_free_crm\n"
+updated_at: "2026-12-07 16:53"

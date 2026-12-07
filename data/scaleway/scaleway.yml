@@ -1,0 +1,11 @@
+name: "Scaleway"
+description: "Scaleway is a European cloud provider offering serverless containers, functions, and managed databases. It provides a PaaS-like experience for deploying containerized workloads without managing servers. Pricing is pay-as-you-go with a free tier for some services."
+source_url: "https://www.scaleway.com/"
+category: "PaaS"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.scaleway.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.scaleway.com/>\n\n## Listed in\n\n- [Awesome PaaS](https://paas.ever.works/item/scaleway)\n- [Awesome VPS Hosting](https://vps-hosting.ever.works/item/scaleway)\n"
+updated_at: "2026-12-07 16:53"

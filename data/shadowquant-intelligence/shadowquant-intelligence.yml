@@ -1,0 +1,10 @@
+name: "ShadowQuant Intelligence"
+description: "Validated equities/options market research for AI agents: volatility regime (VIX term structure, cross-asset ratios), options IV, seasonal bias with FDR-adjusted significance, Granger lead-lag map, correlation regime, and market context."
+source_url: "https://sq-intel-x402.aries-lao.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+icon_url: "https://icons.duckduckgo.com/ip3/sq-intel-x402.aries-lao.workers.dev.ico"
+markdown: "## Overview\n\nShadowQuant Intelligence provides validated equities/options market research for AI agents via x402 USDC micropayments on Base.\n\n## Features\n\n- Volatility regime (VIX term structure, cross-asset ratios)\n- Options IV\n- Seasonal bias with FDR-adjusted significance\n- Granger lead-lag map\n- Correlation regime\n- Market context\n- Every response embeds provenance — generation timestamp, honest staleness flag, methodology, and a publicly graded track record\n\n## Deployment\n\nCloud-based on Base mainnet via x402.\n\n## Pricing\n\n$0.005–$0.02 USDC per call. No API keys, no signup required. Research data, not investment advice.\n\n## Resources\n\n- Catalog: https://sq-intel-x402.aries-lao.workers.dev/\n- Discovery: https://sq-intel-x402.aries-lao.workers.dev/.well-known/x402.json\n- Terms: https://sq-intel-x402.aries-lao.workers.dev/terms\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/shadowquant-intelligence)\n"
+updated_at: "2026-12-07 16:53"

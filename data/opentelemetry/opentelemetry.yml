@@ -1,0 +1,10 @@
+name: "OpenTelemetry"
+description: "Vendor-neutral observability standard for traces, metrics, and logs. Foundation for agent observability pipelines."
+source_url: "https://opentelemetry.io/"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "observability"
+icon_url: "https://icons.duckduckgo.com/ip3/opentelemetry.io.ico"
+markdown: "## Overview\n\nOpenTelemetry is a vendor-neutral observability standard for traces, metrics, and logs. It serves as the foundation for agent observability pipelines.\n\n## Category\n\nFrameworks & Standards\n\n## Pricing\n\nOpen source, free to use.\n\n## Source\n\nWebsite: https://opentelemetry.io/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/opentelemetry)\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/opentelemetry)\n"
+updated_at: "2026-12-07 16:53"

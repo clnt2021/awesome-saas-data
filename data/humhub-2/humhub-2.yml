@@ -1,0 +1,11 @@
+name: "HumHub"
+description: "Semi open-source social intranet software. Provides social networking, collaboration, and communication tools for organizations including nonprofits and NGOs."
+source_url: "https://www.humhub.org/en"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "collaboration"
+icon_url: "https://icons.duckduckgo.com/ip3/www.humhub.org.ico"
+markdown: "## Overview\n\nHumHub is semi open-source social intranet software. It provides social networking, collaboration, and communication tools for organizations including nonprofits and NGOs.\n\n## Key Features\n\n- Social networking for organizations\n- Activity streams\n- Spaces and groups\n- File sharing\n- Open source core (self-hosted)\n\n## Pricing\n\nFree and open-source core. Paid cloud hosting and enterprise options available.\n\n## License\n\nOpen source\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/humhub)\n"
+updated_at: "2026-12-07 16:53"

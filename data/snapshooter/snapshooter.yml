@@ -1,0 +1,9 @@
+name: "SnapShooter"
+description: "SnapShooter is a backup solution for DigitalOcean, AWS, Lightsail, Hetzner, and Exoscale, with support for direct database, file system, and application backups to S3-based storage. It provides a free plan with daily backups for one resource. Pricing model: freemium with a free plan and paid tiers."
+source_url: "https://snapshooter.com/"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/snapshooter.com.ico"
+markdown: "## Overview\n\nSnapShooter is a backup solution supporting multiple cloud providers and S3-based storage destinations.\n\n## Features\n\n- Backup support for DigitalOcean, AWS, Lightsail, Hetzner, and Exoscale\n- Direct database, file system, and application backups\n- Backups stored to S3-based storage\n- Free plan includes daily backups for one resource\n\n## Pricing\n\nFreemium: a free plan with daily backups for one resource, with paid tiers for additional resources and features.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/snapshooter-com)\n"
+updated_at: "2026-12-07 16:53"

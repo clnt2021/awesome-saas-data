@@ -1,0 +1,11 @@
+name: "Beam Cloud"
+description: "Serverless GPU cloud for training and inference with per-second billing and a Python SDK for deploying machine learning workloads."
+source_url: "https://www.beam.cloud/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.beam.cloud.ico"
+markdown: "## Overview\n\nBeam Cloud is a serverless GPU cloud platform for AI training and inference with per-second billing and a Python SDK.\n\n## Features\n\n- Serverless GPU training and inference\n- Per-second billing\n- Python SDK for workload deployment\n- Autoscaling GPU endpoints\n\n## Pricing\n\nPaid. Per-second billing model. Rates vary by GPU type.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/beam-cloud)\n"
+updated_at: "2026-12-07 16:53"

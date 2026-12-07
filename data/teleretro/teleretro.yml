@@ -1,0 +1,9 @@
+name: "teleretro"
+description: "Simple and fun retrospective tool with icebreakers, gifs and emojis. The free plan includes three retros and unlimited members."
+source_url: "https://teleretro.com"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/teleretro.com.ico"
+markdown: "## Overview\n\nteleretro is a simple and fun retrospective tool for agile teams.\n\n## Features\n\n- Retrospective tool\n- Icebreakers, gifs, emojis\n- Free plan: 3 retros, unlimited members\n\n## Pricing\n\nFree plan available with 3 retros and unlimited members. Paid plans for more.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/teleretro)\n"
+updated_at: "2026-12-07 16:53"

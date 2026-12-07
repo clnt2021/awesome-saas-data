@@ -1,0 +1,10 @@
+name: "Barracuda Email Protection"
+description: "Email security covering spam, phishing, account takeover, and backup."
+source_url: "https://www.barracuda.com/products/email-protection"
+category: "RMM"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.barracuda.com.ico"
+markdown: "## Overview\n\nBarracuda Email Protection is email security covering spam, phishing, account takeover, and backup.\n\n## Features\n\n- Email security\n- Spam protection\n- Phishing protection\n- Account takeover protection\n- Email backup\n- Data leak prevention\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/barracuda-email-protection)\n"
+updated_at: "2026-12-07 16:53"

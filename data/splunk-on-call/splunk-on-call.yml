@@ -1,0 +1,9 @@
+name: "Splunk On-Call"
+description: "Splunk On-Call (formerly VictorOps) is a platform designed to streamline incident response by centralizing alerts and communications. It helps teams manage on-call schedules, incident collaboration, and alert routing. It is a commercial product offered by Splunk."
+source_url: "https://www.splunk.com/en_us/software/victorops.html"
+category: "Incident Management"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.splunk.com.ico"
+markdown: "## Overview\n\nSplunk On-Call (formerly VictorOps) is a platform designed to streamline incident response by centralizing alerts and communications.\n\n## Key Features\n\n- Centralized alerting and incident communications\n- On-call schedule and escalation management\n- Incident response collaboration\n- Commercial platform by Splunk\n\n## Pricing\n\nPaid commercial product. Pricing details available from Splunk.\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/splunk-on-call)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "PDF.co"
+description: "PDF.co is a cloud-based PDF API platform offering data extraction, conversion, and manipulation tools. It provides a freemium model with free credits and paid plans for higher volumes. Developers can integrate PDF functions via REST API."
+source_url: "https://pdf.co/"
+category: "PDF Tools"
+tags:
+  - "freemium"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/pdf.co.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://pdf.co/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome PDF Tools](https://pdf-tools.ever.works/item/pdf-co)\n"
+updated_at: "2026-12-07 16:53"

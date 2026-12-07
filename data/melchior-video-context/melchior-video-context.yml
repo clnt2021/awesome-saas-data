@@ -1,0 +1,9 @@
+name: "Melchior Video Context"
+description: "Pay-per-request YouTube caption extraction and transcript normalization with timestamped segments, model-sized chunks, and source citations. $0.01/$0.003 USDC on Base and Solana via x402 v2; no account or API key."
+source_url: "https://transcript.melchiorlabs.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/transcript.melchiorlabs.com.ico"
+markdown: "## Overview\n\nMelchior Video Context provides pay-per-request YouTube caption extraction and transcript normalization.\n\n## Features\n\n- YouTube caption extraction\n- Transcript normalization with timestamped segments\n- Model-sized chunks\n- Source citations\n\n## Pricing\n\n- $0.01/$0.003 USDC on Base and Solana via x402 v2\n- No account or API key\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/melchior-video-context)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "@tensorfeed/x402-base-mcp"
+description: "Read-only Base mainnet chain reader purpose-built for x402 payment verification. Offers 11 tools to verify on-chain USDC settlements match claimed x402 receipts, parse publisher /.well-known/x402 manifests, list recent USDC payments to an address, check AFTA federation status, and perform generic Base reads. No private keys, no signing, no broadcasts (verification only). Published with cryptographic provenance via GitHub Actions OIDC."
+source_url: "https://www.npmjs.com/package/@tensorfeed/x402-base-mcp"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+  - "base"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/www.npmjs.com.ico"
+markdown: "## Overview\n\n@tensorfeed/x402-base-mcp is an MCP server that provides read-only access to Base mainnet blockchain data, specifically designed for verifying x402 payment receipts.\n\n## Features\n\n- 11 MCP tools for Base mainnet chain reading\n- Verify on-chain USDC settlement matches claimed x402 receipt (recipient + amount)\n- Parse publisher /.well-known/x402 manifests\n- List recent USDC payments to an address\n- Check AFTA federation status\n- Generic Base reads\n- No private keys, no signing, no broadcasts (verification only)\n- Cryptographic provenance via GitHub Actions OIDC\n- Usage: `npx -y @tensorfeed/x402-base-mcp`\n\n## Pricing\n\nNot specified (read-only verification service).\n\n## Deployment\n\nnpm package; can be run locally or remotely via MCP.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/tensorfeedx402-base-mcp)\n"
+updated_at: "2026-12-07 16:53"

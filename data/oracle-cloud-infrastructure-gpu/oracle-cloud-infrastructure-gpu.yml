@@ -1,0 +1,10 @@
+name: "Oracle Cloud Infrastructure GPU"
+description: "Oracle Cloud GPU instances including bare-metal and VM options with NVIDIA H100, H200, A100, L40S, and AMD MI300X GPUs. Features RDMA cluster networking and is often priced below AWS/GCP/Azure for equivalent shapes, with free egress tiers."
+source_url: "https://www.oracle.com/cloud/compute/gpu/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.oracle.com.ico"
+markdown: "## Overview\n\nOracle Cloud Infrastructure GPU provides NVIDIA and AMD GPU-accelerated bare-metal and virtual machine instances for AI, ML, and HPC workloads.\n\n## GPU Options\n\n- NVIDIA H100, H200, A100, L40S\n- AMD MI300X\n\n## Features\n\n- Bare-metal and VM instance options\n- RDMA cluster networking for high-performance interconnect\n- Competitive pricing compared to AWS, GCP, and Azure\n- Free egress tiers\n\n## Pricing\n\nPaid. Often priced below equivalent AWS/GCP/Azure shapes. Free egress tiers available.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/oracle-cloud-infrastructure-gpu)\n"
+updated_at: "2026-12-07 16:53"

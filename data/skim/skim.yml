@@ -1,0 +1,11 @@
+name: "Skim"
+description: "x402-native clean reader for AI agents. POST a URL and get back agent-ready Markdown plus structured metadata (title, byline, site, publish date, language) in milliseconds. No signup, no API keys, no accounts. Also offers structured extraction via /api/v2/extract. MCP server available via npm package skim-mcp."
+source_url: "https://skim402.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/skim402.com.ico"
+markdown: "## Overview\n\nSkim is an x402-native clean reader designed for AI agents. It converts web pages into agent-ready Markdown with structured metadata, enabling agents to consume web content without signup, API keys, or accounts.\n\n## Features\n\n- POST a URL, get agent-ready Markdown plus structured metadata\n- Returns title, byline, site, publish date, and language\n- Response in milliseconds\n- No signup, no API keys, no accounts required\n- Structured extraction via /api/v2/extract endpoint\n- x402 micropayment native\n- MCP server available via npm (skim-mcp)\n\n## Pricing\n\n- $0.002 USDC per call on Base mainnet\n- No subscriptions required\n\n## Deployment\n\nCloud-hosted at skim402.com\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- MCP server via skim-mcp npm package\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/skim402)\n"
+updated_at: "2026-12-07 16:53"

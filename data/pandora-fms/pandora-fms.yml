@@ -1,0 +1,11 @@
+name: "Pandora FMS"
+description: "Pandora FMS is an open-source and commercial flexible monitoring system written in Perl, PHP, C++, and JavaScript. It uses MySQL and Percona Server for MySQL, offers auto-discovery, SNMP, syslog, plugins, trending, trend prediction, triggers, a full-control web app, distributed monitoring, and inventory under GPLv2 or commercial license."
+source_url: "https://pandorafms.com"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "commercial"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/pandorafms.com.ico"
+markdown: "## Overview\n\nPandora FMS is a flexible monitoring system that monitors IT infrastructure, applications, and business processes. It is written in Perl, PHP, C++, and JavaScript and uses MySQL as its data store.\n\n## Features\n\n- Auto-discovery of hosts and network devices\n- Agentless monitoring\n- SNMP, Syslog, and plugin support\n- Trending and trend prediction\n- Threshold triggers and alerts\n- Full-control web application\n- Distributed monitoring and inventory\n- Access control and IPv6 support\n- Network maps\n- MySQL, Percona Server for MySQL data storage\n\n## Pricing\n\nOpen-source edition under GPLv2; commercial edition available.\n\n## License\n\nGPLv2 (open-source edition), Commercial (enterprise edition)\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/pandora-fms)\n"
+updated_at: "2026-12-07 16:53"

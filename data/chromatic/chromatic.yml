@@ -1,0 +1,9 @@
+name: "Chromatic"
+description: "Visual and interaction tests for Storybook."
+source_url: "https://www.chromatic.com/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/www.chromatic.com.ico"
+markdown: "# Chromatic\n\n## Overview\n\nChromatic provides visual and interaction tests for Storybook.\n\n## Features\n\n- Visual testing for Storybook\n- Interaction tests\n- Storybook integration\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/chromatic)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Invision Community"
+description: "Invision Community (formerly Invision Power Board) is a proprietary Internet forum software package developed by Invision Power Services Inc. It is written in PHP and supports MariaDB and MySQL databases."
+source_url: "https://invisioncommunity.com/"
+category: "Community Platforms"
+tags:
+  - "paid"
+  - "self-hosted"
+  - "php"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/invisioncommunity.com.ico"
+markdown: "## Overview\n\nInvision Community, formerly known as Invision Power Board (IPB), is a proprietary Internet forum software package written in PHP.\n\n## Technical Details\n\n- Programming language: PHP\n- Supported databases: MariaDB, MySQL\n- License: Proprietary\n- Creator: Invision Power Services Inc.\n- Latest release: 4.7.19 (2024-11-12)\n\n## Deployment\n\nSelf-hosted (with cloud hosting options available commercially).\n\n## Pricing\n\nPaid commercial license.\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/invision-community)\n"
+updated_at: "2026-12-07 16:53"

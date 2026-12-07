@@ -1,0 +1,10 @@
+name: "HeartBeat.pm"
+description: "Uptime monitoring (http,tcp,udp,ssl) with flexible alerting rules, heartbeats, status page."
+source_url: "https://heartbeat.pm"
+category: "Uptime Monitoring"
+tags:
+  - "uptime-monitoring"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/heartbeat.pm.ico"
+markdown: "## Overview\n\nHeartBeat.pm provides uptime monitoring with flexible alerting rules, heartbeats, and status page.\n\n## Features\n\n- HTTP, TCP, UDP, SSL monitoring\n- Flexible alerting rules\n- Heartbeats\n- Status page\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://heartbeat.pm\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/heartbeat-pm)\n"
+updated_at: "2026-12-07 16:53"

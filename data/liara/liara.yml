@@ -1,0 +1,11 @@
+name: "Liara"
+description: "Liara offers S3-compatible object storage accessible via storage.iran.liara.space."
+source_url: "https://liara.space"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/liara.space.ico"
+markdown: "## Overview\n\nLiara provides S3-compatible object storage accessible via a fixed endpoint.\n\n## Endpoint Format\n\nstorage.iran.liara.space\n\n## Addressing Style\n\nVirtual-hosted (bucket in subdomain).\n\n## Pricing Model\n\nPaid service.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/liara)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Notta.ai"
+description: "Notta.ai automatically turns audio into editable, searchable, and shareable text. It focuses on accuracy, broad language support, integrations, and a clean user interface to boost productivity from voice content."
+source_url: "https://notta.ai/"
+category: "AI Meeting Assistants"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/notta.ai.ico"
+markdown: "## Overview\n\nNotta.ai is an AI-powered transcription service that converts audio into editable, searchable, and shareable text. It helps users unlock the power of voice and improve productivity.\n\n## Key Features\n\n- Accuracy - reliable speech-to-text conversion\n- Language Support - transcribes in multiple languages\n- Integration - connects with other tools and workflows\n- User Interface - clean and intuitive experience\n\n## Pricing Model\n\nFreemium model with free and paid tiers.\n\n## Listed in\n\n- [Awesome AI Meeting Assistants](https://meeting-assistants.ever.works/item/nottaai)\n"
+updated_at: "2026-12-07 16:53"

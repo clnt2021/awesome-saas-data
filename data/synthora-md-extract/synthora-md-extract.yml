@@ -1,0 +1,9 @@
+name: "SYNTHORA md-extract"
+description: "Western EN/EU web → clean markdown + token budget for AI agents. Every response ships an Ed25519 attestation receipt for offline cryptographic verification of output origin and integrity. $0.005 USDC per call on Base, keyless facilitator (xpay.sh), no accounts, no signup."
+source_url: "https://pay.hergertsynthora.com/service"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/pay.hergertsynthora.com.ico"
+markdown: "## Overview\n\nSYNTHORA md-extract converts Western EN/EU web content to clean markdown with token budget for AI agents.\n\n## Features\n\n- Western EN/EU web → clean markdown\n- Token budget for AI agents\n- Ed25519 attestation receipt with every response for offline cryptographic verification\n- Cryptographic chain-of-custody\n\n## Pricing\n\n- $0.005 USDC per call on Base\n- Keyless facilitator (xpay.sh)\n- No accounts, no signup\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/synthora-md-extract)\n"
+updated_at: "2026-12-07 16:53"

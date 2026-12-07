@@ -1,0 +1,11 @@
+name: "CrossFin"
+description: "x402 Agent Services Gateway with 15 paid Korean market data APIs covering Kimchi Premium, KOSPI, Bithumb, Upbit, Coinone, FX, headlines, and trading signals. First financial data APIs in the x402 ecosystem. Includes MCP server."
+source_url: "https://crossfin.dev"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/crossfin.dev.ico"
+markdown: "## Overview\n\nCrossFin is an x402 Agent Services Gateway focused on Korean market data. It provides the first financial data APIs in the x402 ecosystem, covering crypto premiums, stock indices, and exchange data for the Korean market.\n\n## Features\n\n- 15 paid Korean market data APIs\n- Kimchi Premium, KOSPI, Bithumb, Upbit, Coinone, FX, headlines, trading signals\n- First financial data APIs in the x402 ecosystem\n- MCP server included\n\n## Pricing\n\n- Pay-per-call via x402 USDC\n\n## Deployment\n\nCloud-hosted at crossfin.dev\n\n## Integrations\n\n- x402 payment protocol\n- MCP server\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/crossfin)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "x402-saas"
+description: "Hosted facilitator + zero-SDK onboarding proxy on Base. SIWE auth, slug-routed multi-tenant data plane, 1% of routed USDC volume. MIT-licensed self-host alternative at x402-kit. Live demo at /__x402/health."
+source_url: "https://x402-saas.surge.sh"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "base"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-saas.surge.sh.ico"
+markdown: "# x402-saas\n\n## Overview\nHosted facilitator + zero-SDK onboarding proxy on Base.\n\n## Features\n- SIWE auth\n- Slug-routed multi-tenant data plane\n- 1% of routed USDC volume\n- MIT-licensed self-host alternative at x402-kit\n\n## Pricing\n1% of routed USDC volume.\n\n## Deployment\nHosted service.\n\n## Integrations\n- Self-host alternative: https://github.com/kite-builds-erik/x402-kit\n- Live demo: https://x402-saas.onrender.com/__x402/health\n- Website: https://x402-saas.surge.sh\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-saas)\n"
+updated_at: "2026-12-07 16:53"

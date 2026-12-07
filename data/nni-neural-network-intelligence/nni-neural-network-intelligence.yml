@@ -1,0 +1,10 @@
+name: "NNI: Neural Network Intelligence"
+description: "A toolkit for automated machine learning, providing neural architecture search, hyperparameter tuning, model compression, and feature engineering capabilities."
+source_url: "https://github.com/microsoft/nni"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nNNI (Neural Network Intelligence) is a toolkit for automated machine learning.\n\n## Features\n\n- Neural architecture search\n- Hyperparameter tuning\n- Model compression\n- Feature engineering\n- Automated machine learning\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/nni-neural-network-intelligence)\n"
+updated_at: "2026-12-07 16:53"

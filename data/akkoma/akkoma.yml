@@ -1,0 +1,10 @@
+name: "Akkoma"
+description: "Federated microblogging server with Mastodon, GNU social, and ActivityPub compatibility. It is an open-source, self-hosted social networking platform written in Elixir, licensed under AGPL-3.0."
+source_url: "https://akkoma.dev"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/akkoma.dev.ico"
+markdown: "## Overview\n\nAkkoma is a federated microblogging server compatible with Mastodon, GNU social, and ActivityPub. It allows users to run their own social networking instance and interact with the wider fediverse.\n\n## Features\n\n- ActivityPub federation\n- Mastodon API compatibility\n- GNU social compatibility\n- Self-hosted deployment\n- Elixir-based backend\n- Docker support\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted via Docker or from source.\n\n## Repository\n\nhttps://git.akkoma.dev/AkkomaGang/akkoma\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/akkoma)\n"
+updated_at: "2026-12-07 16:53"

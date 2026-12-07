@@ -1,0 +1,8 @@
+name: "ISO/IEC 23894:2023"
+description: "International standard for Guidance on risk management in artificial intelligence, published by ISO/IEC. It provides risk management guidance for AI systems."
+source_url: "https://www.iso.org/standard/77304.html"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.iso.org.ico"
+markdown: "## Overview\n\nISO/IEC 23894:2023 is an international standard on Information technology - Artificial intelligence - Guidance on risk management, published by ISO/IEC.\n\n## Status\n\nPublished\n\n## Scope\n\nAI Risk Management — guidance on risk management for AI systems.\n\n## Availability\n\nAvailable through the ISO standards catalog.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/iso-iec-23894-2023)\n"
+updated_at: "2026-12-07 16:53"

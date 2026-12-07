@@ -1,0 +1,8 @@
+name: "Flock"
+description: "Team communication platform with chat, video conferencing, file sharing, and app integrations."
+source_url: "https://www.flock.com/"
+category: "Remote Team Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.flock.com.ico"
+markdown: "## Features\n\n- Team communication through channels and direct messaging\n- Video conferencing capabilities\n- File sharing and collaborative document editing\n- Integration with various third-party apps and services\n"
+updated_at: "2026-12-07 16:53"

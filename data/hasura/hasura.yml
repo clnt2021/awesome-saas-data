@@ -1,0 +1,11 @@
+name: "Hasura"
+description: "Fast, instant realtime GraphQL APIs on Postgres with fine grained access control, also triggers webhooks on database events. Released under Apache-2.0 license with Docker and Kubernetes support for self-hosted deployment."
+source_url: "https://github.com/hasura/graphql-engine"
+category: "API Gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "kubernetes"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nHasura provides fast, instant realtime GraphQL APIs on Postgres with fine grained access control, and can trigger webhooks on database events.\n\n## License\n\nApache-2.0\n\n## Deployment\n\nSelf-hosted via Docker and Kubernetes.\n\n## Repository\n\nGitHub: https://github.com/hasura/graphql-engine (32,128 stars)\n\n## Listed in\n\n- [Awesome API Gateways](https://api-gateways.ever.works/item/hasura)\n"
+updated_at: "2026-12-07 16:53"

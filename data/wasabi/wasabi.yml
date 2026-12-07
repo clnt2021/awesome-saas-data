@@ -1,0 +1,11 @@
+name: "Wasabi"
+description: "Wasabi is an S3-compatible object storage service that charges for storage with no egress or API request fees. It targets backup, archive, and cloud application workloads. Pricing is capacity-based with no hidden charges."
+source_url: "https://wasabi.com/"
+category: "Object Storage"
+tags:
+  - "paid"
+  - "api"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/wasabi.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://wasabi.com/>\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/wasabi)\n"
+updated_at: "2026-12-07 16:53"

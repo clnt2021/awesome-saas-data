@@ -1,0 +1,9 @@
+name: "Adobe Podcast"
+description: "AI-enhanced audio recording and editing tool in the browser. It includes speech enhancement, microphone setup, and project editing. Currently free during its beta stage."
+source_url: "https://podcast.adobe.com/"
+category: "Podcasting"
+tags:
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/podcast.adobe.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://podcast.adobe.com/>\n\n## Listed in\n\n- [Awesome Podcasting](https://podcasting.ever.works/item/adobe-podcast)\n"
+updated_at: "2026-12-07 16:53"

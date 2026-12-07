@@ -1,0 +1,11 @@
+name: "Finout"
+description: "Cloud cost observability platform that unifies AWS, Azure, GCP, Snowflake, and Datadog spend. Supports chargeback, showback, and virtual tagging for shared costs. Paid service with enterprise plans."
+source_url: "https://www.finout.io/"
+category: "FinOps"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.finout.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.finout.io/>\n\n## Listed in\n\n- [Awesome FinOps](https://finops.ever.works/item/finout)\n"
+updated_at: "2026-12-07 16:53"

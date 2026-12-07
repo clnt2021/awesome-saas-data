@@ -1,0 +1,9 @@
+name: "DVC (Data Version Control)"
+description: "A data version control system for machine learning projects, helping teams manage data, models, and experiments."
+source_url: "https://dvc.org"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/dvc.org.ico"
+markdown: "## Overview\n\nDVC is a data version control system for machine learning projects.\n\n## Features\n\n- Data versioning\n- Model and experiment tracking\n- MLOps capabilities\n\n## Category\n\nData Version Control\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/dvc-data-version-control)\n"
+updated_at: "2026-12-07 16:53"

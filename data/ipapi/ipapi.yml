@@ -1,0 +1,10 @@
+name: "ipapi"
+description: "IP Address Location API by Kloudend, Inc - A reliable geolocation API built on AWS, trusted by Fortune 500. The free tier offers 30k lookups/month (1k/day) without signup."
+source_url: "https://ipapi.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/ipapi.com.ico"
+markdown: "## Overview\n\nipapi is an IP Address Location API by Kloudend, Inc.\n\n## Features\n\n- IP address location API\n- Built on AWS\n- Trusted by Fortune 500\n- Free tier: 30k lookups/month (1k/day) without signup\n\n## Pricing\n\nFree tier offers 30k lookups/month (1k/day) without signup.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/ipapi)\n"
+updated_at: "2026-12-07 16:53"

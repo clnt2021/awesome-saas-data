@@ -1,0 +1,11 @@
+name: "ChurchCRM"
+description: "Church management for people, families, groups, events, attendance and giving. Open-source nonprofit CRM, self-hostable via GitHub repository."
+source_url: "https://github.com/ChurchCRM/CRM"
+category: "CRM"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nChurchCRM is an open-source church management CRM for managing people, families, groups, events, attendance, and giving.\n\n## Features\n\n- People management\n- Family management\n- Group management\n- Event management\n- Attendance tracking\n- Giving/donation tracking\n- Self-hostable\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted via GitHub repository: https://github.com/ChurchCRM/CRM\n\n## Repository\n\nhttps://github.com/ChurchCRM/CRM\n"
+updated_at: "2026-12-07 16:53"

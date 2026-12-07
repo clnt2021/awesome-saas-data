@@ -1,0 +1,12 @@
+name: "Taskwarrior"
+description: "A command-line task manager for developers and power users. It supports tags, priorities, dependencies, and extensive customization. The software is free and open source."
+source_url: "https://taskwarrior.org/"
+category: "To-Do Apps"
+tags:
+  - "open-source"
+  - "free"
+  - "cli"
+  - "cross-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/taskwarrior.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://taskwarrior.org/>\n- Repository: <https://github.com/GothenburgBitFactory/taskwarrior>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome To-Do Apps](https://todo-apps.ever.works/item/taskwarrior)\n"
+updated_at: "2026-12-07 16:53"

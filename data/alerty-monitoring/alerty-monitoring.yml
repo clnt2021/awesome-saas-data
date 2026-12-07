@@ -1,0 +1,9 @@
+name: "Alerty Monitoring"
+description: "APM & monitoring for your app and the services it depends on, with agents that help you debug."
+source_url: "https://www.alerty.ai"
+category: "Uptime Monitoring"
+tags:
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.alerty.ai.ico"
+markdown: "## Overview\n\nAlerty Monitoring is an APM & monitoring solution for applications and their dependencies.\n\n## Features\n\n- APM & monitoring\n- Debugging agents\n- Service dependency monitoring\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://www.alerty.ai\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/alerty-monitoring)\n"
+updated_at: "2026-12-07 16:53"

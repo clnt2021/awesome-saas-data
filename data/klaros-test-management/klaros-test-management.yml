@@ -1,0 +1,11 @@
+name: "Klaros Test Management"
+description: "Klaros Test Management is an open-source test case management platform designed for self-hosted deployment. It supports containerized installation via Docker on both Windows and Linux, enabling teams to manage test cases and test cycles without vendor lock-in. The project is freely available as open-source software."
+source_url: "https://www.klaros-testmanagement.de/"
+category: "Test Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "docker"
+icon_url: "https://icons.duckduckgo.com/ip3/www.klaros-testmanagement.de.ico"
+markdown: "## Overview\n\nKlaros Test Management is an open-source test case management platform for QA teams. It is designed to be self-hosted and installed via Docker on Windows and Linux.\n\n## Features\n\n- Test case management\n- Test cycle organization\n- Self-hosted deployment\n- Docker-based installation on Windows and Linux\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted; distributed as a Docker setup for Windows and Linux.\n\n## Integrations\n\nDocker for containerized deployment.\n\n## Listed in\n\n- [Awesome Test Management](https://test-management.ever.works/item/klaros-test-management)\n"
+updated_at: "2026-12-07 16:53"

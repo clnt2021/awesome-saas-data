@@ -1,0 +1,11 @@
+name: "Clear Estimates"
+description: "Clear Estimates is an online estimating tool for contractors and remodelers. It includes pre-built cost databases and proposal generation. The product uses a paid subscription model."
+source_url: "https://www.clearestimates.com/"
+category: "Construction Software"
+tags:
+  - "paid"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.clearestimates.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.clearestimates.com/>\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/clear-estimates)\n"
+updated_at: "2026-12-07 16:53"

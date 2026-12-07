@@ -1,0 +1,9 @@
+name: "SeaTable"
+description: "SeaTable is a flexible, spreadsheet-like database built by the Seafile team. It offers unlimited tables, 2,000 lines per base, 1-month versioning, and supports up to 25 team members."
+source_url: "https://seatable.io"
+category: "Internal Tools"
+tags:
+  - "database"
+icon_url: "https://icons.duckduckgo.com/ip3/seatable.io.ico"
+markdown: "## Overview\n\nSeaTable is a flexible, spreadsheet-like database built by the Seafile team.\n\n## Features\n\n- Unlimited tables\n- 2,000 lines per base\n- 1-month versioning\n- Up to 25 team members\n\n## Pricing\n\nFree plan included.\n\n## Deployment\n\nCloud-hosted.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/seatable)\n"
+updated_at: "2026-12-07 16:53"

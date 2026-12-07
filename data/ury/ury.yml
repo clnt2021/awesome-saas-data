@@ -1,0 +1,10 @@
+name: "URY"
+description: "URY is a FOSS (free and open-source software) restaurant management system built on top of ERPNext. An open-source TypeScript repository. Open source and self-hosted."
+source_url: "https://github.com/ury-pos/ury"
+category: "Restaurant Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nURY is a FOSS restaurant management system super powered by ERPNext.\n\n## Pricing\n\nOpen source. Free to use and self-host.\n\n## Deployment\n\nSelf-hosted.\n\n## Links\n\n- Repository: <https://github.com/ury-pos/ury>\n\n## Listed in\n\n- [Awesome Restaurant Software](https://restaurants.ever.works/item/ury-restaurant-management-system)\n"
+updated_at: "2026-12-07 16:53"

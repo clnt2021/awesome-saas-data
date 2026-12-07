@@ -1,0 +1,11 @@
+name: "Oracle Cloud Infrastructure Notifications"
+description: "Oracle Cloud Infrastructure Notifications is a messaging service that enables seamless communication between applications and users. It supports multiple protocols for reliable delivery of critical alerts and updates across diverse environments. Pricing is consumption-based, paid as part of Oracle Cloud Infrastructure services."
+source_url: "https://www.oracle.com/cloud/"
+category: "Incident Management"
+tags:
+  - "api"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.oracle.com.ico"
+markdown: "## Overview\n\nOracle Cloud Infrastructure Notifications is a robust messaging service that enables seamless communication between applications and users, supporting reliable delivery of critical alerts and updates.\n\n## Features\n\n- Topic Management\n- Cross Region Notifications\n- Scalability\n- Access Control\n- SMS Notifications\n- Api Integration\n- Real Time Notifications\n- Customizable Alerts\n\n## Deployment\n\nCloud-hosted on Oracle Cloud Infrastructure.\n\n## Pricing\n\nConsumption-based paid pricing as part of Oracle Cloud Infrastructure services.\n\n## Integrations\n\nMultiple protocols, SMS notifications, API integration, and cross-region notification delivery.\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/oracle-cloud-infrastructure-notifications)\n"
+updated_at: "2026-12-07 16:53"

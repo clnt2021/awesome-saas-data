@@ -1,0 +1,11 @@
+name: "Gate402"
+description: "x402 M2M payment gateway with a unified `/v1/*` storefront of 12 pay-per-call endpoints, all indexed in the CDP x402 Bazaar. Complete Base trading-agent loop: freshest launch radar → rug/tradeability risk verdict → momentum + order-flow signal → best-execution/slippage across DEX pools. Plus on-chain wallet/token intel, DEX price/liquidity + cross-DEX arbitrage, market news + sentiment, SEC EDGAR filings, web→Markdown scraping, token compression, and semantic vector cache. Multi-network USDC (Base/Polygon/Arbitrum/Solana) via the Coinbase CDP facilitator; x402 or a non-crypto API-key/Stripe rail; no signup. Also an MCP server — `npx -y gate402-mcp` (15 tools, free-credit tier)."
+source_url: "https://gate402.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/gate402.app.ico"
+markdown: "# Gate402\n\n## Overview\nx402 M2M payment gateway with unified storefront of pay-per-call endpoints.\n\n## Features\n- Unified `/v1/*` storefront of 12 pay-per-call endpoints\n- Indexed in CDP x402 Bazaar\n- Base trading-agent loop\n- On-chain wallet/token intel\n- DEX price/liquidity + cross-DEX arbitrage\n- Market news + sentiment\n- SEC EDGAR filings\n- Web→Markdown scraping\n- Token compression (~40% fewer LLM tokens)\n- Semantic vector cache\n- Multi-network USDC (Base/Polygon/Arbitrum/Solana)\n- Coinbase CDP facilitator\n- x402 or non-crypto API-key/Stripe rail\n- No signup required\n- MCP server: `npx -y gate402-mcp` (15 tools, free-credit tier)\n\n## Pricing\nPer-endpoint pricing (e.g., $0.02, $0.03, $0.01, etc.). Free-credit tier for MCP.\n\n## Deployment\nHosted gateway service.\n\n## Integrations\n- Discovery: https://gate402.app/.well-known/x402.json\n- Catalog: https://gate402.app/v1\n- npm: https://www.npmjs.com/package/gate402-mcp\n- MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pgalyen1987\n- Website: https://gate402.app\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/gate402)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "WooCommerce"
+description: "WooCommerce is an open-source e-commerce plugin for WordPress. It enables self-hosted online stores with extensions for payments, shipping, and subscriptions. Core software is free; hosting and extensions are paid."
+source_url: "https://woocommerce.com/"
+category: "E-commerce Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/woocommerce.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://woocommerce.com/>\n- Repository: <https://github.com/woocommerce/woocommerce>\n\nLicense: GPL-3.0.\n\n## Listed in\n\n- [Awesome E-commerce Platforms](https://ecommerce-platforms.ever.works/item/woocommerce)\n- [Awesome Merchant of Record](https://merchant-of-record.ever.works/item/woocommerce)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Contrast"
+description: "Contrast is a webinar platform focused on visual customization without the extensive video editing features of Vimeo. Contrast Studio makes it easy to preview and customize the look and feel of webinars with two themes, customizable brand colors and logos, and animated topic introductions. Recordings are automatically transcribed, with in-depth analytics and quick clip creation for social media sharing."
+source_url: "https://contrast.co/"
+category: "Event Management"
+tags:
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/contrast.co.ico"
+markdown: "## Overview\n\nContrast is a webinar platform designed for users who want visual customization of their webinars without needing the full video editing suite that Vimeo offers.\n\n## Key Features\n\n- Contrast Studio for previewing and customizing the look and feel of webinars\n- Two themes to choose from\n- Customizable brand colors and logos\n- Animated topic introductions\n- Automatic transcription of recordings\n- In-depth analytics\n- Quick clip creation for sharing on social media\n\n## Pricing\n\n- Pricing not specified in source\n\n## Deployment\n\nCloud-based (SaaS)\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/contrast)\n"
+updated_at: "2026-12-07 16:53"

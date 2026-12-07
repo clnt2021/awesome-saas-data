@@ -1,0 +1,11 @@
+name: "IncidentHub"
+description: "IncidentHub is a cloud and SaaS status page aggregator. 20 monitors and 2 notification channels (Slack and Discord) are free forever. It is a free, cloud-hosted status page aggregator."
+source_url: "https://incidenthub.cloud"
+category: "AI Testing Tools"
+tags:
+  - "free"
+  - "cloud"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/incidenthub.cloud.ico"
+markdown: "## Overview\n\nIncidentHub is a cloud and SaaS status page aggregator.\n\n## Features\n\n- Status page aggregation\n- 20 monitors free forever\n- 2 notification channels (Slack and Discord)\n\n## Pricing\n\nFree forever.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/incidenthub)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/incidenthub)\n"
+updated_at: "2026-12-07 16:53"

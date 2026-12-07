@@ -1,0 +1,11 @@
+name: "Pivotal CRM (Aptean CRM)"
+description: "Pivotal CRM, now Aptean CRM, is a proprietary customer relationship management platform first released in 1996. It is implemented in .NET, uses MS SQL and Oracle databases, and runs on Windows."
+source_url: "https://www.aptean.com/products/crm"
+category: "CRM"
+tags:
+  - "proprietary"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.aptean.com.ico"
+markdown: "## Overview\n\nPivotal CRM, now marketed as Aptean CRM, is a customer relationship management platform first released in 1996. It provides sales, marketing, and customer service functionality for mid-sized and enterprise organizations.\n\n## Features\n\n- Sales force automation\n- Marketing automation\n- Customer service and support\n- Web and Windows interface\n- Multi-language support\n- Office integration\n- Email attachment to business objects\n- Global search\n- LDAP support\n\n## Pricing\n\nProprietary licensing model. Pricing available from Aptean sales.\n\n## Deployment\n\nOn-premise deployment on Windows.\n\n## Integrations\n\n- Microsoft Office\n- Email systems\n- LDAP directory services\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

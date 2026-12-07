@@ -1,0 +1,8 @@
+name: "AI Standards Hub"
+description: "A platform providing a Standards Database for searching the latest AI standards, operated by the AI Standards Hub. It allows users to find AI-related standards across various domains."
+source_url: "https://aistandardshub.org/"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/aistandardshub.org.ico"
+markdown: "## Overview\n\nAI Standards Hub provides a Standards Database for searching the latest AI standards. Users can search for AI-related standards across various domains.\n\n## Availability\n\nAvailable at aistandardshub.org.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ai-standards-hub)\n"
+updated_at: "2026-12-07 16:53"

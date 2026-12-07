@@ -1,0 +1,11 @@
+name: "Downtime Monkey"
+description: "Downtime Monkey offers 60 uptime monitors, 5-minute interval. Email, Slack alerts. It is a freemium, cloud-hosted uptime monitoring service."
+source_url: "https://downtimemonkey.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/downtimemonkey.com.ico"
+markdown: "## Overview\n\nDowntime Monkey provides uptime monitoring.\n\n## Features\n\n- 60 uptime monitors\n- 5-minute interval\n- Email and Slack alerts\n\n## Pricing\n\nFreemium. Free tier includes 60 monitors with 5-minute intervals.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/downtime-monkey)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/downtimemonkey)\n"
+updated_at: "2026-12-07 16:53"

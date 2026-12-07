@@ -1,0 +1,8 @@
+name: "ETSI EN 304 223"
+description: "ETSI European standard for Securing Artificial Intelligence (SAI) - Baseline Cyber Security Requirements for AI Models and Systems, published by the European Telecommunications Standards Institute."
+source_url: "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.etsi.org.ico"
+markdown: "## Overview\n\nETSI EN 304 223 V2.1.1 (2025-12) is a European standard for Securing Artificial Intelligence - Baseline Cyber Security Requirements for AI Models and Systems, published by ETSI.\n\n## Status\n\nPublished\n\n## Scope\n\nSecuring Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems.\n\n## Availability\n\nAvailable as PDF from the ETSI deliverables portal.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/etsi-en-304-223)\n"
+updated_at: "2026-12-07 16:53"

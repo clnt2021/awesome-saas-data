@@ -1,0 +1,12 @@
+name: "Equal Time"
+description: "Equal Time is an AI meeting assistant focused on inclusive meetings, providing real-time speaking-time analytics and inclusion scoring for participants. It integrates with Zoom, Google Meet, and Microsoft Teams to track who speaks, for how long, and offers AI-powered meeting summaries and tips. A free plan includes 40 minutes of transcription per meeting; paid plans start at $15/month billed annually."
+source_url: "https://equal-time.com/"
+category: "AI Meeting Assistants"
+tags:
+  - "freemium"
+  - "paid"
+  - "cloud"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/equal-time.com.ico"
+markdown: "## Overview\n\nEqual Time is an AI meeting assistant designed to promote inclusive meetings by tracking speaking time and participation balance in real time. It integrates with Zoom, Google Meet, and Microsoft Teams.\n\n## Key Features\n\n- Real-time sidebar showing speaking time for every participant as a percentage\n- Inclusion score measuring how well speaking time is distributed among attendees\n- Monologue counter to track how many times the conversation has died\n- Pie chart with group speaking balance, dividable by roles or teams\n- Post-meeting email with talking time breakdown for each participant\n- Attendance checks: whether each person spoke, was late, or is prone to monologue\n- AI-powered meeting summary\n- Tips to improve future meetings\n- Dashboard with sentiment analysis, question count (with clickable questions), and contribution analysis\n\n## Pricing\n\n- Free plan: 40 minutes of transcription per meeting\n- Paid plans from $15/month (billed annually)\n\n## Deployment\n\nCloud-hosted SaaS platform.\n\n## Listed in\n\n- [Awesome AI Meeting Assistants](https://meeting-assistants.ever.works/item/equal-time)\n"
+updated_at: "2026-12-07 16:53"

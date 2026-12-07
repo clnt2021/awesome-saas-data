@@ -1,0 +1,10 @@
+name: "MERX x402 for TRON"
+description: "First TRON facilitator. Supports USDT, USDC, USDD on TRON mainnet. Sub-3-second confirmation for micropayments."
+source_url: "https://x402.merx.exchange"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.merx.exchange.ico"
+markdown: "# MERX x402 for TRON\n\n## Overview\nFirst TRON x402 facilitator.\n\n## Features\n- Supports USDT, USDC, USDD on TRON mainnet\n- Sub-3-second confirmation for micropayments\n- Express middleware available\n- Documentation available\n\n## Pricing\nNot specified in source.\n\n## Deployment\nHosted service.\n\n## Integrations\n- Express middleware: https://npmjs.com/package/merx-x402\n- Documentation: https://github.com/Hovsteder/x402-tron\n- Website: https://x402.merx.exchange\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/merx-x402-for-tron)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Centreon"
+description: "Centreon is a mixed open-source and commercial monitoring platform that natively supports OpenTelemetry via OTLP. It provides infrastructure and application monitoring with log collection capabilities. Commercial with open-source core, self-hosted or cloud."
+source_url: "https://docs.centreon.com/"
+category: "Log Management"
+tags:
+  - "open-source"
+  - "commercial"
+  - "self-hosted"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.centreon.com.ico"
+markdown: "# Centreon\n\n## Overview\nCentreon is a monitoring platform that combines open-source and commercial offerings. It natively supports OpenTelemetry via OTLP for infrastructure and application monitoring, including log collection and analysis.\n\n## Features\n- Native OpenTelemetry support via OTLP\n- Infrastructure and application monitoring\n- Log collection and analysis\n- Performance metrics collection\n- Alerting and notification\n- Hybrid open-source and commercial model\n\n## Pricing\nMixed open-source and commercial; commercial editions available with support.\n\n## Deployment\nSelf-hosted or cloud.\n\n## Documentation\nhttps://docs.centreon.com/\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/centreon)\n"
+updated_at: "2026-12-07 16:53"

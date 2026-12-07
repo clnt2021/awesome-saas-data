@@ -1,0 +1,10 @@
+name: "Modern Electron POS"
+description: "Modern Electron Point of Sale — React till, Express + SQLite API, LAN multi-terminal, catalog/photos, and Windows installer. Open-source desktop POS application for retail environments."
+source_url: "https://github.com/electron-pos/pos"
+category: "POS Systems"
+tags:
+  - "open-source"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nModern Electron Point of Sale built with React, Express, and SQLite for LAN multi-terminal retail operations.\n\n## Features\n\n- React-based till interface\n- Express + SQLite API backend\n- LAN multi-terminal support\n- Product catalog with photos\n- Windows installer\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted desktop application.\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/modern-electron-pos)\n"
+updated_at: "2026-12-07 16:53"

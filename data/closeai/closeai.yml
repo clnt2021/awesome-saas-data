@@ -1,0 +1,12 @@
+name: "CloseAI"
+description: "An official-relay AI API station serving enterprise customers in Asia. Issues enterprise invoices and self-describes as the largest enterprise-grade relay in Asia. Active status verified as of 2026-05-26 with registered company status. Supports Alipay, WeChat, and Invoice payment methods."
+source_url: "https://www.closeai-asia.com"
+category: "LLM Gateways"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.closeai-asia.com.ico"
+markdown: "## Overview\n\nCloseAI is an official-relay AI API station serving the Asia region. It positions itself as the largest enterprise-grade relay in Asia and issues enterprise invoices to customers.\n\n## Features\n\n- Official-relay type station\n- Enterprise invoice issuance\n- Supports Alipay, WeChat, and Invoice payment\n- Active status verified as of 2026-05-26\n- Registered company entity publicly visible\n\n## Pricing\n\nPaid service. Prices change frequently; verify on-site.\n\n## Deployment\n\nCloud-hosted relay service.\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/closeai)\n"
+updated_at: "2026-12-07 16:53"

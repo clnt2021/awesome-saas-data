@@ -1,0 +1,11 @@
+name: "OpenConstructionERP"
+description: "Open-source construction ERP for BOQ, PDF/CAD/BIM takeoff, and AI cost matching. Includes 293 guided cases, 120,000+ priced positions, 44 languages, 190+ modules, and cost data for 40+ markets. Licensed under AGPL-3.0. Installable via pip as openconstructionerp."
+source_url: "https://github.com/openconstructionerp/openconstructionerp"
+category: "Construction Software"
+tags:
+  - "open-source"
+  - "agpl-3-0"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpenConstructionERP is an open-source construction ERP system covering BOQ, PDF/CAD/BIM takeoff, and AI cost matching. It includes 293 guided cases, 120,000+ priced positions, support for 44 languages, 190+ modules, and cost data for 40+ markets.\n\n## Features\n\n- BOQ (Bill of Quantities) management\n- PDF/CAD/BIM takeoff\n- AI cost matching\n- 293 guided cases\n- 120,000+ priced positions\n- 44 languages\n- 190+ modules\n- Cost data for 40+ markets\n- pip installable\n\n## Pricing\n\nFree and open-source under AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted, Python package installable via pip.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/openconstructionerp)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Bugsink"
+description: "Bugsink provides error-tracking with Sentry-SDK compatibility. Free for up to 5,000 errors/month, or unlimited use when self-hosted. It is open-source and cloud-hosted."
+source_url: "https://bugsink.io"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/bugsink.io.ico"
+markdown: "## Overview\n\nBugsink provides error tracking with Sentry-SDK compatibility.\n\n## Features\n\n- Error tracking\n- Sentry-SDK compatible\n- Free for up to 5,000 errors/month\n- Unlimited use when self-hosted\n\n## Pricing\n\nOpen-source; free for up to 5,000 errors/month; unlimited when self-hosted.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/bugsink)\n"
+updated_at: "2026-12-07 16:53"

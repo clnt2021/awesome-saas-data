@@ -1,0 +1,10 @@
+name: "Clappia"
+description: "A low-code platform designed for building business process applications with customizable mobile and web apps. It offers a drag-and-drop interface, features like offline support and real-time location tracking, and integration with various third-party services. Clappia provides a free tier for getting started with low-code app development."
+source_url: "https://www.clappia.com/"
+category: "Internal Tools"
+tags:
+  - "low-code"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.clappia.com.ico"
+markdown: "## Overview\n\nClappia is a low-code platform for building business process applications with customizable mobile and web apps.\n\n## Features\n\n- Drag-and-drop interface for app building\n- Offline support for mobile apps\n- Real-time location tracking\n- Integration with various third-party services\n- Customizable mobile and web apps\n\n## Pricing\n\nClappia offers a free tier for getting started. Paid plans are available for additional features and usage.\n\n## Deployment\n\nCloud-hosted platform with mobile and web app deployment options.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/clappia)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "iTwin.js"
+description: "Monorepo for iTwin.js Library, Bentley's open-source JavaScript/TypeScript library for developing iTwin (digital twin) applications. It enables developers to build web, desktop, and mobile applications that visualize and interact with infrastructure and BIM data."
+source_url: "https://www.itwinjs.org/"
+category: "Construction Software"
+tags:
+  - "open-source"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/www.itwinjs.org.ico"
+markdown: "## Overview\n\niTwin.js is an open-source JavaScript/TypeScript library monorepo from Bentley Systems for developing iTwin (digital twin) applications. It enables developers to build web, desktop, and mobile applications that visualize and interact with infrastructure, BIM, and geospatial data.\n\n## Features\n\n- Digital twin application development\n- BIM and infrastructure data visualization\n- Web, desktop, and mobile application support\n- TypeScript/JavaScript libraries\n- iModel (iTwin) data access\n- Geospatial and engineering data integration\n\n## Pricing\n\nFree and open-source. Repository: https://github.com/iTwin/itwin-js\n\n## Deployment\n\nWeb-based, desktop, and mobile (JavaScript/TypeScript libraries).\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/itwinjs)\n"
+updated_at: "2026-12-07 16:53"

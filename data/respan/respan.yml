@@ -1,0 +1,8 @@
+name: "Respan"
+description: "LLM observability, evaluation, and prompt management platform with a multi-provider gateway."
+source_url: "https://www.respan.ai/ai-gateway"
+category: "AI Testing Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/www.respan.ai.ico"
+markdown: "# Respan\n\n## Overview\n\nRespan is an LLM observability, evaluation, and prompt management platform with a multi-provider gateway.\n\n## Features\n\n- LLM observability\n- Evaluation\n- Prompt management\n- Multi-provider gateway\n\n## Pricing\n\nOpen core (free tier with paid features).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/respan)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "SoftwareOne Cloud Financial Management"
+description: "Commercial cloud financial management service from SoftwareOne for managing cloud spend."
+source_url: "https://www.softwareone.com/zh-cn/cloud-financial-management"
+category: "FinOps"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.softwareone.com.ico"
+markdown: "## Overview\n\nSoftwareOne offers cloud financial management services for managing cloud spend.\n\n## Features\n\n- Cloud financial management\n- Cloud spend management\n\n## Pricing\n\nPaid commercial service.\n\n## Listed in\n\n- [Awesome FinOps](https://finops.ever.works/item/softwareone-cloud-financial-management)\n"
+updated_at: "2026-12-07 16:53"

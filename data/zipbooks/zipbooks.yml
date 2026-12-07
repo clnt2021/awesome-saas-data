@@ -1,0 +1,11 @@
+name: "ZipBooks"
+description: "ZipBooks provides cloud accounting and invoicing for small businesses with a free tier and paid upgrades for advanced features."
+source_url: "https://zipbooks.com/"
+category: "Accounting Software"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/zipbooks.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://zipbooks.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Accounting Software](https://accounting.ever.works/item/zipbooks)\n"
+updated_at: "2026-12-07 16:53"

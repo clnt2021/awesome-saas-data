@@ -1,0 +1,9 @@
+name: "SevOne"
+description: "SevOne is a commercial network performance monitoring platform written in C, C++, and PHP. It uses MySQL for data storage, offers auto-discovery, SNMP, syslog, plugins, trending, trend prediction, triggers, a full-control web app, distributed monitoring, and inventory under a commercial license."
+source_url: "https://www.sevone.com"
+category: "Uptime Monitoring"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sevone.com.ico"
+markdown: "## Overview\n\nSevOne is a network performance management platform that collects, analyzes, and visualizes network performance data at scale. It is now part of IBM and written in C, C++, and PHP.\n\n## Features\n\n- Auto-discovery of hosts and network devices\n- Agentless monitoring\n- SNMP, Syslog, and plugin support\n- Trending and trend prediction\n- Threshold triggers and alerts\n- Full-control web application\n- Distributed monitoring and inventory\n- Access control and IPv6 support\n- Network maps\n- MySQL data storage\n\n## Pricing\n\nCommercial (enterprise) licensing.\n\n## Platform\n\nC, C++, PHP\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/sevone)\n"
+updated_at: "2026-12-07 16:53"

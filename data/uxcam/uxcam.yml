@@ -1,0 +1,11 @@
+name: "UXCam"
+description: "UXCam specializes in mobile session replay and heatmaps for iOS and Android apps. It helps product teams understand user journeys and crash contexts without tagging. Offers a free tier and enterprise pricing."
+source_url: "https://www.uxcam.com/"
+category: "Session Replay"
+tags:
+  - "freemium"
+  - "mobile"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.uxcam.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.uxcam.com/>\n\n## Listed in\n\n- [Awesome Session Replay](https://session-replay.ever.works/item/uxcam)\n"
+updated_at: "2026-12-07 16:53"

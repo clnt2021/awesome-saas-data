@@ -1,0 +1,9 @@
+name: "Magnitude"
+description: "AI-native, vision-first testing framework that lets you write E2E tests in plain language."
+source_url: "https://github.com/magnitudedev/magnitude"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Magnitude\n\n## Overview\n\nMagnitude is an AI-native, vision-first testing framework that lets you write E2E tests in plain language.\n\n## Features\n\n- AI-native testing framework\n- Vision-first approach\n- Plain language E2E test authoring\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/magnitude)\n"
+updated_at: "2026-12-07 16:53"

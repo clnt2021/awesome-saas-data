@@ -1,0 +1,11 @@
+name: "Gogs"
+description: "A painless self-hosted Git service written in Go. Provides Git repository hosting with a simple, easy-to-install setup. Licensed under MIT."
+source_url: "https://gogs.io/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "git"
+icon_url: "https://icons.duckduckgo.com/ip3/gogs.io.ico"
+markdown: "## Overview\n\nGogs is a painless Git service written in Go, designed for easy self-hosting of Git repositories.\n\n## Features\n\n- Git repository hosting\n- Simple installation\n- Web interface\n- User and repository management\n\n## License\n\nMIT\n\n## Deployment\n\nSelf-hosted, Go\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/gogs)\n"
+updated_at: "2026-12-07 16:53"

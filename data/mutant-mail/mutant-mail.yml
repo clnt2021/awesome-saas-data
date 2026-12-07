@@ -1,0 +1,9 @@
+name: "Mutant Mail"
+description: "Mutant Mail offers free 10 email IDs, 1 domain, 1 mailbox - a single mailbox for all email IDs."
+source_url: "https://mutantmail.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/mutantmail.com.ico"
+markdown: "## Overview\n\nMutant Mail provides email forwarding with multiple email IDs in a single mailbox.\n\n## Key Features\n\n- Free: 10 email IDs, 1 domain, 1 mailbox\n- Single mailbox for all email IDs\n\n## Pricing\n\nFree tier available. Paid plans for more.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/mutant-mail)\n"
+updated_at: "2026-12-07 16:53"

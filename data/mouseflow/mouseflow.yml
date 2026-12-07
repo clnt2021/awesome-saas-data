@@ -1,0 +1,9 @@
+name: "Mouseflow"
+description: "Mouseflow records website sessions and generates heatmaps to analyze user interactions. It includes form analytics, funnels, and feedback campaigns for conversion optimization. Offers a free plan and paid tiers for growing businesses."
+source_url: "https://mouseflow.com/"
+category: "Session Replay"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/mouseflow.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://mouseflow.com/>\n\n## Listed in\n\n- [Awesome Session Replay](https://session-replay.ever.works/item/mouseflow)\n"
+updated_at: "2026-12-07 16:53"

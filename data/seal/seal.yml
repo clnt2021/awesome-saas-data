@@ -1,0 +1,10 @@
+name: "SEAL"
+description: "A Microsoft Python library for homomorphic encryption, enabling computations on encrypted data for privacy-preserving applications."
+source_url: "https://github.com/Microsoft/SEAL"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSEAL is a Microsoft Python library for homomorphic encryption.\n\n## Features\n\n- Homomorphic encryption\n- Computations on encrypted data\n- Privacy-preserving applications\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/seal-microsoft)\n"
+updated_at: "2026-12-07 16:53"

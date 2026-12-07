@@ -1,0 +1,10 @@
+name: "Corecon"
+description: "Integrated estimating, project management, and job costing software for small to medium-sized construction companies. Offers cloud-based accessibility with mobile app support for field teams. Pricing model is paid with subscription tiers based on company size and modules."
+source_url: "https://www.corecon.com"
+category: "Construction Software"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.corecon.com.ico"
+markdown: "## Overview\n\nCorecon offers integrated estimating, project management, and job costing for small to medium-sized construction companies. It provides cloud-based accessibility with mobile app support for field teams.\n\n## Features\n\n- Integrated estimating tools\n- Project management\n- Job costing\n- Cloud-based accessibility\n- Mobile app for field teams\n- Financial management integration\n\n## Pricing\n\nPaid subscription with tiered pricing based on company size and selected modules.\n\n## Deployment\n\nCloud-based (SaaS) with mobile apps.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/corecon)\n"
+updated_at: "2026-12-07 16:53"

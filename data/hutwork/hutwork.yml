@@ -1,0 +1,9 @@
+name: "Hutwork"
+description: "Hutwork is project and task management software built for startups, SMBs, mid-market companies, and enterprises. It provides Kanban boards, task dependencies, notifications, file attachments, user permissions, task creation, and calendar view to streamline workflows."
+source_url: "https://www.hutwork.com"
+category: "Customer Feedback"
+tags:
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hutwork.com.ico"
+markdown: "## Overview\n\nHutwork is task and project management software tailored for startups, SMBs, mid-market businesses, and enterprises.\n\n## Key Features\n\n- Notifications\n- Task Dependencies\n- Kanban Boards\n- Tags\n- File Attachments\n- User Permissions\n- Task Creation\n- Calendar View\n\n## Deployment\n\nCloud-based SaaS.\n\n## Listed in\n\n- [Awesome Customer Feedback](https://customer-feedback.ever.works/item/hutwork)\n"
+updated_at: "2026-12-07 16:53"

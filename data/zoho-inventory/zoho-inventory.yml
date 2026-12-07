@@ -1,0 +1,10 @@
+name: "Zoho Inventory"
+description: "Zoho Inventory is an online inventory management software ideal for small businesses. It simplifies inventory and order operations with integrations, a user-friendly interface, automation, and scalability features. It offers a freemium plan at $39 per month for 500 orders, 1 warehouse, and 2 users."
+source_url: "https://www.zoho.com/inventory/"
+category: "ERP"
+tags:
+  - "freemium"
+  - "smb"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zoho.com.ico"
+markdown: "## Overview\n\nZoho Inventory is an online inventory management software ideal for small businesses. It simplifies inventory and order operations.\n\n## Key Features\n\n- Integrations\n- User-Friendly Interface\n- Automation\n- Scalability\n\n## Pricing\n\nFreemium plan at $39 per month (500 orders, 1 Warehouse, 2 Users).\n\n## Deployment\n\nCloud-based (SaaS).\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/zoho-inventory)\n- [Awesome Inventory Management](https://inventory.ever.works/item/zoho-inventory)\n"
+updated_at: "2026-12-07 16:53"

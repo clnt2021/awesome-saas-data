@@ -1,0 +1,11 @@
+name: "Know Your Human (Convrgent)"
+description: "Personality intelligence API for AI agents with 36 endpoints across 11 personality frameworks (Socionics, Enneagram, Human Design, Vedic, BaZi, and more). Uses deterministic heuristic engines with no LLM dependency. Charges $0.10–$25 USDC on Base & Solana."
+source_url: "https://convrgent.ai/kyh"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/convrgent.ai.ico"
+markdown: "## Overview\n\nKnow Your Human (Convrgent) is a personality intelligence API for AI agents with 36 endpoints across 11 personality frameworks including Socionics, Enneagram, Human Design, Vedic, BaZi, and more. It uses deterministic heuristic engines with no LLM dependency.\n\n## Features\n\n- 36 endpoints across 11 personality frameworks\n- Socionics, Enneagram, Human Design, Vedic, BaZi, and more\n- Deterministic heuristic engines\n- No LLM dependency\n- x402 payment integration\n- A2A and x402 Discovery available\n\n## Pricing\n\n$0.10–$25 USDC on Base & Solana.\n\n## Integrations\n\n- A2A: https://convrgent.ai/.well-known/agent.json\n- x402 Discovery: https://convrgent.ai/.well-known/x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/know-your-human-convrgent)\n"
+updated_at: "2026-12-07 16:53"

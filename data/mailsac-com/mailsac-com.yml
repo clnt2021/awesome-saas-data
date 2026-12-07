@@ -1,0 +1,11 @@
+name: "mailsac.com"
+description: "mailsac.com offers a free API for temporary email testing, free public email hosting, outbound capture, email-to-slack/websocket/webhook with a 1,500 monthly API limit."
+source_url: "https://mailsac.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "testing"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/mailsac.com.ico"
+markdown: "## Overview\n\nmailsac.com provides temporary email testing and public email hosting.\n\n## Key Features\n\n- Free API for temporary email testing\n- Free public email hosting\n- Outbound capture\n- Email-to-slack/websocket/webhook\n- 1,500 monthly API limit\n\n## Pricing\n\nFree tier (1,500 API calls/month). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/mailsac)\n"
+updated_at: "2026-12-07 16:53"

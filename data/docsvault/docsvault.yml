@@ -1,0 +1,10 @@
+name: "Docsvault"
+description: "Docsvault is a document management software focused on secure storage, indexing, and retrieval. It offers encryption, audit trails, and workflow automation, helping businesses transition to a paperless environment while maintaining strict data security standards. It is a commercial product aimed at startups, SMBs, mid-market, and enterprises."
+source_url: "https://www.docsvault.com/"
+category: "Document Management"
+tags:
+  - "paid"
+  - "security"
+icon_url: "https://icons.duckduckgo.com/ip3/www.docsvault.com.ico"
+markdown: "## Overview\n\nDocsvault is a document management software focused on secure storage, indexing, and retrieval.\n\n## Features\n\n- Audit Trail\n- Document Indexing\n- E Signatures\n- Document Sharing\n- Document Retention\n- Version Control\n- Workflow Automation\n- Backup And Recovery\n- Encryption\n\n## Deployment\n\nCommercial software for businesses in India and globally\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/docsvault)\n"
+updated_at: "2026-12-07 16:53"

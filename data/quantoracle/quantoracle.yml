@@ -1,0 +1,13 @@
+name: "QuantOracle"
+description: "73 deterministic quant finance endpoints for AI agents covering Black-Scholes pricing with full Greeks, Kelly Criterion, Monte Carlo simulation, Sharpe/Sortino/Calmar/VaR/CVaR risk metrics, Hurst exponent, GARCH, drawdown analysis, plus 10 paid composites. Math verified against 120 published-textbook accuracy benchmarks. $0.002–$0.10 USDC per call on Base + Solana mainnets via Coinbase CDP facilitator, with a free tier of 1,000 calls/IP/day."
+source_url: "https://api.quantoracle.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/api.quantoracle.dev.ico"
+markdown: "## Overview\n\nQuantOracle provides 73 deterministic quant finance endpoints for AI agents and 10 paid composite services, with math verified against 120 published-textbook accuracy benchmarks.\n\n## Features\n\n- Black-Scholes pricing with full Greeks\n- Kelly Criterion\n- Monte Carlo simulation\n- Sharpe/Sortino/Calmar/VaR/CVaR risk metrics\n- Hurst exponent\n- GARCH\n- Drawdown analysis\n- 10 paid composites: full risk audit, hedge recommendations, options strategy optimizer, portfolio rebalance plan\n- Math verified against 120 published-textbook accuracy benchmarks (Hull, Lopez de Prado, Kelly, Parkinson)\n- Free tier: 1,000 calls/IP/day, no signup, no API key\n- 15 free interactive calculators at quantoracle.dev\n- x402 discovery at /.well-known/x402\n- AgentKit integration available\n\n## Pricing\n\n- $0.002–$0.10 USDC per call on Base + Solana mainnets via Coinbase CDP facilitator\n- Free tier: 1,000 calls/IP/day\n\n## Deployment\n\nCloud-hosted on Base and Solana mainnets via x402 payment rail.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/quantoracle)\n"
+updated_at: "2026-12-07 16:53"

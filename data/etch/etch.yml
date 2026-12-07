@@ -1,0 +1,11 @@
+name: "Etch"
+description: "Signed, offline-verifiable audit chain for AI agent decisions with portable per-agent identity across MCP client tools. Open-source reference verifier (world-model-mcp on PyPI, MIT): hybrid Ed25519 + FIPS 205 SLH-DSA-SHA2-128f signing over Merkle-chained epochs, chain-integrity + signature verification offline. Hosted service (etch.systems, BSL 1.1) extends with Sigstore Rekor + Bitcoin OpenTimestamps anchoring, key rotation, delegation grants and revocations, and memory-per-identity across MCP client tools."
+source_url: "https://etch.systems"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "mit"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/etch.systems.ico"
+markdown: "## Overview\n\nEtch provides a signed, offline-verifiable audit chain for AI agent decisions with portable per-agent identity across MCP client tools.\n\n## Features\n\n- Signed, offline-verifiable audit chain for AI agent decisions\n- Portable per-agent identity across MCP client tools\n- Hybrid Ed25519 + FIPS 205 SLH-DSA-SHA2-128f signing over Merkle-chained epochs\n- Chain-integrity and signature verification offline\n- Open-source reference verifier (world-model-mcp on PyPI, MIT)\n- Hosted service extends with Sigstore Rekor + Bitcoin OpenTimestamps anchoring\n- Key rotation, delegation grants and revocations\n- Memory-per-identity across MCP client tools\n\n## Pricing\n\nOpen-source reference verifier under MIT license. Hosted service under BSL 1.1 license. Repository: https://github.com/etch-systems/world-model-mcp\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/etch)\n"
+updated_at: "2026-12-07 16:53"

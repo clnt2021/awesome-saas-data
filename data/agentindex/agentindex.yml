@@ -1,0 +1,11 @@
+name: "AgentIndex"
+description: "Unified search across 15,000+ MCP services, A2A agents, and x402 APIs from 5 registries (Smithery, official MCP, GitHub, Bazaar, A2A). Free browse/stats endpoints plus x402 paid search ($0.005), analyze ($0.05), and trending ($0.10). USDC on Base. Open source on GitHub."
+source_url: "https://agentndx-production.up.railway.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/agentndx-production.up.railway.app.ico"
+markdown: "## Overview\n\nAgentIndex is a unified search platform that aggregates MCP services, A2A agents, and x402 APIs from 5 different registries. It offers free browsing and stats, with paid search, analyze, and trending endpoints via x402.\n\n## Features\n\n- Unified search across 15,000+ MCP services, A2A agents, and x402 APIs\n- 5 registries: Smithery, official MCP, GitHub, Bazaar, A2A\n- Free browse/stats endpoints\n- x402 paid search: $0.005, analyze: $0.05, trending: $0.10\n- USDC on Base\n- Open source on GitHub\n\n## Pricing\n\n- Free browse and stats\n- Paid search: $0.005 USDC\n- Analyze: $0.05 USDC\n- Trending: $0.10 USDC\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nCloud-hosted on Railway\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- GitHub repository: github.com/agentndx/agentndx\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agentindex)\n"
+updated_at: "2026-12-07 16:53"

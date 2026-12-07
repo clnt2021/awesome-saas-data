@@ -1,0 +1,13 @@
+name: "Cribl Stream"
+description: "Observability pipeline tool for collecting, reducing, and routing log and metric data to multiple destinations. Provides a visual interface for data transformation and schema-on-write capabilities. Offers a free community edition and paid enterprise licenses."
+source_url: "https://cribl.io/"
+category: "Log Management"
+tags:
+  - "freemium"
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/cribl.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://cribl.io/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Log Management](https://log-management.ever.works/item/cribl-stream)\n"
+updated_at: "2026-12-07 16:53"

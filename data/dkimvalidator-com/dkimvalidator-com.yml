@@ -1,0 +1,10 @@
+name: "dkimvalidator.com"
+description: "dkimvalidator.com tests whether an email's DNS/SPF/DKIM/DMARC settings are correct. It is a free service by roundsphere.com."
+source_url: "https://dkimvalidator.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "testing"
+icon_url: "https://icons.duckduckgo.com/ip3/dkimvalidator.com.ico"
+markdown: "## Overview\n\ndkimvalidator.com is a free service to test email DNS/SPF/DKIM/DMARC settings.\n\n## Key Features\n\n- Test DNS/SPF/DKIM/DMARC settings\n- Free service by roundsphere.com\n\n## Pricing\n\nCompletely free.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/dkimvalidator-com)\n"
+updated_at: "2026-12-07 16:53"

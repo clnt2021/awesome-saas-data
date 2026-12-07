@@ -1,0 +1,9 @@
+name: "Expose"
+description: "Expose local sites via secure tunnels. The free plan includes an EU server, random subdomains, and single-user access."
+source_url: "https://expose.dev"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/expose.dev.ico"
+markdown: "## Overview\n\nExpose is a service for exposing local sites via secure tunnels, with a free tier that includes an EU server location.\n\n## Features\n\n- Secure tunnels for local sites\n- Free plan includes EU server\n- Random subdomains\n- Single-user access\n\n## Pricing\n\nFree plan available with EU server, random subdomains, and single user. Paid plans for additional features.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/expose)\n"
+updated_at: "2026-12-07 16:53"

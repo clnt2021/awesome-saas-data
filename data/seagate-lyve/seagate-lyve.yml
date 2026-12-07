@@ -1,0 +1,10 @@
+name: "Seagate Lyve"
+description: "Seagate Lyve is a data storage platform designed to help businesses manage and store large volumes of data securely and efficiently. With its scalable architecture, it simplifies data migration and access across multiple environments. Key features include S3 compatibility, performance optimization, monitoring and alerts, geo distribution, API support, versioning, scalability, and multi-tenancy."
+source_url: "https://www.seagate.com"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.seagate.com.ico"
+markdown: "## Overview\n\nSeagate Lyve is a data storage platform for managing and storing large volumes of data securely and efficiently across multiple environments.\n\n## Key Features\n\n- S3 Compatibility\n- Performance Optimization\n- Monitoring And Alerts\n- Geo Distribution\n- API Support\n- Versioning\n- Scalability\n- Multi Tenancy\n\n## Target Segments\n\nStartUps, SMBs, Mid-Market, Enterprises\n\n## Deployment\n\nCloud / Hybrid\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/seagate-lyve)\n"
+updated_at: "2026-12-07 16:53"

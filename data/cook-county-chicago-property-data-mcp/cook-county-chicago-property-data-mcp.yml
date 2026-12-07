@@ -1,0 +1,12 @@
+name: "Cook County / Chicago Property Data MCP"
+description: "Hosted remote MCP server for Cook County / Chicago property records, including parcels, recorded sales, building permits, tax assessments, and comparable sales searchable by address or PIN. Access is pay-per-call via x402 (USDC on Base or Solana)."
+source_url: "https://github.com/hyperionxmota/cook-county-property-mcp"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+  - "usdc"
+  - "pay-per-call"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCook County / Chicago Property Data MCP is a hosted remote MCP server providing access to property records for Cook County and Chicago, Illinois.\n\n## Features\n\n- Parcels data\n- Recorded sales\n- Building permits\n- Tax assessments\n- Comparable sales\n- Search by address or PIN\n- Pay-per-call via x402\n- USDC on Base or Solana\n- Endpoint: api.ingest0r.com/mcp\n\n## Pricing\n\nPay-per-call via x402 (USDC on Base/Solana).\n\n## Deployment\n\nHosted remote MCP (cloud).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/cook-county-chicago-property-data-mcp)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "The IP API"
+description: "IP Geolocation API with 1000 free requests / day. Provides information about the location of an IP address, including country, city, region, and more."
+source_url: "https://theipapi.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/theipapi.com.ico"
+markdown: "## Overview\n\nThe IP API is an IP geolocation API.\n\n## Features\n\n- IP geolocation API\n- Country, city, region information\n- 1000 free requests per day\n\n## Pricing\n\n1000 free requests per day.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/the-ip-api)\n"
+updated_at: "2026-12-07 16:53"

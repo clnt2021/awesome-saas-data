@@ -1,0 +1,10 @@
+name: "VComply"
+description: "VComply is a cloud-based governance, risk, and compliance solution offering a user-friendly interface, comprehensive compliance management, cloud-based deployment, and customizable dashboards. It is a commercial paid product designed for enterprise customers."
+source_url: "https://www.vcomply.com/"
+category: "AI Governance"
+tags:
+  - "enterprise"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.vcomply.com.ico"
+markdown: "## Overview\n\nVComply is a cloud-based governance, risk, and compliance (GRC) platform for managing compliance programs and risk activities.\n\n## Features\n\n- User-Friendly Interface\n- Comprehensive Compliance Management\n- Cloud-Based\n- Customizable Dashboards\n\n## Pricing\n\nPaid (enterprise pricing, contact vendor for details)\n\n## Deployment\n\nCloud-based\n\n## Integrations\n\nThird-party integrations available\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/vcomply)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "VibeView"
+description: "Browser-based iOS, Android, Apple TV and Android TV simulators with AI-powered test automation from a recorded flow or plain-language instructions. Free tier includes two concurrent sessions and 30 minutes of streaming per month."
+source_url: "https://vibeview.ai/"
+category: "AI Testing Tools"
+tags:
+  - "ai-powered"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/vibeview.ai.ico"
+markdown: "## Overview\n\nVibeView provides browser-based simulators for iOS, Android, Apple TV, and Android TV with AI-powered test automation. Users can create tests from recorded flows or plain-language instructions.\n\n## Features\n\n- Browser-based iOS simulator\n- Browser-based Android simulator\n- Browser-based Apple TV simulator\n- Browser-based Android TV simulator\n- AI-powered test automation from recorded flow\n- AI-powered test automation from plain-language instructions\n- Two concurrent sessions on free tier\n- 30 minutes of streaming per month on free tier\n- Bring your own API key to bypass included AI usage credit\n\n## Pricing\n\nFree tier available with limited sessions and streaming time. Paid plans for higher usage.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/vibeview)\n"
+updated_at: "2026-12-07 16:53"

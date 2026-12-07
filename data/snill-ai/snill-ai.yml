@@ -1,0 +1,10 @@
+name: "Snill AI"
+description: "AI no-code platform that turns plain-language descriptions into complete business systems with a relational database, dashboards, workflows, REST API and webhooks. Free plan for solo operators includes 2 apps, 1,000 records and 10 AI requests/day."
+source_url: "https://snill.ai/"
+category: "Managed Databases"
+tags:
+  - "no-code"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/snill.ai.ico"
+markdown: "## Overview\n\nSnill AI is an AI-powered no-code platform that generates complete business systems from plain-language descriptions, including relational databases, dashboards, workflows, REST APIs, and webhooks.\n\n## Features\n\n- Natural language to business system generation\n- Relational database\n- Dashboards\n- Workflows\n- REST API\n- Webhooks\n- Free plan: 2 apps, 1,000 records, 10 AI requests/day\n\n## Pricing\n\nFree plan for solo operators includes 2 apps, 1,000 records, and 10 AI requests per day. Paid plans for teams and higher usage.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/snill-ai)\n"
+updated_at: "2026-12-07 16:53"

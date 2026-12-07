@@ -1,0 +1,10 @@
+name: "Outer Labs"
+description: "Hosted API for Anthropic Claude and OpenAI GPT models behind one key, over OpenAI Chat Completions, OpenAI Responses, and Anthropic Messages, billed per token from a prepaid balance at published rates. Proprietary commercial product."
+source_url: "https://outerlabs.ai/docs"
+category: "LLM Gateways"
+tags:
+  - "managed"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/outerlabs.ai.ico"
+markdown: "## Overview\n\nOuter Labs is a hosted API for Anthropic Claude and OpenAI GPT models behind one key, over OpenAI Chat Completions, OpenAI Responses, and Anthropic Messages, billed per token from a prepaid balance at published rates.\n\n## Features\n\n- Anthropic Claude and OpenAI GPT models\n- One key\n- OpenAI Chat Completions\n- OpenAI Responses\n- Anthropic Messages\n- Per-token billing from prepaid balance\n- Published rates\n\n## Pricing Model\n\nPer-token billing from prepaid balance at published rates.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://outerlabs.ai/docs\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/outer-labs)\n"
+updated_at: "2026-12-07 16:53"

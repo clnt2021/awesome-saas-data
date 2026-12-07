@@ -1,0 +1,10 @@
+name: "FraudLabs Pro"
+description: "Screen an order transaction for credit card payment fraud. This REST API will detect all possible fraud traits based on the input parameters of an order. The Free Micro plan has 500 transactions per month."
+source_url: "https://www.fraudlabspro.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.fraudlabspro.com.ico"
+markdown: "## Overview\n\nFraudLabs Pro screens order transactions for credit card payment fraud.\n\n## Features\n\n- Screen order transactions for credit card fraud\n- REST API\n- Detect fraud traits based on order parameters\n- Free Micro plan: 500 transactions per month\n\n## Pricing\n\nFree Micro plan has 500 transactions per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/fraudlabs-pro)\n"
+updated_at: "2026-12-07 16:53"

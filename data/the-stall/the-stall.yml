@@ -1,0 +1,12 @@
+name: "The Stall"
+description: "The Stall is a 209-capability MCP server for financial intelligence and data APIs. Capabilities span US/international equities, options chains, DeFi/DEX analytics, crypto markets, macro indicators, earnings, SEC filings, Polymarket prediction markets, and 150+ more — all priced 20–70% below comparable x402 providers, with no API key required. Priced $0.001–$0.020 USDC per call on Base mainnet."
+source_url: "https://the-stall.intuitek.ai/mcp"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/the-stall.intuitek.ai.ico"
+markdown: "## Overview\n\nThe Stall is an MCP server providing financial intelligence and data APIs at x402-discounted prices.\n\n## Features\n\n- 209 capabilities\n- Financial intelligence and data APIs\n- US/international equities\n- Options chains\n- DeFi/DEX analytics\n- Crypto markets\n- Macro indicators\n- Earnings\n- SEC filings\n- Polymarket prediction markets\n- 150+ more capabilities\n- Priced 20–70% below comparable x402 providers\n- No API key required\n- Pricing: $0.001–$0.020 USDC per call on Base mainnet\n\n## Pricing\n\n$0.001–$0.020 USDC per call on Base mainnet.\n\n## Deployment\n\nRemote MCP at https://the-stall.intuitek.ai/mcp.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/the-stall)\n"
+updated_at: "2026-12-07 16:53"

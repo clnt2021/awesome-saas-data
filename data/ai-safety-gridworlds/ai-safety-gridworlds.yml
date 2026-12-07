@@ -1,0 +1,10 @@
+name: "AI Safety Gridworlds"
+description: "DeepMind's safety testing environments for reinforcement learning agents, providing gridworld scenarios to evaluate AI safety properties."
+source_url: "https://github.com/deepmind/ai-safety-gridworlds"
+category: "AI Testing Tools"
+tags:
+  - "benchmark"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAI Safety Gridworlds is DeepMind's safety testing environment suite for reinforcement learning agents, providing gridworld scenarios to evaluate AI safety properties.\n\n## Features\n\n- Gridworld safety testing environments\n- RL agent safety evaluation\n- Open source on GitHub\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/ai-safety-gridworlds)\n"
+updated_at: "2026-12-07 16:53"

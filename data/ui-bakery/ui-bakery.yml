@@ -1,0 +1,13 @@
+name: "UI Bakery"
+description: "Low-code internal tool builder with a visual editor and SQL/data source connectors. It supports cloud and self-hosted deployment, enabling teams to create dashboards and admin panels quickly."
+source_url: "https://uibakery.io/"
+category: "Internal Tools"
+tags:
+  - "freemium"
+  - "paid"
+  - "self-hosted"
+  - "api"
+  - "low-code"
+icon_url: "https://icons.duckduckgo.com/ip3/uibakery.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://uibakery.io/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/ui-bakery)\n"
+updated_at: "2026-12-07 16:53"

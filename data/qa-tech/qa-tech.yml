@@ -1,0 +1,9 @@
+name: "QA.tech"
+description: "AI testing agent that verifies every pull request with exploratory and end-to-end tests across web, mobile, and APIs, before or after merge."
+source_url: "https://qa.tech/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/qa.tech.ico"
+markdown: "# QA.tech\n\n## Overview\n\nQA.tech is an AI testing agent that verifies every pull request with exploratory and end-to-end tests across web, mobile, and APIs, before or after merge.\n\n## Features\n\n- AI testing agent\n- Pull request verification\n- Exploratory and end-to-end tests\n- Web, mobile, and API testing\n- Pre- and post-merge testing\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/qa-tech)\n"
+updated_at: "2026-12-07 16:53"

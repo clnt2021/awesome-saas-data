@@ -1,0 +1,10 @@
+name: "Milkshake"
+description: "Milkshake is a mobile app for creating link-in-bio websites directly from a phone, aimed at Instagram and TikTok users. It offers card-style templates and is free to use with optional premium features. Freemium."
+source_url: "https://milkshake.app/"
+category: "Link in Bio"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/milkshake.app.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://milkshake.app/>\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/milkshake)\n"
+updated_at: "2026-12-07 16:53"

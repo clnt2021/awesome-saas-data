@@ -1,0 +1,10 @@
+name: "TextAttack"
+description: "A Python framework for adversarial attacks, data augmentation, and adversarial training in NLP, used for testing model robustness."
+source_url: "https://github.com/QData/TextAttack"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTextAttack is a Python framework for adversarial attacks, data augmentation, and adversarial training in NLP.\n\n## Features\n\n- Adversarial attacks\n- Data augmentation\n- Adversarial training\n- NLP model robustness\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/textattack-python)\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/textattack)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Beeceptor"
+description: "No-code, cloud-based platform for mocking and debugging multi-protocol APIs (REST, SOAP, gRPC & GraphQL), providing instant servers with rules-based logic, CRUD & stateful mocking, proxying, and CORS management for faster integration and testing. The free plan includes 50 requests per day and provides a public dashboard/endpoint where anyone with the dashboard URL can view submitted requests and responses."
+source_url: "https://beeceptor.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "testing"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/beeceptor.com.ico"
+markdown: "## Overview\n\nBeeceptor is a no-code, cloud-based platform for mocking and debugging multi-protocol APIs.\n\n## Features\n\n- Mocking and debugging for REST, SOAP, gRPC & GraphQL APIs\n- Instant servers with rules-based logic\n- CRUD and stateful mocking\n- Proxying\n- CORS management\n- Public dashboard/endpoint\n- Free plan: 50 requests per day\n\n## Pricing\n\nFree plan includes 50 requests per day.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/beeceptor)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/beeceptor)\n- [Awesome Webhooks](https://webhooks.ever.works/item/beeceptor)\n"
+updated_at: "2026-12-07 16:53"

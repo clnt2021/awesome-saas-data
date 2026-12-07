@@ -1,0 +1,10 @@
+name: "Ezkielyna API"
+description: "Hosted API that serves DeepSeek, GLM, Kimi, MiniMax, Qwen, and other models through one key with OpenAI-compatible and Anthropic Messages endpoints, logs tokens and cost for each request, and bills per token from a prepaid USD balance. Proprietary commercial product."
+source_url: "https://ezkielyna.store/en/openrouter-alternative"
+category: "LLM Gateways"
+tags:
+  - "managed"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/ezkielyna.store.ico"
+markdown: "## Overview\n\nEzkielyna API is a hosted API that serves DeepSeek, GLM, Kimi, MiniMax, Qwen, and other models through one key with OpenAI-compatible and Anthropic Messages endpoints. It logs tokens and cost for each request and bills per token from a prepaid USD balance.\n\n## Features\n\n- DeepSeek, GLM, Kimi, MiniMax, Qwen, and other models\n- One key\n- OpenAI-compatible endpoint\n- Anthropic Messages endpoint\n- Token and cost logging per request\n- Per-token billing from prepaid USD balance\n\n## Pricing Model\n\nPer-token billing from prepaid USD balance.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://ezkielyna.store/en/openrouter-alternative\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/ezkielyna-api)\n"
+updated_at: "2026-12-07 16:53"

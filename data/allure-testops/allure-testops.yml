@@ -1,0 +1,9 @@
+name: "Allure TestOps"
+description: "Test management with AI-driven analytics and flaky detection."
+source_url: "https://qameta.io/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/qameta.io.ico"
+markdown: "# Allure TestOps\n\n## Overview\n\nAllure TestOps is a test management platform with AI-driven analytics and flaky detection.\n\n## Features\n\n- Test management\n- AI-driven analytics\n- Flaky test detection\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/allure-testops)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,8 @@
+name: "Sharry"
+description: "Screen sharing via the browser with no downloads or installs required. Useful for pair programming, presentations, or remote support. Free tier offers no account required, 5-minute sessions, and 1 viewer."
+source_url: "https://sharry.net/"
+category: "RMM"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/sharry.net.ico"
+markdown: "## Overview\n\nSharry is a browser-based screen sharing tool that requires no downloads or installations. It is useful for pair programming, presentations, or remote support scenarios.\n\n## Features\n\n- Screen sharing via browser with no downloads or installs\n- No account required for free tier\n- 5-minute session limit on free tier\n- 1 viewer limit on free tier\n- Suitable for pair programming, presentations, and remote support\n\n## Pricing\n\nFree tier available with limitations (5-minute sessions, 1 viewer, no account required). Additional details on paid plans available at the official website.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/sharry)\n"
+updated_at: "2026-12-07 16:53"

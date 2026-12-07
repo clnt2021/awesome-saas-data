@@ -1,0 +1,9 @@
+name: "viem"
+description: "TypeScript library used for signing payments."
+source_url: "https://viem.sh/"
+category: "Agentic Payments"
+tags:
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/viem.sh.ico"
+markdown: "# viem\n\n## Overview\nTypeScript library used for signing payments in x402 integrations.\n\n## Pricing\nFree and open source.\n\n## Deployment\nClient-side library.\n\n## Integrations\n- Website: https://viem.sh/\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/viem)\n"
+updated_at: "2026-12-07 16:53"

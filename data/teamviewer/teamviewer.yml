@@ -1,0 +1,9 @@
+name: "TeamViewer"
+description: "TeamViewer is a remote access tool allowing teams to connect to computers remotely for support, collaboration, and troubleshooting tasks."
+source_url: "https://www.teamviewer.com"
+category: "Remote Team Tools"
+tags:
+  - "cross-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/www.teamviewer.com.ico"
+markdown: "## Overview\nTeamViewer enables secure remote connections between computers, making it ideal for IT support, team collaboration, and remote work scenarios. It supports real-time screen sharing and control across Windows, macOS, and Linux.\n\n## Features\n- Instant remote access and control\n- Secure connections with end-to-end encryption\n- Cross-platform compatibility\n- File transfer and chat functionality\n- Meeting scheduling and unattended access\n\n## Pricing\n- Free for personal use\n- Business plan starting at $4.99/user/month\n- Enterprise plans (custom pricing)\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/teamviewer)\n"
+updated_at: "2026-12-07 16:53"

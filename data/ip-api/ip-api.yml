@@ -1,0 +1,10 @@
+name: "ip-api"
+description: "IP Geolocation API, Free for non-commercial use, no API key required, limited to 45 req/minute from the same IP address for the free plan."
+source_url: "https://ip-api.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/ip-api.com.ico"
+markdown: "## Overview\n\nip-api is an IP Geolocation API free for non-commercial use.\n\n## Features\n\n- IP geolocation API\n- Free for non-commercial use\n- No API key required\n- 45 req/minute from the same IP address\n\n## Pricing\n\nFree for non-commercial use, limited to 45 req/minute from the same IP address.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/ip-api)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Recall Kitchen"
+description: "Recall Kitchen is an MCP server for searching food, product, and vehicle recalls. It accepts x402 payments with no account required, priced at $0.025 USDC on Base per request."
+source_url: "https://recallkitchen.com/docs/#mcp"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/recallkitchen.com.ico"
+markdown: "## Overview\n\nRecall Kitchen is an MCP server for searching product recalls with x402 payment support.\n\n## Features\n\n- Search food, product, and vehicle recalls\n- Accepts x402 payments\n- No account required\n- $0.025 USDC on Base per request\n\n## Pricing\n\n$0.025 USDC on Base per request.\n\n## Deployment\n\nMCP server (documentation at recallkitchen.com/docs/#mcp).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/recall-kitchen)\n"
+updated_at: "2026-12-07 16:53"

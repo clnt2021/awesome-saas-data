@@ -1,0 +1,12 @@
+name: "Pega CRM"
+description: "Pega CRM is a proprietary customer relationship management platform originally from Chordiant. It runs on Windows, Linux, Mac, and web browsers, with AI capabilities included."
+source_url: "https://www.pega.com"
+category: "CRM"
+tags:
+  - "proprietary"
+  - "enterprise"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pega.com.ico"
+markdown: "## Overview\n\nPega CRM is a proprietary customer relationship management platform originally developed by Chordiant. It provides CRM functionality for enterprises with AI-powered decisioning and process automation capabilities.\n\n## Features\n\n- Customer relationship management\n- AI-powered decisioning\n- Process automation\n- Case management\n- Customer data unification\n- Omnichannel engagement\n- Runs on Windows, Linux, Mac, and web browser\n\n## Pricing\n\nProprietary licensing model. Pricing available from Pega sales.\n\n## Deployment\n\nCross-platform deployment on Windows, Linux, Mac, and web browser.\n\n## Integrations\n\n- LDAP directory services\n- Various enterprise systems via API\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

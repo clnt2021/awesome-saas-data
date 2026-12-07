@@ -1,0 +1,8 @@
+name: "Teamhood"
+description: "Project management tool with a kanban-first approach, designed for teams that need visual workflow management with flexible customization. Combines task management, time tracking, and collaboration features in a single platform for agile teams."
+source_url: "https://teamhood.com"
+category: "Remote Team Tools"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/teamhood.com.ico"
+markdown: "## Overview\n\nTeamhood is a kanban-first project management tool designed for teams that need visual workflow management with flexible customization. It combines task management, time tracking, and collaboration features in a single platform, making it suitable for agile teams that prefer visual task organization.\n\n## Key Features\n\n- Kanban boards for visual task management\n- Customizable workflows and columns\n- Task dependencies and subtasks\n- Time tracking and reporting\n- Team collaboration and communication tools\n- Resource management and workload balancing\n- Gantt chart views for timeline planning\n\n## Integrations\n\nSupports integrations with popular third-party tools via API and Zapier.\n\n## Pricing\n\n| Plan | Price | Details |\n|------|-------|---------|\n| Free | Free | Basic kanban features for small teams |\n| Standard | From $8/user/month | Advanced features and integrations |\n| Premium | From $14/user/month | Full feature set with advanced reporting |\n\nPricing may vary; contact sales for current details.\n"
+updated_at: "2026-12-07 16:53"

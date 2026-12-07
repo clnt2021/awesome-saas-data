@@ -1,0 +1,11 @@
+name: "LogicGate"
+description: "LogicGate is a GRC platform that empowers businesses to build agile enterprise process applications delivering workflow automation and process efficiency. It features customizable workflows, a user-friendly interface, integrations, and robust reporting and analytics. The product is commercial (paid), cloud-deployed, and aimed at enterprise customers."
+source_url: "https://www.logicgate.com/"
+category: "AI Governance"
+tags:
+  - "enterprise"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.logicgate.com.ico"
+markdown: "## Overview\n\nLogicGate is a governance, risk, and compliance platform that enables organizations to build custom risk and compliance workflows and automate enterprise processes.\n\n## Features\n\n- Customizable Workflows\n- User-Friendly Interface\n- Integrations\n- Robust Reporting and Analytics\n\n## Pricing\n\nPaid (enterprise pricing, contact vendor for details)\n\n## Deployment\n\nCloud-based\n\n## Integrations\n\nThird-party integrations available\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/logicgate)\n"
+updated_at: "2026-12-07 16:53"

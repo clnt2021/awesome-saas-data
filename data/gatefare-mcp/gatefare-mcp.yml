@@ -1,0 +1,12 @@
+name: "Gatefare MCP"
+description: "Gatefare MCP is a marketplace MCP for paid HTTP APIs with 13 tools across discovery, buyer, and publisher domains. It features non-custodial USDC on Base, with automatic x402 payment handling (402 → sign → retry). Accessible via npx -y @gatefare/mcp."
+source_url: "https://github.com/gatefareio/mcp-server"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGatefare MCP is a marketplace MCP for paid HTTP APIs, enabling discovery, purchasing, and publishing of API services.\n\n## Features\n\n- 13 MCP tools\n- Discovery: search, get, list, suggest\n- Buyer: call_api (auto-handles 402 → sign → retry)\n- Publisher: register, distribute\n- Non-custodial USDC on Base\n- Automatic x402 payment handling\n- Usage: `npx -y @gatefare/mcp`\n\n## Pricing\n\nNot specified.\n\n## Deployment\n\nnpm package (MCP server); marketplace at gatefare.io.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/gatefare-mcp)\n"
+updated_at: "2026-12-07 16:53"

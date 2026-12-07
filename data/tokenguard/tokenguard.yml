@@ -1,0 +1,12 @@
+name: "tokenguard"
+description: "An ERC-20 rug/safety scanner that detects mint, blacklist, pausable, transfer-tax, upgradeable-proxy, and ownership traps, returning a risk score with ranked findings. It is part of an onchain-intelligence suite that also includes /wallet, /price, /ens, and /gas endpoints. Priced at $0.005 USDC per call on Base; no signup required, wallet is auth."
+source_url: "https://eltociear-tokenguard.hf.space/scan"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/eltociear-tokenguard.hf.space.ico"
+markdown: "## Overview\n\ntokenguard is an ERC-20 rug and safety scanner that analyzes token contracts for common risks and returns a risk score with ranked findings.\n\n## Pricing\n\n- $0.005 USDC per call on Base\n\n## Features\n\n- Detects mint, blacklist, pausable, transfer-tax, upgradeable-proxy, and ownership traps\n- Returns risk score with ranked findings\n- Part of an onchain-intelligence suite (/wallet, /price, /ens, /gas)\n- No signup required; wallet is auth\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/tokenguard)\n"
+updated_at: "2026-12-07 16:53"

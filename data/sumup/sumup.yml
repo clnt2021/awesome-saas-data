@@ -1,0 +1,11 @@
+name: "SumUp"
+description: "SumUp is a mobile payment and point-of-sale solution for small businesses. The app is free; costs come from card readers and transaction processing fees."
+source_url: "https://sumup.com/"
+category: "POS Systems"
+tags:
+  - "freemium"
+  - "mobile"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/sumup.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://sumup.com/>\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/sumup)\n"
+updated_at: "2026-12-07 16:53"

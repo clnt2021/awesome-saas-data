@@ -1,0 +1,11 @@
+name: "KRYSTAL Document Management System"
+description: "KRYSTAL Document Management System enables organizations to manage digital content and automate document-driven processes. It offers a user-friendly interface, cost-effective pricing, scalability, and robust security. Pricing is paid, available as cloud or self-hosted."
+source_url: "https://www.krystaldms.com"
+category: "Document Management"
+tags:
+  - "paid"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.krystaldms.com.ico"
+markdown: "## Overview\n\nKRYSTAL - Document Management System enables organizations to manage digital content and automate document-driven processes.\n\n## Features\n\n- User-Friendly Interface\n- Cost-Effective\n- Scalability\n- Robust Security\n\n## Pricing\n\nPaid. Contact vendor for pricing details.\n\n## Deployment\n\nCloud or self-hosted.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/krystal-document-management-system)\n"
+updated_at: "2026-12-07 16:53"

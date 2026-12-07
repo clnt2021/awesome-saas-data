@@ -1,0 +1,10 @@
+name: "SSH Tectia Key Management"
+description: "SSH Tectia is a key management system software providing world-class security for enterprises. It offers master key management, automatic access controls, scheduling, asset tracking, overdue tracking, and database security solutions. Positioned for startups, SMBs, mid-market, and enterprises."
+source_url: "https://www.ssh.com"
+category: "Secrets Management"
+tags:
+  - "enterprise"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ssh.com.ico"
+markdown: "## Overview\n\nSSH Tectia key management system software provides world-class security for enterprises, offering centralized management of cryptographic keys.\n\n## Features\n\n- Real time protection\n- Scheduled scans\n- Data encryption\n- Multi platform\n- Cloud scanning\n- Ransomware protection\n- User interface\n- Threat intelligence\n- Master key management\n- Automatic access controls\n- Scheduling\n- Asset tracking\n- Overdue tracking\n- Database security solutions\n\n## Target Segments\n\n- Startups\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Pricing\n\nPricing information is not publicly listed on the source page; contact the vendor for a quote.\n\n## Listed in\n\n- [Awesome Secrets Management](https://secrets-management.ever.works/item/ssh-tectia-key-management)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Neo4j Aura"
+description: "Neo4j Aura is a managed native graph database management and analytics platform with Cypher query language and REST API. It has limits on graph size (200k nodes, 400k relationships)."
+source_url: "https://neo4j.com/product/aura/"
+category: "Managed Databases"
+tags:
+  - "managed"
+icon_url: "https://icons.duckduckgo.com/ip3/neo4j.com.ico"
+markdown: "## Overview\n\nNeo4j Aura is a managed native graph DBMS and analytics platform.\n\n## Features\n\n- Native graph database management\n- Analytics platform\n- Cypher query language\n- REST API\n- Graph size limits\n\n## Pricing\n\nLimits on graph size: 200k nodes, 400k relationships.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/neo4j-aura)\n"
+updated_at: "2026-12-07 16:53"

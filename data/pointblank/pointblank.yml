@@ -1,0 +1,10 @@
+name: "pointblank"
+description: "A Python data quality tool, part of the Data Quality subsection in the Responsible AI tools directory."
+source_url: "https://posit-dev.github.io/pointblank/"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/posit-dev.github.io.ico"
+markdown: "## Overview\n\npointblank is a Python data quality tool included in the Data Quality subsection.\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/posit-dev/pointblank/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/pointblank)\n"
+updated_at: "2026-12-07 16:53"

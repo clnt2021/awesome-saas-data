@@ -1,0 +1,10 @@
+name: "Aastro"
+description: "Extensible API Gateway written in Go, released under the Apache-2.0 license. Provides API gateway capabilities with Docker support for self-hosted deployment."
+source_url: "https://github.com/aastro/aastro"
+category: "API Gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAastro is an extensible API Gateway written in Go.\n\n## License\n\nApache-2.0\n\n## Deployment\n\nSelf-hosted via Docker.\n\n## Repository\n\nGitHub: https://github.com/aastro/aastro (24 stars)\n\n## Listed in\n\n- [Awesome API Gateways](https://api-gateways.ever.works/item/aastro)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Mindwendel"
+description: "A brainstorming and idea upvoting tool for teams. Allows team members to submit, discuss, and vote on ideas and thoughts within a collaborative environment. Licensed under AGPL-3.0."
+source_url: "https://mindwendel.com/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/mindwendel.com.ico"
+markdown: "## Overview\n\nMindwendel is a brainstorming and idea upvoting tool for teams that enables collaborative idea submission and voting.\n\n## Features\n\n- Idea submission\n- Upvoting\n- Team collaboration\n- Discussion threads\n\n## License\n\nAGPL-3.0\n\n## Deployment\n\nSelf-hosted, Docker, Elixir\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/mindwendel)\n"
+updated_at: "2026-12-07 16:53"

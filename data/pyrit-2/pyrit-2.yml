@@ -1,0 +1,9 @@
+name: "PyRIT"
+description: "Microsoft's Python Risk Identification Tool for generative AI."
+source_url: "https://github.com/microsoft/PyRIT"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# PyRIT\n\n## Overview\n\nPyRIT is Microsoft's Python Risk Identification Tool for generative AI.\n\n## Features\n\n- Generative AI security\n- Risk identification\n- Python framework\n- Microsoft\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pyrit)\n"
+updated_at: "2026-12-07 16:53"

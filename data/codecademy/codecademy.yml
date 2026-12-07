@@ -1,0 +1,10 @@
+name: "Codecademy"
+description: "Codecademy is an interactive online platform that teaches coding and technical skills through hands-on lessons. It offers courses in web development, data science, computer science, and more. The platform uses a freemium model with free basic courses and paid Pro plans for advanced content and certifications."
+source_url: "https://www.codecademy.com"
+category: "LMS"
+tags:
+  - "freemium"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.codecademy.com.ico"
+markdown: "## Overview\n\nCodecademy is an interactive online learning platform focused on teaching programming and technical skills through a learn-by-doing approach.\n\n## Features\n\n- Interactive coding lessons in the browser\n- Courses in web development, data science, computer science, and IT\n- Beginner-friendly learning paths\n- Skill paths and career paths\n- Projects and quizzes\n- Certificates of completion\n\n## Pricing\n\nFree tier includes basic courses. Pro subscription unlocks advanced content, projects, certificates, and career paths.\n\n## Deployment\n\nCloud-hosted (SaaS).\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/codecademy)\n"
+updated_at: "2026-12-07 16:53"

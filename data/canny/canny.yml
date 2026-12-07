@@ -1,0 +1,13 @@
+name: "Canny"
+description: "Canny is a customer feedback and roadmap platform that includes changelog publishing. Teams can capture feature requests, prioritize them, and announce releases to users. It offers a free plan and paid enterprise plans."
+source_url: "https://canny.io/"
+category: "Changelog Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/canny.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://canny.io/>\n\n## Listed in\n\n- [Awesome Changelog Tools](https://changelog-tools.ever.works/item/canny)\n- [Awesome Customer Feedback](https://customer-feedback.ever.works/item/canny)\n"
+updated_at: "2026-12-07 16:53"

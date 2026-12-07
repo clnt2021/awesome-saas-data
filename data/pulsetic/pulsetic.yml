@@ -1,0 +1,11 @@
+name: "Pulsetic"
+description: "Pulsetic offers 10 monitors, 6 months of historical uptime/logs, unlimited status pages, and custom domains included! For infinite time and unlimited email alerts for free. No credit card required. It is a freemium, cloud-hosted uptime monitoring service."
+source_url: "https://pulsetic.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/pulsetic.com.ico"
+markdown: "## Overview\n\nPulsetic provides uptime monitoring with status pages.\n\n## Features\n\n- 10 monitors\n- 6 months historical uptime/logs\n- Unlimited status pages and custom domains\n- Unlimited email alerts for free\n- No credit card required\n\n## Pricing\n\nFreemium. Free tier includes 10 monitors with 6 months history.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pulsetic)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/pulsetic)\n"
+updated_at: "2026-12-07 16:53"

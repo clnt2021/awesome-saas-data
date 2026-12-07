@@ -1,0 +1,11 @@
+name: "GetUpdraft"
+description: "GetUpdraft distributes mobile apps for testing. The free plan includes one app project, three app versions, 500 MB storage, and 100 app installations per month. It is a freemium, cloud-hosted beta distribution service."
+source_url: "https://getupdraft.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/getupdraft.com.ico"
+markdown: "## Overview\n\nGetUpdraft distributes mobile apps for testing purposes.\n\n## Features\n\n- Mobile app distribution for testing\n- Free plan: one app project, three app versions, 500 MB storage, 100 app installations per month\n\n## Pricing\n\nFreemium. Free tier includes one project, three versions, 500 MB storage, and 100 installs/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/getupdraft)\n"
+updated_at: "2026-12-07 16:53"

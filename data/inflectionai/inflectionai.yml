@@ -1,0 +1,11 @@
+name: "InflectionAI"
+description: "InflectionAI offers Productivity Pi and Pi 3.0 models with web search capabilities through its developer API. Launched in March 2024, it features no rate limits with pricing at $2.50 per 1M input tokens and $10 per 1M output tokens, with search included."
+source_url: "https://developers.inflection.ai/"
+category: "AI Search APIs"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.inflection.ai.ico"
+markdown: "## Overview\n\nInflectionAI provides LLM models with web search capabilities through a developer API, focused on productivity use cases.\n\n## Features\n\n- Web search with LLM capabilities\n- No rate limits\n- Models: Productivity Pi, Pi 3.0\n\n## Pricing\n\n- Input Token Price: $2.50 per 1M tokens\n- Output Token Price: $10 per 1M tokens\n- Search Price: Included\n\n## Launch Date\n\nMarch 1, 2024\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/inflectionai)\n"
+updated_at: "2026-12-07 16:53"

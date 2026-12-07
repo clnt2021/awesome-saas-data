@@ -1,0 +1,10 @@
+name: "Resk-LLM"
+description: "A Python tool for LLM security, providing capabilities for protecting large language models against attacks and vulnerabilities."
+source_url: "https://github.com/Resk-Security/Resk-LLM"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nResk-LLM is a Python tool for LLM security.\n\n## Features\n\n- LLM security\n- Attack protection\n- Vulnerability detection\n- Large language model protection\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/resk-llm-security)\n"
+updated_at: "2026-12-07 16:53"

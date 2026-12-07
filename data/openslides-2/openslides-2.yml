@@ -1,0 +1,11 @@
+name: "OpenSlides"
+description: "Open-source presentation and assembly system for managing and projecting agenda, motions, and elections of an assembly. Released under the MIT license with Docker support for deployment."
+source_url: "https://www.openslides.org/"
+category: "Event Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/www.openslides.org.ico"
+markdown: "# OpenSlides\n\n## Overview\n\nOpenSlides is an open-source presentation and assembly system for managing and projecting agenda, motions, and elections of an assembly.\n\n## Features\n\n- Manage and project agenda items\n- Motions management\n- Elections management\n\n## Technology\n\n- Docker support\n\n## License\n\nMIT\n\n## Links\n\n- Source Code: Available on the project website\n- Demo: Available on the project website\n\n## Deployment\n\nSelf-hosted via Docker\n\n## Pricing\n\nFree and open source under MIT license\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/openslides)\n"
+updated_at: "2026-12-07 16:53"

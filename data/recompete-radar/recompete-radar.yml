@@ -1,0 +1,11 @@
+name: "Recompete Radar"
+description: "Source-linked U.S. federal contract award expiration evidence service for research agents. Returns recorded period-of-performance end dates, agency and recipient context, obligations, and official award links from USAspending.gov. Reports public records without predicting recompetes. Priced at $0.03 USDC per successful request on Base or Solana via x402 v2."
+source_url: "https://recompete.melchiorlabs.com"
+category: "Agentic Payments"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/recompete.melchiorlabs.com.ico"
+markdown: "## Overview\n\nRecompete Radar provides source-linked U.S. federal contract award expiration evidence from USAspending.gov for research agents.\n\n## Features\n\n- Returns recorded period-of-performance end dates\n- Agency and recipient context\n- Obligations data\n- Official award links\n- $0.03 USDC per successful request\n- Settles on Base or Solana via x402 v2\n- Reports public records; does not predict recompetes\n\n## Integrations\n\n- OpenAPI spec available\n- x402 discovery at `.well-known/x402`\n- llms.txt available\n\n## Pricing\n\n- $0.03 USDC per successful request\n- Settlement: USDC on Base or Solana via x402 v2\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/recompete-radar)\n"
+updated_at: "2026-12-07 16:53"

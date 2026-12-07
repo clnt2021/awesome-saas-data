@@ -1,0 +1,9 @@
+name: "Google Meet"
+description: "Google Meet is an enterprise video conferencing platform with screen sharing, meeting recording, live captions, breakout rooms, and one-click joins via Google Calendar integration. It is ideal for teams already operating within the Google Workspace ecosystem. Compared to Zoom, it offers simpler setup through native Calendar integration but fewer advanced meeting features on its free tier."
+source_url: "https://meet.google.com"
+category: "Remote Team Tools"
+tags:
+  - "collaboration"
+icon_url: "https://icons.duckduckgo.com/ip3/meet.google.com.ico"
+markdown: "## Features\n\n- Integration with Google Workspace (Gmail, Calendar, Drive)\n- Secure video meetings with up to 100 participants (free plan)\n- Screen sharing and real-time document collaboration\n- Extended meeting durations with paid plans\n- Meeting recordings stored in Google Drive\n\n## Pricing\n\n- Free plan: 1-hour meetings, 100 participants\n- Workplace Essentials Plan: $8/user/month (300-hour max, 150 participants, cloud storage)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,13 @@
+name: "x402 Bazaar"
+description: "x402 Bazaar is a Base token-safety toolkit for AI agents, featuring the only B20 (Base-native token standard) freeze/seize/rug suite, plus pre-trade GO/HOLD/STOP gates, honeypot/sellability detection, wallet and approval audits, sign-guard, prices, and AI-written reports. It offers 90+ pay-per-call tools at $0.01–$0.75 USDC on Base via CDP facilitator, with a free tier and no API keys required."
+source_url: "https://402.com.tr"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+  - "security"
+icon_url: "https://icons.duckduckgo.com/ip3/402.com.tr.ico"
+markdown: "## Overview\n\nx402 Bazaar is a token-safety MCP server for AI agents operating on Base, focused on B20 token standard safety and pre-trade verification.\n\n## Features\n\n- B20 (Base-native token standard) freeze/seize/rug suite\n- Pre-trade GO/HOLD/STOP gates\n- Honeypot/sellability detection\n- Wallet and approval audits\n- Sign-guard\n- Price data\n- Claude-written AI reports\n- 90+ pay-per-call tools\n- Pricing: $0.01–$0.75 USDC on Base via CDP facilitator\n- Free tier\n- No API keys\n- Usage: `npx x402-bazaar-mcp`\n- Discovery: https://402.com.tr/.well-known/x402\n\n## Pricing\n\n$0.01–$0.75 USDC per call on Base via CDP facilitator. Free tier available.\n\n## Deployment\n\nnpm package (MCP server).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-bazaar)\n"
+updated_at: "2026-12-07 16:53"

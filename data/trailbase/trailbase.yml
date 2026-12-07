@@ -1,0 +1,10 @@
+name: "TrailBase"
+description: "Open-source, sub-millisecond, single-executable Firebase alternative with type-safe REST and realtime APIs, built-in JS/TS runtime, authentication, and admin UI."
+source_url: "https://trailbase.com/"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/trailbase.com.ico"
+markdown: "## Overview\n\nTrailBase is an open-source Firebase alternative delivered as a single executable. It provides type-safe REST APIs, realtime APIs, built-in JavaScript/TypeScript runtime, authentication, and an admin UI.\n\n## Deployment\n\nSingle executable with Docker support.\n\n## License\n\nOSL-3.0. Source code available on GitHub.\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/trailbase)\n"
+updated_at: "2026-12-07 16:53"

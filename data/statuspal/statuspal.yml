@@ -1,0 +1,10 @@
+name: "Statuspal"
+description: "Hosted status pages & monitoring."
+source_url: "https://statuspal.io"
+category: "Uptime Monitoring"
+tags:
+  - "status-pages"
+  - "uptime-monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/statuspal.io.ico"
+markdown: "## Overview\n\nStatuspal provides hosted status pages and monitoring.\n\n## Features\n\n- Hosted status pages\n- Monitoring\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://statuspal.io\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/statuspal)\n"
+updated_at: "2026-12-07 16:53"

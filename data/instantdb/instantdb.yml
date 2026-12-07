@@ -1,0 +1,12 @@
+name: "InstantDB"
+description: "Realtime database and authentication layer for React applications with local-first sync and optimistic updates. Eliminates traditional API layer by connecting frontend directly to database with permissions."
+source_url: "https://instantdb.com/"
+category: "Backend-as-a-Service"
+tags:
+  - "managed"
+  - "free-plan"
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/instantdb.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://instantdb.com/>\n\n## Listed in\n\n- [Awesome Backend-as-a-Service](https://baas.ever.works/item/instantdb)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/instantdb)\n"
+updated_at: "2026-12-07 16:53"

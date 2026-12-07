@@ -1,0 +1,9 @@
+name: "PKBooks"
+description: "A Rust-based tool, part of the Drift subsection in the Responsible AI tools directory."
+source_url: "https://github.com/Pushp-Kharat1/pkboost"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPKBooks is a Rust-based tool included in the Drift subsection.\n\n## Language\n\nRust\n\n## Category\n\nDrift\n\n## Repository\n\nhttps://github.com/Pushp-Kharat1/pkboost\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/pkbooks)\n"
+updated_at: "2026-12-07 16:53"

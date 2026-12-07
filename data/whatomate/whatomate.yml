@@ -1,0 +1,11 @@
+name: "Whatomate"
+description: "Whatomate is an open-source WhatsApp integration written in Go. It provides a self-hosted solution for WhatsApp messaging and automation through a REST API."
+source_url: "https://github.com/whatomate/whatomate"
+category: "WhatsApp Business"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWhatomate is an open-source WhatsApp integration written in Go. It enables self-hosted WhatsApp messaging and automation.\n\n## Features\n\n- WhatsApp integration\n- REST API for messaging\n- Self-hosted deployment\n- Go-based\n\n## Pricing\n\nFree and open source.\n\n## Deployment\n\nSelf-hosted.\n\n## Repository\n\nhttps://github.com/whatomate/whatomate\n\n## Listed in\n\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/whatomate)\n"
+updated_at: "2026-12-07 16:53"

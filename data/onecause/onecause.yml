@@ -1,0 +1,11 @@
+name: "OneCause"
+description: "OneCause is a fundraising platform that specializes in events and auctions. Nonprofit fundraisers can use the tool to support ticketing, mobile bidding, virtual fundraising, donation forms, and online giving sites."
+source_url: "https://onecause.com/"
+category: "Nonprofit Software"
+tags:
+  - "paid"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/onecause.com.ico"
+markdown: "## Overview\n\nOneCause is a fundraising platform that specializes in events and auctions.\n\n## Features\n\n- Event ticketing and registration\n- QR code check-ins\n- Auction item gallery\n- Competitive bidding\n- Scorecards and slideshows\n- Real-time analytics\n\n## Pricing\n\nOneCause's pricing is available on a per-quote basis, with different plans based on your specific goals and needs.\n\n## Integrations\n\n- DonorDock\n- Double the Donation\n- Virtuous\n\n## Deployment\n\nCloud-based SaaS platform.\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/onecause)\n"
+updated_at: "2026-12-07 16:53"

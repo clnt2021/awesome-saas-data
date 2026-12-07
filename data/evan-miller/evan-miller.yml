@@ -1,0 +1,9 @@
+name: "Evan Miller"
+description: "Statistical tools and formulas for A/B testing, including sample size and significance calculators. The site provides free, reference-grade calculations for experiment design. No account or payment is needed."
+source_url: "https://www.evanmiller.org/"
+category: "A/B Testing"
+tags:
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/www.evanmiller.org.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.evanmiller.org/>\n\n## Listed in\n\n- [Awesome A/B Testing](https://ab-testing.ever.works/item/evan-miller)\n"
+updated_at: "2026-12-07 16:53"

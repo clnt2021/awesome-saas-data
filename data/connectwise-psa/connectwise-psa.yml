@@ -1,0 +1,10 @@
+name: "ConnectWise PSA"
+description: "PSA with help desk, sales, procurement, time tracking, and billing, formerly ConnectWise Manage."
+source_url: "https://www.connectwise.com/platform/psa"
+category: "RMM"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.connectwise.com.ico"
+markdown: "## Overview\n\nConnectWise PSA is PSA software with help desk, sales, procurement, time tracking, and billing capabilities, formerly ConnectWise Manage.\n\n## Features\n\n- PSA (Professional Services Automation)\n- Help desk\n- Sales management\n- Procurement\n- Time tracking\n- Billing\n- Asio platform integration\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/connectwise-psa)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "LinnetTTS"
+description: "LinnetTTS is a 41M-parameter on-device English TTS with voice cloning from a few seconds of audio. It uses a Rust runtime (no PyTorch at inference), 83 MB fp16 weights, and 80 ms streaming step. Apache-2.0 code with Linnet Weights License for weights."
+source_url: "https://github.com/VoxRT/LinnetTTS"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLinnetTTS is a 41M-parameter on-device English TTS with voice cloning from a few seconds of audio, using a Rust runtime with no PyTorch at inference.\n\n## License\n\nApache-2.0 code; Linnet Weights License for weights (free for commercial use in products)\n\n## Deployment\n\nSelf-hosted, on-device\n\n## Repository\n\nhttps://github.com/VoxRT/LinnetTTS\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/linnettts)\n"
+updated_at: "2026-12-07 16:53"

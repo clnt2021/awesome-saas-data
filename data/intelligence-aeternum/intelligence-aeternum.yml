@@ -1,0 +1,12 @@
+name: "Intelligence Aeternum"
+description: "Intelligence Aeternum is the first monetized MCP server marketplace with 2M+ museum artworks accessible via x402 USDC micropayments on Base L2. It provides 16 MCP tools for search, enrichment, and delivery."
+source_url: "https://github.com/codex-curator/intelligence-aeternum-mcp"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nIntelligence Aeternum is a monetized MCP server marketplace featuring museum artwork data with x402 micropayment support.\n\n## Features\n\n- First monetized MCP server marketplace\n- 2M+ museum artworks\n- x402 USDC micropayments on Base L2\n- 16 MCP tools for search, enrichment, and delivery\n- Live endpoint: https://data-portal-172867820131.us-west1.run.app/mcp\n\n## Pricing\n\nx402 USDC micropayments on Base L2.\n\n## Deployment\n\nRemote MCP endpoint (cloud).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/intelligence-aeternum)\n"
+updated_at: "2026-12-07 16:53"

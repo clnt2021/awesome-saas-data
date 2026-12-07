@@ -1,0 +1,12 @@
+name: "eHopper"
+description: "eHopper is a cloud-based POS for small retail and service businesses on mobile and tablet. It offers a free plan with paid upgrades for advanced features and multiple locations."
+source_url: "https://ehopper.com/"
+category: "POS Systems"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "cloud"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/ehopper.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://ehopper.com/>\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/ehopper)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "xBIM"
+description: "xBIM is an open-source .NET library for working with IFC (Industry Foundation Classes) building information models, enabling developers to create BIM applications with C# and .NET."
+source_url: "https://github.com/xBIMio/xBIM"
+category: "Construction Software"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nxBIM is an open-source .NET library for working with IFC (Industry Foundation Classes) building information models, enabling developers to create BIM applications with C# and .NET.\n\n## Features\n\n- IFC file reading and writing for .NET applications\n- IFC2x3 and IFC4 schema support\n- Geometry engine for visualizing IFC models\n- C# API for BIM application development\n- Cross-platform .NET support\n- Open-source under LGPL license\n- Active community and documentation\n\n## Pricing\n\nFree and open-source under the LGPL license. Source code available on GitHub.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/xbim)\n"
+updated_at: "2026-12-07 16:53"

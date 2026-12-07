@@ -1,0 +1,11 @@
+name: "PDF Takeoff for Construction & Flooring"
+description: "Open-source (AGPL-3.0) PDF takeoff for construction & flooring — an AI agent-native engine driven over MCP. Measures rooms on wall faces, performs symbol sweeps, and calculates materials + quantities with full provenance. Built for preconstruction, runs entirely in the browser."
+source_url: "https://github.com/ai-takeoff/pdf-takeoff"
+category: "Construction Software"
+tags:
+  - "open-source"
+  - "agpl-3-0"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpen-source (AGPL-3.0) PDF takeoff engine for construction and flooring, designed to be driven natively by AI agents over MCP (Model Context Protocol). Measures rooms on wall faces, performs symbol sweeps, and calculates materials and quantities with full provenance. Runs entirely in the browser.\n\n## Features\n\n- PDF takeoff for construction & flooring\n- AGPL-3.0 open source\n- AI agent-native via MCP\n- Room measurement on wall faces\n- Symbol sweeps\n- Materials + quantities calculation\n- Full provenance\n- Preconstruction focused\n- Browser-based (runs entirely in browser)\n\n## Pricing\n\nFree and open-source under AGPL-3.0 license.\n\n## Deployment\n\nBrowser-based, client-side.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/pdf-takeoff-for-construction-flooring)\n"
+updated_at: "2026-12-07 16:53"

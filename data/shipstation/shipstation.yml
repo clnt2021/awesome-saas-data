@@ -1,0 +1,11 @@
+name: "ShipStation"
+description: "Web-based shipping and order management solution for e-commerce retailers, importing orders from multiple sales channels and automating label creation. Paid monthly subscription."
+source_url: "https://www.shipstation.com/"
+category: "Inventory Management"
+tags:
+  - "paid"
+  - "e-commerce"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.shipstation.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.shipstation.com/>\n\n## Listed in\n\n- [Awesome Inventory Management](https://inventory.ever.works/item/shipstation)\n"
+updated_at: "2026-12-07 16:53"

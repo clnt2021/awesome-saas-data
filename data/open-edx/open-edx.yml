@@ -1,0 +1,10 @@
+name: "Open edX"
+description: "Open edX is an open-source learning management system originally developed by edX, a nonprofit founded by Harvard and MIT. It powers the edx.org platform and is used by universities and organizations worldwide for online course delivery. Released under the GNU Affero General Public License (AGPLv3), it supports self-hosted deployment and is extensible through plugins and XBlocks."
+source_url: "https://openedx.org/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/openedx.org.ico"
+markdown: "## Overview\n\nOpen edX is an open-source learning management system (LMS) platform originally developed by edX, a nonprofit organization founded by Harvard University and MIT. It powers the edx.org MOOC platform and is used by academic institutions, corporations, and governments worldwide.\n\n## Features\n\n- Open-source under the GNU Affero General Public License v3 (AGPLv3)\n- Course authoring with Studio\n- Learner portal and course discovery\n- XBlock extensibility architecture\n- Mobile app support\n- Discussion forums and peer assessments\n- Certificate generation\n- Analytics and insights\n- Self-hosted deployment\n- Multi-language support\n\n## Pricing\n\nFree and open-source under AGPLv3. Self-hosted deployment with no licensing fees. Managed hosting and support services available from Open edX partners.\n\n## Repository\n\nSource code hosted on GitHub at github.com/openedx\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/open-edx)\n"
+updated_at: "2026-12-07 16:53"

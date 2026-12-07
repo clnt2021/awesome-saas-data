@@ -1,0 +1,13 @@
+name: "Zimbra"
+description: "Zimbra is a commercial email and collaboration platform that provides email, calendaring, contacts, and document sharing capabilities. Originally developed by Yahoo!, it is now owned by Synacor and offers both open-source and network editions. Zimbra supports IMAP, POP3, and SMTP protocols and includes a web-based client interface."
+source_url: "https://www.zimbra.com/"
+category: "Transactional Email"
+tags:
+  - "paid"
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zimbra.com.ico"
+markdown: "## Overview\n\nZimbra is a commercial email and collaboration platform that provides email, calendaring, contacts, and document sharing capabilities.\n\n## License\n\nAvailable in open-source and network editions. Open-source edition released under MPL, AGPL, and Yahoo Public License.\n\n## Features\n\n- Email, calendaring, and contacts\n- Document sharing and briefcase\n- Web-based client interface\n- IMAP, POP3, and SMTP protocol support\n- Mobile device synchronization\n- Anti-spam and anti-virus integration\n\n## Editions\n\n- Open Source Edition: free, community-supported\n- Network Edition: paid, enterprise features and support\n\n## Repository\n\nSource code available on GitHub.\n\n## Pricing\n\nOpen Source Edition: free. Network Edition: paid commercial licensing.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/zimbra)\n"
+updated_at: "2026-12-07 16:53"

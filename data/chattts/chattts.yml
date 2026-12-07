@@ -1,0 +1,11 @@
+name: "ChatTTS"
+description: "ChatTTS is a conversational text-to-speech model specially optimized for dialogue and natural conversational flow. It is implemented in Python and designed for daily dialogue scenarios."
+source_url: "https://github.com/2noise/ChatTTS"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nChatTTS is a conversational text-to-speech model optimized for dialogue and natural conversational flow, ideal for daily dialogue applications.\n\n## License\n\nOpen source\n\n## Deployment\n\nSelf-hosted, local\n\n## Repository\n\nhttps://github.com/2noise/ChatTTS\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/chattts)\n"
+updated_at: "2026-12-07 16:53"

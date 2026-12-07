@@ -1,0 +1,10 @@
+name: "Vocello"
+description: "Vocello is a native Mac & iPhone app using Qwen3-TTS with preset speakers, natural-language voice design, and voice cloning. It runs entirely on Apple Silicon with no Python runtime and is faster than realtime on an 8 GB M2."
+source_url: "https://github.com/PowerBeef/Vocello"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nVocello is a native Mac and iPhone app using Qwen3-TTS with preset speakers, natural-language voice design, and voice cloning, running entirely on Apple Silicon without Python.\n\n## License\n\nOpen source\n\n## Deployment\n\nSelf-hosted, native macOS/iOS\n\n## Repository\n\nhttps://github.com/PowerBeef/Vocello\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/vocello)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "MITRE ATLAS"
+description: "MITRE ATLAS (Adversarial Threat Landscape for Artificial-Intelligence Systems) is a knowledge base of adversary tactics, techniques, and procedures for AI systems."
+source_url: "https://atlas.mitre.org"
+category: "AI Governance"
+tags:
+  - "database"
+icon_url: "https://icons.duckduckgo.com/ip3/atlas.mitre.org.ico"
+markdown: "## Overview\n\nMITRE ATLAS (Adversarial Threat Landscape for Artificial-Intelligence Systems) is a knowledge base of adversary tactics, techniques, and procedures for AI systems.\n\n## Features\n\n- Adversary tactics and techniques for AI\n- AI threat landscape knowledge base\n- Adversarial AI security framework\n\n## Pricing\n\nFree access.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/mitre-atlas)\n"
+updated_at: "2026-12-07 16:53"

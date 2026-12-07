@@ -1,0 +1,11 @@
+name: "Orbis API Marketplace"
+description: "x402-native API marketplace with 1,000+ APIs at $0.01/call via USDC on Base. Built for AI agents — weather, financial data, text processing, crypto data. No API keys required."
+source_url: "https://orbisapi.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/orbisapi.com.ico"
+markdown: "## Overview\n\nOrbis API Marketplace is an x402-native API marketplace offering 1,000+ APIs for AI agents, covering weather, financial data, text processing, and crypto data.\n\n## Features\n\n- 1,000+ APIs\n- $0.01 per call via USDC on Base\n- Built for AI agents\n- Weather, financial data, text processing, crypto data categories\n- No API keys required\n\n## Pricing\n\n$0.01 per API call via USDC on Base.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/orbis-api-marketplace)\n"
+updated_at: "2026-12-07 16:53"

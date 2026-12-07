@@ -1,0 +1,10 @@
+name: "Google A2A x402 Extension"
+description: "Agent commerce protocol extension for Google's Agent-to-Agent (A2A) protocol with x402 payment integration. Provides Python and TypeScript implementations supporting payment-required, payment-submitted, and payment-completed flow for multi-agent payment orchestration."
+source_url: "https://github.com/google-agentic-commerce/a2a-x402"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGoogle A2A x402 Extension is an agent commerce protocol that extends Google's Agent-to-Agent (A2A) protocol with x402 payment integration. It enables multi-agent payment orchestration with a payment-required, payment-submitted, payment-completed flow.\n\n## Features\n\n- Python and TypeScript implementations\n- Payment-required, payment-submitted, payment-completed flow\n- Multi-agent payment orchestration\n- x402 payment integration\n- Google A2A protocol compatible\n\n## Pricing\n\nFree and open source.\n\n## Deployment\n\nSelf-hosted.\n\n## Repository\n\nhttps://github.com/google-agentic-commerce/a2a-x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/google-a2a-x402-extension)\n"
+updated_at: "2026-12-07 16:53"

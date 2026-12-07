@@ -1,0 +1,11 @@
+name: "Movim"
+description: "Modern, federated social network based on XMPP, with a fully featured group-chat, subscriptions and microblogging. It is an open-source, self-hosted platform written in PHP, licensed under AGPL-3.0."
+source_url: "https://movim.org"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/movim.org.ico"
+markdown: "## Overview\n\nMovim is a modern, federated social network based on XMPP, with a fully featured group-chat, subscriptions and microblogging.\n\n## Features\n\n- Federated social network\n- XMPP-based\n- Group chat\n- Subscriptions\n- Microblogging\n- Self-hosted deployment\n- PHP-based backend\n- Docker support\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted via Docker or from source.\n\n## Repository\n\nhttps://github.com/movim/movim\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/movim)\n"
+updated_at: "2026-12-07 16:53"

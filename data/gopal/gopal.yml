@@ -1,0 +1,11 @@
+name: "GOPAL"
+description: "Apache-2.0 library of 85 Rego policies encoding AI-governance regulations (EU AI Act, NIST AI RMF, ICAO/FAA/EASA aviation, FERPA/COPPA, fair lending) as executable allow/deny checks for the OPA engine, versioned per framework with allow/deny tests in CI."
+source_url: "https://github.com/Principled-Evolution/gopal"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+  - "compliance"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nGOPAL is an Apache-2.0 library of Rego policies for AI-governance regulations.\n\n## Features\n\n- 85 Rego policies\n- Encodes EU AI Act, NIST AI RMF, ICAO/FAA/EASA aviation, FERPA/COPPA, fair lending\n- Executable allow/deny checks for OPA engine\n- Versioned per framework\n- Allow/deny tests in CI\n- Apache-2.0 licensed\n\n## Deployment\n\nSelf-hosted (OPA engine)\n\n## License\n\nApache-2.0\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/gopal)\n"
+updated_at: "2026-12-07 16:53"

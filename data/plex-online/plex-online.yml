@@ -1,0 +1,10 @@
+name: "Plex Online"
+description: "Plex Online is a proprietary cloud-based manufacturing ERP system from Plex Systems, offering manufacturing execution, quality, inventory, and supply chain management for discrete manufacturers. It is a paid commercial cloud ERP."
+source_url: "https://www.plex.com/"
+category: "ERP"
+tags:
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.plex.com.ico"
+markdown: "## Overview\n\nPlex Online is a proprietary cloud-based manufacturing ERP system from Plex Systems.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/plex-online)\n"
+updated_at: "2026-12-07 16:53"

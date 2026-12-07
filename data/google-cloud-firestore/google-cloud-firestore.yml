@@ -1,0 +1,11 @@
+name: "Google Cloud Firestore"
+description: "Google Cloud Firestore is a fully managed NoSQL document database that offers 1GB of storage, 50,000 reads, 20,000 writes, and 20,000 deletes per day on its free tier. It is part of Google Cloud Platform's always-free offerings for developers."
+source_url: "https://cloud.google.com/firestore"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Overview\n\nGoogle Cloud Firestore is a fully managed NoSQL document database service provided by Google Cloud Platform. It offers a free tier with 1GB of storage, 50,000 reads, 20,000 writes, and 20,000 deletes per day.\n\n## Features\n\n- Fully managed NoSQL document database\n- 1GB storage on free tier\n- 50,000 reads per day on free tier\n- 20,000 writes per day on free tier\n- 20,000 deletes per day on free tier\n- Part of Google Cloud Platform\n\n## Pricing\n\nFreemium model. Free tier includes 1GB storage, 50,000 reads, 20,000 writes, and 20,000 deletes per day. Paid tiers available beyond free tier limits.\n\n## Deployment\n\nCloud (Google Cloud Platform)\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/google-cloud-firestore)\n"
+updated_at: "2026-12-07 16:53"

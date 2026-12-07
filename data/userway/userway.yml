@@ -1,0 +1,9 @@
+name: "UserWay"
+description: "AI-powered WCAG compliance scanner."
+source_url: "https://userway.org/"
+category: "AI Testing Tools"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/userway.org.ico"
+markdown: "# UserWay\n\n## Overview\n\nUserWay is an AI-powered WCAG compliance scanner.\n\n## Features\n\n- WCAG compliance scanning\n- AI-powered\n- Accessibility compliance\n\n## Pricing\n\nOpen core (free tier with paid features).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/userway)\n"
+updated_at: "2026-12-07 16:53"

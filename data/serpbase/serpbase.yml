@@ -1,0 +1,10 @@
+name: "SerpBase"
+description: "SerpBase is a model-agnostic API launched in May 2026 that provides 39 endpoints covering Google SERP, social media, e-commerce, and web scraping. It includes an official MCP server and agent skill, with pay-per-credit pricing at $0.30–$0.50 per 1K credits and 500 free credits on signup."
+source_url: "https://serpbase.dev"
+category: "AI Search APIs"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/serpbase.dev.ico"
+markdown: "## Overview\n\nSerpBase is a model-agnostic API service providing 39 endpoints for Google SERP, social media, e-commerce, and web scraping, with MCP server and agent skill support.\n\n## Features\n\n- Model-agnostic (REST & MCP)\n- 39 endpoints covering Google SERP, social media, e-commerce & web scraping\n- Official MCP server\n- Agent skill\n\n## Pricing\n\n- Not token-based\n- Pay-per-credit: $0.30–$0.50 per 1K credits\n- 500 free credits on signup\n\n## Launch Date\n\nMay 15, 2026\n\n## Listed in\n\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/serpbase)\n"
+updated_at: "2026-12-07 16:53"

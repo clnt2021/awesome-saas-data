@@ -1,0 +1,11 @@
+name: "Upptime"
+description: "Monitor and status page powered by GitHub."
+source_url: "https://github.com/upptime/upptime"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "uptime-monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nUpptime is a monitor and status page powered by GitHub.\n\n## Features\n\n- GitHub-powered monitoring\n- Status page generation\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/upptime/upptime\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/upptime)\n"
+updated_at: "2026-12-07 16:53"

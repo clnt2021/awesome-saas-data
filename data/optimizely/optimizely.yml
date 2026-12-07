@@ -1,0 +1,11 @@
+name: "Optimizely"
+description: "Enterprise experimentation platform for A/B testing, feature flags, and personalization across web, mobile, and connected devices. It offers statistical analysis, targeting, and program management for large marketing and product teams. Pricing is quote-based and enterprise-focused."
+source_url: "https://www.optimizely.com/"
+category: "A/B Testing"
+tags:
+  - "enterprise"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.optimizely.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://www.optimizely.com/>\n\n## Listed in\n\n- [Awesome A/B Testing](https://ab-testing.ever.works/item/optimizely)\n"
+updated_at: "2026-12-07 16:53"

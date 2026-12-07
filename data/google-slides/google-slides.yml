@@ -1,0 +1,11 @@
+name: "Google Slides"
+description: "Cloud presentation app for personal and business use. Supports real-time co-editing, comments, and integration with Google Workspace."
+source_url: "https://slides.google.com/"
+category: "Presentation Tools"
+tags:
+  - "freemium"
+  - "cloud"
+  - "collaboration"
+icon_url: "https://icons.duckduckgo.com/ip3/slides.google.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://slides.google.com/>\n\n## Listed in\n\n- [Awesome Presentation Tools](https://presentation-tools.ever.works/item/google-slides)\n"
+updated_at: "2026-12-07 16:53"

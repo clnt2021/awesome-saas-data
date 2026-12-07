@@ -1,0 +1,11 @@
+name: "Booksy"
+description: "Booksy is a SaaS-based appointment scheduling and business management platform for service businesses, first released in 2014. It is implemented in Python and Vue.js, uses PostgreSQL database, and offers mobile apps for iOS and Android."
+source_url: "https://booksy.com"
+category: "CRM"
+tags:
+  - "saas"
+  - "paid"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/booksy.com.ico"
+markdown: "## Overview\n\nBooksy is a business management and appointment scheduling platform designed for service-based businesses such as salons, spas, and wellness providers. It was first released in 2014 and helps businesses manage appointments, clients, and operations.\n\n## Features\n\n- Appointment scheduling and booking\n- Client management\n- Calendar and calendar sync\n- Automated text and email marketing\n- Staff schedule management\n- Mobile apps for iOS and Android\n- Multi-language support (en, pl, es, pt, fr, de, uk, vi, zh)\n- Web-based interface\n- Time tracking\n- Email attachment to business objects\n\n## Pricing\n\nSaaS subscription model. Pricing varies by plan and features.\n\n## Deployment\n\nCloud-based (SaaS) deployment.\n\n## Integrations\n\n- Reserve with Google\n- Email and SMS marketing\n- Calendar synchronization\n\n## Repository\n\nProprietary software; no public repository.\n"
+updated_at: "2026-12-07 16:53"

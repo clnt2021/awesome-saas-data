@@ -1,0 +1,11 @@
+name: "Personio"
+description: "All-in-one HR software for small and midsize businesses in Europe, covering recruiting, onboarding, employee records, payroll, and performance. Subscription pricing based on company size."
+source_url: "https://www.personio.com/"
+category: "HR Software"
+tags:
+  - "paid"
+  - "api"
+  - "smb"
+icon_url: "https://icons.duckduckgo.com/ip3/www.personio.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.personio.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome HR Software](https://hr-software.ever.works/item/personio)\n"
+updated_at: "2026-12-07 16:53"

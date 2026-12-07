@@ -1,0 +1,12 @@
+name: "Directus"
+description: "Open data platform wrapping SQL databases with dynamic API, admin app, and content management tools. Supports MySQL, PostgreSQL, and other SQL flavors with self-hosted and cloud options."
+source_url: "https://directus.io/"
+category: "Backend-as-a-Service"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/directus.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://directus.io/>\n- Repository: <https://github.com/directus/directus>\n\nLicense: GPL-3.0.\n\n## Listed in\n\n- [Awesome Backend-as-a-Service](https://baas.ever.works/item/directus)\n- [Awesome Headless CMS](https://headless-cms.ever.works/item/directus)\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/directus)\n"
+updated_at: "2026-12-07 16:53"

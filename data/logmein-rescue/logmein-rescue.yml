@@ -1,0 +1,10 @@
+name: "LogMeIn Rescue"
+description: "Remote support platform with remote access, file transfer, and diagnostics, from GoTo."
+source_url: "https://www.logmein.com/products/rescue"
+category: "RMM"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.logmein.com.ico"
+markdown: "## Overview\n\nLogMeIn Rescue is a remote support platform with remote access, file transfer, and diagnostics capabilities from GoTo.\n\n## Features\n\n- Remote support platform\n- Remote access\n- File transfer\n- Diagnostics\n- Unattended access\n- Mobile device support\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/logmein-rescue)\n"
+updated_at: "2026-12-07 16:53"

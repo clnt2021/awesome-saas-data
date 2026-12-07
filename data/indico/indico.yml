@@ -1,0 +1,10 @@
+name: "Indico"
+description: "Open-source event management and conference scheduling system developed by CERN. Supports abstract submission, registration, and room booking. Licensed under MIT and self-hosted."
+source_url: "https://getindico.io/"
+category: "Event Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/getindico.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://getindico.io/>\n- Repository: <https://github.com/indico/indico>\n\nLicense: MIT.\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/indico)\n"
+updated_at: "2026-12-07 16:53"

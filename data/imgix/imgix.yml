@@ -1,0 +1,9 @@
+name: "imgix"
+description: "Image caching, management, and CDN service. The free plan includes 1,000 origin images, infinite transformations, and 100 GB bandwidth."
+source_url: "https://imgix.com"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/imgix.com.ico"
+markdown: "## Overview\n\nimgix provides image caching, management, and CDN services.\n\n## Features\n\n- Image caching\n- Image management\n- CDN delivery\n- Infinite transformations\n\n## Pricing\n\nFree plan includes 1,000 origin images, infinite transformations, and 100 GB bandwidth.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/imgix)\n"
+updated_at: "2026-12-07 16:53"

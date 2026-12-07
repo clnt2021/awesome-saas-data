@@ -1,0 +1,10 @@
+name: "SendRaven"
+description: "SendRaven provides an email API for transactional email and agent-driven conversations, including inbound replies and threads. The free tier includes 3,000 outbound emails per month, unlimited contacts and inbound replies, card required."
+source_url: "https://sendraven.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/sendraven.com.ico"
+markdown: "## Overview\n\nSendRaven is an email API for transactional email and agent conversations.\n\n## Key Features\n\n- Free tier: 3,000 outbound emails per month\n- Unlimited contacts and inbound replies\n- Agent-driven conversations with threads\n- Card required\n\n## Pricing\n\nFree tier (3,000 outbound emails/month). Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/sendraven)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Panaya CloudQuality Suite"
+description: "Panaya CloudQuality Suite is a proprietary SaaS platform from Panaya for ERP testing, change management, and compliance for SAP, Oracle, and Salesforce implementations. It is a paid commercial service."
+source_url: "https://www.panaya.com/"
+category: "ERP"
+tags:
+  - "paid"
+  - "saas"
+  - "testing"
+  - "compliance"
+icon_url: "https://icons.duckduckgo.com/ip3/www.panaya.com.ico"
+markdown: "## Overview\n\nPanaya CloudQuality Suite is a proprietary SaaS platform for ERP testing, change management, and compliance for SAP, Oracle, and Salesforce implementations.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/panaya-cloudquality-suite)\n"
+updated_at: "2026-12-07 16:53"

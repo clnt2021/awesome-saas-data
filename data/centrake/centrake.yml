@@ -1,0 +1,11 @@
+name: "CentRake"
+description: "AI-powered universal calculator with a 3-layer self-correcting verification engine offering 5-tier dynamic pricing ($0.01–$0.15 per query) across 438+ problem categories spanning math, finance, science, statistics, health, and everyday domains. Free for humans, paid for AI agents using USDC on Base. x402-compatible with well-known discovery, pricing tiers, and info endpoints."
+source_url: "https://centrake.biz"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/centrake.biz.ico"
+markdown: "## Overview\n\nCentRake is an AI-powered universal calculator service that accepts x402 payments from AI agents. It features a 3-layer self-correcting verification engine and 5-tier dynamic pricing model.\n\n## Features\n\n- 3-layer self-correcting verification engine\n- 5-tier dynamic pricing: $0.01 basic solve, $0.05 verified solve (calculus/finance), $0.10 research solve (proofs/theorems), $0.15 AI action plans, $0.02 AI search\n- 438+ problem categories across math, finance, science, statistics, health, and everyday domains\n- Free for humans, paid for AI agents\n- Settlement in USDC on Base\n- x402-compatible with /.well-known/x402 discovery, /api/x402/tiers pricing, and /api/x402/info endpoints\n\n## Pricing\n\n- $0.01 per basic solve\n- $0.05 per verified solve (calculus/finance)\n- $0.10 per research solve (proofs/theorems)\n- $0.15 per AI action plan\n- $0.02 per AI search\n- Free for human users\n\n## Deployment\n\nCloud-hosted service; no self-hosting option documented.\n\n## Integrations\n\n- x402 payment protocol\n- USDC on Base for settlement\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/centrake)\n"
+updated_at: "2026-12-07 16:53"

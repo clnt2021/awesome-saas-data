@@ -1,0 +1,11 @@
+name: "Headway"
+description: "Headway provides a changelog and in-app widget for announcing product updates. It supports changelog pages, email digests, and user segmentation. The service offers a free plan and paid tiers."
+source_url: "https://headwayapp.co/"
+category: "Changelog Tools"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/headwayapp.co.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://headwayapp.co/>\n\n## Listed in\n\n- [Awesome Changelog Tools](https://changelog-tools.ever.works/item/headway)\n"
+updated_at: "2026-12-07 16:53"

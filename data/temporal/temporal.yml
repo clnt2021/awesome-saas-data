@@ -1,0 +1,10 @@
+name: "Temporal"
+description: "Durable execution platform that preserves application state and retries workflow steps through failures. License: MIT. Hosting: self-hosted or vendor cloud."
+source_url: "https://github.com/temporalio/temporal"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTemporal is a durable execution platform that preserves application state and retries workflow steps through failures.\n\n## Features\n\n- Durable execution\n- Application state preservation\n- Automatic retry of workflow steps\n- Failure recovery\n- Workflow orchestration\n\n## Deployment\n\n- Self-hosted\n- Vendor cloud\n\n## License\n\nMIT License\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/temporal)\n"
+updated_at: "2026-12-07 16:53"

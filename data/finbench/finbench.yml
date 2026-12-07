@@ -1,0 +1,10 @@
+name: "FinBench"
+description: "Open-source financial AI evaluation benchmark with public financial document analysis, numerical reasoning validation, and compliance checking tools. Licensed under MIT."
+source_url: "https://github.com/patronus-ai/finance-bench"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nFinBench is an open-source financial AI evaluation benchmark with document analysis and numerical reasoning validation.\n\n## Features\n\n- Public financial document analysis\n- Numerical reasoning validation\n- Compliance checking tools\n- Financial QA evaluation\n- Document understanding metrics\n\n## Pricing\n\nFree and open-source under the MIT license. Repository: https://github.com/patronus-ai/finance-bench\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/finbench)\n"
+updated_at: "2026-12-07 16:53"

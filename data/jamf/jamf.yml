@@ -1,0 +1,10 @@
+name: "Jamf"
+description: "Jamf provides device management for iPads, iPhones, and Macs, with three devices free. It is a freemium, cloud-hosted Apple device management platform."
+source_url: "https://www.jamf.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jamf.com.ico"
+markdown: "## Overview\n\nJamf is a device management platform for iPads, iPhones, and Macs.\n\n## Features\n\n- Device management for iPads, iPhones, and Macs\n- Three devices free\n\n## Pricing\n\nFreemium. Free tier covers three devices.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/jamf)\n- [Awesome RMM](https://rmm.ever.works/item/jamf)\n"
+updated_at: "2026-12-07 16:53"

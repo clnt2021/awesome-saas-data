@@ -1,0 +1,10 @@
+name: "NASdisks Drive Data API"
+description: "Free, no-key, CORS-enabled API for NAS HDD/SSD specifications, per-model CMR/SMR classification, and annualized failure rates derived from Backblaze Drive Stats. Returns JSON or CSV, CC BY 4.0, no signup."
+source_url: "https://nasdisks.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/nasdisks.com.ico"
+markdown: "## Overview\n\nNASdisks Drive Data API provides NAS HDD/SSD specifications and failure rates.\n\n## Features\n\n- NAS HDD/SSD specifications\n- CMR/SMR classification per model\n- Annualized failure rates from Backblaze Drive Stats\n- JSON or CSV response\n- CC BY 4.0\n- No signup required\n\n## Pricing\n\nFree, no-key, CORS-enabled API.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/nasdisks-drive-data-api)\n"
+updated_at: "2026-12-07 16:53"

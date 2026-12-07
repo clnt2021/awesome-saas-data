@@ -1,0 +1,11 @@
+name: "MonitorMonk"
+description: "MonitorMonk is minimalist uptime monitoring with beautiful status pages. The Forever Free plan offers HTTPS, Keyword, SSL and Response-time monitoring for 10 websites or api-endpoints, and provides 2 dashboards/status pages. It is a freemium, cloud-hosted uptime monitoring service."
+source_url: "https://monitormonk.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/monitormonk.com.ico"
+markdown: "## Overview\n\nMonitorMonk is minimalist uptime monitoring with beautiful status pages.\n\n## Features\n\n- HTTPS, Keyword, SSL, Response-time monitoring\n- 10 websites or API endpoints\n- 2 dashboards/status pages\n- Forever Free plan\n\n## Pricing\n\nFreemium. Forever Free plan for 10 endpoints.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/monitormonk)\n"
+updated_at: "2026-12-07 16:53"

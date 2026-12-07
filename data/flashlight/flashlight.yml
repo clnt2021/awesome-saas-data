@@ -1,0 +1,11 @@
+name: "flashlight"
+description: "An R package for model interpretation, part of the Interpretability/Explicability subsection in the Responsible AI tools directory."
+source_url: "https://github.com/mayer79/flashlight"
+category: "AI Governance"
+tags:
+  - "r"
+  - "interpretability"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nflashlight is an R package for model interpretation. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nR\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/mayer79/flashlight\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/flashlight)\n"
+updated_at: "2026-12-07 16:53"

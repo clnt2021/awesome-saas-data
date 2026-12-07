@@ -1,0 +1,10 @@
+name: "IPLocate"
+description: "IP Geolocation API, free up to 1,000 requests/day. Includes proxy/VPN/hosting detection, ASN data, IP to Company, and more. IPLocate also offers free downloadable IP to Country and IP to ASN databases in CSV or GeoIP-compatible MMDB formats."
+source_url: "https://iplocate.io/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/iplocate.io.ico"
+markdown: "## Overview\n\nIPLocate is an IP geolocation API.\n\n## Features\n\n- IP geolocation API\n- Free up to 1,000 requests/day\n- Proxy/VPN/hosting detection\n- ASN data\n- IP to Company\n- Free downloadable IP to Country and IP to ASN databases\n\n## Pricing\n\nFree up to 1,000 requests/day.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/iplocate)\n"
+updated_at: "2026-12-07 16:53"

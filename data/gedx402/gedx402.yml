@@ -1,0 +1,9 @@
+name: "GEDX402"
+description: "Cloudflare Workers AI hub with x402 v2 USDC (Base, Polygon, Arbitrum, World, Solana). Eight modality shards."
+source_url: "https://gedx402.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/gedx402.com.ico"
+markdown: "## Overview\n\nGEDX402 is a Cloudflare Workers AI hub with x402 v2 USDC micropayments across multiple chains.\n\n## Features\n\n- Cloudflare Workers AI hub\n- x402 v2 USDC micropayments\n- Multi-chain: Base, Polygon, Arbitrum, World, Solana\n- Eight modality shards\n\n## Pricing\n\nNot explicitly stated; uses x402 v2 USDC.\n\n## Deployment\n\nWeb application at gedx402.com\n\n## Endpoints\n\n- Hub: https://gedx402.com\n- agents.json: https://gedx402.com/.well-known/agents.json\n- OpenAPI: https://gedx402.com/openapi.json\n- x402: https://gedx402.com/.well-known/x402\n- MCP: https://github.com/scrolls-cf/ged-x402\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/gedx402)\n"
+updated_at: "2026-12-07 16:53"

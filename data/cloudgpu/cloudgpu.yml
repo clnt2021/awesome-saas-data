@@ -1,0 +1,10 @@
+name: "CloudGPU"
+description: "Hosted OpenAI-compatible API that serves chat, image, speech, and video models through one base URL and API key, also accepts Messages-format requests, applies per-key rate limits, and bills usage from a prepaid balance. Proprietary commercial product."
+source_url: "https://cloudgpu.app/api/docs"
+category: "LLM Gateways"
+tags:
+  - "managed"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/cloudgpu.app.ico"
+markdown: "## Overview\n\nCloudGPU is a hosted OpenAI-compatible API that serves chat, image, speech, and video models through one base URL and API key. It also accepts Messages-format requests, applies per-key rate limits, and bills usage from a prepaid balance.\n\n## Features\n\n- OpenAI-compatible API\n- Chat, image, speech, and video models\n- One base URL and API key\n- Messages-format requests\n- Per-key rate limits\n- Prepaid balance billing\n\n## Pricing Model\n\nPrepaid balance billing.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://cloudgpu.app/api/docs\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/cloudgpu)\n"
+updated_at: "2026-12-07 16:53"

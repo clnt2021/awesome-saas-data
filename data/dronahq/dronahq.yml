@@ -1,0 +1,13 @@
+name: "DronaHQ"
+description: "Low-code platform for building internal tools, mobile apps, and workflows with pre-built connectors. It supports on-premise deployment and is aimed at enterprise operations and IT teams."
+source_url: "https://dronahq.com/"
+category: "Internal Tools"
+tags:
+  - "freemium"
+  - "paid"
+  - "self-hosted"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/dronahq.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://dronahq.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/dronahq)\n"
+updated_at: "2026-12-07 16:53"

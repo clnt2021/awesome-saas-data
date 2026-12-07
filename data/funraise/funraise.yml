@@ -1,0 +1,11 @@
+name: "Funraise"
+description: "Funraise is an all-in-one growth platform built by nonprofit fundraisers to eliminate software headaches. It pairs customizable donation forms with an intuitive CRM, integrated events workflows, peer-to-peer fundraising, and intelligent reporting. The platform offers a free core plan with add-ons and custom plans available."
+source_url: "https://funraise.org/"
+category: "Nonprofit Software"
+tags:
+  - "freemium"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/funraise.org.ico"
+markdown: "## Overview\n\nFunraise is an all-in-one growth platform built by nonprofit fundraisers to eliminate software headaches.\n\n## Features\n\n- Customizable fundraising sites\n- Events with tabling and auctions\n- Peer-to-peer campaigns\n- Built-in donor CRM\n- Reports and dashboards\n- Time-saving automations\n- High-converting donation forms\n\n## Pricing\n\nFree core plan; add-ons and custom plans available.\n\n## Integrations\n\n- Salesforce\n- HubSpot\n- QuickBooks\n- Blackbaud Raiser's Edge\n- Mailchimp\n- Zapier\n- DAFpay\n- Kindsight\n\n## Deployment\n\nCloud-based SaaS platform.\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/funraise)\n"
+updated_at: "2026-12-07 16:53"

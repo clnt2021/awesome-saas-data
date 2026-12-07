@@ -1,0 +1,10 @@
+name: "Lastest"
+description: "AI-supported visual verification and testing platform for web applications. Offers a free forever plan with 1 project, 500 runner-minutes per month, 1 concurrent run, and no credit card required."
+source_url: "https://lastest.dev/"
+category: "AI Testing Tools"
+tags:
+  - "ai-powered"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/lastest.dev.ico"
+markdown: "## Overview\n\nLastest is an AI-supported visual verification and testing platform for web applications. It enables teams to ship fast without breaking things by providing trusted visual testing capabilities.\n\n## Features\n\n- AI-supported visual verification\n- Visual tests you can trust\n- 1 project on free plan\n- 500 runner-minutes per month on free plan\n- 1 concurrent run on free plan\n- No credit card required\n\n## Pricing\n\nFree forever plan available. Additional paid plans for higher usage.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/lastest)\n"
+updated_at: "2026-12-07 16:53"

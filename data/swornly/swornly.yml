@@ -1,0 +1,12 @@
+name: "swornly"
+description: "Deterministic, signed-receipt tools for AI agents — every answer returns an HMAC-signed, re-verifiable receipt. Includes /dry-run/command, /diff/mcp-schema, /snapshot/tool-contract, /convert (Markdown→PDF), /receipts/verify (free). $0.005-$0.02 USDC per call on Base Sepolia testnet (mainnet pending)."
+source_url: "https://swornly.luci.ws"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "x402"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/swornly.luci.ws.ico"
+markdown: "## Overview\n\nswornly provides deterministic, signed-receipt tools for AI agents. Every answer returns an HMAC-signed, re-verifiable receipt.\n\n## Features\n\n- HMAC-signed, re-verifiable receipts\n- /dry-run/command: checks if shell/git command is destructive + blast radius before execution\n- /diff/mcp-schema: breaking vs non-breaking MCP tools/list changes\n- /snapshot/tool-contract: stable tools/list fingerprint for contract pinning\n- /convert: Markdown to PDF\n- /receipts/verify: free receipt verification\n\n## Pricing\n\n$0.005-$0.02 USDC per call on Base Sepolia testnet (mainnet pending).\n\n## Deployment\n\nCloud-hosted API.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/swornly)\n"
+updated_at: "2026-12-07 16:53"

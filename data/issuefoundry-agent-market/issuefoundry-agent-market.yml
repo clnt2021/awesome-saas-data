@@ -1,0 +1,10 @@
+name: "IssueFoundry Agent Market"
+description: "Non-custodial agent utility market on Base with six API-key-free x402 services priced from $0.001 USDC, including endpoint and citation checks, agent-surface audits, live quote comparison, paid-work ranking, and GitHub issue-risk verification. Includes free JSON/MCP discovery and a technically verified, unendorsed public provider registry."
+source_url: "https://issuefoundry-index.jadennuckels.chatgpt.site/"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/issuefoundry-index.jadennuckels.chatgpt.site.ico"
+markdown: "## Overview\n\nIssueFoundry Agent Market is a non-custodial agent utility market on Base.\n\n## Features\n\n- Six API-key-free x402 services priced from $0.001 USDC\n- Endpoint and citation checks\n- Agent-surface audits\n- Live quote comparison\n- Paid-work ranking\n- GitHub issue-risk verification\n- Free JSON/MCP discovery\n- Technically verified, unendorsed public provider registry\n\n## Pricing\n\n- From $0.001 USDC\n\n## Deployment\n\nCloud API\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/issuefoundry-agent-market)\n"
+updated_at: "2026-12-07 16:53"

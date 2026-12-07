@@ -1,0 +1,10 @@
+name: "PagerTree"
+description: "PagerTree provides a simple interface for alerting and on-call management. Free up to 5 users. It is a freemium, cloud-hosted alerting and on-call management service."
+source_url: "https://pagertree.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/pagertree.com.ico"
+markdown: "## Overview\n\nPagerTree provides alerting and on-call management.\n\n## Features\n\n- Simple interface for alerting\n- On-call management\n- Free up to 5 users\n\n## Pricing\n\nFreemium. Free for up to 5 users.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pagertree)\n- [Awesome Incident Management](https://incident-management.ever.works/item/pagertree)\n"
+updated_at: "2026-12-07 16:53"

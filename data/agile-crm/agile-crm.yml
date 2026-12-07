@@ -1,0 +1,11 @@
+name: "Agile CRM"
+description: "Agile CRM is a modern CRM with marketing automation, social suite, and web analytics, enabling small businesses to sell and market effectively. It offers ease of use, a comprehensive feature set, cost-effective pricing, and automation capabilities. Pricing is freemium with paid plans."
+source_url: "https://www.agilecrm.com/"
+category: "CRM"
+tags:
+  - "freemium"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.agilecrm.com.ico"
+markdown: "# Agile CRM\n\n## Overview\nAgile CRM is a modern customer relationship management platform that combines CRM with marketing automation, a social suite, and web analytics. It allows small businesses to sell and market like larger organizations, offering an all-in-one approach to customer engagement.\n\n## Key Features\n- Ease of use\n- Cost-effective pricing\n- Comprehensive feature set\n- Marketing automation\n- Social suite and web analytics\n- Automation capabilities\n\n## Pricing\nFreemium with paid plans.\n\n## Deployment\nCloud (SaaS).\n\n## Integrations\n- Third-party integrations\n- API available\n"
+updated_at: "2026-12-07 16:53"

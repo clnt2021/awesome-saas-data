@@ -1,0 +1,11 @@
+name: "Matcha-TTS"
+description: "Matcha-TTS is a fast TTS architecture employing conditional flow matching, producing highly natural output. It is implemented in Python and designed for efficient speech synthesis."
+source_url: "https://github.com/shivammehta25/Matcha-TTS"
+category: "Text-to-Speech"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nMatcha-TTS is a fast TTS architecture using conditional flow matching to produce highly natural speech output.\n\n## License\n\nOpen source\n\n## Deployment\n\nSelf-hosted, local\n\n## Repository\n\nhttps://github.com/shivammehta25/Matcha-TTS\n\n## Listed in\n\n- [Awesome Text-to-Speech](https://text-to-speech.ever.works/item/matcha-tts)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,8 @@
+name: "AI FactSheets"
+description: "Methodology from IBM Research for documenting AI models and services with FactSheets, providing a human-centered approach to AI transparency and documentation."
+source_url: "https://research.ibm.com/publications/a-human-centered-methodology-for-creating-ai-factsheets"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/research.ibm.com.ico"
+markdown: "## Overview\n\nAI FactSheets is a methodology from IBM Research for creating standardized documentation of AI models and services. FactSheets provide information about a model's purpose, performance, safety, security, and provenance to support transparency and accountability in AI systems.\n\n## Features\n\n- Structured methodology for AI model documentation\n- Covers purpose, performance, safety, security, and provenance\n- Human-centered design approach\n- Supports AI governance and compliance workflows\n- Applicable across different model types and deployment contexts\n\n## Notes\n\nThis is a research methodology and publication rather than a software tool. Refer to the IBM Research publication for implementation details.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ai-factsheets)\n"
+updated_at: "2026-12-07 16:53"

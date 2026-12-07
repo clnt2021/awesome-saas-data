@@ -1,0 +1,10 @@
+name: "BugBug"
+description: "Lightweight test automation tool for web applications. Easy to learn and doesn't require coding. You can run unlimited tests on your own computer for free, with cloud monitoring and CI/CD integration available for an additional monthly fee."
+source_url: "https://bugbug.io/"
+category: "AI Testing Tools"
+tags:
+  - "no-code"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/bugbug.io.ico"
+markdown: "## Overview\n\nBugBug is a lightweight test automation tool for web applications that doesn't require coding knowledge.\n\n## Features\n\n- Lightweight test automation for web applications\n- Easy to learn, no coding required\n- Run unlimited tests on your own computer for free\n- Cloud monitoring available\n- CI/CD integration available\n- Additional monthly fee for cloud features\n\n## Pricing\n\nFree for local test execution. Paid plans for cloud monitoring and CI/CD integration.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/bugbug)\n"
+updated_at: "2026-12-07 16:53"

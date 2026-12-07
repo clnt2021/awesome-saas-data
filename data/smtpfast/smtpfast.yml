@@ -1,0 +1,11 @@
+name: "SMTPfast"
+description: "SMTPfast is a simple email API for developers with a free tier that includes 3,000 emails per month, 1 domain, and 1,000 contacts, with no credit card required."
+source_url: "https://smtpfast.io/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "smtp"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/smtpfast.io.ico"
+markdown: "## Overview\n\nSMTPfast is a simple email API for developers.\n\n## Key Features\n\n- Free tier: 3,000 emails per month\n- 1 domain\n- 1,000 contacts\n- No credit card required\n\n## Pricing\n\nFree tier available. Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/smtpfast)\n"
+updated_at: "2026-12-07 16:53"

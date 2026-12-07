@@ -1,0 +1,9 @@
+name: "Bentley OpenBuildings Designer"
+description: "Bentley OpenBuildings Designer is a BIM software for architectural design, engineering, and construction documentation, supporting multidisciplinary building design and analysis workflows."
+source_url: "https://www.bentley.com/en/products/product-line/buildings-design-software/openbuildings-designer"
+category: "Construction Software"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bentley.com.ico"
+markdown: "## Overview\n\nBentley OpenBuildings Designer is a BIM software for architectural design, engineering, and construction documentation, supporting multidisciplinary building design and analysis workflows.\n\n## Features\n\n- Architectural design and documentation\n- Structural analysis and design\n- MEP systems design\n- Energy analysis and simulation\n- IFC support for interoperability\n- Generative design capabilities\n- Cloud collaboration through ProjectWise\n\n## Pricing\n\nPaid commercial software with subscription licensing through Bentley Systems.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/bentley-openbuildings-designer)\n"
+updated_at: "2026-12-07 16:53"

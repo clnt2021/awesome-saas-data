@@ -1,0 +1,10 @@
+name: "ip2geo.dev"
+description: "IP geolocation API to convert IP addresses into location data including city, country, timezone, ASN, and currency. The free plan includes 1,000 requests per month."
+source_url: "https://ip2geo.dev/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/ip2geo.dev.ico"
+markdown: "## Overview\n\nip2geo.dev is an IP geolocation API.\n\n## Features\n\n- Convert IP addresses to location data\n- City, country, timezone, ASN, currency\n- Free plan: 1,000 requests per month\n\n## Pricing\n\nFree plan includes 1,000 requests per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/ip2geodev)\n"
+updated_at: "2026-12-07 16:53"

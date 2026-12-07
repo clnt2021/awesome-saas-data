@@ -1,0 +1,11 @@
+name: "China Mobile Ecloud EOS"
+description: "China Mobile Ecloud EOS offers S3-compatible object storage with city-specific endpoints under cmecloud.cn."
+source_url: "https://ecloud.10086.cn"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/ecloud.10086.cn.ico"
+markdown: "## Overview\n\nChina Mobile Ecloud EOS provides S3-compatible object storage accessible through city-specific endpoints.\n\n## Endpoint Format\n\neos-<city>-1.cmecloud.cn\n\n## Addressing Style\n\nVirtual-hosted (bucket in subdomain).\n\n## Pricing Model\n\nPaid service.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/china-mobile-ecloud-eos)\n"
+updated_at: "2026-12-07 16:53"

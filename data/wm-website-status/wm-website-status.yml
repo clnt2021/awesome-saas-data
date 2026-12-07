@@ -1,0 +1,11 @@
+name: "WM Website Status"
+description: "A straightforward PHP script designed for monitoring the status and latency of multiple domains."
+source_url: "https://gitlab.com/WEB-Manufaktur/website-status-php-script"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/gitlab.com.ico"
+markdown: "## Overview\n\nWM Website Status is a PHP script for monitoring the status and latency of multiple domains.\n\n## Features\n\n- PHP-based\n- Domain status and latency monitoring\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://gitlab.com/WEB-Manufaktur/website-status-php-script\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/wm-website-status)\n"
+updated_at: "2026-12-07 16:53"

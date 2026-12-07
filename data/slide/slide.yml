@@ -1,0 +1,9 @@
+name: "Slide"
+description: "BCDR appliance and cloud built for MSPs, with image-based backup and fast virtualization."
+source_url: "https://slide.tech/"
+category: "RMM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/slide.tech.ico"
+markdown: "## Overview\n\nSlide is a BCDR appliance and cloud built for MSPs, with image-based backup and fast virtualization.\n\n## Features\n\n- BCDR appliance\n- Cloud backup\n- Image-based backup\n- Fast virtualization\n- Instant recovery\n- Ransomware protection\n\n## Pricing\n\nPaid.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/slide)\n"
+updated_at: "2026-12-07 16:53"

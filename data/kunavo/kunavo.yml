@@ -1,0 +1,10 @@
+name: "Kunavo"
+description: "Hosted prepaid gateway with OpenAI-compatible chat completions, Anthropic-compatible Messages, streaming, and per-key usage reporting. Proprietary commercial product."
+source_url: "https://kunavo.com/docs"
+category: "LLM Gateways"
+tags:
+  - "managed"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/kunavo.com.ico"
+markdown: "## Overview\n\nKunavo is a hosted prepaid gateway with OpenAI-compatible chat completions, Anthropic-compatible Messages, streaming, and per-key usage reporting.\n\n## Features\n\n- OpenAI-compatible chat completions\n- Anthropic-compatible Messages\n- Streaming responses\n- Per-key usage reporting\n- Prepaid billing model\n\n## Pricing Model\n\nPrepaid.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://kunavo.com/docs\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/kunavo)\n"
+updated_at: "2026-12-07 16:53"

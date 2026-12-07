@@ -1,0 +1,12 @@
+name: "Zoho Projects"
+description: "Zoho Projects is a cloud-based task and project management platform that helps teams track work from simple tasks to complex projects in one place. It offers a drag-and-drop interface for building automations, along with project timelines, time tracking, resource utilization, collaboration tools, a client portal, notifications and reminders, and reporting and analytics. Pricing includes a free plan for up to 3 users, with Premium at $4/user/month, Enterprise at $9/user/month, and Ultimate at $14/user/month (billed annually). It is a paid SaaS product with a free tier."
+source_url: "https://www.zoho.com/projects/"
+category: "Customer Feedback"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zoho.com.ico"
+markdown: "## Overview\n\nZoho Projects is a cloud-based task and project management platform designed to help teams track everything from simple tasks to complex projects in a single place. It provides a drag-and-drop interface for visualizing and deploying automations, and is positioned for startups, SMBs, mid-market companies, and enterprises.\n\n## Features\n\n- Project Timeline\n- Time Tracking\n- Resource Utilization\n- Collaboration Tools\n- Client Portal\n- Task Management\n- Notifications and Reminders\n- Reporting and Analytics\n- Drag-and-drop automation builder\n\n## Pricing\n\n| Plan | Price | Details |\n|------|-------|---------|\n| Free | $0 | Up to 3 users |\n| Premium | $4 / user / month | Billed annually |\n| Enterprise | $9 / user / month | Billed annually |\n| Ultimate | $14 / user / month | |\n\n## Deployment\n\nCloud-based SaaS. No self-hosted or open-source option is offered.\n\n## Integrations\n\nPart of the Zoho ecosystem; integrates with other Zoho applications and supports third-party integrations via API.\n\n## Listed in\n\n- [Awesome Customer Feedback](https://customer-feedback.ever.works/item/zoho-projects)\n- [Awesome Project Management](https://project-management.ever.works/item/zoho-projects)\n"
+updated_at: "2026-12-07 16:53"

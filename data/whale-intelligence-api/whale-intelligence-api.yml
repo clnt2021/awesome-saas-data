@@ -1,0 +1,11 @@
+name: "Whale Intelligence API"
+description: "An on-chain whale tracking API for AI agents with 412K+ labeled Ethereum addresses across 540 categories including exchanges, DeFi, bridges, MEV, and exploits. Provides address label lookup, wallet activity profiling with balance and transfers, and large transfer detection with entity resolution. Priced at $0.01–$0.02 USDC per call on Base."
+source_url: "https://whale.hugen.tokyo"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/whale.hugen.tokyo.ico"
+markdown: "## Overview\n\nWhale Intelligence API provides on-chain whale tracking for AI agents, with over 412K labeled Ethereum addresses across 540 categories.\n\n## Pricing\n\n- $0.01–$0.02 USDC per call on Base\n\n## Features\n\n- 412K+ labeled Ethereum addresses across 540 categories (exchanges, DeFi, bridges, MEV, exploits)\n- Address label lookup\n- Wallet activity profiling with balance and transfers\n- Large transfer detection with entity resolution\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/whale-intelligence-api)\n"
+updated_at: "2026-12-07 16:53"

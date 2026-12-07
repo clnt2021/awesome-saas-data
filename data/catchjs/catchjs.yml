@@ -1,0 +1,11 @@
+name: "CatchJS"
+description: "CatchJS provides JavaScript error tracking with screenshots and click trails. Free for open-source projects. It is a freemium, cloud-hosted JavaScript error tracking service."
+source_url: "https://catchjs.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "javascript"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/catchjs.com.ico"
+markdown: "## Overview\n\nCatchJS provides JavaScript error tracking with screenshots and click trails.\n\n## Features\n\n- JavaScript error tracking\n- Screenshots and click trails\n- Free for open-source projects\n\n## Pricing\n\nFreemium. Free for open-source projects.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/catchjs)\n"
+updated_at: "2026-12-07 16:53"

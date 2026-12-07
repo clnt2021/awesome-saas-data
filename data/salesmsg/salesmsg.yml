@@ -1,0 +1,8 @@
+name: "Salesmsg"
+description: "Salesmsg is an SMS platform built for sales teams, offering local phone numbers in the US and Canada with CRM integrations for two-way business texting."
+source_url: "https://salesmsg.com/"
+category: "SMS APIs"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/salesmsg.com.ico"
+markdown: "## Overview\n\nSalesmsg is an SMS messaging platform designed specifically for sales teams, providing local numbers in the US and Canada and integrations with customer relationship management systems.\n\n## Pricing\n\n- From $25/month for 500 texts and a single phone number\n\n## Features\n\n- Local phone numbers in the US and Canada\n- CRM integrations\n- Two-way SMS messaging for sales teams\n- Sales-focused texting workflows\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/salesmsg)\n"
+updated_at: "2026-12-07 16:53"

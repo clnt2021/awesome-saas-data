@@ -1,0 +1,11 @@
+name: "BulkSMS"
+description: "BulkSMS is a global SMS gateway for marketing and business messaging via API and web interface. It serves enterprises and developers with prepaid pricing and international coverage."
+source_url: "https://www.bulksms.com/"
+category: "SMS APIs"
+tags:
+  - "api"
+  - "freemium"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bulksms.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.bulksms.com/>\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/bulksms)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "KaiMail"
+description: "KaiMail provides email forwarding for custom domains with ARC/DKIM signing. The free plan includes 1 domain, 1 mailbox, 300 emails per month, and up to 1MB message size, with email receiving webhook also available. Special plans for open-source projects."
+source_url: "https://kaimail.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/kaimail.com.ico"
+markdown: "## Overview\n\nKaiMail provides email forwarding for custom domains.\n\n## Key Features\n\n- ARC/DKIM signing\n- Free plan: 1 domain, 1 mailbox, 300 emails/month, up to 1MB message size\n- Email receiving webhook available\n- Special plans for open-source projects\n\n## Pricing\n\nFree tier available. Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/kaimail)\n"
+updated_at: "2026-12-07 16:53"

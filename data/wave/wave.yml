@@ -1,0 +1,12 @@
+name: "Wave"
+description: "Wave offers free cloud accounting and invoicing for small businesses, with paid add-ons for payroll and payments."
+source_url: "https://www.waveapps.com/"
+category: "Accounting Software"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+  - "smb"
+icon_url: "https://icons.duckduckgo.com/ip3/www.waveapps.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.waveapps.com/>\n\nLicense: Proprietary.\n\n## Listed in\n\n- [Awesome Accounting Software](https://accounting.ever.works/item/wave)\n- [Awesome Invoicing](https://invoicing.ever.works/item/wave)\n- [Awesome Payroll](https://payroll.ever.works/item/wave-payroll)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Pipegate"
+description: "x402 + Payment Channels project. Community implementation combining x402 payment protocol with payment channels for scalable micropayments."
+source_url: "https://github.com/Dhruv-2003/pipegate"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPipegate is a community project that combines x402 payment protocol with payment channels for scalable micropayments.\n\n## Key Features\n\n- x402 protocol integration\n- Payment channel support\n- Community-driven implementation\n- GitHub repository for collaboration\n\n## Deployment\n\nSelf-hostable from GitHub repository.\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/pipegate)\n"
+updated_at: "2026-12-07 16:53"

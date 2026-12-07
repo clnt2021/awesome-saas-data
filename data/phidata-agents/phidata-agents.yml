@@ -1,0 +1,11 @@
+name: "Phidata Agents"
+description: "Multi-modal agent framework with x402 integration, enabling developers to build AI agents that can make and receive payments via the x402 protocol."
+source_url: "https://github.com/phidatahq/phidata"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPhidata is a multi-modal agent framework that supports x402 integration, allowing developers to build AI agents capable of making and receiving payments through the x402 protocol.\n\n## Features\n\n- Multi-modal agent development\n- x402 payment integration\n- Open source on GitHub\n- Agent memory, knowledge, and tool use\n\n## Pricing\n\nFree and open source under an OSI-approved license.\n\n## Deployment\n\nSelf-hosted or cloud-deployable.\n\n## Repository\n\nhttps://github.com/phidatahq/phidata\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/phidata-agents)\n"
+updated_at: "2026-12-07 16:53"

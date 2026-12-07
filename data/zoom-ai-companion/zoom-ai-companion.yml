@@ -1,0 +1,11 @@
+name: "Zoom AI Companion"
+description: "Zoom AI Companion is Zoom's built-in AI assistant that summarizes meetings, drafts chat responses, and generates meeting transcripts. It is available to users on eligible paid Zoom plans. Pricing is included with Zoom subscriptions rather than sold separately."
+source_url: "https://zoom.com/"
+category: "AI Meeting Assistants"
+tags:
+  - "ai-powered"
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/zoom.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://zoom.com/>\n\n## Listed in\n\n- [Awesome AI Meeting Assistants](https://meeting-assistants.ever.works/item/zoom-ai-companion)\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/zoom)\n- [Awesome VoIP](https://voip.ever.works/item/zoom-phone)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Smart-AI-Bot"
+description: "AI-agent platform that runs plain-language UI test cases on real Android devices with visual step-replay reports and self-learning guardrails."
+source_url: "https://github.com/rejigtian/Smart-AI-Bot"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# Smart-AI-Bot\n\n## Overview\n\nSmart-AI-Bot is an AI-agent platform that runs plain-language UI test cases on real Android devices with visual step-replay reports and self-learning guardrails.\n\n## Features\n\n- AI-agent platform\n- Plain-language UI test cases\n- Real Android device testing\n- Visual step-replay reports\n- Self-learning guardrails\n- Open source\n\n## Pricing\n\nFree and open source.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/smart-ai-bot)\n"
+updated_at: "2026-12-07 16:53"

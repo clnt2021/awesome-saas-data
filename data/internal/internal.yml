@@ -1,0 +1,10 @@
+name: "Internal"
+description: "Console-as-a-service, better tools for customer-facing teams."
+source_url: "https://internal.io"
+category: "Internal Tools"
+tags:
+  - "api"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/internal.io.ico"
+markdown: "## Overview\n\nInternal is a console-as-a-service platform providing better tools for customer-facing teams.\n\n## Category\n\nInternal Tool Builders\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/internal)\n"
+updated_at: "2026-12-07 16:53"

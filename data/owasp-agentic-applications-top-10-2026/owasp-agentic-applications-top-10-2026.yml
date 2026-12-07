@@ -1,0 +1,8 @@
+name: "OWASP Agentic Applications Top 10 (2026)"
+description: "OWASP classification of the top 10 security risks in agentic AI: excessive agency, trust boundary failures, identity spoofing, and more."
+source_url: "https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/"
+category: "AI Governance"
+tags: []
+icon_url: "https://icons.duckduckgo.com/ip3/genai.owasp.org.ico"
+markdown: "## Overview\n\nThe OWASP Agentic Applications Top 10 (2026) is an OWASP classification of the top 10 security risks in agentic AI, including excessive agency, trust boundary failures, and identity spoofing.\n\n## Category\n\nFrameworks & Standards\n\n## Pricing\n\nFree community resource.\n\n## Source\n\nWebsite: https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/owasp-agentic-applications-top-10-2026)\n"
+updated_at: "2026-12-07 16:53"

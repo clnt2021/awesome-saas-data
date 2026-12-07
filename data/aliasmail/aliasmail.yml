@@ -1,0 +1,9 @@
+name: "AliasMail"
+description: "AliasMail is a privacy-preserving email forwarding and alias service with HMAC-SHA256 signed webhooks and custom alias handles. The free tier includes permanent email forwarding, custom aliases, and webhook integrations with no credit card required."
+source_url: "https://aliasmail.com/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/aliasmail.com.ico"
+markdown: "## Overview\n\nAliasMail provides privacy-preserving email forwarding and alias services.\n\n## Key Features\n\n- HMAC-SHA256 signed webhooks\n- Custom alias handles\n- Free tier includes permanent email forwarding, custom aliases, and webhook integrations\n- No credit card required\n\n## Pricing\n\nFree tier available. Paid plans for additional features.\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/aliasmail)\n"
+updated_at: "2026-12-07 16:53"

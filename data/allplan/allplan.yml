@@ -1,0 +1,9 @@
+name: "Allplan"
+description: "Allplan is a BIM and CAD software solution developed by Nemetschek for architects and engineers, supporting 3D modeling, 2D drafting, and construction documentation throughout the building lifecycle."
+source_url: "https://www.allplan.com/"
+category: "Construction Software"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.allplan.com.ico"
+markdown: "## Overview\n\nAllplan is a BIM and CAD software solution developed by Nemetschek for architects and engineers, supporting 3D modeling, 2D drafting, and construction documentation throughout the building lifecycle.\n\n## Features\n\n- 3D BIM modeling and 2D drafting\n- Architectural and structural engineering tools\n- Reinforced concrete design\n- Quantity takeoff and cost estimation\n- IFC support for interoperability\n- Collaboration tools for multidisciplinary teams\n\n## Pricing\n\nPaid commercial software with licensing options available through Nemetschek.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/allplan)\n"
+updated_at: "2026-12-07 16:53"

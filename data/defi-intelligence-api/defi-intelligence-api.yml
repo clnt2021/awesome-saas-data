@@ -1,0 +1,11 @@
+name: "DeFi Intelligence API"
+description: "A unified DeFi security, bridging, and analytics API for AI agents with 26 endpoints covering token/address/NFT security analysis, rugpull detection, phishing checks, transaction simulation, cross-chain bridge quotes and routes, protocol TVL/fees, token prices, stablecoin data, and DEX volumes. Integrates GoPlus Security, LI.FI, and DeFi Llama. Priced at $0.005–$0.01 USDC per call on Base."
+source_url: "https://defi.hugen.tokyo"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/defi.hugen.tokyo.ico"
+markdown: "## Overview\n\nDeFi Intelligence API offers unified DeFi security, bridging, and analytics for AI agents through 26 endpoints.\n\n## Pricing\n\n- $0.005–$0.01 USDC per call on Base\n\n## Features\n\n- Token/address/NFT security analysis\n- Rugpull detection\n- Phishing checks\n- Transaction simulation\n- Cross-chain bridge quotes and routes\n- Protocol TVL/fees\n- Token prices\n- Stablecoin data\n- DEX volumes\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n- GoPlus Security\n- LI.FI\n- DeFi Llama\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/defi-intelligence-api)\n"
+updated_at: "2026-12-07 16:53"

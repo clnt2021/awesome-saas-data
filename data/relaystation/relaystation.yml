@@ -1,0 +1,11 @@
+name: "Relaystation"
+description: "Pay-per-call agent infrastructure with x402 micropayments: durable file storage and handoff (batons), 150+ compute ops (PDF, data/CSV, image, audio/video, text), agent-to-human messaging, e-signatures, identity verification, sanctions screening, and agent contracts. Sub-cent USDC/EURC pricing on Base; no account required."
+source_url: "https://relaystation.ai"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/relaystation.ai.ico"
+markdown: "## Overview\n\nRelaystation is pay-per-call agent infrastructure with x402 micropayments.\n\n## Features\n\n- Durable file storage and handoff (batons)\n- 150+ compute ops: PDF, data/CSV, image, audio/video, text\n- Agent-to-human messaging\n- E-signatures\n- Identity verification\n- Sanctions screening\n- Agent contracts\n- Sub-cent USDC/EURC pricing on Base\n- No account required\n\n## Pricing\n\n- Sub-cent USDC/EURC per call on Base\n- Pay per call via x402 micropayments\n\n## Deployment\n\nCloud-hosted MCP server.\n\n## Links\n\n- MCP: https://api.relaystation.ai/mcp\n- Docs: https://relaystation.ai/api-reference\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/relaystation)\n"
+updated_at: "2026-12-07 16:53"

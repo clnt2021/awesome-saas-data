@@ -1,0 +1,11 @@
+name: "Superhighway"
+description: "Live web search API with x402 pay-per-call supporting search, news, images, scrape, and research at $0.001/call on Base. MCP server (npx -y superhighway-mcp) lets Claude and other agents discover and call it autonomously with no signup; wallet pays directly."
+source_url: "https://superhighway.walls.sh"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "mcp"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/superhighway.walls.sh.ico"
+markdown: "## Overview\n\nSuperhighway is a live web search API that uses x402 pay-per-call micropayments on Base.\n\n## Features\n\n- Search, news, images, scrape, and research capabilities\n- $0.001 per call on Base\n- MCP server: npx -y superhighway-mcp\n- No signup required\n- Autonomous agent discovery and calling\n- Wallet pays directly\n\n## Pricing\n\n$0.001 per call on Base (x402 micropayments).\n\n## Deployment\n\nCloud-hosted API with MCP server integration.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/superhighway)\n- [Awesome AI Search APIs](https://ai-search-apis.ever.works/item/superhighway)\n"
+updated_at: "2026-12-07 16:53"

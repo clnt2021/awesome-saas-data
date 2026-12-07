@@ -1,0 +1,10 @@
+name: "Bitrise"
+description: "A CI/CD for mobile apps, native or hybrid. With 200 free builds/month, 10 min build time and two team members. OSS projects get 45 min build time, +1 concurrency and unlimited team size."
+source_url: "https://www.bitrise.io/"
+category: "AI Testing Tools"
+tags:
+  - "free-plan"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bitrise.io.ico"
+markdown: "## Overview\n\nBitrise is a CI/CD platform for mobile apps, supporting native and hybrid mobile applications.\n\n## Features\n\n- CI/CD for mobile apps (native or hybrid)\n- 200 free builds/month\n- 10 min build time\n- Two team members (free tier)\n- OSS projects: 45 min build time, +1 concurrency, unlimited team size\n- Mobile-specific build environment\n\n## Pricing\n\nFree tier: 200 builds/month, 10 min build time, 2 team members. OSS projects get enhanced limits.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/bitrise)\n- [Awesome Object Storage](https://object-storage.ever.works/item/bitriseio)\n"
+updated_at: "2026-12-07 16:53"

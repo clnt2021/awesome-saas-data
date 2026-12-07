@@ -1,0 +1,11 @@
+name: "Redmine"
+description: "Fully-featured, free and open-source project management software written in Ruby on Rails. Provides project tracking, issue management, Gantt charts, and calendar functionality for teams."
+source_url: "https://www.redmine.org/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/www.redmine.org.ico"
+markdown: "## Overview\n\nRedmine is a fully-featured, free and open-source project management software written in Ruby on Rails. It provides flexible project tracking, issue management, Gantt charts, and calendar functionality for teams.\n\n## Key Features\n\n- Multiple projects and subprojects\n- Issue tracking and workflow customization\n- Gantt charts and calendar\n- Time tracking\n- Role-based access control\n- Open source (self-hosted)\n\n## Pricing\n\nFree and open-source under the GNU General Public License v2.\n\n## License\n\nGNU General Public License v2 (GPLv2)\n\n## Repository\n\nhttps://www.redmine.org/\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/redmine)\n- [Awesome Project Management](https://project-management.ever.works/item/redmine)\n"
+updated_at: "2026-12-07 16:53"

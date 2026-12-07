@@ -1,0 +1,13 @@
+name: "img402"
+description: "Image hosting for AI agents. Upload an image, pay via x402, get a public CDN-backed URL. Three tiers: free (1MB, 7-day retention), $0.01 USDC (5MB, 1-year), $1 (5MB, permanent). USDC on Base and Solana via the Coinbase CDP facilitator; indexed in the CDP Bazaar. No API keys or signup required."
+source_url: "https://img402.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/img402.dev.ico"
+markdown: "## Overview\n\nimg402 is image hosting for AI agents, where users upload an image, pay via x402, and receive a public CDN-backed URL.\n\n## Features\n\n- Image upload with x402 payment\n- Public CDN-backed URL\n- Three tiers:\n  - Free: 1MB, 7-day retention\n  - $0.01 USDC: 5MB, 1-year retention\n  - $1: 5MB, permanent retention\n- USDC on Base and Solana via Coinbase CDP facilitator\n- Indexed in CDP Bazaar\n- No API keys, no signup\n- Claude/agent skills available\n- OpenAPI specification\n- llms.txt\n\n## Pricing\n\n- Free tier: 1MB, 7-day retention\n- $0.01 USDC: 5MB, 1-year retention\n- $1: 5MB, permanent retention\n\n## Deployment\n\nCloud-hosted on Base and Solana via x402 payment rail.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/img402)\n"
+updated_at: "2026-12-07 16:53"

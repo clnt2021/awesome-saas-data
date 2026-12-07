@@ -1,0 +1,11 @@
+name: "American Cloud A2"
+description: "American Cloud A2 offers S3-compatible object storage with path-style addressing. The service is accessible via regional endpoints under americancloud.com."
+source_url: "https://americancloud.com"
+category: "Object Storage"
+tags:
+  - "s3-compatible"
+  - "paid"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/americancloud.com.ico"
+markdown: "## Overview\n\nAmerican Cloud A2 provides S3-compatible object storage accessible through regional endpoints.\n\n## Endpoint Format\n\na2-<region>.americancloud.com\n\n## Addressing Style\n\nPath-style addressing is used.\n\n## Pricing Model\n\nPaid service.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/american-cloud-a2)\n"
+updated_at: "2026-12-07 16:53"

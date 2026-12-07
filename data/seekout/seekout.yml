@@ -1,0 +1,11 @@
+name: "SeekOut"
+description: "SeekOut is an AI-powered talent sourcing and people data platform for recruiters. It aggregates public profiles and supports diversity hiring, candidate engagement, and pipeline analytics. Paid enterprise subscription."
+source_url: "https://www.seekout.com/"
+category: "Applicant Tracking"
+tags:
+  - "paid"
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.seekout.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.seekout.com/>\n\n## Listed in\n\n- [Awesome Applicant Tracking](https://applicant-tracking.ever.works/item/seekout)\n"
+updated_at: "2026-12-07 16:53"

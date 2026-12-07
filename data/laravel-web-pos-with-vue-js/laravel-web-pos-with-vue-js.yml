@@ -1,0 +1,10 @@
+name: "Laravel Web POS with Vue.js"
+description: "A Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, reports, and modular extension support. Open-source PHP project for retail point-of-sale operations."
+source_url: "https://github.com/laravel-pos/web-pos"
+category: "POS Systems"
+tags:
+  - "open-source"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nLaravel-based web POS system built with Vue.js and Tailwind CSS for retail point-of-sale operations.\n\n## Features\n\n- Inventory management\n- Sales processing\n- Customer records management\n- Reports generation\n- Modular extension support\n- Built with Laravel (PHP)\n- Frontend: Vue.js, Tailwind CSS\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted.\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/laravel-web-pos-vue)\n"
+updated_at: "2026-12-07 16:53"

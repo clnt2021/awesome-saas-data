@@ -1,0 +1,13 @@
+name: "x402 Video"
+description: "A pay-per-call AI video generation gateway supporting Seedance 2.0 and Fast models. Users POST a prompt, pay USDC on Base via x402, and receive an MP4. Prompt screening occurs before payment so rejected requests are never charged. No API keys or signup required. Open source at GitHub."
+source_url: "https://x402-video.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "ai-powered"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/x402-video.com.ico"
+markdown: "## Overview\n\nx402 Video is a pay-per-call AI video generation gateway that converts text prompts into MP4 video using Seedance 2.0 and Fast models.\n\n## Pricing\n\n- USDC on Base via x402 micropayments (pay-per-call)\n\n## Features\n\n- AI video generation (Seedance 2.0 + Fast)\n- POST prompt → 402 → pay USDC on Base → MP4\n- Prompt screening before payment; rejected requests are never charged\n- No API keys, no signup\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n\n## License\n\nOpen source. Repository available on GitHub.\n\n## Repository\n\nhttps://github.com/x402-video\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-video)\n"
+updated_at: "2026-12-07 16:53"

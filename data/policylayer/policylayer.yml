@@ -1,0 +1,12 @@
+name: "PolicyLayer"
+description: "Non-custodial spending controls for AI agents with crypto wallets. Enforces daily spending limits, per-transaction caps, recipient whitelists, and rate limiting without holding private keys."
+source_url: "https://policylayer.com"
+category: "Agentic Payments"
+tags:
+  - "ai-powered"
+  - "pay-per-call"
+  - "security"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/policylayer.com.ico"
+markdown: "## Overview\n\nPolicyLayer provides non-custodial spending controls for AI agents with crypto wallets.\n\n## Features\n\n- Daily spending limits\n- Per-transaction caps\n- Recipient whitelists\n- Rate limiting\n- Non-custodial (does not hold private keys)\n\n## Pricing\n\nPay-per-call via x402.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/policylayer)\n"
+updated_at: "2026-12-07 16:53"

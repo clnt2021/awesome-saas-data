@@ -1,0 +1,9 @@
+name: "EU AI Regulation Decoded"
+description: "Open dataset linking EU AI Act obligations to implementation evidence. Provides a structured mapping of AI Act requirements to practical implementation artifacts for compliance teams."
+source_url: "https://euaird.vercel.app/"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/euaird.vercel.app.ico"
+markdown: "## Overview\n\nEU AI Regulation Decoded is an open dataset that maps EU AI Act obligations to implementation evidence. It provides compliance teams with a structured reference for understanding and implementing AI Act requirements.\n\n## Features\n\n- Mapping of EU AI Act articles to implementation evidence\n- Open dataset for compliance reference\n- Structured obligation tracking\n- Support for AI Act readiness assessments\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://euaird.vercel.app/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/eu-ai-regulation-decoded)\n"
+updated_at: "2026-12-07 16:53"

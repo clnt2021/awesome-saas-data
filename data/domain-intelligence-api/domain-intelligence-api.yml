@@ -1,0 +1,10 @@
+name: "Domain Intelligence API"
+description: "8-endpoint domain analysis API: WHOIS, DNS (3-resolver parallel), SSL/TLS grading, Wappalyzer tech detection, security headers, CT log subdomains, redirect chains, and full reports. $0.001-$0.02 USDC on Base. llms.txt available."
+source_url: "https://domain.hugen.tokyo"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/domain.hugen.tokyo.ico"
+markdown: "## Overview\n\nDomain Intelligence API provides comprehensive domain analysis through 8 endpoints. It covers WHOIS, DNS, SSL/TLS, technology detection, security headers, and more, settled via USDC on Base.\n\n## Features\n\n- 8-endpoint domain analysis API\n- WHOIS lookup\n- DNS with 3-resolver parallel resolution\n- SSL/TLS grading\n- Wappalyzer tech detection\n- Security headers analysis\n- CT log subdomains\n- Redirect chain analysis\n- Full domain reports\n- $0.001-$0.02 USDC on Base\n- llms.txt available\n\n## Pricing\n\n- $0.001-$0.02 USDC per call on Base\n\n## Deployment\n\nCloud-hosted at domain.hugen.tokyo\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- llms.txt discovery\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/domain-intelligence-api-hugen-tokyo)\n"
+updated_at: "2026-12-07 16:53"

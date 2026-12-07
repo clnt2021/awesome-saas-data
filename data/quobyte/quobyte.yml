@@ -1,0 +1,11 @@
+name: "Quobyte"
+description: "Quobyte is a versatile, high-performance storage solution offering scalable, cost-effective storage for demanding workloads across on-prem, cloud, and hybrid environments. It features a global namespace, RESTful API, automated tiering, and high availability."
+source_url: "https://quobyte.com"
+category: "Object Storage"
+tags:
+  - "self-hosted"
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/quobyte.com.ico"
+markdown: "## Overview\n\nQuobyte is a software-defined storage platform designed for high-performance workloads. It provides a unified namespace and scales across on-premises, cloud, and hybrid deployments.\n\n## Key Features\n\n- Cloud Support\n- Automated Tiering\n- RESTful API\n- Access Control\n- High Availability\n- Policy Management\n- Protocol Support\n- Global Namespace\n\n## Deployment\n\nQuobyte supports on-premises, cloud, and hybrid environments.\n\n## Pricing\n\nPricing information is not publicly listed; contact the vendor for details.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/quobyte)\n"
+updated_at: "2026-12-07 16:53"

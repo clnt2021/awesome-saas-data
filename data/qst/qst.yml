@@ -1,0 +1,11 @@
+name: "QST"
+description: "QST is an open-source online assessment software for quizzes and large-scale proctored desktop testing. It is released under the GPL-2.0 license and written in Perl."
+source_url: "https://www.qst.be/"
+category: "LMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.qst.be.ico"
+markdown: "## Overview\n\nQST is an open-source online assessment software supporting everything from quick phone quizzes to large-scale, high-stakes, proctored desktop testing.\n\n## Features\n\n- Online assessment software\n- Quick quizzes to large-scale proctored testing\n- Secure and economical testing\n- Self-hosted deployment\n- Web-based interface\n\n## Deployment\n\nSelf-hosted\n\n## License\n\nGPL-2.0\n\n## Technology\n\nPerl\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/qst)\n"
+updated_at: "2026-12-07 16:53"

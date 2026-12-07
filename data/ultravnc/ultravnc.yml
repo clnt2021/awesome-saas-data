@@ -1,0 +1,10 @@
+name: "UltraVNC"
+description: "UltraVNC is a free and open source remote desktop administration tool for Windows. It allows users to remotely view and control other computers over a network, with features including file transfer, chat, and built-in encryption. The software includes both a VNC server and viewer."
+source_url: "https://www.uvnc.com/"
+category: "RMM"
+tags:
+  - "open-source"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/www.uvnc.com.ico"
+markdown: "## Overview\n\nUltraVNC is a free, open source remote desktop administration tool for Windows that enables remote viewing and control of computers over a network.\n\n## Features\n\n- Remote desktop viewing and control (Windows)\n- File transfer between client and server\n- Integrated chat during sessions\n- Built-in encryption\n- Remote printing\n- Screen blanking\n- Multiple monitor support\n- Java viewer for browser-based access\n\n## Pricing\n\nFree and open source software released under the GNU General Public License (GPL).\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/ultravnc)\n"
+updated_at: "2026-12-07 16:53"

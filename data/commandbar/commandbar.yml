@@ -1,0 +1,12 @@
+name: "CommandBar"
+description: "CommandBar is an in-app user assistance platform offering searchable resource centers, checklists, and tooltips. It uses AI to surface relevant help content within web applications. Paid and free plans are available."
+source_url: "https://www.commandbar.com/"
+category: "Product Tours"
+tags:
+  - "freemium"
+  - "paid"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.commandbar.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.commandbar.com/>\n\n## Listed in\n\n- [Awesome Product Tours](https://product-tours.ever.works/item/commandbar)\n"
+updated_at: "2026-12-07 16:53"

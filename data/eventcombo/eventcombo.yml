@@ -1,0 +1,10 @@
+name: "Eventcombo"
+description: "Event management platform with advanced email marketing features including a drag-and-drop email builder with multimedia content support, advanced segmentation, and analytics. Offers conditional logic forms, email domain approval and blocking, and native integrations with HubSpot, Salesforce, and Mailchimp. Custom pricing with no free plan available."
+source_url: "https://www.eventcombo.com/"
+category: "Event Management"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.eventcombo.com.ico"
+markdown: "## Overview\n\nEventcombo is a comprehensive event management platform focused on marketing and promotion features. It provides tools for email campaigns, registration management, and attendee engagement across in-person, virtual, and hybrid events.\n\n## Features\n\n- Email Marketing Engine with drag-and-drop email builder supporting images, videos, and multimedia content\n- Advanced email segmentation and scheduled delivery\n- Email templates, A/B testing, and advanced analytics\n- Customizable registration forms with conditional logic and nested fields\n- Email domain approval and blocking for attendee management\n- Automatic notifications for approved registrants\n- Native integrations with HubSpot, Salesforce, and Mailchimp\n- Zapier integration for connecting with additional tools\n\n## Pricing\n\nCustom pricing (no free plan available).\n\n## Deployment\n\nCloud-based (Web, iOS, Android)\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/eventcombo)\n"
+updated_at: "2026-12-07 16:53"

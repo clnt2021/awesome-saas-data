@@ -1,0 +1,10 @@
+name: "IBM Cloud GPU"
+description: "IBM Cloud GPU instances featuring NVIDIA H100 and A100 GPUs for AI training, inference, and virtual desktop infrastructure (VDI) workloads."
+source_url: "https://www.ibm.com/cloud/gpu"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ibm.com.ico"
+markdown: "## Overview\n\nIBM Cloud GPU provides NVIDIA GPU-accelerated instances for AI and high-performance computing workloads on IBM Cloud.\n\n## GPU Options\n\n- NVIDIA H100\n- NVIDIA A100\n\n## Features\n\n- AI training and inference workloads\n- Virtual desktop infrastructure (VDI) support\n- IBM Cloud enterprise infrastructure and security\n\n## Pricing\n\nPaid. Pricing varies by GPU type, instance configuration, and region.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/ibm-cloud-gpu)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Clearscope GEO"
+description: "A content optimization platform adapted for generative engine optimization (GEO), helping content creators track and improve how their content appears in AI responses. It connects Clearscope-created pages with cited AI pages via an AI Cited Pages view, includes an AI Draft content creation tool, and offers Topic Exploration for topic clustering. LLM tracking is limited to ChatGPT, Gemini, and Perplexity. Pricing starts at $129/month for the Essentials plan."
+source_url: "https://www.clearscope.io/"
+category: "GEO Tools"
+tags:
+  - "paid"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.clearscope.io.ico"
+markdown: "## Overview\n\nClearscope is a content optimization platform that has extended its capabilities into generative engine optimization (GEO). It is designed for content creators and SEO teams adapting to the GEO era, connecting content creation with AI citation tracking.\n\n## Features\n\n- Content Inventory — tracks pages created with Clearscope and connects them to AI Cited Pages view\n- AI Cited Pages — closes the gap between created content and what drives LLM visibility results\n- AI Draft — AI content creation tool supporting different brand voices, content formats, and outline customization\n- Topic Exploration — topic clustering/fan-out approach beyond primary keyword focus\n- Share of voice measurement grounded in SEO best practices\n- LLM tracking limited to ChatGPT, Gemini, and Perplexity\n- Metered custom prompt tracking\n\n## Pricing\n\n- From $129/month for the Essentials plan\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/clearscope-geo)\n"
+updated_at: "2026-12-07 16:53"

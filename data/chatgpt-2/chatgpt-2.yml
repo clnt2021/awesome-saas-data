@@ -1,0 +1,10 @@
+name: "ChatGPT"
+description: "ChatGPT is a large language model used for versatile writing tasks, offering natural language understanding and accessibility through a conversational interface. The listing describes it as open-source; no pricing is specified on the source page."
+source_url: "https://chat.openai.com"
+category: "AI Writing Tools"
+tags:
+  - "ai-powered"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/chat.openai.com.ico"
+markdown: "## Overview\n\nChatGPT is a powerful language model applied to a wide range of writing and content tasks through a chat-based interface.\n\n## Key Features\n\n- Versatility across writing tasks\n- Accessibility via conversational interface\n- Natural language understanding\n- Time efficiency for drafting and editing\n\n## Pricing\n\nNo pricing specified in the source listing.\n\n## Listed in\n\n- [Awesome AI Writing Tools](https://ai-writing-tools.ever.works/item/chatgpt)\n"
+updated_at: "2026-12-07 16:53"

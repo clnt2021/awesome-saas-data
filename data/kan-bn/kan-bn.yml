@@ -1,0 +1,9 @@
+name: "kan.bn"
+description: "A powerful, flexible kanban app that helps you organise work, track progress, and deliver results. Free plan up to 1 user for unlimited boards, lists, and cards."
+source_url: "https://kan.bn"
+category: "RMM"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/kan.bn.ico"
+markdown: "## Overview\n\nkan.bn is a Kanban app for organizing work and tracking progress.\n\n## Features\n\n- Kanban board\n- Work organization\n- Progress tracking\n- Free plan: 1 user, unlimited boards/lists/cards\n\n## Pricing\n\nFree for up to 1 user with unlimited boards, lists, and cards.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/kanbn)\n"
+updated_at: "2026-12-07 16:53"

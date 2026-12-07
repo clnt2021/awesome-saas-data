@@ -1,0 +1,11 @@
+name: "Inseq"
+description: "A Python library for interpretability of sequence models, part of the Interpretability/Explicability subsection."
+source_url: "https://github.com/inseq-team/inseq"
+category: "AI Governance"
+tags:
+  - "python"
+  - "interpretability"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nInseq is a Python library for interpretability of sequence models. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/inseq-team/inseq\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/inseq)\n"
+updated_at: "2026-12-07 16:53"

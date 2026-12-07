@@ -1,0 +1,11 @@
+name: "Windmill"
+description: "Developer platform that turns scripts into APIs, background jobs, workflows, and internal applications. License: AGPL-3.0 and Apache-2.0 core, separately licensed enterprise features. Hosting: self-hosted or vendor cloud."
+source_url: "https://github.com/windmill-labs/windmill"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "agpl-3-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nWindmill is a developer platform that turns scripts into APIs, background jobs, workflows, and internal applications.\n\n## Features\n\n- Script-to-API conversion\n- Background job processing\n- Workflow creation\n- Internal application building\n- Developer platform\n\n## Deployment\n\n- Self-hosted\n- Vendor cloud\n\n## License\n\nAGPL-3.0 and Apache-2.0 core, separately licensed enterprise features\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/windmill)\n"
+updated_at: "2026-12-07 16:53"

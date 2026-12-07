@@ -1,0 +1,10 @@
+name: "Self-Hosted House Planner"
+description: "Self-hosted house planner with true-scale 2D floor plans, 3D visualization, satellite map overlay, sewer, electrical, water, and underfloor heating with calculations, and priced bill of materials. Built with React + PHP, no database required. By the team behind homedesignsai.pro."
+source_url: "https://github.com/homedesignsai/house-planner"
+category: "Construction Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nSelf-hosted house planner featuring true-scale 2D floor plans, 3D visualization, satellite map overlay, sewer, electrical, water, and underfloor heating with calculations, plus priced bill of materials. Built with React + PHP, no database required.\n\n## Features\n\n- True-scale 2D floor plans\n- 3D visualization\n- Satellite map overlay\n- Sewer, electrical, water design\n- Underfloor heating with calculations\n- Priced bill of materials\n- React + PHP stack\n- No database required\n- Self-hosted\n\n## Pricing\n\nFree and open-source.\n\n## Deployment\n\nSelf-hosted, React + PHP, no database.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/self-hosted-house-planner)\n"
+updated_at: "2026-12-07 16:53"

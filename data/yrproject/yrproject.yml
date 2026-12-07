@@ -1,0 +1,9 @@
+name: "YRproject"
+description: "A tool for EU AI Act compliance, part of the EU AI Act Compliance subsection in the Responsible AI tools directory."
+source_url: "https://yrproject.nl"
+category: "AI Governance"
+tags:
+  - "compliance"
+icon_url: "https://icons.duckduckgo.com/ip3/yrproject.nl.ico"
+markdown: "## Overview\n\nYRproject is a tool for EU AI Act compliance, included in the EU AI Act Compliance subsection.\n\n## Category\n\nEU AI Act Compliance\n\n## Website\n\nhttps://yrproject.nl\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/yrproject)\n"
+updated_at: "2026-12-07 16:53"

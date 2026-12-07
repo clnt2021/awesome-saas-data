@@ -1,0 +1,10 @@
+name: "EDUMAAT"
+description: "EDUMAAT is an enhanced education ERP that automates the education sector from student admission to graduation, serving management, students, parents, and faculty as stakeholders. It is offered in cloud editions (Basic and Advanced) at $0 per student per month. Core features include communication tools, admissions management, teacher portal, attendance management, event management, transport management, hostel management, and gradebook."
+source_url: "https://www.edumaat.com"
+category: "LMS"
+tags:
+  - "self-hosted"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.edumaat.com.ico"
+markdown: "## Overview\n\nEDUMAAT is an enhanced ERP that automates the education sector, starting from student admission to graduation. An educational institute is a place where the management, the students, the parents, and the faculty are identified as stakeholders.\n\n## Deployment & Pricing\n\n- **Deployment:** Cloud\n- **Pricing:** Free plan available. EDUMAAT Basic in Cloud and EDUMAAT Advanced in Cloud are both listed at $0 per student per month.\n\n## Features\n\n- Communication Tools\n- Admissions Management\n- Teacher Portal\n- Attendance Management\n- Event Management\n- Transport Management\n- Hostel Management\n- Gradebook\n\n## User Sentiment\n\nCustomers praise EDUMAAT for its user-friendly interface, wide feature set, strong customization, modular design, and responsive customer support that speeds implementation and automation. Recurring negatives include IP/session errors, occasional QR/barcode challenges, and some difficulty with bulk Excel uploads.\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/edumaat)\n"
+updated_at: "2026-12-07 16:53"

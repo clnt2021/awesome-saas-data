@@ -1,0 +1,10 @@
+name: "Bugsnag"
+description: "Bugsnag provides exception and error monitoring. Free for up to 2,000 errors/month after the initial trial. It is a freemium, cloud-hosted error monitoring platform."
+source_url: "https://www.bugsnag.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bugsnag.com.ico"
+markdown: "## Overview\n\nBugsnag provides exception and error monitoring.\n\n## Features\n\n- Exception monitoring\n- Error tracking\n- Free for up to 2,000 errors/month after trial\n\n## Pricing\n\nFreemium. Free tier allows up to 2,000 errors/month after initial trial.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/bugsnag)\n- [Awesome Error Tracking](https://error-tracking.ever.works/item/bugsnag)\n"
+updated_at: "2026-12-07 16:53"

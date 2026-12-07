@@ -1,0 +1,13 @@
+name: "ManageEngine ServiceDesk Plus"
+description: "An ITSM platform with incident, problem, change, and asset management available in cloud and on-premise editions. It includes a free edition for small teams and paid commercial tiers. Offers REST and SOAP APIs."
+source_url: "https://www.manageengine.com/service-desk"
+category: "ITSM"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "paid"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.manageengine.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.manageengine.com/service-desk>\n\n## Listed in\n\n- [Awesome ITSM](https://itsm.ever.works/item/manageengine-servicedesk-plus)\n"
+updated_at: "2026-12-07 16:53"

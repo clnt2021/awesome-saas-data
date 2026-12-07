@@ -1,0 +1,11 @@
+name: "Replit"
+description: "Browser-based integrated development environment and code execution platform with built-in AI agent features. Supports collaborative coding and instant deployment of applications."
+source_url: "https://replit.com/"
+category: "Agent Sandboxes"
+tags:
+  - "freemium"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/replit.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://replit.com/>\n\n## Listed in\n\n- [Awesome Agent Sandboxes](https://agent-sandboxes.ever.works/item/replit)\n"
+updated_at: "2026-12-07 16:53"

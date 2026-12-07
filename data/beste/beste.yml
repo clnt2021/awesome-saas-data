@@ -1,0 +1,10 @@
+name: "Beste"
+description: "A composition-first website builder based on shadcn/ui blocks. The free plan lets you connect your own custom domain, and includes unlimited pages, multi-language support, blog, forms, and hosting."
+source_url: "https://beste.build/"
+category: "Internal Tools"
+tags:
+  - "low-code"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/beste.build.ico"
+markdown: "## Overview\n\nBeste is a composition-first website builder based on shadcn/ui blocks.\n\n## Features\n\n- Composition-first website building\n- Based on shadcn/ui blocks\n- Connect your own custom domain\n- Unlimited pages\n- Multi-language support\n- Blog\n- Forms\n- Hosting\n\n## Pricing\n\nFree plan available with custom domain connection, unlimited pages, multi-language support, blog, forms, and hosting.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/beste)\n"
+updated_at: "2026-12-07 16:53"

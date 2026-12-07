@@ -1,0 +1,10 @@
+name: "HEAT"
+description: "HEAT is a proprietary IT service management solution developed by FrontRange Solutions. Launched in 1990, it is implemented in .NET and supports Microsoft SQL Server and Oracle back ends."
+source_url: "https://www.heatsoftware.com/"
+category: "ITSM"
+tags:
+  - "proprietary"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.heatsoftware.com.ico"
+markdown: "## Overview\n\nHEAT is a proprietary IT service management solution developed by FrontRange Solutions. It was launched in 1990.\n\n## Technical Details\n\n- Implementation language: .NET\n- Back end: Microsoft SQL Server, Oracle\n- License: Proprietary\n\n## Deployment\n\nAvailable as an enterprise ITSM suite.\n\n## Listed in\n\n- [Awesome ITSM](https://itsm.ever.works/item/heat)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Consul"
+description: "Consul is an open-source service networking and key-value store from HashiCorp used for service discovery, configuration, and secrets management in microservices environments. It includes a Consul key-value store, Consul Connect service mesh, and Consul DNS to support splitting monoliths and containerization. Consul is released under the Mozilla Public License 2.0 and can be self-hosted or used via HashiCorp Cloud Platform (HCP) Consul."
+source_url: "https://developer.hashicorp.com/consul"
+category: "Secrets Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/developer.hashicorp.com.ico"
+markdown: "## Overview\n\nConsul is an open-source service networking solution from HashiCorp that provides service discovery, configuration, and orchestration for modern, distributed applications. It includes a distributed key-value store for dynamic configuration and feature flagging, Consul Connect for zero-trust service mesh, and Consul DNS for service discovery.\n\n## Key Features\n\n- Consul key-value store for hierarchical configuration and secrets\n- Consul Connect service mesh with mTLS encryption between services\n- Consul DNS and HTTP API for service discovery\n- Health checking and failure detection\n- Multi-datacenter replication and federation\n- Sentinel policy enforcement (HCP Consul)\n- Automated TLS certificate management via Consul Connect CA\n\n## Deployment\n\nConsul can be self-hosted on-premises or in any cloud, or consumed as a fully managed service via HashiCorp Cloud Platform (HCP) Consul.\n\n## Pricing\n\nConsul open source is free under the Mozilla Public License 2.0. HCP Consul offers a free tier and paid tiers based on usage and features.\n\n## Repository\n\nhttps://github.com/hashicorp/consul\n\n## Listed in\n\n- [Awesome Secrets Management](https://secrets-management.ever.works/item/consul)\n"
+updated_at: "2026-12-07 16:53"

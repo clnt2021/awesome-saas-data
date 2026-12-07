@@ -1,0 +1,9 @@
+name: "ReviveDB"
+description: "ReviveDB keeps recovery points of Supabase databases and Auth, Storage files, Edge Functions, and supported project configuration. It only marks a backup ready once the database has been restored and compared. The free plan covers one project with weekly backups and three recovery points."
+source_url: "https://revivedb.com"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/revivedb.com.ico"
+markdown: "## Overview\n\nReviveDB is a recovery point service for Supabase applications.\n\n## Features\n\n- Recovery points for database, Auth, Storage files, Edge Functions\n- Supported project configuration backup\n- Backup verified only after restore and comparison\n- Weekly backups on free plan\n- Three recovery points on free plan\n\n## Pricing\n\nFree plan covers one project with weekly backups and three recovery points.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/revivedb)\n"
+updated_at: "2026-12-07 16:53"

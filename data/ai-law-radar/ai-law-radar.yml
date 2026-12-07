@@ -1,0 +1,9 @@
+name: "AI Law Radar"
+description: "AI Law Radar is a regulatory tracking resource that monitors AI-related legislation and policy developments worldwide. It helps organizations stay informed about evolving AI laws and compliance requirements."
+source_url: "https://ailawradar.com"
+category: "AI Governance"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/ailawradar.com.ico"
+markdown: "## Overview\n\nAI Law Radar is a resource listed under the Regulations section of the Awesome Responsible AI directory. It tracks AI-related laws and regulations globally.\n\n## Features\n\n- Monitoring of AI legislation and policy developments worldwide\n- Regulatory tracking for compliance teams\n\n## Pricing\n\nFree access as a public regulatory resource.\n\n## Deployment\n\nWeb-based resource, accessed via browser.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ai-law-radar)\n"
+updated_at: "2026-12-07 16:53"

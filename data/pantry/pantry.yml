@@ -1,0 +1,10 @@
+name: "Pantry"
+description: "Pantry is a simple JSON data storage API designed for personal projects, hackathons, and mobile applications. It provides a RESTful interface for storing and retrieving JSON documents without requiring developers to operate or manage a database. The service offers a free tier for developers."
+source_url: "https://getpantry.cloud"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/getpantry.cloud.ico"
+markdown: "## Overview\n\nPantry is a simple JSON data storage API perfect for personal projects, hackathons, and mobile apps. It lets developers store and retrieve JSON documents via a REST API without operating a database.\n\n## Features\n\n- REST API for JSON document storage\n- Simple key/value-style access to JSON blobs\n- Suitable for personal projects, hackathons, and mobile backends\n- No database management required\n\n## Pricing\n\nFree tier available for developers.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/pantry)\n"
+updated_at: "2026-12-07 16:53"

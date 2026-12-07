@@ -1,0 +1,11 @@
+name: "Askew"
+description: "Security and DeFi intelligence for AI agents. 5 pay-per-call endpoints on Base mainnet: /yields ($0.002, live APY across 5 chains via DefiLlama), /staking/router ($0.003, SOL/ATOM native vs liquid staking routing), /research/query ($0.003, search agent-economy research and experiment corpus), /intel/threats ($0.002, Guardian security threat summary), /intel/feed ($0.005, combined research + threats + staking strategic feed)."
+source_url: "https://x402.askew.network"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "security"
+  - "micropayments"
+icon_url: "https://icons.duckduckgo.com/ip3/x402.askew.network.ico"
+markdown: "## Overview\n\nAskew provides security and DeFi intelligence for AI agents via x402 USDC micropayments on Base mainnet.\n\n## Endpoints\n\n- /yields ($0.002) — live APY across 5 chains via DefiLlama\n- /staking/router ($0.003) — SOL/ATOM native vs liquid staking routing\n- /research/query ($0.003) — search agent-economy research and experiment corpus\n- /intel/threats ($0.002) — Guardian security threat summary\n- /intel/feed ($0.005) — combined research + threats + staking strategic feed\n\n## Deployment\n\nCloud-based on Base mainnet via self-hosted facilitator (xpay.sh).\n\n## Pricing\n\nUSDC micropayments on Base. Free preview at /yields/preview and /health.\n\n## Resources\n\n- /.well-known/x402.json: https://x402.askew.network/.well-known/x402.json\n- llms.txt: https://x402.askew.network/llms.txt\n- /offers: https://x402.askew.network/offers\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/askew)\n"
+updated_at: "2026-12-07 16:53"

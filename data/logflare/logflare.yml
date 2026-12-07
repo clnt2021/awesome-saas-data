@@ -1,0 +1,10 @@
+name: "Logflare"
+description: "Logflare is a log management service. It is free for up to 12,960,000 entries per app per month, with 3 days retention. It is a freemium, cloud-hosted log management platform."
+source_url: "https://logflare.app"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/logflare.app.ico"
+markdown: "## Overview\n\nLogflare is a log management service.\n\n## Features\n\n- Free for up to 12,960,000 entries per app per month\n- 3 days retention\n\n## Pricing\n\nFreemium. Free tier includes up to 12,960,000 entries/app/month with 3 days retention.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/logflare)\n- [Awesome Log Management](https://log-management.ever.works/item/logflare)\n"
+updated_at: "2026-12-07 16:53"

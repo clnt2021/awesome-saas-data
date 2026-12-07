@@ -1,0 +1,11 @@
+name: "PulseNetwork"
+description: "75 pay-per-call intelligence APIs (930+ endpoints) for AI agents under one federated catalog: token-safety verdicts across 8 chains including Robinhood Chain, macro & FRED-grade economic primitives, geopolitical risk, clinical-trials intel, US government spending, stablecoin/RWA monitors, sports data, prediction markets, immigration/tax/legal doc-prep, and more."
+source_url: "https://pulsenetwork.theaslangroupllc.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/pulsenetwork.theaslangroupllc.com.ico"
+markdown: "## Overview\n\nPulseNetwork is a federated catalog of 75 pay-per-call intelligence APIs (930+ endpoints) for AI agents.\n\n## Intelligence Categories\n\n- Token-safety verdicts across 8 chains including Robinhood Chain (memecoin + EVM rug/honeypot analysis)\n- Macro & FRED-grade economic primitives\n- Geopolitical risk\n- Clinical-trials intel\n- US government spending\n- Stablecoin/RWA monitors\n- Sports data\n- Prediction markets\n- Immigration/tax/legal doc-prep\n\n## Deployment\n\nCloud-based on Base + Solana, native USDG on Robinhood Chain (eip155:4663) via CDP-facilitated settlement.\n\n## Pricing\n\n$0.001–$2.00 per call. No API keys or signup required.\n\n## Resources\n\n- Hub & catalog: https://pulsenetwork.theaslangroupllc.com\n- llms.txt: https://pulsenetwork.theaslangroupllc.com/llms.txt\n- OpenAPI: https://pulsenetwork.theaslangroupllc.com/openapi.json\n- MCP: https://pulsenetwork.theaslangroupllc.com/mcp\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/pulsenetwork)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "MoltsPay"
+description: "Payment infrastructure for AI agents with x402 support. Provides CLI, TypeScript SDK, and LangChain/CrewAI integrations. Gasless payments on Base, Polygon, Solana, BNB, Tempo. Spending limits and multi-chain support."
+source_url: "https://github.com/Yaqing2023/moltspay"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# MoltsPay\n\n## Overview\nPayment infrastructure for AI agents with x402 support.\n\n## Features\n- CLI\n- TypeScript SDK\n- LangChain integrations\n- CrewAI integrations\n- Gasless payments\n- Multi-chain: Base, Polygon, Solana, BNB, Tempo\n- Spending limits\n\n## Pricing\nFree and open source.\n\n## Deployment\nClient-side SDK and CLI, no server deployment required.\n\n## Integrations\n- npm package: `moltspay`\n- GitHub: https://github.com/Yaqing2023/moltspay\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/moltspay)\n"
+updated_at: "2026-12-07 16:53"

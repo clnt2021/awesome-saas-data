@@ -1,0 +1,10 @@
+name: "Swoogo"
+description: "User-friendly event management platform with fully customizable registration forms featuring unlimited conditional logic and registrant types. Includes drag-and-drop website builder, email marketing automation, and native integrations with CRM tools, payment gateways, and video conferencing tools. Paid plans start at $11,800/year with no free plan available."
+source_url: "https://www.swoogo.com/"
+category: "Event Management"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.swoogo.com.ico"
+markdown: "## Overview\n\nSwoogo is a user-friendly event management platform designed for organizing in-person, virtual, and hybrid events. The platform emphasizes ease of use without sacrificing features, with a standout focus on customizable registration and event websites.\n\n## Features\n\n- Fully customizable registration forms with unlimited conditional logic and registrant types\n- Drag-and-drop website builder for white-labeled event pages\n- Customizable email marketing with automated email campaigns\n- Native integrations with CRM tools, payment gateways, and video conferencing tools\n- Mobile apps for iOS and Android\n- Dashboard for tracking and measuring event success\n\n## Pricing\n\nNo free plan available. Paid plans start at $11,800/year for one user and unlimited events and registrations.\n\n## Deployment\n\nCloud-based (Web, iOS, Android)\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/swoogo)\n"
+updated_at: "2026-12-07 16:53"

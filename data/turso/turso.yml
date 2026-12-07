@@ -1,0 +1,12 @@
+name: "Turso"
+description: "Edge-distributed libSQL database platform based on SQLite with replication and branching. Designed for low-latency data access close to users with embedded database capabilities."
+source_url: "https://turso.tech/"
+category: "Backend-as-a-Service"
+tags:
+  - "managed"
+  - "free-plan"
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/turso.tech.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://turso.tech/>\n\n## Listed in\n\n- [Awesome Backend-as-a-Service](https://baas.ever.works/item/turso)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/turso)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Patreon"
+description: "Membership platform for creators to earn recurring income from fans through subscriptions. Creators offer tiered access to exclusive content, community posts, and direct messaging. Charges a percentage of earnings plus payment processing fees."
+source_url: "https://www.patreon.com/"
+category: "Creator Tools"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.patreon.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.patreon.com/>\n\n## Listed in\n\n- [Awesome Creator Tools](https://creator-tools.ever.works/item/patreon)\n"
+updated_at: "2026-12-07 16:53"

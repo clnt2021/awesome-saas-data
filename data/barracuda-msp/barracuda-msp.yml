@@ -1,0 +1,10 @@
+name: "Barracuda MSP"
+description: "MSP program covering managed XDR, email protection, backup, and network security solutions for managed service providers."
+source_url: "https://www.barracuda.com/products/managed-xdr/msp"
+category: "RMM"
+tags:
+  - "security"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.barracuda.com.ico"
+markdown: "## Overview\n\nBarracuda MSP is an MSP program offering managed XDR, email protection, backup, and network security solutions.\n\n## Features\n\n- Managed XDR (Extended Detection and Response)\n- Email protection\n- Backup solutions\n- Network security\n- MSP-focused program\n\n## Pricing\n\nPaid - per-endpoint and per-user bundles.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/barracuda-msp)\n"
+updated_at: "2026-12-07 16:53"

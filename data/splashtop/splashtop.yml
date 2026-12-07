@@ -1,0 +1,11 @@
+name: "Splashtop"
+description: "Remote access and remote support software."
+source_url: "https://www.splashtop.com/"
+category: "RMM"
+tags:
+  - "cross-platform"
+  - "paid"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.splashtop.com.ico"
+markdown: "## Overview\n\nSplashtop is remote access and remote support software for individuals and businesses.\n\n## Features\n\n- Remote access\n- Remote support\n- Cross-platform support\n- High-performance streaming\n- File transfer\n- Multi-monitor support\n\n## Pricing\n\nFreemium and paid plans available.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/splashtop)\n"
+updated_at: "2026-12-07 16:53"

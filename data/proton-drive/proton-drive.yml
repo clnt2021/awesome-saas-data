@@ -1,0 +1,9 @@
+name: "Proton Drive"
+description: "Ultra-secure cloud storage for files and key documents. The free plan offers 5 GB of storage space."
+source_url: "https://proton.me/drive"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/proton.me.ico"
+markdown: "## Overview\n\nProton Drive is an ultra-secure cloud storage service for files and key documents.\n\n## Features\n\n- End-to-end encrypted cloud storage\n- Secure file storage\n\n## Pricing\n\nFree plan offers 5 GB of storage space.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/proton-drive)\n"
+updated_at: "2026-12-07 16:53"

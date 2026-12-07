@@ -1,0 +1,10 @@
+name: "automl: Deep Learning with Metaheuristic"
+description: "An R package for deep learning using metaheuristic optimization algorithms for automated machine learning tasks."
+source_url: "https://cran.r-project.org/web/packages/automl/index.html"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cran.r-project.org.ico"
+markdown: "## Overview\n\nautoml is an R package for deep learning with metaheuristic optimization algorithms for automated machine learning.\n\n## Features\n\n- Deep learning\n- Metaheuristic optimization\n- Automated machine learning\n\n## Pricing\n\nFree and open-source via CRAN.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/automl-deep-learning-metaheuristic)\n"
+updated_at: "2026-12-07 16:53"

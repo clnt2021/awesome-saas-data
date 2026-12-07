@@ -1,0 +1,10 @@
+name: "Airtable"
+description: "Spreadsheet-database hybrid loved by productivity enthusiasts, allowing users to add all their data and switch between views intuitively. The free plan supports up to five people, and each base can hold up to 1,000 records. Can be configured as a CRM using starter templates."
+source_url: "https://airtable.com"
+category: "CRM"
+tags:
+  - "free-plan"
+  - "database"
+icon_url: "https://icons.duckduckgo.com/ip3/airtable.com.ico"
+markdown: "## Overview\n\nAirtable is a cloud-based platform that combines the simplicity of a spreadsheet with the power of a database. It can be configured as a CRM using starter templates to track leads, contacts, and deals.\n\n## Features\n\n- Free plan supports up to five people per workspace\n- Each base can hold up to 1,000 records on the free plan\n- Multiple view types: grid, calendar, kanban, gallery, form\n- Custom fields and rich field types (attachments, checkboxes, dropdowns, etc.)\n- CRM starter templates available\n- Automation capabilities for workflow triggers\n- Integration with Zapier for connecting to other tools\n\n## Pricing\n\n- Free plan: up to 5 users, 1,000 records per base\n- Paid plans start at $20/user/month (billed annually) for expanded records and advanced features\n\n## Deployment\n\nCloud-hosted SaaS with web and mobile applications.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/airtable)\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/airtable)\n- [Awesome Project Management](https://project-management.ever.works/item/airtable)\n"
+updated_at: "2026-12-07 16:53"

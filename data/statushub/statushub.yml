@@ -1,0 +1,11 @@
+name: "StatusHub"
+description: "Communicate downtime with APIs, web-hooks, and automation."
+source_url: "https://statushub.com/"
+category: "Uptime Monitoring"
+tags:
+  - "status-pages"
+  - "api"
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/statushub.com.ico"
+markdown: "## Overview\n\nStatusHub helps communicate downtime with APIs, web-hooks, and automation.\n\n## Features\n\n- Status pages\n- APIs\n- Webhooks\n- Automation\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://statushub.com/\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/statushub)\n"
+updated_at: "2026-12-07 16:53"

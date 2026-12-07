@@ -1,0 +1,11 @@
+name: "Azure NC/ND GPU Virtual Machines"
+description: "Microsoft Azure GPU-accelerated virtual machines including NCads H100 v5, ND H100 v5, NC A100 v4, and NVads A10 v5 series. Offers InfiniBand networking options and is well-suited for Windows/Linux workstations and Azure ML training jobs."
+source_url: "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/"
+category: "GPU Clouds"
+tags:
+  - "paid"
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/learn.microsoft.com.ico"
+markdown: "## Overview\n\nAzure NC/ND GPU Virtual Machines provide GPU-accelerated compute for AI training, inference, HPC, and graphics workloads on Microsoft Azure.\n\n## GPU VM Series\n\n- NCads H100 v5: NVIDIA H100 GPUs\n- ND H100 v5: NVIDIA H100 GPUs with InfiniBand\n- NC A100 v4: NVIDIA A100 GPUs\n- NVads A10 v5: NVIDIA A10 GPUs\n\n## Features\n\n- InfiniBand networking options for high-performance interconnect\n- Suitable for Windows/Linux workstations and Azure ML training\n- Integration with Azure Machine Learning and Azure Kubernetes Service\n- Multiple VM sizes for different workload requirements\n\n## Pricing\n\nPaid. On-demand, reserved, and spot pricing available. Rates vary by VM size, region, and commitment term.\n\n## Listed in\n\n- [Awesome GPU Clouds](https://gpu-clouds.ever.works/item/azure-ncnd-gpu-virtual-machines)\n"
+updated_at: "2026-12-07 16:53"

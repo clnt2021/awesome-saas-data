@@ -1,0 +1,12 @@
+name: "Keyword Clustering Tool (Python)"
+description: "Open-source Python tool for clustering keywords using embeddings to group related search terms."
+source_url: "https://github.com/AndreiMikhalevich/KeywordClustering"
+category: "GEO Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nKeyword Clustering Tool is an open-source Python project that clusters keywords using text embeddings to group related search terms together.\n\n## Features\n\n- Keyword clustering using embeddings\n- Groups related search terms\n- Python-based, open-source\n- Self-hosted\n\n## License\n\nOpen-source. Repository: https://github.com/AndreiMikhalevich/KeywordClustering\n\n## Listed in\n\n- [Awesome GEO Tools](https://geo-tools.ever.works/item/keyword-clustering-tool-python)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "chasquid"
+description: "chasquid is an SMTP (email) server with a focus on simplicity, security, and ease of operation. It is written in Go and released under the Apache-2.0 license. The project is self-hosted and open source."
+source_url: "https://chasquid.org/"
+category: "Transactional Email"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "smtp"
+icon_url: "https://icons.duckduckgo.com/ip3/chasquid.org.ico"
+markdown: "## Overview\n\nchasquid is an SMTP (email) server written in Go with a focus on simplicity, security, and ease of operation.\n\n## Deployment\n\nSelf-hosted.\n\n## License\n\nApache-2.0\n\n## Source Code\n\nhttps://github.com/albertito/chasquid\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/chasquid)\n"
+updated_at: "2026-12-07 16:53"

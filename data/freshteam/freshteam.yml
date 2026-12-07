@@ -1,0 +1,11 @@
+name: "Freshteam"
+description: "Freshteam is an HR and applicant tracking system for growing businesses by Freshworks. It covers sourcing, hiring, onboarding, and employee information management. Freemium and paid plans."
+source_url: "https://freshworks.com/freshteam"
+category: "Applicant Tracking"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/freshworks.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://freshworks.com/freshteam>\n\n## Listed in\n\n- [Awesome Applicant Tracking](https://applicant-tracking.ever.works/item/freshteam)\n"
+updated_at: "2026-12-07 16:53"

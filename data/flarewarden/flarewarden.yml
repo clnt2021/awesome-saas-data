@@ -1,0 +1,11 @@
+name: "FlareWarden"
+description: "FlareWarden provides uptime, content, dependency, and SSL monitoring with multi-region verification and status pages. Free plan includes 15 monitors, 5-minute checks, and 90 days of history. It is a freemium, cloud-hosted monitoring service."
+source_url: "https://flarewarden.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/flarewarden.com.ico"
+markdown: "## Overview\n\nFlareWarden provides uptime, content, dependency, and SSL monitoring with multi-region verification and status pages.\n\n## Features\n\n- Uptime, content, dependency, SSL monitoring\n- Multi-region verification\n- Status pages\n- Free plan: 15 monitors, 5-minute checks, 90 days of history\n\n## Pricing\n\nFreemium. Free plan includes 15 monitors with 5-minute checks.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/flarewarden)\n"
+updated_at: "2026-12-07 16:53"

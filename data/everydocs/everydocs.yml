@@ -1,0 +1,10 @@
+name: "EveryDocs"
+description: "Simple Document Management System for private use with basic functionality to organize your documents digitally. Licensed under GPL-3.0."
+source_url: "https://everydocs.de/"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/everydocs.de.ico"
+markdown: "## Overview\n\nEveryDocs is a simple Document Management System for private use with basic functionality to organize your documents digitally.\n\n## Features\n\n- Document organization\n- Digital document management\n- Simple interface for private use\n\n## Deployment\n\nSelf-hosted via Docker\n\n## License\n\nGPL-3.0\n\n## Repository\n\nhttps://github.com/everydocs/everydocs\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/everydocs)\n"
+updated_at: "2026-12-07 16:53"

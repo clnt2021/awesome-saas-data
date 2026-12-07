@@ -1,0 +1,11 @@
+name: "Jira Service Management"
+description: "Jira Service Management is an IT service management (ITSM) platform from Atlassian that provides incident, problem, change, and request management with automation, CMDB, and integration with Jira Software. It offers free tier for up to 3 agents and paid plans."
+source_url: "https://www.atlassian.com/software/jira/service-management"
+category: "Help Desk"
+tags:
+  - "freemium"
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.atlassian.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.atlassian.com/software/jira/service-management>\n\n## Listed in\n\n- [Awesome Help Desk](https://help-desk.ever.works/item/jira-service-management)\n- [Awesome Incident Management](https://incident-management.ever.works/item/jira-service-management)\n- [Awesome ITSM](https://itsm.ever.works/item/jira-service-management)\n"
+updated_at: "2026-12-07 16:53"

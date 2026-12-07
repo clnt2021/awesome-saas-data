@@ -1,0 +1,11 @@
+name: "Contract Risk Checker"
+description: "AI-powered legal contract analysis for autonomous agents. Detects killer clauses, calculates a risk score from 0–100 (RED/YELLOW/GREEN), generates negotiation scripts and exact fix suggestions. Supports PDF, DOCX, and TXT files up to ~600 pages. $10 USDC per analysis on Base and Solana. No subscription, no account required."
+source_url: "https://contract-checker-572078894996.us-central1.run.app"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "usdc"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/contract-checker-572078894996.us-central1.run.app.ico"
+markdown: "## Overview\n\nContract Risk Checker is an AI-powered legal contract analysis service designed for autonomous agents. It analyzes contracts for risk, detects problematic clauses, and generates actionable fix suggestions.\n\n## Features\n\n- Killer clause detection\n- Risk score calculation (0–100, RED/YELLOW/GREEN)\n- Negotiation script generation\n- Exact fix suggestions\n- Supports PDF, DOCX, and TXT formats\n- Handles documents up to ~600 pages\n- No subscription required\n- No account required\n- x402 USDC payment on Base and Solana\n\n## Pricing\n\n- $10 USDC per analysis\n\n## Deployment\n\nCloud-hosted (Google Cloud Run)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/contract-risk-checker)\n"
+updated_at: "2026-12-07 16:53"

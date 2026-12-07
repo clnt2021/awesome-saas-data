@@ -1,0 +1,11 @@
+name: "FastAPI"
+description: "FastAPI is an open-source, modern, high-performance web framework for building APIs with Python 3.6+ based on standard Python type hints. It offers automatic interactive API documentation, type checking and validation, and ease of use. The framework is designed for building production-ready APIs quickly with minimal code."
+source_url: "https://fastapi.tiangolo.com"
+category: "API Gateways"
+tags:
+  - "open-source"
+  - "python"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/fastapi.tiangolo.com.ico"
+markdown: "## Overview\n\nFastAPI is a modern, fast (high-performance) web framework for building APIs with Python 3.6+ based on standard Python type hints. It is designed to be easy to use while providing high performance.\n\n## Features\n\n- High Performance: Performance on par with NodeJS and Go\n- Automatic Interactive API Documentation: Automatic Swagger UI and ReDoc generation\n- Type Checking and Validation: Based on Python type hints with Pydantic\n- Ease of Use: Minimal code to build production-ready APIs\n- Async Support: Native support for async and await\n- WebSocket Support: Built-in WebSocket support\n- Dependency Injection: Built-in dependency injection system\n- Security: Built-in support for OAuth2, JWT, and other authentication methods\n- Open Source: MIT license\n- Based on Standards: OpenAPI 3.0, JSON Schema, and OAuth2\n\n## Pricing\n\n- Free and open source under the MIT license\n\n## Deployment\n\nSelf-hosted; can be deployed on any platform supporting Python.\n\n## Listed in\n\n- [Awesome API Gateways](https://api-gateways.ever.works/item/fastapi)\n"
+updated_at: "2026-12-07 16:53"

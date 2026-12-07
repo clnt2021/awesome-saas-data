@@ -1,0 +1,10 @@
+name: "Forest Admin"
+description: "The admin panel framework for building internal tools and admin interfaces. Provides a ready-to-use admin panel that connects to databases and APIs. Pricing: freemium with cloud and self-hosted options."
+source_url: "https://www.forestadmin.com/"
+category: "Internal Tools"
+tags:
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.forestadmin.com.ico"
+markdown: "## Overview\n\nForest Admin is an admin panel framework for building internal tools and customer-facing admin interfaces.\n\n## Key Features\n\n- Ready-to-use admin panel\n- Connects to databases and APIs\n- Role-based access control\n- Audit logs and data history\n- Customizable views and actions\n\n## Pricing\n\nFreemium model with cloud hosted and self-hosted enterprise options.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/forest-admin)\n"
+updated_at: "2026-12-07 16:53"

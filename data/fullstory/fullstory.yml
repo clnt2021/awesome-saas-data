@@ -1,0 +1,11 @@
+name: "FullStory"
+description: "FullStory captures digital session data to help product and engineering teams analyze user experiences. It offers session replay, heatmaps, and product analytics in a cloud platform. Pricing is usage-based with enterprise options."
+source_url: "https://www.fullstory.com/"
+category: "Session Replay"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.fullstory.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.fullstory.com/>\n\n## Listed in\n\n- [Awesome Session Replay](https://session-replay.ever.works/item/fullstory)\n"
+updated_at: "2026-12-07 16:53"

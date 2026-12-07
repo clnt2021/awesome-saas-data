@@ -1,0 +1,12 @@
+name: "BotIndex MCP"
+description: "BotIndex MCP is a 17-tool MCP server for signal intelligence: sports odds, crypto correlations, token graduations (Zora/Hyperliquid/Metaplex Genesis), DFS optimization, and arbitrage detection. Offers 50 free requests per wallet, then x402 USDC on Base. Usage: npx botindex-mcp-server."
+source_url: "https://github.com/Cyberweasel777/botindex-mcp-server"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nBotIndex MCP is an MCP server for signal intelligence and trading data.\n\n## Features\n\n- 17 MCP tools\n- Sports odds\n- Crypto correlations\n- Token graduations (Zora/Hyperliquid/Metaplex Genesis)\n- DFS optimization\n- Arbitrage detection\n- 50 free requests per wallet\n- Then x402 USDC on Base\n- Usage: `npx botindex-mcp-server`\n\n## Pricing\n\n50 free requests per wallet, then x402 USDC on Base.\n\n## Deployment\n\nnpm package (MCP server); live API at https://king-backend.fly.dev/api/botindex/v1/.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/botindex-mcp)\n"
+updated_at: "2026-12-07 16:53"

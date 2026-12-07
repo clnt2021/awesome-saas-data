@@ -1,0 +1,9 @@
+name: "Triangle POS"
+description: "Triangle POS is an open source Inventory Management with POS System. Developed with Laravel 10, Bootstrap 4 & Livewire 3. It's completely free to use."
+source_url: "https://github.com/triangle-pos/pos"
+category: "POS Systems"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTriangle POS is an open source Inventory Management system with POS functionality, built with Laravel 10, Bootstrap 4, and Livewire 3.\n\n## Features\n\n- Inventory management\n- Point of sale system\n- Built with Laravel 10 (PHP)\n- Bootstrap 4 frontend\n- Livewire 3 for reactive interfaces\n\n## Pricing\n\nCompletely free to use.\n\n## Deployment\n\nSelf-hosted.\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/triangle-pos)\n"
+updated_at: "2026-12-07 16:53"

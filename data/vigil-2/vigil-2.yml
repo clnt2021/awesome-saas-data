@@ -1,0 +1,11 @@
+name: "Vigil"
+description: "Microservices Status Page. Monitors a distributed infrastructure and sends alerts (Slack, SMS, etc.)."
+source_url: "https://github.com/valeriansaliou/vigil"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nVigil is a microservices status page that monitors distributed infrastructure.\n\n## Features\n\n- Distributed infrastructure monitoring\n- Slack and SMS alerts\n- Microservices status page\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/valeriansaliou/vigil\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/vigil)\n"
+updated_at: "2026-12-07 16:53"

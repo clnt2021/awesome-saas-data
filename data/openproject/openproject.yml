@@ -1,0 +1,11 @@
+name: "OpenProject"
+description: "Open source project management software written with Ruby. Provides project planning, task management, timelines, and team collaboration features suitable for nonprofit and NGO teams."
+source_url: "https://www.openproject.org/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/www.openproject.org.ico"
+markdown: "## Overview\n\nOpenProject is an open-source project management software written in Ruby. It provides project planning, task management, timelines, Gantt charts, and team collaboration features suitable for nonprofit and NGO teams.\n\n## Key Features\n\n- Project planning and scheduling\n- Task management\n- Gantt charts and timelines\n- Team collaboration\n- Time tracking\n- Open source (self-hosted and cloud options)\n\n## Pricing\n\nFree and open-source under the GNU Affero General Public License v3.\n\n## License\n\nGNU Affero General Public License v3 (AGPLv3)\n\n## Repository\n\nhttps://github.com/opf/openproject\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/openproject)\n- [Awesome Project Management](https://project-management.ever.works/item/openproject)\n"
+updated_at: "2026-12-07 16:53"

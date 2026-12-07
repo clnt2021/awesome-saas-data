@@ -1,0 +1,12 @@
+name: "agenticpay facilitator"
+description: "Open-source TypeScript facilitator for Solana (devnet + mainnet). Verify + settle via `@x402/svm/exact/facilitator`, fee_payer abstraction so payers only need USDC, persistent keypair via env var (Heroku/Fly-friendly). Hosted devnet endpoint available."
+source_url: "https://github.com/krystiangw/agenticpay/tree/main/packages/facilitator"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "solana"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# agenticpay facilitator\n\n## Overview\nOpen-source TypeScript x402 facilitator for Solana.\n\n## Features\n- Solana devnet + mainnet support\n- Verify + settle via `@x402/svm/exact/facilitator`\n- fee_payer abstraction so payers only need USDC\n- Persistent keypair via env var (Heroku/Fly-friendly)\n- Hosted devnet endpoint\n\n## Pricing\nFree and open source.\n\n## Deployment\nSelf-hosted or hosted.\n\n## Integrations\n- npm: https://www.npmjs.com/package/@agenticpay/facilitator\n- GitHub: https://github.com/krystiangw/agenticpay/tree/main/packages/facilitator\n- Hosted devnet: https://agentpay-facilitator-e9b20a5fee6a.herokuapp.com\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agenticpay-facilitator)\n"
+updated_at: "2026-12-07 16:53"

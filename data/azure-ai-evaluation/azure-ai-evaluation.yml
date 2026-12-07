@@ -1,0 +1,10 @@
+name: "Azure AI Evaluation"
+description: "A Python SDK for AI evaluation, created by Microsoft, part of the Azure SDK for Python."
+source_url: "https://github.com/Azure/azure-sdk-for-python/tree/main/sdk/evaluation/azure-ai-evaluation"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAzure AI Evaluation is a Python SDK for AI evaluation. Part of the LLM Evaluations and Benchmarks section.\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Creator\n\nMicrosoft\n\n## Repository\n\nhttps://github.com/Azure/azure-sdk-for-python/tree/main/sdk/evaluation/azure-ai-evaluation\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/azure-ai-evaluation)\n"
+updated_at: "2026-12-07 16:53"

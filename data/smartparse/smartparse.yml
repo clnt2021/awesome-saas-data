@@ -1,0 +1,10 @@
+name: "SmartParse"
+description: "SmartParse is a data migration and CSV to API platform that offers time- and cost-saving developer tools. The Free tier includes 300 Processing Units per month, Browser uploads, Data quarantining, Circuit breakers, and Job Alerts."
+source_url: "https://smartparse.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/smartparse.com.ico"
+markdown: "## Overview\n\nSmartParse is a data migration and CSV to API platform.\n\n## Features\n\n- Data migration\n- CSV to API platform\n- Free tier: 300 Processing Units per month\n- Browser uploads\n- Data quarantining\n- Circuit breakers\n- Job Alerts\n\n## Pricing\n\nFree tier includes 300 Processing Units per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/smartparse)\n"
+updated_at: "2026-12-07 16:53"

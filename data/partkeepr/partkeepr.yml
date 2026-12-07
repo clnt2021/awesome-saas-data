@@ -1,0 +1,11 @@
+name: "PartKeepr"
+description: "Open-source inventory management for electronic components and parts, supporting stock tracking, ordering, and barcode labeling. Self-hosted PHP/MySQL application."
+source_url: "https://partkeepr.org/"
+category: "Inventory Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/partkeepr.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://partkeepr.org/>\n- Repository: <https://github.com/partkeepr/PartKeepr>\n\nLicense: GPL-3.0.\n\n## Listed in\n\n- [Awesome Inventory Management](https://inventory.ever.works/item/partkeepr)\n"
+updated_at: "2026-12-07 16:53"

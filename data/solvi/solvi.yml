@@ -1,0 +1,10 @@
+name: "solvi"
+description: "Apache-2.0 Python runtime whose Guard checks each agent tool call against a catalog, argument types and policy rules, then allows it, denies it or escalates it to a person, storing every decision as a hash-chained trace that can be replayed offline."
+source_url: "https://github.com/solvi-ai/solvi"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "apache-2-0"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nsolvi is an Apache-2.0 Python runtime whose Guard checks each agent tool call against a catalog, argument types and policy rules.\n\n## Features\n\n- Python runtime\n- Guard checks each agent tool call against catalog, argument types and policy rules\n- Allows, denies or escalates tool calls to a person\n- Hash-chained trace of every decision\n- Offline replay capability\n\n## Pricing\n\nOpen source under the Apache-2.0 license. Repository: https://github.com/solvi-ai/solvi\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/solvi)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Tresorit"
+description: "Tresorit is a secure cloud storage solution known for its end-to-end encryption, ensuring data privacy. It offers seamless file sharing, collaboration tools, and cross-platform accessibility, making it suitable for businesses and individuals prioritizing security and ease of use. Pricing is paid, starting at $12 per user per month for Personal and $19 per user per month for Business Standard."
+source_url: "https://tresorit.com/"
+category: "Document Management"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/tresorit.com.ico"
+markdown: "## Overview\n\nTresorit is a secure cloud storage solution known for its end-to-end encryption, ensuring data privacy. It offers seamless file sharing, collaboration tools, and cross-platform accessibility.\n\n## Key Features\n\n- End-to-end encryption\n- Granular permissions\n- File versioning\n- Two factor authentication\n- Integration with apps\n- Access control\n- Mobile access\n- File synchronization\n- Activity tracking\n\n## Pricing Model\n\nPaid subscription. Personal plan starts at $12 per user per month. Business Standard plan starts at $19 per user per month.\n\n## Deployment\n\nCloud-hosted.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/tresorit)\n"
+updated_at: "2026-12-07 16:53"

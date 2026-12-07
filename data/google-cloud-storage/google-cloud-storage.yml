@@ -1,0 +1,12 @@
+name: "Google Cloud Storage"
+description: "Google Cloud Storage is a scalable, fully-managed object storage service with S3 interoperability. It offers four storage tiers, 100 GB/mo free egress, and storage starting at $0.020/GB/mo for standard tier. Pricing is paid, with egress at $0.12/GB after the free allowance."
+source_url: "https://cloud.google.com/storage"
+category: "Object Storage"
+tags:
+  - "paid"
+  - "api"
+  - "s3-compatible"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Overview\n\nGoogle Cloud Storage (GCS) is a scalable, fully-managed object storage service from Google Cloud Platform. It provides S3 interoperability through its interoperable access API and supports object lock, versioning, and multiple storage classes.\n\n## Pricing\n\nPaid. Storage starts at $0.020/GB/mo for standard tier. Egress is $0.12/GB after the 100 GB/mo free allowance.\n\n## Features\n\n- S3 interoperability API\n- Four storage tiers\n- Object lock / WORM\n- Versioning\n- 100 GB/mo free egress\n- Max object size: 5 TB\n\n## Links\n\n- Website: <https://cloud.google.com/storage>\n- Pricing: <https://cloud.google.com/storage/pricing>\n- Interoperability docs: <https://cloud.google.com/storage/docs/interoperability>\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/google-cloud-storage)\n"
+updated_at: "2026-12-07 16:53"

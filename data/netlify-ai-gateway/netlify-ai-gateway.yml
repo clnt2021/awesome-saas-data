@@ -1,0 +1,10 @@
+name: "Netlify AI Gateway"
+description: "Netlify service that lets code deployed on Netlify call popular AI models without separate provider accounts, credit balances, or API keys. Proprietary commercial product offered by Netlify."
+source_url: "https://docs.netlify.com/build/ai-gateway/overview/#overview"
+category: "LLM Gateways"
+tags:
+  - "managed"
+  - "proprietary"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.netlify.com.ico"
+markdown: "## Overview\n\nNetlify AI Gateway is a Netlify service that lets code deployed on Netlify call popular AI models without separate provider accounts, credit balances, or API keys.\n\n## Features\n\n- Call popular AI models from Netlify-deployed code\n- No separate provider accounts needed\n- No credit balances needed\n- No API keys needed\n\n## Pricing Model\n\nCommercial/Netlify pricing.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://docs.netlify.com/build/ai-gateway/overview/#overview\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/netlify-ai-gateway)\n"
+updated_at: "2026-12-07 16:53"

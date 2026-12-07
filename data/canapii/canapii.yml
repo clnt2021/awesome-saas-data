@@ -1,0 +1,9 @@
+name: "Canapii"
+description: "Event management platform focused on visualizing event spaces with an advanced seating planner, self-serve sponsor portal, and streamlined organizer dashboard. Offers customized event branding, registration forms, and engagement tools like live streaming, polling, Q&A, and gamification. 7-day free trial available; paid plans start at $2,950 for 300 attendees and 10 admins."
+source_url: "https://www.canapii.com/"
+category: "Event Management"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.canapii.com.ico"
+markdown: "## Overview\n\nCanapii is an event management platform that helps organizers visualize event layouts and manage attendee placements. The platform includes tools for tracking RSVPs, meal preferences, seating charts, and sponsor portals, with a streamlined dashboard for organizing and prioritizing event tasks.\n\n## Features\n\n- Advanced seating planner with specific attendee placements\n- Self-serve sponsor portal for digital booths and downloadable content\n- Organizer Console dashboard with key event goals and benchmarks\n- Customized event branding and registration forms\n- Engagement tools: live streaming, polling, Q&A, and gamification\n- Native integrations with Slack, Stripe, and Marketo\n- Mobile apps for iOS and Android\n\n## Pricing\n\n7-day free trial available. Paid plans start at $2,950 for 300 attendees and 10 admins.\n\n## Deployment\n\nCloud-based (Web, iOS, Android)\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/canapii)\n"
+updated_at: "2026-12-07 16:53"

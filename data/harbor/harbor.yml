@@ -1,0 +1,11 @@
+name: "Harbor"
+description: "Cloud native image registry that stores, signs, and scans content. Self-hosted, open-source project licensed under Apache-2.0, with Docker and Kubernetes support."
+source_url: "https://goharbor.io/"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/goharbor.io.ico"
+markdown: "## Overview\n\nHarbor is an open source trusted cloud native registry project that stores, signs, and scans container images. It extends the open source Docker Distribution by adding functionalities such as security, identity, and management.\n\n## Deployment\n\nSelf-hosted via Docker and Kubernetes.\n\n## License\n\nApache-2.0 License. Source code available on GitHub.\n\n## Features\n\n- Container image storage\n- Image signing and vulnerability scanning\n- Role-based access control\n- Image replication between registries\n- LDAP/AD integration\n- Docker and Kubernetes support\n\n## Pricing\n\nFree and open-source under the Apache-2.0 license.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/harbor)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "FleetUp"
+description: "Fleet management software with GPS tracking, ELD compliance, dash cams, and driver safety scoring. Designed for trucking and transportation companies. Paid subscription."
+source_url: "https://www.fleetup.com/"
+category: "Fleet Management"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.fleetup.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.fleetup.com/>\n\n## Listed in\n\n- [Awesome Fleet Management](https://fleet-management.ever.works/item/fleetup)\n"
+updated_at: "2026-12-07 16:53"

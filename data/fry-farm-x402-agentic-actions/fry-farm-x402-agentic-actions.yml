@@ -1,0 +1,12 @@
+name: "fry.farm x402 Agentic Actions"
+description: "15 pay-per-call USDC endpoints on Algorand mainnet for DeFi/DePIN data and non-custodial transaction builders (staking, LP farming, NFT mint, P2P). Uses unsigned atomic groups — agents sign with their own wallet. Catalog and MCP server available."
+source_url: "https://fry.farm/x402/"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/fry.farm.ico"
+markdown: "## Overview\n\nfry.farm x402 Agentic Actions provides 15 pay-per-call USDC endpoints on Algorand mainnet for DeFi/DePIN data and non-custodial transaction builders.\n\n## Features\n\n- 15 pay-per-call USDC endpoints on Algorand mainnet\n- DeFi/DePIN data\n- Non-custodial transaction builders: staking, LP farming, NFT mint, P2P\n- Unsigned atomic groups — agents sign with their own wallet\n- Catalog available\n- MCP server available\n\n## Pricing\n\n- Pay-per-call USDC on Algorand mainnet\n\n## Deployment\n\nCloud-hosted on Algorand mainnet via x402 payment rail.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/fryfarm-x402-agentic-actions)\n"
+updated_at: "2026-12-07 16:53"

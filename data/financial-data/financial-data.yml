@@ -1,0 +1,10 @@
+name: "Financial Data"
+description: "Stock market and financial data API. Free plan allows 300 requests per day."
+source_url: "https://financialdatapro.com/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/financialdatapro.com.ico"
+markdown: "## Overview\n\nFinancial Data is a stock market and financial data API.\n\n## Features\n\n- Stock market data\n- Financial data\n- Free plan: 300 requests per day\n\n## Pricing\n\nFree plan allows 300 requests per day.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/financial-data)\n"
+updated_at: "2026-12-07 16:53"

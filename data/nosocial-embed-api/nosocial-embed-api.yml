@@ -1,0 +1,10 @@
+name: "nosocial Embed API"
+description: "A free API for developers to embed public posts from X, Instagram, TikTok, YouTube, Bluesky, Threads, Facebook, Telegram, Reddit, and LinkedIn on their websites. It returns the embed HTML and any required scripts as JSON. No API key and no request limits."
+source_url: "https://nosocial.dev/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/nosocial.dev.ico"
+markdown: "## Overview\n\nnosocial Embed API embeds public posts from social media platforms.\n\n## Features\n\n- Embed public posts from X, Instagram, TikTok, YouTube, Bluesky, Threads, Facebook, Telegram, Reddit, LinkedIn\n- Returns embed HTML and scripts as JSON\n- No API key\n- No request limits\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/nosocial-embed-api)\n"
+updated_at: "2026-12-07 16:53"

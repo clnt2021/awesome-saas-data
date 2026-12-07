@@ -1,0 +1,12 @@
+name: "pretalx"
+description: "Web-based event management platform for running calls for papers, reviewing submissions, and scheduling talks. Includes exports and imports for various related tools. Licensed under Apache-2.0."
+source_url: "https://pretalx.com/"
+category: "Event Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "apache-2-0"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/pretalx.com.ico"
+markdown: "# pretalx\n\n## Overview\n\npretalx is a web-based event management platform for running calls for papers, reviewing submissions, and scheduling talks.\n\n## Features\n\n- Call for Papers management\n- Submission reviewing\n- Talk scheduling\n- Exports and imports for various related tools\n\n## Technology\n\n- Python\n\n## License\n\nApache-2.0\n\n## Links\n\n- Source Code: Available on the project website\n\n## Deployment\n\nSelf-hosted\n\n## Pricing\n\nFree and open source under Apache-2.0 license\n\n## Listed in\n\n- [Awesome Event Management](https://event-management.ever.works/item/pretalx)\n"
+updated_at: "2026-12-07 16:53"

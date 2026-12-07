@@ -1,0 +1,9 @@
+name: "XAITK"
+description: "A Python toolkit for explainable AI, created by DARPA."
+source_url: "https://xaitk.org/"
+category: "AI Governance"
+tags:
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/xaitk.org.ico"
+markdown: "## Overview\n\nXAITK is a Python toolkit for explainable AI. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nPython\n\n## Creator\n\nDARPA\n\n## Category\n\nInterpretability/Explicability\n\n## Website\n\nhttps://xaitk.org/\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/xaitk)\n"
+updated_at: "2026-12-07 16:53"

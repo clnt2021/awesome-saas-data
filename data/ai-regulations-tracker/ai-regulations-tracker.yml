@@ -1,0 +1,9 @@
+name: "AI Regulations Tracker"
+description: "AI Regulations Tracker is a resource that monitors AI regulations across different jurisdictions. It helps organizations stay current with regulatory changes affecting AI deployments."
+source_url: "https://regulations.ai/regulations/tracker"
+category: "AI Governance"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/regulations.ai.ico"
+markdown: "## Overview\n\nAI Regulations Tracker is listed under the Regulations section of the Awesome Responsible AI directory. It tracks AI regulations globally.\n\n## Features\n\n- Tracking AI regulations across multiple jurisdictions\n- Regulatory compliance monitoring\n\n## Pricing\n\nFree access as a public regulatory resource.\n\n## Deployment\n\nWeb-based resource, accessed via browser.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/ai-regulations-tracker)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "Liinks"
+description: "A closed-source link-in-bio service for creating customizable bio link pages. It is offered as a cloud-based SaaS with free and paid tiers."
+source_url: "https://liinks.co/"
+category: "Link in Bio"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/liinks.co.ico"
+markdown: "## Overview\n\nLiinks is a closed-source link-in-bio SaaS for creating customizable bio link pages.\n\n## Pricing Model\n\nFreemium with free and paid tiers.\n\n## Deployment\n\nCloud-hosted SaaS.\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/liinks)\n"
+updated_at: "2026-12-07 16:53"

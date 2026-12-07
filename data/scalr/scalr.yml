@@ -1,0 +1,10 @@
+name: "Scalr"
+description: "Scalr is a Terraform Automation and Collaboration (TACO) product used for collaboration and automation on infrastructure and configurations managed by Terraform. It provides full Terraform CLI support, OPA integration, and a hierarchical configuration model. All features are included with up to 50 runs per month free, and there is no SSO tax."
+source_url: "https://scalr.com"
+category: "FinOps"
+tags:
+  - "free-plan"
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/scalr.com.ico"
+markdown: "## Overview\n\nScalr is a Terraform automation and collaboration platform for managing infrastructure as code at scale.\n\n## Features\n\n- Full Terraform CLI support\n- OPA (Open Policy Agent) integration\n- Hierarchical configuration model\n- Collaboration and automation for Terraform workflows\n- No SSO tax; all features included\n\n## Pricing\n\n- Free tier: up to 50 runs per month\n- Paid tiers for higher run volumes and enterprise features\n\n## Deployment\n\nCloud-based SaaS.\n\n## Listed in\n\n- [Awesome FinOps](https://finops.ever.works/item/scalr)\n"
+updated_at: "2026-12-07 16:53"

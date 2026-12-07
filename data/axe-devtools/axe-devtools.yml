@@ -1,0 +1,10 @@
+name: "Axe DevTools"
+description: "AI-powered accessibility scanner from Deque."
+source_url: "https://www.deque.com/axe/devtools/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.deque.com.ico"
+markdown: "# Axe DevTools\n\n## Overview\n\nAxe DevTools is an AI-powered accessibility scanner from Deque.\n\n## Features\n\n- Accessibility scanning\n- AI-powered\n- WCAG compliance\n- DevTools integration\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/axe-devtools)\n"
+updated_at: "2026-12-07 16:53"

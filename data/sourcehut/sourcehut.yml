@@ -1,0 +1,11 @@
+name: "Sourcehut"
+description: "A full web Git interface with no JavaScript. Provides Git hosting, mailing lists, issue tracking, and continuous integration with a focus on simplicity and accessibility. Licensed under GPL-2.0."
+source_url: "https://sr.ht/"
+category: "Project Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "git"
+icon_url: "https://icons.duckduckgo.com/ip3/sr.ht.ico"
+markdown: "## Overview\n\nSourcehut is a full web Git interface with no JavaScript. It provides Git hosting, mailing lists, issue tracking, and continuous integration.\n\n## Features\n\n- Git hosting\n- No JavaScript required\n- Mailing lists\n- Issue tracking\n- Continuous integration\n- Simple, accessible interface\n\n## License\n\nGPL-2.0\n\n## Deployment\n\nSelf-hosted, Go\n\n## Listed in\n\n- [Awesome Project Management](https://project-management.ever.works/item/sourcehut)\n"
+updated_at: "2026-12-07 16:53"

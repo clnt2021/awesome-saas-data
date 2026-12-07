@@ -1,0 +1,11 @@
+name: "ServiceBridge"
+description: "Field service management platform by GPS Insight. Provides work orders, scheduling, dispatching, and asset tracking. Cloud-based subscription pricing."
+source_url: "https://www.servicebridge.com/"
+category: "Field Service"
+tags:
+  - "paid"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.servicebridge.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.servicebridge.com/>\n\n## Listed in\n\n- [Awesome Field Service](https://field-service.ever.works/item/servicebridge)\n"
+updated_at: "2026-12-07 16:53"

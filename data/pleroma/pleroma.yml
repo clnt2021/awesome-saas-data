@@ -1,0 +1,10 @@
+name: "Pleroma"
+description: "Federated microblogging server, Mastodon, GNU social, & ActivityPub compatible. It is an open-source, self-hosted platform written in Elixir, licensed under AGPL-3.0."
+source_url: "https://pleroma.social"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/pleroma.social.ico"
+markdown: "## Overview\n\nPleroma is a federated microblogging server compatible with Mastodon, GNU social, and ActivityPub.\n\n## Features\n\n- Federated microblogging\n- ActivityPub protocol\n- Mastodon compatibility\n- GNU social compatibility\n- Self-hosted deployment\n- Elixir-based backend\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted from source.\n\n## Repository\n\nhttps://git.pleroma.social/pleroma/pleroma\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/pleroma)\n"
+updated_at: "2026-12-07 16:53"

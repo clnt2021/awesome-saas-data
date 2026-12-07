@@ -1,0 +1,11 @@
+name: "Open Source Point of Sale"
+description: "Open Source Point of Sale is a web-based point of sale application written in PHP using the CodeIgniter framework. It uses MySQL as the data back end and features a Bootstrap 3 based user interface for retail sales and inventory management. Pricing model: free and open source (MIT License)."
+source_url: "https://opensourcepos.org/"
+category: "POS Systems"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/opensourcepos.org.ico"
+markdown: "## Overview\n\nOpen Source Point of Sale (osPOS) is a free, open-source, web-based point of sale application designed for small to medium retail businesses. It is written in PHP using the CodeIgniter framework and uses MySQL as its database back end.\n\n## Features\n\n- Web-based point of sale interface built with Bootstrap 3\n- Sales processing and transaction recording\n- Inventory management and stock tracking\n- Customer records and management\n- Product catalog with categories\n- Reporting for sales and inventory\n- PHP / CodeIgniter back end with MySQL database\n- Self-hosted deployment\n\n## Pricing\n\nFree and open source under the MIT License.\n\n## Deployment\n\nSelf-hosted (PHP + MySQL).\n\n## Repository\n\nhttps://github.com/opensourcepos/opensourcepos\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/opensourcepos)\n"
+updated_at: "2026-12-07 16:53"

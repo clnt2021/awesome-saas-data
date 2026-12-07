@@ -1,0 +1,11 @@
+name: "Para"
+description: "Flexible and modular backend framework/server for object persistence, API development and authentication. Released under Apache-2.0 license with Docker support for self-hosted deployment."
+source_url: "https://github.com/Erudika/para"
+category: "API Gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPara is a flexible and modular backend framework/server for object persistence, API development and authentication.\n\n## License\n\nApache-2.0\n\n## Deployment\n\nSelf-hosted via Docker.\n\n## Repository\n\nGitHub: https://github.com/Erudika/para (575 stars)\n\n## Listed in\n\n- [Awesome API Gateways](https://api-gateways.ever.works/item/para)\n"
+updated_at: "2026-12-07 16:53"

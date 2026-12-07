@@ -1,0 +1,10 @@
+name: "diaspora*"
+description: "Distributed social networking server that allows users to run their own pod and interact with others across the federated network. It is an open-source, self-hosted social network written in Ruby, licensed under AGPL-3.0."
+source_url: "https://diasporafoundation.org"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/diasporafoundation.org.ico"
+markdown: "## Overview\n\ndiaspora* is a distributed social networking server that enables users to run their own pod and connect with others across the federated network.\n\n## Features\n\n- Distributed social networking\n- Federated network\n- User-owned pods\n- Self-hosted deployment\n- Ruby-based backend\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted from source.\n\n## Repository\n\nhttps://github.com/diaspora/diaspora\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/diaspora)\n"
+updated_at: "2026-12-07 16:53"

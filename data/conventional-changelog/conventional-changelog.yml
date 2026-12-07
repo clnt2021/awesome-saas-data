@@ -1,0 +1,10 @@
+name: "conventional-changelog"
+description: "conventional-changelog is a set of tools for generating changelogs from conventional commit messages. It includes CLI and programmatic APIs for Node.js projects. The project is open source."
+source_url: "https://github.com/conventional-changelog/conventional-changelog"
+category: "Changelog Tools"
+tags:
+  - "open-source"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/conventional-changelog/conventional-changelog>\n\nLicense: ISC.\n\n## Listed in\n\n- [Awesome Changelog Tools](https://changelog-tools.ever.works/item/conventional-changelog)\n"
+updated_at: "2026-12-07 16:53"

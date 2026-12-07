@@ -1,0 +1,9 @@
+name: "Attentive"
+description: "Attentive is an enterprise-grade SMS messaging platform for large eCommerce brands, featuring patented list-growth tools and custom enterprise pricing."
+source_url: "https://attentivemobile.com/"
+category: "SMS APIs"
+tags:
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/attentivemobile.com.ico"
+markdown: "## Overview\n\nAttentive is an enterprise SMS messaging platform designed for large eCommerce brands, offering advanced list-growth capabilities and custom pricing for high-volume senders.\n\n## Pricing\n\n- Custom enterprise pricing\n\n## Features\n\n- Enterprise-grade messaging\n- Patented list-growth tools\n- SMS marketing for eCommerce brands\n- High-volume sending capabilities\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/attentive)\n"
+updated_at: "2026-12-07 16:53"

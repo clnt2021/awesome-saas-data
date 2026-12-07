@@ -1,0 +1,11 @@
+name: "A3M Router"
+description: "An MIT-licensed TypeScript OpenAI-compatible multi-provider router with parallel ensemble capabilities. Self-hosted — users supply their own upstream keys. Available on npm as adaptive-memory-multi-model-router."
+source_url: "https://github.com/Das-rebel/a3m-router"
+category: "LLM Gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nA3M Router is a self-hosted, MIT-licensed TypeScript OpenAI-compatible multi-provider router with parallel ensemble capabilities.\n\n## Features\n\n- MIT-licensed TypeScript OpenAI-compatible multi-provider router\n- Parallel ensemble capabilities\n- Self-hosted — users supply their own upstream keys\n- npm package: adaptive-memory-multi-model-router\n\n## Pricing\n\nFree and open-source under the MIT license.\n\n## Deployment\n\nSelf-hosted.\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/a3m-router)\n"
+updated_at: "2026-12-07 16:53"

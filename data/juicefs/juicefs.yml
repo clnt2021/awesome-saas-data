@@ -1,0 +1,11 @@
+name: "JuiceFS"
+description: "JuiceFS is a distributed POSIX file system built on top of Redis and S3. It enables object storage to be mounted as a local file system with POSIX compatibility."
+source_url: "https://juicefs.com"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/juicefs.com.ico"
+markdown: "## Overview\n\nJuiceFS is a distributed POSIX file system built on top of Redis and S3. It allows object storage (S3) to be mounted as a local file system with full POSIX compatibility.\n\n## Key Features\n\n- POSIX-compatible distributed file system\n- Built on Redis for metadata and S3 for data storage\n- Mount object storage as local file system\n- High performance for distributed workloads\n\n## License\n\nOpen source. Repository: https://github.com/juicedata/juicefs\n\n## Deployment\n\nSelf-hosted.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/juicefs)\n"
+updated_at: "2026-12-07 16:53"

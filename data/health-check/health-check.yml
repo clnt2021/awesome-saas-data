@@ -1,0 +1,10 @@
+name: "health_check"
+description: "Simple health check of Rails app for use with uptime checking sites like New Relic and Pingdom."
+source_url: "https://github.com/ianheggie/health_check"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nhealth_check is a simple health check tool for Rails applications.\n\n## Features\n\n- Health checking for Rails apps\n- Compatible with uptime checking sites like New Relic and Pingdom\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/ianheggie/health_check\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/health-check-rails)\n"
+updated_at: "2026-12-07 16:53"

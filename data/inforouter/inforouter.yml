@@ -1,0 +1,11 @@
+name: "infoRouter"
+description: "infoRouter is an EDMS that includes Workflow, Document routing, Electronic Forms, Scanning, Storage, Archiving, Indexing & Records Management. It provides comprehensive document management, workflow automation, compliance and security, and collaboration tools. Pricing is paid, available as cloud or self-hosted."
+source_url: "https://www.inforouter.com"
+category: "Document Management"
+tags:
+  - "paid"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.inforouter.com.ico"
+markdown: "## Overview\n\ninfoRouter is an Electronic Document Management System (EDMS) that includes Workflow, Document routing, Electronic Forms, Scanning, Storage, Archiving, Indexing & Records Management.\n\n## Features\n\n- Document Management\n- Workflow Automation\n- Compliance and Security\n- Collaboration Tools\n\n## Pricing\n\nPaid. Contact vendor for pricing details.\n\n## Deployment\n\nCloud or self-hosted.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/inforouter)\n"
+updated_at: "2026-12-07 16:53"

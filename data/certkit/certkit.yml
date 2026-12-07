@@ -1,0 +1,9 @@
+name: "CertKit"
+description: "SSL certificate management platform for issuance, renewal, and monitoring. Includes Certificate Transparency Log search. Free tier covers 3 certificates and 1 user after the beta period."
+source_url: "https://certkit.io/"
+category: "Uptime Monitoring"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/certkit.io.ico"
+markdown: "## Overview\n\nCertKit manages SSL Certificate issuance, renewal, and monitoring. It also allows searching the Certificate Transparency Logs.\n\n## Features\n\n- SSL Certificate issuance management\n- SSL Certificate renewal management\n- SSL Certificate monitoring\n- Certificate Transparency Log search\n\n## Pricing\n\nFree tier: 3 certificates and 1 user after the beta.\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/certkit)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "BIMcollab"
+description: "BIMcollab is a cloud-based BIM coordination and issue management platform. It supports IFC workflows and model checking across disciplines. A free tier is available alongside paid plans."
+source_url: "https://www.bimcollab.com/"
+category: "Construction Software"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bimcollab.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.bimcollab.com/>\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/bimcollab)\n"
+updated_at: "2026-12-07 16:53"

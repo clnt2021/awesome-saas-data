@@ -1,0 +1,10 @@
+name: "PeopleSoft"
+description: "PeopleSoft is a proprietary ERP and HCM system from Oracle, offering human capital management, financials, and supply chain management functionality. It is a paid commercial ERP for enterprises and higher education."
+source_url: "https://www.oracle.com/applications/peoplesoft/"
+category: "ERP"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.oracle.com.ico"
+markdown: "## Overview\n\nPeopleSoft is a proprietary ERP and HCM system from Oracle, offering human capital management, financials, and supply chain management functionality.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/peoplesoft)\n"
+updated_at: "2026-12-07 16:53"

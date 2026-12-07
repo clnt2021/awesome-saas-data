@@ -1,0 +1,11 @@
+name: "RepoPulse"
+description: "Deterministic 0–100 health score for any public GitHub repository, with a nine-signal breakdown (commit recency, release cadence, issue hygiene, PR flow, bus factor, CI, tests, docs, dependency freshness), A–F grade and flags. Bazaar-discoverable and MCP-ready."
+source_url: "https://repo-pulse.dvd90.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "free-plan"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/repo-pulse.dvd90.workers.dev.ico"
+markdown: "## Overview\n\nRepoPulse provides a deterministic 0–100 health score for any public GitHub repository with a nine-signal breakdown and A–F grade.\n\n## Features\n\n- 0–100 health score for public GitHub repositories\n- Nine-signal breakdown: commit recency, release cadence, issue hygiene, PR flow, bus factor, CI, tests, docs, dependency freshness\n- A–F grade assignment\n- Flag indicators\n- Bazaar-discoverable\n- MCP-ready\n\n## Pricing\n\n$0.01 USDC on Base mainnet, no account or key required.\n\n## Integrations\n\n- x402 payment protocol on Base (eip155:8453)\n- GitHub: https://github.com/dvd90/repo-pulse\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/repopulse)\n"
+updated_at: "2026-12-07 16:53"

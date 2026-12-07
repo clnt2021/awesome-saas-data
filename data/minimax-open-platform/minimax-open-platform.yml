@@ -1,0 +1,11 @@
+name: "MiniMax Open Platform"
+description: "MiniMax first-party API platform offering official API access to MiniMax models. Provides OpenAI-compatible base at https://api.minimax.io/v1 and Anthropic-compatible base at https://api.minimax.io/anthropic. Documents stream and tool calling functionality. Pricing overview available on the platform docs."
+source_url: "https://platform.minimax.io"
+category: "LLM Gateways"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/platform.minimax.io.ico"
+markdown: "## Overview\n\nMiniMax Open Platform is the first-party API platform for MiniMax models. It offers official API access with OpenAI-compatible and Anthropic-compatible base URLs.\n\n## Features\n\n- Official API platform (type: official)\n- OpenAI-compatible base: https://api.minimax.io/v1\n- Anthropic-compatible base: https://api.minimax.io/anthropic\n- Stream and tools documented\n- Pricing overview at https://platform.minimax.io/docs/pricing/overview\n- API reference: https://platform.minimax.io/docs/api-reference/text-chat-openai\n- Function call guide: https://platform.minimax.io/docs/guides/text-m3-function-call\n\n## Pricing\n\nPaid service. Pricing overview available at https://platform.minimax.io/docs/pricing/overview.\n\n## Deployment\n\nCloud-hosted official API platform.\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/minimax-open-platform)\n"
+updated_at: "2026-12-07 16:53"

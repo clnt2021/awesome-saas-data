@@ -1,0 +1,10 @@
+name: "coderabbit.ai"
+description: "AI-powered code review tool that integrates with GitHub/GitLab. Free tier includes 200 files/hour, 3 reviews per hour, and 50 conversations/hour. Free forever for open source projects."
+source_url: "https://coderabbit.ai/"
+category: "AI Testing Tools"
+tags:
+  - "ai-powered"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/coderabbit.ai.ico"
+markdown: "## Overview\n\ncoderabbit.ai is an AI-powered code review tool that integrates with GitHub and GitLab.\n\n## Features\n\n- AI-powered code review\n- Integrates with GitHub and GitLab\n- Free tier: 200 files/hour, 3 reviews per hour, 50 conversations/hour\n- Free forever for open source projects\n- Pull request review automation\n\n## Pricing\n\nFree tier available. Free forever for open source projects. Paid plans for additional capacity.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/coderabbitai)\n"
+updated_at: "2026-12-07 16:53"

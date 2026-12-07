@@ -1,0 +1,10 @@
+name: "Agenta"
+description: "Workspace for building AI coworkers and automations through chat, sharing them with a team, and running them interactively or in the background. Self-hosted; hosted service available. License: MIT core, separately licensed enterprise features."
+source_url: "https://github.com/agenta-ai/agenta"
+category: "AI Agent Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nAgenta is a workspace platform for building AI coworkers and automations through chat, with team sharing capabilities and interactive or background execution modes.\n\n## Features\n\n- AI coworker building through chat interface\n- Team sharing and collaboration\n- Interactive and background execution\n- Automation capabilities\n\n## Deployment\n\n- Self-hosted\n- Hosted service available\n\n## License\n\nMIT core, separately licensed enterprise features\n\n## Listed in\n\n- [Awesome AI Agent Builders](https://agent-builders.ever.works/item/agenta)\n"
+updated_at: "2026-12-07 16:53"

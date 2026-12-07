@@ -1,0 +1,11 @@
+name: "OutSystems"
+description: "OutSystems is a full-code enterprise-grade internal app builder offering scalable infrastructure for companies working with multiple platforms. It generates high-performance code from the editor and creates separate service instances for each app. First app is free; pricing starts at $36,300/year."
+source_url: "https://www.outsystems.com"
+category: "Internal Tools"
+tags:
+  - "enterprise"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.outsystems.com.ico"
+markdown: "## Overview\n\nOutSystems is an enterprise-grade internal app builder providing scalable and reliable infrastructure for companies working with multiple platforms. Each app gets its own development environment with analytics and logging engines, and published apps are converted into high-performance code with separate service instances.\n\n## Features\n\n- Enterprise-grade AI platform for developing custom agents\n- Customizable integration with existing platforms and data\n- Each app gets its own development environment\n- Analytics and logging engines per app\n- Converts editor content into high-performance code\n- Separate instances for all services required to run each app\n- App-to-app connection at platform level\n- External integrations for working with data\n- OutSystems Service Studio desktop IDE-like editor\n- Files-and-folders view for app elements and scripts\n- Step-by-step debugging controls\n- Ranked highly in Gartner and Forrester studies\n\n## Deployment\n\nCloud or on-premises enterprise deployment.\n\n## Pricing\n\n- Free for building test apps (first app free)\n- Pricing negotiated directly with sales, starting at $36,300/year\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/outsystems)\n"
+updated_at: "2026-12-07 16:53"

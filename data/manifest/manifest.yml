@@ -1,0 +1,10 @@
+name: "Manifest"
+description: "Complete backend that fits into a single YAML file. Open-source low-code backend platform for rapidly defining data models and APIs."
+source_url: "https://manifest.so/"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/manifest.so.ico"
+markdown: "## Overview\n\nManifest is an open-source low-code backend platform that lets developers define a complete backend in a single YAML configuration file. It provides data modeling, API generation, and backend logic without writing boilerplate code.\n\n## Deployment\n\nSelf-hosted with Docker support.\n\n## License\n\nMIT. Source code available on GitHub.\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/manifest)\n"
+updated_at: "2026-12-07 16:53"

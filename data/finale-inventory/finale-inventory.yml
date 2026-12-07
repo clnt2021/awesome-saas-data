@@ -1,0 +1,11 @@
+name: "Finale Inventory"
+description: "Cloud inventory and warehouse management for e-commerce and wholesale, featuring barcode scanning, kitting, and multi-warehouse support. Paid subscription with tiered pricing."
+source_url: "https://finaleinventory.com/"
+category: "Inventory Management"
+tags:
+  - "paid"
+  - "e-commerce"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/finaleinventory.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://finaleinventory.com/>\n\n## Listed in\n\n- [Awesome Inventory Management](https://inventory.ever.works/item/finale-inventory)\n"
+updated_at: "2026-12-07 16:53"

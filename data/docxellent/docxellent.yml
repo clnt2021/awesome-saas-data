@@ -1,0 +1,10 @@
+name: "DocXellent"
+description: "DocXellent is a leading provider of document control software systems with over 30 years of Cloud DMS, Version Control & Quality Management Software experience. It offers document version control, regulatory compliance, secure access, and customizable workflows. Pricing is paid, deployed via cloud."
+source_url: "https://www.docxellent.com"
+category: "Document Management"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.docxellent.com.ico"
+markdown: "## Overview\n\nDocXellent is a leading provider of document control software systems with over 30 years of Cloud DMS, Version Control & Quality Management Software experience.\n\n## Features\n\n- Document Version Control\n- Regulatory Compliance\n- Secure Access\n- Customizable Workflows\n\n## Pricing\n\nPaid. Contact vendor for pricing details.\n\n## Deployment\n\nCloud-based.\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/docxellent)\n"
+updated_at: "2026-12-07 16:53"

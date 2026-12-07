@@ -1,0 +1,9 @@
+name: "SketchUp"
+description: "SketchUp is a 3D modeling software used for architectural design, interior design, and construction visualization, offering intuitive modeling tools and integration with BIM workflows through extensions and IFC support."
+source_url: "https://www.sketchup.com/"
+category: "Construction Software"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sketchup.com.ico"
+markdown: "## Overview\n\nSketchUp is a 3D modeling software used for architectural design, interior design, and construction visualization, offering intuitive modeling tools and integration with BIM workflows through extensions and IFC support.\n\n## Features\n\n- 3D modeling and visualization\n- Push-pull modeling interface\n- Extension Warehouse for plugins\n- IFC import/export support\n- LayOut for 2D documentation\n- 3D Warehouse model library\n- Rendering and VR/AR support\n\n## Pricing\n\nFreemium model with free web-based version (SketchUp Free) and paid Pro, Studio, and subscription plans.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/sketchup)\n"
+updated_at: "2026-12-07 16:53"

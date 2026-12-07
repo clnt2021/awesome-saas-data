@@ -1,0 +1,9 @@
+name: "pCloud"
+description: "Cloud storage service offering up to 10 GB of free storage."
+source_url: "https://pcloud.com"
+category: "Object Storage"
+tags:
+  - "free-tier"
+icon_url: "https://icons.duckduckgo.com/ip3/pcloud.com.ico"
+markdown: "## Overview\n\npCloud is a cloud storage service.\n\n## Features\n\n- Cloud storage\n- Up to 10 GB of free storage\n\n## Pricing\n\nFree tier includes up to 10 GB of storage.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/pcloud)\n"
+updated_at: "2026-12-07 16:53"

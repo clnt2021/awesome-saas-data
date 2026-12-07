@@ -1,0 +1,9 @@
+name: "Substack"
+description: "Newsletter platform that enables writers to publish free or paid email newsletters. Creators own their subscriber list and Substack takes a percentage of paid subscriptions. Simple editor with no setup cost."
+source_url: "https://substack.com/"
+category: "Creator Tools"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/substack.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://substack.com/>\n\n## Listed in\n\n- [Awesome Creator Tools](https://creator-tools.ever.works/item/substack)\n- [Awesome Email Marketing](https://email-marketing.ever.works/item/substack)\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/substack)\n"
+updated_at: "2026-12-07 16:53"

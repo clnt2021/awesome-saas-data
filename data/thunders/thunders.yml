@@ -1,0 +1,11 @@
+name: "Thunders"
+description: "AI test agents that build, run, and maintain end-to-end tests from plain-language descriptions across web, mobile, API, and desktop, with self-healing at runtime and SaaS, hybrid, or self-hosted deployment."
+source_url: "https://www.thunders.ai/"
+category: "AI Testing Tools"
+tags:
+  - "commercial"
+  - "self-hosted"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/www.thunders.ai.ico"
+markdown: "# Thunders\n\n## Overview\n\nThunders provides AI test agents that build, run, and maintain end-to-end tests from plain-language descriptions across web, mobile, API, and desktop, with self-healing at runtime and SaaS, hybrid, or self-hosted deployment.\n\n## Features\n\n- AI test agents\n- End-to-end test building, running, and maintenance\n- Plain-language test descriptions\n- Web, mobile, API, and desktop testing\n- Self-healing at runtime\n- SaaS, hybrid, or self-hosted deployment\n\n## Pricing\n\nCommercial (paid).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/thunders)\n"
+updated_at: "2026-12-07 16:53"

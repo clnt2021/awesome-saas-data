@@ -1,0 +1,10 @@
+name: "Teletrac Navman"
+description: "GPS fleet tracking and telematics platform with dash cams, ELD, and compliance reporting. Serves transportation, construction, and government fleets. Paid subscription."
+source_url: "https://teletracnavman.com/"
+category: "Fleet Management"
+tags:
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/teletracnavman.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://teletracnavman.com/>\n\n## Listed in\n\n- [Awesome Fleet Management](https://fleet-management.ever.works/item/teletrac-navman)\n"
+updated_at: "2026-12-07 16:53"

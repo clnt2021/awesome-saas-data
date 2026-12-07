@@ -1,0 +1,10 @@
+name: "midr"
+description: "An R package, part of the Interpretability/Explicability subsection in the Responsible AI tools directory."
+source_url: "https://cran.r-project.org/web/packages/midr/index.html"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/cran.r-project.org.ico"
+markdown: "## Overview\n\nmidr is an R package. Part of the Interpretability/Explicability subsection.\n\n## Language\n\nR\n\n## Category\n\nInterpretability/Explicability\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/midr)\n"
+updated_at: "2026-12-07 16:53"

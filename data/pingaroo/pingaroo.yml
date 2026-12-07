@@ -1,0 +1,11 @@
+name: "Pingaroo"
+description: "Pingaroo provides 1 website, 2 URLs, uptime check with 15 minutes interval, SSL/DNS/domain checks, email alerts, no credit card needed. It is a freemium, cloud-hosted uptime monitoring service."
+source_url: "https://pingaroo.com"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "uptime"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/pingaroo.com.ico"
+markdown: "## Overview\n\nPingaroo provides uptime monitoring.\n\n## Features\n\n- 1 website, 2 URLs\n- 15-minute interval checks\n- SSL/DNS/domain checks\n- Email alerts\n- No credit card needed\n\n## Pricing\n\nFreemium. Free tier includes 1 website and 2 URLs.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/pingaroo)\n"
+updated_at: "2026-12-07 16:53"

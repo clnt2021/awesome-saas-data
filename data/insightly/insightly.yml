@@ -1,0 +1,10 @@
+name: "Insightly"
+description: "Insightly is online Customer Relationship and Project Management software used by small businesses worldwide, combining CRM with project management features. It offers a user-friendly interface, integration capabilities, customization, and project management tools. Pricing is paid with tiered plans for small to growing businesses."
+source_url: "https://www.insightly.com/"
+category: "CRM"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.insightly.com.ico"
+markdown: "# Insightly\n\n## Overview\nInsightly is an easy, powerful, and affordable online Customer Relationship and Project Management software used by over 400,000 small businesses worldwide. It combines CRM capabilities with project management features in one platform.\n\n## Key Features\n- User-friendly interface\n- Integration capabilities with other business applications\n- Customizable to fit business processes\n- Project management features alongside CRM\n- Affordable pricing for small businesses\n\n## Pricing\nPaid with tiered plans.\n\n## Deployment\nCloud (SaaS).\n\n## Integrations\n- Third-party business application integrations\n- API available\n"
+updated_at: "2026-12-07 16:53"

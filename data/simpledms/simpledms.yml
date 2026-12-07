@@ -1,0 +1,10 @@
+name: "SimpleDMS"
+description: "Easy-to-use, metadata-driven, document management system (DMS) for small businesses that sorts documents almost by itself. Licensed under AGPL-3.0."
+source_url: "https://simpledms.app/"
+category: "Document Management"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/simpledms.app.ico"
+markdown: "## Overview\n\nSimpleDMS is an easy-to-use, metadata-driven document management system for small businesses that sorts documents almost by itself.\n\n## Features\n\n- Metadata-driven document management\n- Automatic document sorting\n- Small business focused\n- Easy-to-use interface\n\n## Deployment\n\nSelf-hosted via Docker\n\n## License\n\nAGPL-3.0\n\n## Repository\n\nhttps://github.com/simpledms/simpledms\n\n## Listed in\n\n- [Awesome Document Management](https://document-management.ever.works/item/simpledms)\n"
+updated_at: "2026-12-07 16:53"

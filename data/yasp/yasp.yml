@@ -1,0 +1,11 @@
+name: "YASP"
+description: "Yet Another Status Page based on Next.JS and Payload CMS. SMTP and Twilio integrations. One-click hostable on Vercel."
+source_url: "https://yasp.io"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/yasp.io.ico"
+markdown: "## Overview\n\nYASP (Yet Another Status Page) is based on Next.JS and Payload CMS.\n\n## Features\n\n- Next.JS and Payload CMS based\n- SMTP integrations\n- Twilio integrations\n- One-click hosting on Vercel\n\n## Pricing\n\nFree and open-source.\n\n## Website\n\nhttps://yasp.io\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/yasp)\n"
+updated_at: "2026-12-07 16:53"

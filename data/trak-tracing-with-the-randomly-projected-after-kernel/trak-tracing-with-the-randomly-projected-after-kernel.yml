@@ -1,0 +1,10 @@
+name: "TRAK (Tracing with the Randomly-Projected After Kernel)"
+description: "A data attribution method that makes accurate counterfactual predictions by attributing model behavior at scale. Created by MIT and currently marked as inactive."
+source_url: "https://github.com/MadryLab/trak"
+category: "AI Governance"
+tags:
+  - "python"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTRAK (Tracing with the Randomly-Projected After Kernel) is a data attribution method for making accurate counterfactual predictions by attributing model behavior at scale.\n\n## Features\n\n- Data attribution at scale\n- Counterfactual prediction\n- Model behavior attribution\n\n## Language\n\nPython\n\n## License\n\nOpen source\n\n## Status\n\nInactive\n\n## Repository\n\nhttps://github.com/MadryLab/trak\n\n## Reference\n\nArticle: https://arxiv.org/pdf/2303.14186\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/trak-tracing-with-the-randomly-projected-after-kernel)\n"
+updated_at: "2026-12-07 16:53"

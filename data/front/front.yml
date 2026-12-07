@@ -1,0 +1,11 @@
+name: "Front"
+description: "Front is a shared inbox platform that centralizes email, SMS, chat, and social messages into one collaborative workspace with automation, analytics, and integrations. It targets teams needing unified communication and offers per-seat pricing with a free trial."
+source_url: "https://front.com/"
+category: "Help Desk"
+tags:
+  - "paid"
+  - "api"
+  - "collaboration"
+icon_url: "https://icons.duckduckgo.com/ip3/front.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://front.com/>\n\n## Listed in\n\n- [Awesome Help Desk](https://help-desk.ever.works/item/front)\n- [Awesome Live Chat](https://live-chat.ever.works/item/front)\n"
+updated_at: "2026-12-07 16:53"

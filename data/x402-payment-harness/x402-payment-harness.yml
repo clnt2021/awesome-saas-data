@@ -1,0 +1,12 @@
+name: "x402 Payment Harness"
+description: "Python library + CLI for x402 payments without requiring Coinbase CDP wallet. Works with any Ethereum EOA. Full HTTP 402 -> EIP-712 sign -> X-PAYMENT header flow. `pip install x402-payment-harness`."
+source_url: "https://github.com/rplryan/x402-payment-harness"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "python"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# x402 Payment Harness\n\n## Overview\nPython library + CLI for x402 payments without requiring Coinbase CDP wallet.\n\n## Features\n- Works with any Ethereum EOA\n- Full HTTP 402 -> EIP-712 sign -> X-PAYMENT header flow\n- Python library\n- CLI\n- `pip install x402-payment-harness`\n\n## Pricing\nFree and open source.\n\n## Deployment\nClient-side Python library and CLI.\n\n## Integrations\n- PyPI: https://pypi.org/project/x402-payment-harness/\n- GitHub: https://github.com/rplryan/x402-payment-harness\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-payment-harness)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Oracle Cloud Notifications"
+description: "Oracle Cloud offers a notifications service that includes email delivery as part of its free tier. The always-free plan includes 1 million delivery options per month and 1,000 emails sent per month, making it suitable for transactional email use cases at low volume."
+source_url: "https://www.oracle.com/cloud/free/"
+category: "Transactional Email"
+tags:
+  - "free-plan"
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.oracle.com.ico"
+markdown: "## Overview\n\nOracle Cloud Notifications is a cloud-native pub/sub messaging service that supports email delivery among other notification channels. It is part of Oracle Cloud Infrastructure's always-free tier.\n\n## Features\n\n- Email delivery as part of notifications service\n- 1 million delivery options per month (free tier)\n- 1,000 emails sent per month (free tier)\n- Part of Oracle Cloud Infrastructure\n\n## Pricing\n\nFree tier includes 1,000 emails per month. Part of Oracle Cloud's always-free offerings.\n\n## Deployment\n\nCloud (Oracle Cloud Infrastructure)\n\n## Source\n\nhttps://www.oracle.com/cloud/free/\n\n## Listed in\n\n- [Awesome Transactional Email](https://transactional-email.ever.works/item/oracle-cloud-notifications)\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/oracle-cloud-monitoring)\n"
+updated_at: "2026-12-07 16:53"

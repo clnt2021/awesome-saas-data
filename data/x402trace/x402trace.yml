@@ -1,0 +1,9 @@
+name: "x402trace"
+description: "Local CLI debugger for x402 on Base. Detects timeout-reconciliation gaps (settled-but-server-thinks-not pattern), validates .well-known/x402 + Bazaar listings, diffs facilitators, and explains 402s offline. Read-only, no key handling. Supports Sepolia and Base mainnet."
+source_url: "https://github.com/fardinvahdat/x402trace"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nx402trace is a local CLI debugger for x402 on Base. It detects timeout-reconciliation gaps (the #1062 settled-but-server-thinks-not pattern), validates .well-known/x402 + Bazaar listings (the #2207 cluster), diffs facilitators, and explains 402s offline.\n\n## Features\n\n- Detects timeout-reconciliation gaps\n- Validates .well-known/x402 manifest\n- Validates Bazaar listings\n- Diffs facilitators\n- Explains 402 responses offline\n- Read-only, no key handling\n- Supports Sepolia + Base mainnet\n\n## Pricing\n\nOpen source, free to use.\n\n## Deployment\n\nLocal CLI tool via `npx x402trace`\n\n## Links\n\n- [npm](https://www.npmjs.com/package/x402trace)\n- [GitHub](https://github.com/fardinvahdat/x402trace)\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402trace)\n"
+updated_at: "2026-12-07 16:53"

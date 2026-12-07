@@ -1,0 +1,9 @@
+name: "OntarioNet.ca CN Test"
+description: "Check if a website is blocked in China by the Great Firewall. It identifies DNS pollution by comparing DNS results and ASN information detected by servers in China versus servers in the United States."
+source_url: "https://ontario.net.cn/"
+category: "Uptime Monitoring"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/ontario.net.cn.ico"
+markdown: "## Overview\n\nOntarioNet.ca CN Test checks if a website is blocked in China by the Great Firewall.\n\n## Features\n\n- Great Firewall blocking check\n- DNS pollution identification\n- Compares DNS results from China vs US servers\n- ASN information detection\n\n## Pricing\n\nFree.\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/ontarionetca-cn-test)\n"
+updated_at: "2026-12-07 16:53"

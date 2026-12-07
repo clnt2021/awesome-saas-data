@@ -1,0 +1,9 @@
+name: "Ray"
+description: "Distributed AI framework for scalable experimentation, distributed training, hyperparameter tuning, and production serving."
+source_url: "https://www.ray.io/"
+category: "AI Testing Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ray.io.ico"
+markdown: "## Overview\n\nRay is a distributed AI framework for scalable experimentation, distributed training, hyperparameter tuning, and production serving.\n\n## Features\n\n- Scalable experimentation\n- Distributed training\n- Hyperparameter tuning\n- Production serving\n\n## Pricing\n\nFree and open source (Ray core); commercial platform available via Anyscale.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/ray)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "EZOfficeInventory"
+description: "Cloud asset tracking and inventory software for equipment and tools, with barcode/QR scanning, maintenance scheduling, and check-in/check-out. Paid plans; free trial available."
+source_url: "https://www.ezofficeinventory.com/"
+category: "Inventory Management"
+tags:
+  - "paid"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ezofficeinventory.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.ezofficeinventory.com/>\n\n## Listed in\n\n- [Awesome Inventory Management](https://inventory.ever.works/item/ezofficeinventory)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,10 @@
+name: "Puter"
+description: "Web-based operating system designed to be feature-rich, exceptionally fast, and highly extensible. Open-source project written in Node.js, released under the AGPL-3.0 license, with Docker support."
+source_url: "https://puter.com/"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/puter.com.ico"
+markdown: "## Overview\n\nPuter is a web-based operating system designed to be feature-rich, exceptionally fast, and highly extensible, accessible through a web browser.\n\n## Features\n\n- Web-based operating system\n- Feature-rich and fast\n- Highly extensible\n- Browser-based access\n- Written in Node.js\n- Docker support\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted via Docker.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/puter)\n"
+updated_at: "2026-12-07 16:53"

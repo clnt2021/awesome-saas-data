@@ -1,0 +1,9 @@
+name: "Brink POS"
+description: "Brink POS is a cloud-based restaurant point-of-sale software offering automatic upgrades, remote access, and real-time data visibility. Features include customer and table management, gift management, menu management, security features, real-time reporting, and offline mode. Pricing starts at $90 per month."
+source_url: "https://www.brinkpos.com"
+category: "POS Systems"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.brinkpos.com.ico"
+markdown: "## Overview\n\nBrink-POS is a cloud-based restaurant POS software designed to meet customer needs, featuring automatic upgrades, access from anywhere, and real-time data views. It simplifies menu rollout and improves business efficiency. It is positioned for startups, SMBs, mid-market, and enterprise customers.\n\n## Features\n\n- Customer Management\n- Table Management\n- Gift Management\n- Third Party Integrations\n- Menu Management\n- Security Features\n- Real Time\n- Offline Mode\n\n## Pricing\n\nStarting price: $90 per month.\n\n## Deployment\n\nCloud-based, accessible from anywhere with automatic upgrades.\n\n## Listed in\n\n- [Awesome POS Systems](https://pos-systems.ever.works/item/brink-pos)\n"
+updated_at: "2026-12-07 16:53"

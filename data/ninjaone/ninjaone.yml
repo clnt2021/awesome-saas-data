@@ -1,0 +1,9 @@
+name: "NinjaOne"
+description: "NinjaOne is an incident recording and endpoint management software that provides IT teams and managed service providers with a way to secure their end-points and alleviate IT professionals of routine tasks. It provides an extensive and centralized view of the health and status of an organization's devices. Pricing is available on request (paid model)."
+source_url: "https://www.ninjaone.com/"
+category: "Incident Management"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ninjaone.com.ico"
+markdown: "## Overview\n\nNinjaOne is an incident recording software that provides IT teams and managed service providers with a way to secure their end-points and alleviate IT professionals of routine tasks so that they can spend their time on more important duties.\n\n## Features\n\n- Remote monitoring\n- Network device monitoring\n- Patch management\n- Policy-based automation\n\n## Pricing\n\nContact Sales Team.\n\n## Listed in\n\n- [Awesome Incident Management](https://incident-management.ever.works/item/ninjaone)\n- [Awesome RMM](https://rmm.ever.works/item/ninjaone)\n"
+updated_at: "2026-12-07 16:53"

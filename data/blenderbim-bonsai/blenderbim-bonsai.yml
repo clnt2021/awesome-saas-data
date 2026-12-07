@@ -1,0 +1,9 @@
+name: "BlenderBIM (Bonsai)"
+description: "BlenderBIM is an open-source BIM authoring tool built on Blender, supporting IFC-based building information modeling with native IFC read/write capabilities, developed as part of the Bonsai project."
+source_url: "https://blenderbim.org/"
+category: "Construction Software"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/blenderbim.org.ico"
+markdown: "## Overview\n\nBlenderBIM is an open-source BIM authoring tool built on Blender, supporting IFC-based building information modeling with native IFC read/write capabilities, developed as part of the Bonsai project.\n\n## Features\n\n- Native IFC read/write support\n- BIM authoring within Blender\n- IFC schema support (IFC2x3, IFC4)\n- 3D modeling and visualization\n- Python API for scripting and automation\n- Open-source under GPL license\n- Community-driven development\n\n## Pricing\n\nFree and open-source under the GNU GPL v3 license. Source code available on GitHub.\n\n## Listed in\n\n- [Awesome Construction Software](https://construction.ever.works/item/blenderbim-bonsai)\n"
+updated_at: "2026-12-07 16:53"

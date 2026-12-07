@@ -1,0 +1,11 @@
+name: "Rev"
+description: "Transcription service offering AI and human transcription workflows with optional human review for 99% accuracy. Supports file upload, Google Drive integration, and link-based transcription with AI chatbot for querying content across multiple files."
+source_url: "https://www.rev.com/"
+category: "AI Meeting Assistants"
+tags:
+  - "ai-powered"
+  - "freemium"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.rev.com.ico"
+markdown: "## Overview\n\nRev is a transcription service that combines AI transcription with an optional human review layer for up to 99% accuracy. It is designed for workflows where a single word can carry legal, financial, or clinical consequences.\n\n## Features\n\n- AI transcription with optional human review add-on for 99% accuracy\n- File upload, Google Drive integration, and link-based transcription\n- AI chatbot to ask questions about transcribed content\n- Premade prompts to generate show notes or executive briefings\n- AI analysis tool to find inconsistencies across multiple files\n- Edit, highlight, and collaborate on transcripts directly in the platform\n- Enterprise-grade security\n- Zapier integration for automated workflows\n\n## Pricing\n\n- Free plan: 45 minutes of AI transcription in English per month\n- Essentials: $25.49/user/month (billed yearly) for 5,000 AI transcription minutes\n- Human review: minimum turnaround time of 2 hours\n\n## Listed in\n\n- [Awesome AI Meeting Assistants](https://meeting-assistants.ever.works/item/rev)\n"
+updated_at: "2026-12-07 16:53"

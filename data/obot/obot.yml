@@ -1,0 +1,11 @@
+name: "Obot"
+description: "Self-hosted AI governance platform with MCP and LLM gateways, MCP and skills registries, and isolated hosting for MCP servers. Open source under MIT, implemented in Go."
+source_url: "https://github.com/obot-platform/obot"
+category: "LLM Gateways"
+tags:
+  - "open-source"
+  - "mit"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nObot is a self-hosted AI governance platform with MCP and LLM gateways, MCP and skills registries, and isolated hosting for MCP servers.\n\n## Features\n\n- MCP and LLM gateways\n- MCP and skills registries\n- Isolated hosting for MCP servers\n- AI governance platform\n- Self-hosted\n\n## License\n\nMIT\n\n## Implementation Language\n\nGo\n\n## Repository\n\nhttps://github.com/obot-platform/obot\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/obot)\n"
+updated_at: "2026-12-07 16:53"

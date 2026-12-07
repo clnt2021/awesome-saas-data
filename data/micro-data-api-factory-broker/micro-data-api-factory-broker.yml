@@ -1,0 +1,12 @@
+name: "Micro Data API Factory — Broker"
+description: "A wallet-free entry layer for Micro Data API Factory products. POST /keys/create issues an API key instantly (no signup, no wallet) with a trial credit. POST /broker/call meters calls against the credit; when it runs out, a 402-style body hands off to the direct x402 paid URL, the MCP gateway, or a fresh trial key. Factory primitive where new products are added by DB insert, not redeploy. Currently covers weather v1."
+source_url: "https://broker-entry-api.kasanegi123.workers.dev"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/broker-entry-api.kasanegi123.workers.dev.ico"
+markdown: "## Overview\n\nMicro Data API Factory — Broker is a wallet-free entry layer that issues API keys with trial credit and meters calls against that credit, handing off to x402 paid URLs or fresh trial keys when depleted.\n\n## Pricing\n\n- Trial credit via POST /keys/create (no signup, no wallet)\n- Metered calls via POST /broker/call\n- x402-paid production routes on Base USDC\n\n## Features\n\n- Instant API key issuance with trial credit\n- Call metering against credit balance\n- 402-style handoff to direct x402 paid URL, MCP gateway, or fresh trial key\n- Factory primitive: new products added by DB insert, not redeploy\n- Currently covers weather v1 (current + forecast)\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n- MCP gateway\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/micro-data-api-factory-broker)\n"
+updated_at: "2026-12-07 16:53"

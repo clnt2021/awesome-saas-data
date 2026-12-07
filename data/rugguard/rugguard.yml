@@ -1,0 +1,11 @@
+name: "RugGuard"
+description: "A pre-trade rug-check API for AI agents with 14 deterministic heuristics on Base and 5 on Solana SPL. It checks owner renounced, LP locked, honeypot signatures, top10 concentration, mint authority, bytecode similarity to known rugs, deployer rug history, hidden owner, and more. Returns weighted risk score 0–100, verdict, structured red flags, and rug_probability_30d. Dual-mode v1/v2 x402 wire format. Priced at $0.01 quick scan, $0.05 deep scan, $0.005 explain."
+source_url: "https://rugguard.redfleet.fr"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/rugguard.redfleet.fr.ico"
+markdown: "## Overview\n\nRugGuard is a pre-trade rug-check API for AI agents that uses deterministic heuristics to assess token and contract risk on Base and Solana SPL.\n\n## Pricing\n\n- $0.01 quick scan\n- $0.05 deep scan with per-heuristic audit trail\n- $0.005 explain\n\n## Features\n\n- 14 deterministic heuristics on Base\n- 5 deterministic heuristics on Solana SPL\n- Owner renounced check\n- LP locked check\n- Honeypot signatures (buy/sell sim + tax)\n- Top10 concentration\n- Mint authority check\n- Bytecode similarity to known rugs (MinHash on 4-byte shingles)\n- Deployer rug history\n- Hidden owner detection\n- Source verified check\n- Weighted risk score 0–100\n- Verdict and structured red flags\n- rug_probability_30d\n- Dual-mode v1/v2 x402 wire format\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n\n## Documentation\n\nhttps://rugguard.redfleet.fr/openapi.json\nhttps://rugguard.redfleet.fr/llms.txt\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/rugguard)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,9 @@
+name: "BackupDrill"
+description: "BackupDrill backs up Supabase projects to user-owned S3/R2/B2 buckets and runs scheduled restore drills to verify backups restore correctly. The free plan includes weekly backups for one project and one restore drill on the first backup."
+source_url: "https://backupdrill.com"
+category: "Managed Databases"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/backupdrill.com.ico"
+markdown: "## Overview\n\nBackupDrill is a backup and restore drill service for Supabase projects.\n\n## Features\n\n- Backs up Supabase projects to S3, R2, or B2 buckets\n- Scheduled restore drills to prove backups restore\n- Weekly backups on free plan\n- One restore drill on first backup\n\n## Pricing\n\nFree plan includes weekly backups for one project and one restore drill on your first backup.\n\n## Listed in\n\n- [Awesome Managed Databases](https://managed-databases.ever.works/item/backupdrill)\n"
+updated_at: "2026-12-07 16:53"

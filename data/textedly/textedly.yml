@@ -1,0 +1,9 @@
+name: "Textedly"
+description: "Textedly is a powerful SMS marketing tool that simplifies mass texting. It offers automated messaging, analytics, and customizable templates for customer outreach and sales. Pricing includes a Free plan at $0/month, Plus at $25/month, Enterprise at $40/month, and Elite at $55/month."
+source_url: "https://textedly.com/"
+category: "SMS APIs"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/textedly.com.ico"
+markdown: "## Overview\n\nTextedly is an SMS marketing tool that simplifies mass texting for businesses.\n\n## Features\n\n- Opt In Management\n- Drip Campaigns\n- Reporting And Analytics\n- Message History\n- Two Way Messaging\n- API Integration\n- Compliance Tools\n- Personalization\n\n## Pricing\n\n- Free: $0/month\n- Plus: $25/month\n- Enterprise: $40/month\n- Elite: $55/month\n\n## Deployment\n\nCloud-based (SaaS)\n\n## Listed in\n\n- [Awesome SMS APIs](https://sms-apis.ever.works/item/textedly)\n"
+updated_at: "2026-12-07 16:53"

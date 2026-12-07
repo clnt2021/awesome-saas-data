@@ -1,0 +1,9 @@
+name: "Khan Academy"
+description: "Khan Academy offers online tools to help students learn about a variety of important school subjects. It provides videos, practice exercises, and materials for instructors at no cost. The platform is a non-profit organization offering free, personalized learning."
+source_url: "https://www.khanacademy.org"
+category: "LMS"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.khanacademy.org.ico"
+markdown: "## Overview\n\nKhan Academy is a non-profit educational organization providing free online learning tools for students, teachers, and parents.\n\n## Features\n\n- Free access to all content\n- Wide range of subjects including math, science, economics, history, and more\n- Video lessons and practice exercises\n- Personalized learning dashboard\n- Materials for instructors and coaches\n- Test preparation (SAT, LSAT, MCAT, etc.)\n\n## Pricing\n\nCompletely free; supported by donations.\n\n## Deployment\n\nCloud-hosted (SaaS).\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/khan-academy)\n"
+updated_at: "2026-12-07 16:53"

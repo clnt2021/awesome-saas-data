@@ -1,0 +1,10 @@
+name: "LibreOffice"
+description: "Full, open source office suite. Provides word processing, spreadsheets, presentations, drawings, and database tools for nonprofit organizations as a free alternative to proprietary office software."
+source_url: "https://www.libreoffice.org/"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.libreoffice.org.ico"
+markdown: "## Overview\n\nLibreOffice is a full, open-source office suite providing word processing, spreadsheets, presentations, drawings, and database tools for nonprofit organizations as a free alternative to proprietary office software.\n\n## Key Features\n\n- Writer (word processing)\n- Calc (spreadsheets)\n- Impress (presentations)\n- Draw (vector graphics)\n- Base (database)\n- Open source (self-hosted/desktop)\n\n## Pricing\n\nFree and open-source under the Mozilla Public License 2.0.\n\n## License\n\nMozilla Public License 2.0 (MPL 2.0)\n\n## Repository\n\nhttps://git.libreoffice.org/\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/libreoffice)\n- [Awesome Presentation Tools](https://presentation-tools.ever.works/item/libreoffice-impress)\n"
+updated_at: "2026-12-07 16:53"

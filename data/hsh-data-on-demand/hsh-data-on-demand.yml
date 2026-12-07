@@ -1,0 +1,13 @@
+name: "HSH Data-on-Demand"
+description: "Made-to-order B2B data for AI agents on Base mainnet. Describe any data need in plain language, receive a custom quote, pay per call in USDC via x402. Live company intelligence at $0.02/call, with free /v1/quote-smart discovery. Built for arbitrary data fulfillment — lead lists, contact enrichment, custom pulls — quoted by scope ($1–$50). No signup, no API keys. Both HTTP API and MCP Streamable HTTP transports."
+source_url: "https://dod.hshintelligence.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "ai-powered"
+  - "paid"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/dod.hshintelligence.com.ico"
+markdown: "## Overview\n\nHSH Data-on-Demand provides made-to-order B2B data for AI agents on Base mainnet, with custom quotes and per-call USDC payments via x402.\n\n## Features\n\n- Describe any data need in plain language\n- Receive a custom quote\n- Pay per call in USDC via x402\n- Live company intelligence (hsh_company_intelligence at $0.02/call)\n- Free /v1/quote-smart discovery\n- Arbitrary data fulfillment: lead lists, contact enrichment, custom pulls\n- Quoted by scope ($1–$50)\n- No signup, no API keys\n- HTTP API and MCP Streamable HTTP transports\n- Agent manifest at /.well-known/agent-manifest.json\n- x402 catalog\n\n## Pricing\n\n- $0.02/call for company intelligence\n- Custom quotes: $1–$50 by scope\n\n## Deployment\n\nCloud-hosted on Base mainnet via x402 payment rail.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/hsh-data-on-demand)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "Zendesk AI Agents"
+description: "Zendesk AI Agents are generative AI bots built into the Zendesk Suite, designed to automate customer interactions and assist agents within the Zendesk help desk environment."
+source_url: "https://www.zendesk.com/"
+category: "AI Customer Support"
+tags:
+  - "ai-powered"
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zendesk.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.zendesk.com/>\n\n## Listed in\n\n- [Awesome AI Customer Support](https://ai-support.ever.works/item/zendesk-ai-agents)\n- [Awesome Help Desk](https://help-desk.ever.works/item/zendesk)\n- [Awesome Incident Management](https://incident-management.ever.works/item/zendesk)\n- [Awesome ITSM](https://itsm.ever.works/item/zendesk)\n- [Awesome Live Chat](https://live-chat.ever.works/item/zendesk-messaging)\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/zendesk)\n"
+updated_at: "2026-12-07 16:53"

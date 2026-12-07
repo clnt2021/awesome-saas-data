@@ -1,0 +1,10 @@
+name: "elmah.io"
+description: "elmah.io provides error logging and uptime monitoring for web developers. Free Small Business subscription for open-source projects. It is a freemium, cloud-hosted error logging service."
+source_url: "https://elmah.io"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/elmah.io.ico"
+markdown: "## Overview\n\nelmah.io provides error logging and uptime monitoring for web developers.\n\n## Features\n\n- Error logging\n- Uptime monitoring\n- Free Small Business subscription for open-source projects\n\n## Pricing\n\nFreemium. Free for open-source projects.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/elmahio)\n- [Awesome Error Tracking](https://error-tracking.ever.works/item/elmah-io)\n"
+updated_at: "2026-12-07 16:53"

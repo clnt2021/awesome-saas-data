@@ -1,0 +1,10 @@
+name: "Backblaze B2"
+description: "Backblaze B2 is an Amazon S3-compatible object storage service offering cloud storage for backup and data archiving. It provides 10 GB of free object storage with no time limit, making it suitable for MSP backup storage needs. Data can be accessed via APIs, CLI, and various third-party integrations."
+source_url: "https://www.backblaze.com/"
+category: "RMM"
+tags:
+  - "free-plan"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.backblaze.com.ico"
+markdown: "## Overview\n\nBackblaze B2 Cloud Storage is an S3-compatible object storage service designed for backup, data archiving, and cloud storage needs.\n\n## Features\n\n- S3-compatible API for integration with existing backup tools\n- 10 GB free object storage with no expiration\n- Unlimited free time for stored data\n- Access via APIs, CLI, and third-party integrations\n- Suitable for MSP backup storage and disaster recovery\n\n## Pricing Model\n\nFree tier includes 10 GB of object storage indefinitely. Paid storage beyond the free tier is charged per GB per month, with downloads also billed per GB.\n\n## Deployment\n\nCloud-hosted service.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/backblaze-b2)\n"
+updated_at: "2026-12-07 16:53"

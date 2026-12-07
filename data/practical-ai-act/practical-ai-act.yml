@@ -1,0 +1,10 @@
+name: "Practical AI Act"
+description: "Practical AI Act is an open-source reference implementation of a high-risk AI system per Chapter III of the EU AI Act, using an open-source ML pipeline developed by the Bavarian AI Act Accelerator."
+source_url: "https://github.com/aai-institute/practical-ai-act"
+category: "AI Governance"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nPractical AI Act is an open-source reference implementation of a high-risk AI system according to Chapter III of the EU AI Act, built on an open-source ML pipeline as part of the Bavarian AI Act Accelerator.\n\n## Features\n\n- High-risk AI system reference implementation\n- Chapter III compliance\n- Open-source ML pipeline\n- Bavarian AI Act Accelerator project\n\n## Pricing\n\nFree and open-source.\n\n## Repository\n\nhttps://github.com/aai-institute/practical-ai-act\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/practical-ai-act)\n"
+updated_at: "2026-12-07 16:53"

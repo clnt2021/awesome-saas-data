@@ -1,0 +1,10 @@
+name: "Linkpop"
+description: "Shopify's free link-in-bio tool that lets creators add shoppable links to their social media bios. It integrates with Shopify commerce and is offered at no cost."
+source_url: "https://linkpop.com/en"
+category: "Link in Bio"
+tags:
+  - "free-plan"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/linkpop.com.ico"
+markdown: "## Overview\n\nLinkpop is a free link-in-bio tool by Shopify. It enables creators to build a bio link page with shoppable product links integrated with Shopify's commerce platform.\n\n## Pricing Model\n\nFree.\n\n## Deployment\n\nCloud-hosted SaaS.\n\n## Listed in\n\n- [Awesome Link in Bio](https://link-in-bio.ever.works/item/linkpop)\n"
+updated_at: "2026-12-07 16:53"

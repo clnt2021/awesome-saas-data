@@ -1,0 +1,12 @@
+name: "Shopware"
+description: "Shopware is an open-source e-commerce platform built with PHP and Symfony, offering headless commerce capabilities. It provides a self-hosted community edition and paid cloud editions with B2B and B2C features. Extensions and themes are available through its store."
+source_url: "https://shopware.com/"
+category: "E-commerce Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/shopware.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://shopware.com/>\n- Repository: <https://github.com/shopware/platform>\n\nLicense: MIT (Community Edition); Proprietary (Cloud).\n\n## Listed in\n\n- [Awesome E-commerce Platforms](https://ecommerce-platforms.ever.works/item/shopware)\n"
+updated_at: "2026-12-07 16:53"

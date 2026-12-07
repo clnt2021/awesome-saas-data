@@ -1,0 +1,10 @@
+name: "EloML"
+description: "An R package for model ranking and comparison using Elo rating systems, adapted for evaluating machine learning models."
+source_url: "https://github.com/ModelOriented/EloML"
+category: "AI Governance"
+tags:
+  - "r"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nEloML is an R package for model ranking and comparison using Elo rating systems adapted for machine learning model evaluation.\n\n## Features\n\n- Model ranking\n- Elo rating system\n- Model comparison\n- Machine learning evaluation\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/eloml-model-ranking)\n"
+updated_at: "2026-12-07 16:53"

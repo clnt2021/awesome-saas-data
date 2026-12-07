@@ -1,0 +1,12 @@
+name: "AWS Simple Notification Service (SNS)"
+description: "Fully managed pub/sub messaging and mobile notification service for sending push notifications to mobile devices and distributed systems. Pay-per-use pricing within Amazon Web Services."
+source_url: "https://aws.amazon.com/sns"
+category: "Notification Infrastructure"
+tags:
+  - "api"
+  - "paid"
+  - "enterprise"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://aws.amazon.com/sns>\n\n## Listed in\n\n- [Awesome Notification Infrastructure](https://notifications.ever.works/item/aws-simple-notification-service-sns)\n"
+updated_at: "2026-12-07 16:53"

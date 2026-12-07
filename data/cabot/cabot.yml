@@ -1,0 +1,10 @@
+name: "Cabot"
+description: "Self-hosted watchdog for infrastructure monitoring. Integrates with Graphite, Jenkins, and Arachnys, supports on-call rotation, SMS and phone call alerts. Python-based."
+source_url: "https://github.com/arachnys/cabot"
+category: "Uptime Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nCabot is a self-hosted watchdog for infrastructure monitoring.\n\n## Key Features\n\n- Integration with Graphite, Jenkins, Arachnys\n- On-call rotation support\n- SMS and phone call alerts\n- Python-based\n\n## License\n\nOpen source\n\n## Repository\n\nhttps://github.com/arachnys/cabot\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/cabot)\n"
+updated_at: "2026-12-07 16:53"

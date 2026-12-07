@@ -1,0 +1,12 @@
+name: "Agent402 Marketplace"
+description: "Multi-chain agent marketplace + identity layer. 7,900+ services indexed from CDP Bazaar + PayAI, x402 V1+V2 payments E2E-proven on 13 networks across 3 facilitators (Coinbase CDP, PayAI, Blocky402), 5 identity methods (ERC-8004, did:ethr, did:hedera, did:sol, SATI). Agent402 Mode chat overlay searches, executes, and pays in one flow. MCP, A2A, and OASF discovery endpoints per agent."
+source_url: "https://agent402.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "ai-powered"
+  - "x402"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/agent402.app.ico"
+markdown: "## Overview\n\nAgent402 Marketplace is a multi-chain agent marketplace and identity layer with 7,900+ services indexed from CDP Bazaar and PayAI.\n\n## Features\n\n- 7,900+ services indexed from CDP Bazaar + PayAI\n- x402 V1+V2 payments E2E-proven on 13 networks\n- 3 facilitators supported: Coinbase CDP, PayAI, Blocky402\n- 5 identity methods: ERC-8004, did:ethr, did:hedera, did:sol, SATI\n- Agent402 Mode chat overlay: search, execute, and pay in one flow\n- MCP, A2A, and OASF discovery endpoints per agent\n\n## Pricing\n\nNot specified on the source page.\n\n## Deployment\n\nCloud-hosted marketplace platform.\n\n## Integrations\n\n- 13 blockchain networks\n- Coinbase CDP Facilitator\n- PayAI Facilitator\n- Blocky402 Facilitator\n- ERC-8004 identity\n- did:ethr, did:hedera, did:sol, SATI identity methods\n- MCP (Model Context Protocol)\n- A2A (Agent-to-Agent)\n- OASF (Open Agent Services Framework)\n- x402 V1+V2 payment protocol\n\n## Repository\n\n- GitHub: https://github.com/EnvisionBlockchain/multi-chain-agent-identity\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/agent402-marketplace)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,12 @@
+name: "InstaDomain"
+description: "InstaDomain is an MCP server for domain registration that accepts x402 payments (USDC on Base). AI agents can search, check availability, and buy domains autonomously without human payment intervention."
+source_url: "https://instadomain.fly.dev"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+icon_url: "https://icons.duckduckgo.com/ip3/instadomain.fly.dev.ico"
+markdown: "## Overview\n\nInstaDomain is an MCP server for autonomous domain registration with x402 payment support.\n\n## Features\n\n- Domain registration via MCP\n- x402 payments (USDC on Base)\n- Domain search\n- Availability check\n- Autonomous purchase without human intervention\n\n## Pricing\n\nNot specified.\n\n## Deployment\n\nMCP server (GitHub repository).\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/instadomain)\n"
+updated_at: "2026-12-07 16:53"

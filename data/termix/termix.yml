@@ -1,0 +1,10 @@
+name: "Termix"
+description: "Clientless web-based server management platform with SSH terminal, tunneling, and file editing capabilities. Open-source project released under the Apache-2.0 license, with Docker support."
+source_url: "https://github.com/termix/termix"
+category: "RMM"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nTermix is a clientless web-based server management platform that provides SSH terminal access, tunneling, and file editing capabilities through a web browser.\n\n## Features\n\n- Clientless web-based server management\n- SSH terminal\n- Tunneling\n- File editing capabilities\n- Browser-based access\n- Docker support\n\n## Pricing\n\nFree and open-source under the Apache-2.0 license.\n\n## Deployment\n\nSelf-hosted via Docker.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/termix)\n"
+updated_at: "2026-12-07 16:53"

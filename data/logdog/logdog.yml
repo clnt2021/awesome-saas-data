@@ -1,0 +1,10 @@
+name: "LogDog"
+description: "LogDog is a remote debugging/logging SDK (iOS and Android) with a web UI. It captures all logs, requests and events in real-time and allows to intercept them. It is free for up to 100MB of logs every month. It is a freemium, cloud-hosted mobile logging service."
+source_url: "https://log.dog"
+category: "AI Testing Tools"
+tags:
+  - "freemium"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/log.dog.ico"
+markdown: "## Overview\n\nLogDog is a remote debugging/logging SDK for iOS and Android with a web UI.\n\n## Features\n\n- Captures all logs, requests and events in real-time\n- Allows interception of logs\n- Free for up to 100MB of logs every month\n\n## Pricing\n\nFreemium. Free for up to 100MB of logs/month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/logdog)\n- [Awesome Log Management](https://log-management.ever.works/item/logdog)\n"
+updated_at: "2026-12-07 16:53"

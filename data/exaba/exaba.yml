@@ -1,0 +1,11 @@
+name: "Exaba"
+description: "Exaba is a self-hosted S3-compatible object storage server."
+source_url: "https://exaba.com"
+category: "Object Storage"
+tags:
+  - "self-hosted"
+  - "s3-compatible"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/exaba.com.ico"
+markdown: "## Overview\n\nExaba provides a self-hosted S3-compatible object storage server.\n\n## Endpoint Format\n\nself-hosted\n\n## Addressing Style\n\nPath-style addressing.\n\n## Pricing Model\n\nOpen source, self-hosted.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/exaba)\n"
+updated_at: "2026-12-07 16:53"

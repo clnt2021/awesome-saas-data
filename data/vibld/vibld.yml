@@ -1,0 +1,12 @@
+name: "Vibld"
+description: "Open-source AI app builder: describe an app in plain English and get a React, TypeScript and Vite repo you can self-host or publish to GitHub, Cloudflare or Docker."
+source_url: "https://vibld.com"
+category: "Internal Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/vibld.com.ico"
+markdown: "## Overview\n\nVibld is an open-source AI app builder that generates a React, TypeScript and Vite repository from a plain English description.\n\n## Features\n\n- Describe an app in plain English\n- Get a React, TypeScript and Vite repo\n- Self-host or publish to GitHub, Cloudflare, or Docker\n\n## License\n\nOpen source.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/vibld)\n"
+updated_at: "2026-12-07 16:53"

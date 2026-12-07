@@ -1,0 +1,11 @@
+name: "WhatsApp Cloud API"
+description: "The WhatsApp Cloud API is Meta's official cloud-hosted API for the WhatsApp Business Platform. It allows businesses to send and receive WhatsApp messages, manage message templates, and integrate WhatsApp into applications without self-hosting infrastructure. The API itself is free to use; Meta charges per conversation based on pricing tiers."
+source_url: "https://developers.facebook.com/docs/whatsapp/cloud-api/"
+category: "WhatsApp Business"
+tags:
+  - "api"
+  - "cloud"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.facebook.com.ico"
+markdown: "## Overview\n\nThe WhatsApp Cloud API is Meta's official cloud-hosted API for the WhatsApp Business Platform, enabling businesses to communicate with customers on WhatsApp without self-hosting.\n\n## Features\n\n- Cloud-hosted WhatsApp messaging (no self-hosting required)\n- Send and receive messages, media, and documents\n- Message template management and approval\n- Webhooks for message delivery and status updates\n- Phone number management\n- Integration with WhatsApp Business Platform\n\n## Pricing\n\nThe API is free to use. Meta charges per conversation based on conversation-based pricing tiers (business-initiated and user-initiated conversations).\n\n## Deployment\n\nCloud-hosted (managed by Meta).\n\n## Integrations\n\nMeta Business Suite, CRM platforms, and custom applications via REST API.\n\n## Listed in\n\n- [Awesome WhatsApp Business](https://whatsapp-business.ever.works/item/whatsapp-cloud-api)\n"
+updated_at: "2026-12-07 16:53"

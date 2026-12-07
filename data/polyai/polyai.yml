@@ -1,0 +1,12 @@
+name: "PolyAI"
+description: "PolyAI builds enterprise voice assistants for customer support, handling phone-based customer inquiries with natural language understanding and automation."
+source_url: "https://polyai.com/"
+category: "AI Customer Support"
+tags:
+  - "ai-powered"
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/polyai.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://polyai.com/>\n\n## Listed in\n\n- [Awesome AI Customer Support](https://ai-support.ever.works/item/polyai)\n"
+updated_at: "2026-12-07 16:53"

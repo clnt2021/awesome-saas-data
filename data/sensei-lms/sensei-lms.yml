@@ -1,0 +1,10 @@
+name: "Sensei LMS"
+description: "Sensei LMS is a learning management system plugin for WordPress that enables online courses, quizzes, and learning. It is built with PHP and integrates with the WordPress ecosystem."
+source_url: "https://sensei.com/"
+category: "LMS"
+tags:
+  - "php"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/sensei.com.ico"
+markdown: "## Overview\n\nSensei LMS is a learning management system plugin for WordPress that enables online courses, quizzes, and learning.\n\n## Deployment\n\nWordPress plugin - self-hosted.\n\n## Technology\n\nBuilt with PHP for the WordPress platform.\n\n## Features\n\n- Online course creation\n- Quizzes and assessments\n- Learning management for WordPress sites\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/sensei-lms)\n"
+updated_at: "2026-12-07 16:53"

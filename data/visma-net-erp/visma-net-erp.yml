@@ -1,0 +1,11 @@
+name: "Visma.net ERP"
+description: "Visma.net ERP is a proprietary cloud ERP system from Visma for small and medium businesses, offering financial management, project management, payroll, and supply chain functionality. It is a paid commercial cloud ERP."
+source_url: "https://www.visma.com/"
+category: "ERP"
+tags:
+  - "paid"
+  - "cloud"
+  - "smb"
+icon_url: "https://icons.duckduckgo.com/ip3/www.visma.com.ico"
+markdown: "## Overview\n\nVisma.net ERP is a proprietary cloud ERP system from Visma for small and medium businesses.\n\n## Pricing\n\nPaid commercial software.\n\n## Listed in\n\n- [Awesome ERP](https://erp.ever.works/item/vismanet-erp)\n"
+updated_at: "2026-12-07 16:53"

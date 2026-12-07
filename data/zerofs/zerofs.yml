@@ -1,0 +1,11 @@
+name: "ZeroFS"
+description: "ZeroFS is a log-structured filesystem for S3. It serves S3-compatible buckets as POSIX filesystems over NFS and 9P, or as raw block devices over NBD."
+source_url: "https://github.com/zerofs/zerofs"
+category: "Object Storage"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "s3-compatible"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nZeroFS is a log-structured filesystem for S3. It serves S3-compatible buckets as POSIX filesystems over NFS and 9P, or as raw block devices over NBD.\n\n## Key Features\n\n- Log-structured filesystem for S3\n- Exposes S3 buckets as POSIX filesystems over NFS and 9P\n- Exposes S3 buckets as raw block devices over NBD\n- S3-compatible backend\n\n## License\n\nOpen source. Repository: https://github.com/zerofs/zerofs\n\n## Deployment\n\nSelf-hosted.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/zerofs)\n"
+updated_at: "2026-12-07 16:53"

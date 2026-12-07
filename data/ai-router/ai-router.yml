@@ -1,0 +1,11 @@
+name: "AI Router"
+description: "A mixed-type OpenAI-compatible ChatGPT API relay at api.ai-router.dev/v1 with dashboard API keys, usage tracking, daily/weekly packages, and localized English/Chinese/Russian/Persian pages. Supports Card, Crypto, Alipay, and WeChat payment."
+source_url: "https://ai-router.dev"
+category: "LLM Gateways"
+tags:
+  - "api"
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-router.dev.ico"
+markdown: "## Overview\n\nAI Router is a mixed-type OpenAI-compatible ChatGPT API relay serving multiple regions with localized pages.\n\n## Features\n\n- Mixed-type relay station\n- OpenAI-compatible ChatGPT API relay at api.ai-router.dev/v1\n- Dashboard API keys\n- Usage tracking\n- Daily/weekly packages\n- Localized English/Chinese/Russian/Persian pages\n- Card, Crypto, Alipay, and WeChat payment accepted\n\n## Pricing\n\nPaid service with daily/weekly packages. Prices change frequently; verify on-site.\n\n## Deployment\n\nCloud-hosted relay service.\n\n## Listed in\n\n- [Awesome LLM Gateways](https://llm-gateways.ever.works/item/ai-router)\n"
+updated_at: "2026-12-07 16:53"

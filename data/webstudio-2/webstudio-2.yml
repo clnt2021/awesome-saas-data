@@ -1,0 +1,11 @@
+name: "Webstudio"
+description: "Open-source visual website builder that connects to headless CMSs and can be self-hosted or used on cloud. Exports clean HTML/CSS. Licensed under AGPLv3."
+source_url: "https://webstudio.is/"
+category: "Website Builders"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "no-code"
+icon_url: "https://icons.duckduckgo.com/ip3/webstudio.is.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://webstudio.is/>\n- Repository: <https://github.com/webstudio-is/webstudio>\n\nLicense: AGPLv3.\n\n## Listed in\n\n- [Awesome Website Builders](https://website-builders.ever.works/item/webstudio)\n"
+updated_at: "2026-12-07 16:53"

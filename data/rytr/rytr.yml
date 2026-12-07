@@ -1,0 +1,11 @@
+name: "Rytr"
+description: "Rytr is an AI writing assistant for emails, blogs, and social media content. It supports multiple languages and tones with a simple editor. A free tier is available, with paid plans for unlimited usage."
+source_url: "https://rytr.me/"
+category: "AI Writing Tools"
+tags:
+  - "ai-powered"
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/rytr.me.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://rytr.me/>\n\n## Listed in\n\n- [Awesome AI Writing Tools](https://ai-writing-tools.ever.works/item/rytr)\n"
+updated_at: "2026-12-07 16:53"

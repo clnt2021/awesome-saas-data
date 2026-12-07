@@ -1,0 +1,10 @@
+name: "Pagerly"
+description: "Oncalls and Incidence response with custom domain hosted status pages and uptime monitoring."
+source_url: "https://pagerly.io"
+category: "Uptime Monitoring"
+tags:
+  - "status-pages"
+  - "uptime-monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/pagerly.io.ico"
+markdown: "## Overview\n\nPagerly provides oncalls and incident response with custom domain hosted status pages and uptime monitoring.\n\n## Features\n\n- On-call management\n- Incident response\n- Custom domain hosted status pages\n- Uptime monitoring\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://pagerly.io\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/pagerly)\n"
+updated_at: "2026-12-07 16:53"

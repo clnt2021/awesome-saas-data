@@ -1,0 +1,10 @@
+name: "TweetClaw"
+description: "TweetClaw is an OpenClaw/MCP plugin for Xquik's real-time X (Twitter) data. It provides 7 pay-per-use endpoints via MPP/x402: tweet lookup, search, user lookup, follower check, article, media download, and trends."
+source_url: "https://xquik.com/mcp"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/xquik.com.ico"
+markdown: "## Overview\n\nTweetClaw is an OpenClaw/MCP plugin for accessing real-time X (Twitter) data via x402 payments.\n\n## Features\n\n- OpenClaw/MCP plugin for Xquik's real-time X (Twitter) data\n- 7 pay-per-use endpoints via MPP/x402\n- Tweet lookup\n- Search\n- User lookup\n- Follower check\n- Article\n- Media download\n- Trends\n\n## Pricing\n\nPay-per-use via MPP/x402.\n\n## Deployment\n\nMCP plugin at https://xquik.com/mcp.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/tweetclaw)\n"
+updated_at: "2026-12-07 16:53"

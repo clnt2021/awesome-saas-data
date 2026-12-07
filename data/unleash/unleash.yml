@@ -1,0 +1,12 @@
+name: "Unleash"
+description: "Open-source feature management platform for gradual rollouts and feature flagging. It offers self-hosted and cloud deployment with SDKs for many languages and open feature flag standards. Licensed under Apache 2.0."
+source_url: "https://www.getunleash.io/"
+category: "A/B Testing"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.getunleash.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.getunleash.io/>\n- Repository: <https://github.com/Unleash/unleash>\n\nLicense: Apache 2.0.\n\n## Listed in\n\n- [Awesome A/B Testing](https://ab-testing.ever.works/item/unleash)\n- [Awesome AI Governance](https://ai-governance.ever.works/item/unleash-feature-flag-python)\n- [Awesome Feature Flags](https://feature-flags.ever.works/item/unleash)\n"
+updated_at: "2026-12-07 16:53"

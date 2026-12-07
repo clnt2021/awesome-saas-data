@@ -1,0 +1,9 @@
+name: "ManageEngine Endpoint Central MSP"
+description: "ManageEngine Endpoint Central MSP is a unified endpoint management and security platform designed for managed service providers. It offers remote access, patch management, software deployment, asset management, and multi-tenancy capabilities for managing client IT infrastructure from a centralized console. Pricing starts from $2 per endpoint per month with a free trial available."
+source_url: "https://www.manageengine.com/msp/"
+category: "RMM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.manageengine.com.ico"
+markdown: "## Overview\n\nManageEngine Endpoint Central MSP is a unified endpoint management and security platform built for managed service providers to manage multiple client networks from a single console.\n\n## Key Features\n\n- Asset Management\n- Billing\n- Multi Tenancy\n- Reporting And Analytics\n- Remote Access\n- File Transfer\n- Remote Printing\n- Multi Platform\n- Patch Management\n- Software Deployment\n- IT Asset Inventory\n\n## Pricing\n\nStarts from $2 per endpoint per month. Free trial available.\n\n## Deployment\n\nCloud-based\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/manageengine-endpoint-central-msp)\n"
+updated_at: "2026-12-07 16:53"

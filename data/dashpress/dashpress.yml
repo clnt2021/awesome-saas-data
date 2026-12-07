@@ -1,0 +1,10 @@
+name: "Dashpress"
+description: "Dashpress is a low-code tool that generates powerful admin apps without writing code. Users can run `npx dashpress` to scaffold admin applications quickly, supporting rapid internal tool development."
+source_url: "https://dashpress.dev"
+category: "Internal Tools"
+tags:
+  - "low-code"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/dashpress.dev.ico"
+markdown: "## Overview\n\nDashpress generates powerful admin apps without writing a single line of code. Users can run `npx dashpress` to scaffold admin applications quickly.\n\n## Key Features\n\n- No-code admin app generation\n- CLI-based scaffolding via `npx dashpress`\n- TypeScript-based\n\n## Pricing\n\nOpen source project.\n\n## Listed in\n\n- [Awesome Internal Tools](https://internal-tools.ever.works/item/dashpress)\n"
+updated_at: "2026-12-07 16:53"

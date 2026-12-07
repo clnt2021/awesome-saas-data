@@ -1,0 +1,10 @@
+name: "PandaPay"
+description: "PandaPay is donor management software by Alboddo Technology designed for startups, SMBs, mid-market, and enterprise organizations. It offers features including automated receipts, data export, donor segmentation, event management, CRM integration, grant management, donor database, and mobile access."
+source_url: "https://pandapay.io"
+category: "Nonprofit Software"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/pandapay.io.ico"
+markdown: "## Overview\n\nPandaPay is donor management software developed by Alboddo Technology, tailored for startups, SMBs, mid-market, and enterprise organizations.\n\n## Features\n\n- Automated Receipts\n- Data Export\n- Donor Segmentation\n- Event Management\n- CRM Integration\n- Grant Management\n- Donor Database\n- Mobile Access\n\n## Pricing\n\nStarting price information not publicly listed on the source page.\n\n## Deployment\n\nCloud-based (SaaS).\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/pandapay)\n"
+updated_at: "2026-12-07 16:53"

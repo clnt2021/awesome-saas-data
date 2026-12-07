@@ -1,0 +1,10 @@
+name: "PayBot SDK"
+description: "TypeScript SDK for integrating x402 payments into AI agents and bots. Supports automatic 402 detection, wallet management, and USDC payments on Base."
+source_url: "https://github.com/RBKunnela/paybot-sdk"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# PayBot SDK\n\n## Overview\nTypeScript SDK for integrating x402 payments into AI agents and bots.\n\n## Features\n- Automatic 402 detection\n- Wallet management\n- USDC payments on Base\n\n## Pricing\nFree and open source.\n\n## Deployment\nClient-side SDK, no server deployment required.\n\n## Integrations\n- npm package: `paybot-sdk`\n- GitHub: https://github.com/RBKunnela/paybot-sdk\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/paybot-sdk)\n"
+updated_at: "2026-12-07 16:53"

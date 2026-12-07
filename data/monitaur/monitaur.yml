@@ -1,0 +1,11 @@
+name: "Monitaur"
+description: "Monitaur offers model risk management and AI assurance for insurance and financial services. It enables model validation, monitoring, and compliance documentation. Pricing is enterprise paid."
+source_url: "https://www.monitaur.ai/"
+category: "AI Governance"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.monitaur.ai.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.monitaur.ai/>\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/monitaur)\n"
+updated_at: "2026-12-07 16:53"

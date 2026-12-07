@@ -1,0 +1,10 @@
+name: "Udacity"
+description: "Udacity is an online learning platform that offers Nanodegree programs and free online courses in deep learning, machine learning, web development, and other tech fields. It partners with industry leaders to create job-relevant curricula. The platform emphasizes hands-on projects and mentorship support."
+source_url: "https://www.udacity.com"
+category: "LMS"
+tags:
+  - "paid"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.udacity.com.ico"
+markdown: "## Overview\n\nUdacity is an online learning platform focused on career-relevant technical education through Nanodegree programs and individual courses.\n\n## Features\n\n- Nanodegree programs in deep learning, machine learning, web development, data science, and more\n- Industry-relevant curriculum developed with company partners\n- Hands-on projects\n- Mentorship and support\n- Flexible, self-paced learning\n- Career services and resume reviews\n\n## Pricing\n\nNanodegree programs are paid subscriptions. Some free courses are available.\n\n## Deployment\n\nCloud-hosted (SaaS).\n\n## Listed in\n\n- [Awesome LMS](https://lms.ever.works/item/udacity)\n"
+updated_at: "2026-12-07 16:53"

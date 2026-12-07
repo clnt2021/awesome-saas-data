@@ -1,0 +1,11 @@
+name: "OpSpawn Screenshot API"
+description: "Pay-per-request screenshot and document generation API with x402 micropayments. $0.01/screenshot, $0.005/markdown conversion. USDC on Base. Open source on GitHub."
+source_url: "https://github.com/opspawn/screenshot-api"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nOpSpawn Screenshot API is a pay-per-request screenshot and document generation API that accepts x402 micropayments. It provides screenshot capture and markdown conversion services for AI agents.\n\n## Features\n\n- Pay-per-request screenshot and document generation API\n- x402 micropayments\n- $0.01 per screenshot\n- $0.005 per markdown conversion\n- USDC on Base\n- Open source on GitHub\n\n## Pricing\n\n- $0.01 per screenshot\n- $0.005 per markdown conversion\n\n## License\n\nOpen source (see GitHub)\n\n## Deployment\n\nSelf-hostable or cloud-hosted\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- GitHub repository: github.com/opspawn/screenshot-api\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/opspawn-screenshot-api)\n"
+updated_at: "2026-12-07 16:53"

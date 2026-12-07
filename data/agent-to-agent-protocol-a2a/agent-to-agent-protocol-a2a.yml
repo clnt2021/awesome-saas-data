@@ -1,0 +1,9 @@
+name: "Agent-to-Agent Protocol (A2A)"
+description: "Google-led open protocol for inter-agent communication, task delegation, and capability discovery."
+source_url: "https://github.com/google/A2A"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nThe Agent-to-Agent Protocol (A2A) is a Google-led open protocol for inter-agent communication, task delegation, and capability discovery. It enables agents from different vendors to work together.\n\n## Category\n\nFrameworks & Standards\n\n## Pricing\n\nOpen source, free to use.\n\n## Source\n\nRepository: https://github.com/google/A2A\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/agent-to-agent-protocol-a2a)\n"
+updated_at: "2026-12-07 16:53"

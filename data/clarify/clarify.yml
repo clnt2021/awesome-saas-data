@@ -1,0 +1,11 @@
+name: "Clarify"
+description: "Clarify is an AI-native CRM that connects to email and calendar to automate sales data entry and meeting summaries. It offers no per-user pricing with unlimited seats, capped at around 2,500 AI credits per month on the free plan. Launched in June 2025."
+source_url: "https://clarify.com"
+category: "CRM"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/clarify.com.ico"
+markdown: "## Overview\n\nClarify is an AI-native CRM designed to automate sales administrative work by connecting to email and calendar, handling meeting briefs, transcription, summaries, and CRM updates automatically.\n\n## Key Features\n\n- **AI Agent**: Automatically logs calls, emails, and next steps\n- **Meeting Assistant**: Pre-call briefs, meeting transcription, post-meeting summaries\n- **CRM Updates**: Automatically updates CRM with discussion points and next actions\n- **Email & Calendar Sync**: Connects to email and calendar for data synchronization\n- **Contact & Company Tracking**: Track people, companies, and deals\n- **Basic Reporting**: Simple reporting and dashboards\n- **Workflow Automation**: Flexible automation tools\n- **Nudges**: Alerts when items need attention\n- **Unlimited Seats**: No per-user pricing\n\n## Pricing\n\n- **Free Plan**: Unlimited seats, capped at around 2,500 AI credits per month\n- **Paid Plans**: Additional AI credits and features\n\n## Deployment\n\nCloud-based (SaaS) with web and Mac applications.\n"
+updated_at: "2026-12-07 16:53"

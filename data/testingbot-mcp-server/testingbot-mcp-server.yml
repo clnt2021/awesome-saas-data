@@ -1,0 +1,9 @@
+name: "TestingBot MCP Server"
+description: "Official MCP server for TestingBot's cloud of real browsers and real iOS/Android devices; agents drive a remote browser or device step by step, run Selenium, Playwright, Appium and Maestro tests, test localhost through a tunnel, and diagnose failed tests and builds."
+source_url: "https://github.com/testingbot/mcp-server"
+category: "AI Testing Tools"
+tags:
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# TestingBot MCP Server\n\n## Overview\n\nTestingBot MCP Server is the official MCP server for TestingBot's cloud of real browsers and real iOS/Android devices. Agents drive a remote browser or device step by step, run Selenium, Playwright, Appium and Maestro tests, test localhost through a tunnel, and diagnose failed tests and builds.\n\n## Features\n\n- MCP server for TestingBot device cloud\n- Real browsers and iOS/Android devices\n- Selenium, Playwright, Appium, and Maestro test support\n- Localhost testing through tunnel\n- Failed test and build diagnosis\n\n## Pricing\n\nOpen core (free tier with paid features).\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/testingbot-mcp-server)\n"
+updated_at: "2026-12-07 16:53"

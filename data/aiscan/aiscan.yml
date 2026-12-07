@@ -1,0 +1,11 @@
+name: "AIScan"
+description: "AI visibility auditing for websites with 18 pay-per-use x402 capabilities on Base (0.06-3.50 USDC): 4 scores (AEO, GEO, Agent Readiness, MCP Readiness), brand visibility measurement across 30 AI answers, fix packs, llms.txt/mcp.json generation. A2A agent card + free discovery at /api/agent/index. No API keys, no signup. OpenAPI available."
+source_url: "https://getaiscan.app"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/getaiscan.app.ico"
+markdown: "## Overview\n\nAIScan is an AI visibility auditing platform for websites, offering 18 pay-per-use x402 capabilities on Base. It measures AI answer visibility, agent readiness, and provides fix packs and llms.txt/mcp.json generation.\n\n## Features\n\n- AI visibility auditing for websites\n- 18 pay-per-use x402 capabilities on Base\n- Pricing: 0.06-3.50 USDC\n- 4 scores: AEO, GEO, Agent Readiness, MCP Readiness (only scanner that checks MCP)\n- Brand visibility measurement across 30 AI answers\n- Mention rate, share of voice metrics\n- Fix packs for optimization\n- llms.txt and mcp.json generation\n- A2A agent card\n- Free discovery at /api/agent/index\n- No API keys, no signup\n- OpenAPI specification available\n\n## Pricing\n\n- 0.06-3.50 USDC per capability on Base\n\n## Deployment\n\nCloud-hosted at getaiscan.app\n\n## Integrations\n\n- x402 payment protocol\n- Base mainnet USDC\n- A2A agent card\n- OpenAPI\n- llms.txt/mcp.json generation\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/aiscan)\n"
+updated_at: "2026-12-07 16:53"

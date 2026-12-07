@@ -1,0 +1,9 @@
+name: "Netviewer Meet"
+description: "Netviewer Meet is a web conferencing and online meeting solution developed by Netviewer AG. It enables screen sharing, remote support, and online collaboration for businesses. The software supports multiple platforms including mobile devices."
+source_url: "https://www.netviewer.com/"
+category: "RMM"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.netviewer.com.ico"
+markdown: "## Overview\n\nNetviewer Meet is a web conferencing and online meeting solution that enables screen sharing, remote support, and online collaboration.\n\n## Features\n\n- Screen sharing and remote control\n- Online meetings and web conferencing\n- Remote support sessions\n- Mobile support (Android, iOS)\n- File transfer during sessions\n- Session recording\n\n## Pricing\n\nCommercial software with free trial available.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/netviewer-meet)\n"
+updated_at: "2026-12-07 16:53"

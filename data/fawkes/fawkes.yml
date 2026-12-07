@@ -1,0 +1,9 @@
+name: "Fawkes"
+description: "A tool from the University of Chicago Sand Lab that cloaks images to protect them from unauthorized facial recognition and AI model training."
+source_url: "http://sandlab.cs.uchicago.edu/fawkes/"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/sandlab.cs.uchicago.edu.ico"
+markdown: "## Overview\n\nFawkes is a tool from the University of Chicago Sand Lab that cloaks images to protect them from unauthorized facial recognition and AI training.\n\n## Features\n\n- Image cloaking\n- Facial recognition protection\n- AI training data protection\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/fawkes-university-chicago)\n"
+updated_at: "2026-12-07 16:53"

@@ -1,0 +1,11 @@
+name: "Microsoft Sustainability Manager"
+description: "Cloud-based sustainability management solution within Microsoft Cloud for Sustainability. Tracks emissions, waste, and water usage across operations and value chains. Paid Dynamics 365 licensing."
+source_url: "https://dynamics.microsoft.com/sustainability-manager"
+category: "Carbon Accounting"
+tags:
+  - "paid"
+  - "enterprise"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/dynamics.microsoft.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://dynamics.microsoft.com/sustainability-manager>\n\n## Listed in\n\n- [Awesome Carbon Accounting](https://carbon-accounting.ever.works/item/microsoft-sustainability-manager)\n"
+updated_at: "2026-12-07 16:53"

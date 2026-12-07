@@ -1,0 +1,10 @@
+name: "GoTo Resolve"
+description: "Remote access and support software with IT management features. Includes unattended remote access, ticketing, and device management. Offers a free plan and paid tiers."
+source_url: "https://www.goto.com/resolve"
+category: "RMM"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.goto.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.goto.com/resolve>\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/goto-resolve)\n"
+updated_at: "2026-12-07 16:53"

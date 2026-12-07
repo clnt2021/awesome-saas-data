@@ -1,0 +1,11 @@
+name: "anchor-x402"
+description: "16 x402-paid services for AI agents on Base + Solana mainnet. 9 commodity primitives (OFAC sanctions screen, bundled wallet intel, dual-chain hash anchoring, signed attestations, mainnet tx + calldata decode, ENS + Bonfida SNS resolve, USD prices, datetime parse), 1 async due-diligence investigator ($7.77, 5–10 min, signed markdown report + dual-chain anchor proof), 1 verifiable signed RNG (/v1/roll, drop-in VRF for game studios), and 5 universal LLM endpoints (roast, oracle with on-chain anchored verdict, tldr, aura, grade)."
+source_url: "https://anchor-x402.com"
+category: "Agentic Payments"
+tags:
+  - "api"
+  - "micropayments"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/anchor-x402.com.ico"
+markdown: "## Overview\n\nanchor-x402 provides 16 x402-paid services for AI agents on Base + Solana mainnet.\n\n## Services\n\n**9 commodity primitives:**\n- OFAC sanctions screen\n- Bundled wallet intel\n- Dual-chain hash anchoring\n- Signed attestations\n- Mainnet tx + calldata decode\n- ENS + Bonfida SNS resolve\n- USD prices\n- Datetime parse\n\n**1 async due-diligence investigator** ($7.77, 5–10 min, signed markdown report + dual-chain anchor proof)\n\n**1 verifiable signed RNG** (/v1/roll, drop-in VRF for game studios)\n\n**5 universal LLM endpoints:** roast, oracle with on-chain anchored verdict, tldr, aura, grade\n\n## Deployment\n\nCloud-based on Base + Solana mainnet via x402.\n\n## Resources\n\n- Hosted chatbot: https://chat.anchor-x402.com\n- MCP server: https://www.npmjs.com/package/anchor-x402-mcp\n- GitHub: https://github.com/hypeprinter007-stack/anchor-x402\n- Discovery: https://anchor-x402.com/.well-known/x402.json\n- Trust portal: https://anchor-x402.com/trust\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/anchor-x402)\n"
+updated_at: "2026-12-07 16:53"

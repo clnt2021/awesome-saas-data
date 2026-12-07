@@ -1,0 +1,10 @@
+name: "NetApp StorageGRID"
+description: "StorageGRID is an enterprise-class, S3-compatible object storage solution from NetApp offering seamless scalability, robust data protection, and efficient multi-cloud integration. Its advanced metadata management and policy-driven data placement ensure optimal performance and cost-effectiveness for enterprise-level data storage needs. Designed for startups, SMBs, mid-market, and enterprise environments."
+source_url: "https://www.netapp.com/products/storagegrid/"
+category: "Object Storage"
+tags:
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.netapp.com.ico"
+markdown: "## Overview\n\nNetApp StorageGRID is an enterprise-class, S3-compatible object storage solution that provides scalable, secure object storage for unstructured data across core, edge, and cloud environments.\n\n## Key Features\n\n- Replication\n- Scalability\n- S3 Compatibility\n- Performance Monitoring\n- Data Integrity\n- Automated Tiering\n- Policy Driven Data Management\n- Data Encryption\n\n## Target Segments\n\n- Startups\n- SMBs\n- Mid-Market\n- Enterprises\n\n## Pricing\n\nPricing information is not publicly listed; contact NetApp for a quote.\n\n## Deployment\n\nCloud and on-premises deployment options available.\n\n## Listed in\n\n- [Awesome Object Storage](https://object-storage.ever.works/item/netapp-storagegrid)\n"
+updated_at: "2026-12-07 16:53"

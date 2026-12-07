@@ -1,0 +1,11 @@
+name: "Friendica"
+description: "Social Communication Server for decentralized social networking. It is an open-source, self-hosted platform written in PHP, licensed under AGPL-3.0."
+source_url: "https://friendi.ca"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/friendi.ca.ico"
+markdown: "## Overview\n\nFriendica is a Social Communication Server for decentralized social networking across the fediverse.\n\n## Features\n\n- Decentralized social networking\n- Federation support\n- Self-hosted deployment\n- PHP-based backend\n\n## Pricing\n\nFree and open-source under the AGPL-3.0 license.\n\n## Deployment\n\nSelf-hosted from source.\n\n## Repository\n\nhttps://github.com/friendica/friendica\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/friendica)\n"
+updated_at: "2026-12-07 16:53"

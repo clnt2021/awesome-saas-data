@@ -1,0 +1,13 @@
+name: "Onyx Actions"
+description: "Onyx Actions provides paid agent tools that unstick agents at signup walls and login flows. It offers Captcha OCR via ddddocr (~30ms, 70-90% accuracy, $0.003 USDC) and SMS OTP delivered via real carrier SIM with demo-mode for testing ($0.05 USDC). MCP-native at /mcp/, REST fallback at /v1/, with full Bazaar-discoverable manifest at /.well-known/x402.json. Supports Base mainnet/sepolia."
+source_url: "https://onyx-actions.onrender.com"
+category: "Agentic Payments"
+tags:
+  - "mcp"
+  - "x402"
+  - "usdc"
+  - "base"
+  - "automation"
+icon_url: "https://icons.duckduckgo.com/ip3/onyx-actions.onrender.com.ico"
+markdown: "## Overview\n\nOnyx Actions provides paid agent tools for bypassing signup walls and login flows.\n\n## Features\n\n- Captcha OCR via ddddocr (~30ms, 70-90% accuracy, $0.003 USDC)\n- SMS OTP delivered via real carrier SIM with demo-mode for testing ($0.05 USDC)\n- MCP-native at /mcp/\n- REST fallback at /v1/\n- Full Bazaar-discoverable manifest at /.well-known/x402.json\n- Base mainnet/sepolia support\n\n## Pricing\n\n- Captcha OCR: $0.003 USDC\n- SMS OTP: $0.05 USDC\n\n## Deployment\n\nRemote MCP at https://onyx-actions.onrender.com.\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/onyx-actions)\n"
+updated_at: "2026-12-07 16:53"

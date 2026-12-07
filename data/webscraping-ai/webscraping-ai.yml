@@ -1,0 +1,10 @@
+name: "WebScraping.AI"
+description: "Simple Web Scraping API with built-in parsing, Chrome rendering, and proxies. Two thousand free API calls per month."
+source_url: "https://webscraping.ai/"
+category: "AI Testing Tools"
+tags:
+  - "api"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/webscraping.ai.ico"
+markdown: "## Overview\n\nWebScraping.AI is a simple web scraping API.\n\n## Features\n\n- Web scraping API\n- Built-in parsing\n- Chrome rendering\n- Proxies\n- Free: 2,000 API calls per month\n\n## Pricing\n\nTwo thousand free API calls per month.\n\n## Listed in\n\n- [Awesome AI Testing Tools](https://ai-testing-tools.ever.works/item/webscrapingai)\n"
+updated_at: "2026-12-07 16:53"

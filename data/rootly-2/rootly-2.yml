@@ -1,0 +1,9 @@
+name: "Rootly"
+description: "Incident response platform with status pages built-in."
+source_url: "https://rootly.io"
+category: "Uptime Monitoring"
+tags:
+  - "status-pages"
+icon_url: "https://icons.duckduckgo.com/ip3/rootly.io.ico"
+markdown: "## Overview\n\nRootly is an incident response platform with status pages built-in.\n\n## Features\n\n- Incident response\n- Status pages\n\n## Pricing\n\nCommercial (paid).\n\n## Website\n\nhttps://rootly.io\n\n## Listed in\n\n- [Awesome Uptime Monitoring](https://uptime-monitoring.ever.works/item/rootly)\n"
+updated_at: "2026-12-07 16:53"

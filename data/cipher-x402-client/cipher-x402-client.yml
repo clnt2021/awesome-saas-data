@@ -1,0 +1,11 @@
+name: "cipher-x402-client"
+description: "Lightweight TypeScript/JavaScript x402 v2 client with zero runtime dependencies, native fetch, and ESM + CJS dual build. Includes 34 tests with 89% coverage. Supports Node 18+ and browsers, with optional `ethers` peer dependency for signing."
+source_url: "https://github.com/cryptomotifs/cipher-x402-client"
+category: "Agentic Payments"
+tags:
+  - "open-source"
+  - "x402"
+  - "typescript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "# cipher-x402-client\n\n## Overview\nLightweight TypeScript/JavaScript x402 v2 client library.\n\n## Features\n- Zero runtime dependencies\n- Native fetch\n- ESM + CJS dual build\n- 34 tests, 89% coverage\n- Node 18+ / browsers support\n- Optional `ethers` peer dep for signing\n\n## Pricing\nFree and open source.\n\n## License\nMIT (implied by open-source nature)\n\n## Deployment\nClient-side library, no server deployment required.\n\n## Integrations\n- npm package: `cipher-x402-client`\n- GitHub: https://github.com/cryptomotifs/cipher-x402-client\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/cipher-x402-client)\n"
+updated_at: "2026-12-07 16:53"

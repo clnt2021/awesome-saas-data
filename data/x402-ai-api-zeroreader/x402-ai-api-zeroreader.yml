@@ -1,0 +1,12 @@
+name: "x402 AI API — zeroreader"
+description: "An API providing 29 Cloudflare Workers AI models including LLM, embeddings, image generation, audio, and translation via x402 micropayments. Priced at $0.001–$0.015 per request, USDC on Base. Supports streaming, batch processing, and OpenAI-compatible format."
+source_url: "https://api.zeroreader.com"
+category: "Agentic Payments"
+tags:
+  - "x402"
+  - "api"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/api.zeroreader.com.ico"
+markdown: "## Overview\n\nx402 AI API — zeroreader provides access to 29 Cloudflare Workers AI models via x402 micropayments, supporting LLM, embeddings, image generation, audio, and translation.\n\n## Pricing\n\n- $0.001–$0.015 per request, USDC on Base\n\n## Features\n\n- 29 Cloudflare Workers AI models\n- LLM, embeddings, image generation, audio, translation\n- Streaming support\n- Batch processing\n- OpenAI-compatible format\n\n## Integrations\n\n- USDC on Base for micropayments\n- x402 payment enforcement\n- Cloudflare Workers AI\n\n## Listed in\n\n- [Awesome Agentic Payments](https://agentic-payments.ever.works/item/x402-ai-api-zeroreader)\n"
+updated_at: "2026-12-07 16:53"

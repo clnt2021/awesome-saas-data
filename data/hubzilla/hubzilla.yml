@@ -1,0 +1,11 @@
+name: "Hubzilla"
+description: "Decentralized identity, privacy, publishing, sharing, cloud storage, and communications/social platform. It is an open-source, self-hosted platform written in PHP, licensed under MIT."
+source_url: "https://hubzilla.org"
+category: "Community Platforms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/hubzilla.org.ico"
+markdown: "## Overview\n\nHubzilla is a decentralized platform for identity, privacy, publishing, sharing, cloud storage, and communications/social networking.\n\n## Features\n\n- Decentralized identity\n- Privacy controls\n- Publishing tools\n- Cloud storage\n- Communications and social networking\n- Self-hosted deployment\n- PHP-based backend\n\n## Pricing\n\nFree and open-source under the MIT license.\n\n## Deployment\n\nSelf-hosted from source.\n\n## Repository\n\nhttps://github.com/hubzilla/core\n\n## Listed in\n\n- [Awesome Community Platforms](https://community-platforms.ever.works/item/hubzilla)\n"
+updated_at: "2026-12-07 16:53"

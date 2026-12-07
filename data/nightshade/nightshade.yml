@@ -1,0 +1,9 @@
+name: "Nightshade"
+description: "A tool from the University of Chicago that poisons AI image generation models by adding invisible perturbations to artwork, making it unusable for training without consent."
+source_url: "https://nightshade.cs.uchicago.edu"
+category: "AI Governance"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/nightshade.cs.uchicago.edu.ico"
+markdown: "## Overview\n\nNightshade is a tool from the University of Chicago that poisons AI image generation models.\n\n## Features\n\n- Model poisoning\n- Invisible perturbations\n- Artwork protection\n- Training data corruption\n\n## Pricing\n\nFree and open-source.\n\n## Listed in\n\n- [Awesome AI Governance](https://ai-governance.ever.works/item/nightshade-university-chicago)\n"
+updated_at: "2026-12-07 16:53"

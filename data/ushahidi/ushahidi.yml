@@ -1,0 +1,10 @@
+name: "Ushahidi"
+description: "Awesome geo data content management & collection system. Enables crowdsourced information collection, mapping, and visualization for crisis response, human rights monitoring, and community reporting."
+source_url: "https://github.com/ushahidi/platform-release/releases"
+category: "Nonprofit Software"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Overview\n\nUshahidi is an open-source geo data content management and collection system. It enables crowdsourced information collection, mapping, and visualization for crisis response, human rights monitoring, election monitoring, and community reporting.\n\n## Key Features\n\n- Crowdsourced data collection\n- Geospatial mapping and visualization\n- Crisis response and monitoring\n- Mobile and web reporting\n- Open source (self-hosted)\n\n## Pricing\n\nFree and open-source under the GNU Affero General Public License v3.\n\n## License\n\nGNU Affero General Public License v3 (AGPLv3)\n\n## Repository\n\nhttps://github.com/ushahidi/platform-release\n\n## Listed in\n\n- [Awesome Nonprofit Software](https://nonprofits.ever.works/item/ushahidi)\n"
+updated_at: "2026-12-07 16:53"

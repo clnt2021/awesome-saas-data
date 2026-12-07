@@ -1,0 +1,11 @@
+name: "Hookdeck"
+description: "Develop, test, and monitor webhooks from anywhere. Free tier includes 100K requests and 100K attempts per month with three days retention."
+source_url: "https://hookdeck.com"
+category: "RMM"
+tags:
+  - "api"
+  - "monitoring"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/hookdeck.com.ico"
+markdown: "## Overview\n\nHookdeck is a platform for developing, testing, and monitoring webhooks.\n\n## Features\n\n- Webhook development and testing\n- Webhook monitoring\n- 100K requests and 100K attempts per month on free tier\n- Three days retention on free tier\n\n## Pricing\n\nFree tier available with 100K requests/month. Paid plans for higher volumes.\n\n## Listed in\n\n- [Awesome RMM](https://rmm.ever.works/item/hookdeck)\n- [Awesome Webhooks](https://webhooks.ever.works/item/hookdeck)\n"
+updated_at: "2026-12-07 16:53"
