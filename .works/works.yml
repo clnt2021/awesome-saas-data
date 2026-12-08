@@ -1,18 +1,40 @@
-company_name: "Awesome SaaS"
+company_name: Awesome SaaS
 content_table: true
 item_name: Item
 items_name: Items
 paging_mode: paging
 copyright_year: 2026
-name: "Awesome SaaS"
-initial_prompt: "A curated directory of SaaS and business software across 100 categories, from CRM, help desk and accounting to developer infrastructure and AI tools. Each item links to the category directory that covers it in depth. Categories: A/B Testing, Accounting Software, Affiliate Marketing, Agent Sandboxes, Agentic Payments, AI Agent Builders, AI Customer Support, AI Design Tools, AI Governance, AI Meeting Assistants, AI Sales Tools, AI Search APIs, AI Testing Tools, AI Voice Agents, AI Writing Tools, API Gateways, Applicant Tracking, Appointment Scheduling, Backend-as-a-Service, Carbon Accounting, Changelog Tools, Community Platforms, Compliance Automation, Construction Software, Contact Center, Creator Tools, CRM, Customer Data Platforms, Customer Feedback, Document Management, E-commerce Platforms, E-Signature, Email Marketing, Employee Scheduling, Engineering Metrics, ERP, Error Tracking, Event Management, Expense Management, Feature Flags, Field Service, FinOps, Fleet Management, Form Builders, GEO Tools, GPU Clouds, Headless CMS, Help Desk, Hotel Software, HR Software, Identity Verification, Incident Management, Internal Tools, Inventory Management, Invoicing, ITSM, Lead Generation, Legal Tech, Link in Bio, Live Chat, LLM Gateways, LMS, Localization, Log Management, Managed Databases, Merchant of Record, Nonprofit Software, Notification Infrastructure, Object Storage, PaaS, Payroll, PDF Tools, Personal Finance, Podcasting, POS Systems, Presentation Tools, Product Tours, Project Management, Property Management, Remote Team Tools, Restaurant Software, Review Management, RMM, Sales Engagement, Screen Recorders, Secrets Management, Session Replay, SMS APIs, Social Media Tools, Survey Tools, Test Management, Text-to-Speech, To-Do Apps, Transactional Email, Uptime Monitoring, VoIP, VPS Hosting, Webhooks, Website Builders, WhatsApp Business. For every item capture the official website, a short factual description written fresh, the pricing model, and for open-source items the repository and license."
-providers:
-  ai: openrouter
-  search: tavily
-  pipeline: agent-pipeline
-  contentExtractor: local-content-extractor
-website_repo: "ever-works/awesome-saas-website"
-company_website: "https://saas.ever.works"
+name: Awesome SaaS
+initial_prompt: "A curated directory of SaaS and business software across 100
+  categories, from CRM, help desk and accounting to developer infrastructure and
+  AI tools. Each item links to the category directory that covers it in depth.
+  Categories: A/B Testing, Accounting Software, Affiliate Marketing, Agent
+  Sandboxes, Agentic Payments, AI Agent Builders, AI Customer Support, AI Design
+  Tools, AI Governance, AI Meeting Assistants, AI Sales Tools, AI Search APIs,
+  AI Testing Tools, AI Voice Agents, AI Writing Tools, API Gateways, Applicant
+  Tracking, Appointment Scheduling, Backend-as-a-Service, Carbon Accounting,
+  Changelog Tools, Community Platforms, Compliance Automation, Construction
+  Software, Contact Center, Creator Tools, CRM, Customer Data Platforms,
+  Customer Feedback, Document Management, E-commerce Platforms, E-Signature,
+  Email Marketing, Employee Scheduling, Engineering Metrics, ERP, Error
+  Tracking, Event Management, Expense Management, Feature Flags, Field Service,
+  FinOps, Fleet Management, Form Builders, GEO Tools, GPU Clouds, Headless CMS,
+  Help Desk, Hotel Software, HR Software, Identity Verification, Incident
+  Management, Internal Tools, Inventory Management, Invoicing, ITSM, Lead
+  Generation, Legal Tech, Link in Bio, Live Chat, LLM Gateways, LMS,
+  Localization, Log Management, Managed Databases, Merchant of Record, Nonprofit
+  Software, Notification Infrastructure, Object Storage, PaaS, Payroll, PDF
+  Tools, Personal Finance, Podcasting, POS Systems, Presentation Tools, Product
+  Tours, Project Management, Property Management, Remote Team Tools, Restaurant
+  Software, Review Management, RMM, Sales Engagement, Screen Recorders, Secrets
+  Management, Session Replay, SMS APIs, Social Media Tools, Survey Tools, Test
+  Management, Text-to-Speech, To-Do Apps, Transactional Email, Uptime
+  Monitoring, VoIP, VPS Hosting, Webhooks, Website Builders, WhatsApp Business.
+  For every item capture the official website, a short factual description
+  written fresh, the pricing model, and for open-source items the repository and
+  license."
+website_repo: ever-works/awesome-saas-website
+company_website: https://saas.ever.works
 settings:
   categories_enabled: true
   companies_enabled: true
@@ -24,10 +46,13 @@ settings:
   import_max_rows: 500
   homepage:
     hero_enabled: true
-    hero_badge_text: "SaaS Software"
-    hero_title: "Software for Every Part of"
-    hero_title_gradient: "Your Business"
-    hero_description: "A curated directory of SaaS and business software across 100 categories, from CRM, help desk and accounting to developer infrastructure and AI tools. Each item links to the category directory that covers it in depth."
+    hero_badge_text: SaaS Software
+    hero_title: Software for Every Part of
+    hero_title_gradient: Your Business
+    hero_description: A curated directory of SaaS and business software across 100
+      categories, from CRM, help desk and accounting to developer infrastructure
+      and AI tools. Each item links to the category directory that covers it in
+      depth.
 pagination:
   type: standard
   itemsPerPage: 12
@@ -37,3 +62,4 @@ custom_menu:
 version: 0.1.0
 activity_sync:
   mode: pull
+deployProvider: cloudflare
